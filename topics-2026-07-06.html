@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周自媒体热点选题报告 - 2026-07-06</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --text-tertiary: #888888;
+  --border: #e8e5e0;
+  --purple: #9b59b6;
+  --green: #27ae60;
+  --red: #e74c3c;
+  --blue: #3498db;
+  --orange: #f39c12;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 头部 */
+.header {
+  text-align: center;
+  padding: 30px 0 20px;
+  border-bottom: 3px solid var(--blue);
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.header .subtitle {
+  font-size: 15px;
+  color: var(--purple);
+  font-weight: 600;
+}
+
+.meta-info {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 12px 0 6px;
+}
+
+.meta-info p {
+  margin: 4px 0;
+}
+
+.meta-info strong {
+  color: var(--text-primary);
+}
+
+/* 热点全景表格 */
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 30px 0 15px;
+  color: var(--text-primary);
+}
+
+.hot-spot-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0 25px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+
+.hot-spot-table th {
+  background: linear-gradient(135deg, var(--blue), #5dade2);
+  color: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.hot-spot-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--text-secondary);
+}
+
+.hot-spot-table tr:last-child td {
+  border-bottom: none;
+}
+
+.hot-spot-table tr:hover {
+  background: #fafafa;
+}
+
+.hot-spot-table td:first-child {
+  color: var(--text-tertiary);
+  font-weight: 600;
+}
+
+/* 标签 */
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin: 2px 4px 2px 0;
+  color: #fff;
+  font-weight: 500;
+}
+.tag.purple { background: var(--purple); }
+.tag.green { background: var(--green); }
+.tag.red { background: var(--red); }
+.tag.blue { background: var(--blue); }
+
+/* 选题卡片 */
+.topic-card {
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 28px;
+  margin: 24px 0;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.07);
+  border-left: 6px solid;
+}
+
+.topic-card.purple { border-left-color: var(--purple); }
+.topic-card.green { border-left-color: var(--green); }
+.topic-card.red { border-left-color: var(--red); }
+.topic-card.blue { border-left-color: var(--blue); }
+
+.topic-card h3 {
+  font-size: 19px;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.topic-card .meta {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.topic-card .meta p {
+  margin: 3px 0;
+}
+
+/* 标题备选 */
+.titles-alternative {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+
+.titles-alternative strong {
+  display: block;
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.titles-alternative p {
+  font-size: 15px;
+  color: var(--text-primary);
+  margin: 6px 0;
+  padding-left: 8px;
+  border-left: 2px solid #ddd;
+}
+
+/* 正文结构步骤 */
+.structure-steps {
+  counter-reset: step;
+  margin: 14px 0;
+}
+
+.structure-step {
+  position: relative;
+  padding-left: 44px;
+  margin: 14px 0;
+  min-height: 28px;
+}
+
+.structure-step::before {
+  content: counter(step);
+  counter-increment: step;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(135deg, var(--blue), #5dade2);
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.structure-step .step-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.structure-step .step-desc {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* 金句 */
+.golden-quote {
+  border-left: 4px solid var(--green);
+  padding: 12px 16px;
+  margin: 12px 0;
+  background: #f0f9f4;
+  font-style: italic;
+  color: #2c7a4b;
+  border-radius: 0 8px 8px 0;
+}
+
+.golden-quote p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.golden-quote p::before {
+  content: '"';
+  font-size: 20px;
+  color: var(--green);
+  margin-right: 4px;
+}
+
+.golden-quote p::after {
+  content: '"';
+  font-size: 20px;
+  color: var(--green);
+  margin-left: 4px;
+}
+
+/* 备选选题表格 */
+.alt-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0 25px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+
+.alt-table th {
+  background: linear-gradient(135deg, var(--orange), #f5b041);
+  color: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.alt-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--text-secondary);
+}
+
+.alt-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* 发布节奏表格 */
+.rhythm-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0 25px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+
+.rhythm-table th {
+  background: linear-gradient(135deg, var(--green), #58d68d);
+  color: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.rhythm-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--text-secondary);
+}
+
+.rhythm-table tr:last-child td {
+  border-bottom: none;
+}
+
+.rhythm-table tr:hover {
+  background: #fafafa;
+}
+
+/* 特别提示 */
+.special-note {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 20px 0 30px;
+  box-shadow: var(--shadow);
+}
+
+.special-note h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.special-note h4 {
+  font-size: 15px;
+  margin: 14px 0 8px;
+  color: var(--purple);
+}
+
+.special-note ul {
+  margin: 8px 0 8px 20px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.special-note li {
+  margin: 6px 0;
+}
+
+.special-note p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+/* 页脚 */
+.footer {
+  text-align: center;
+  color: var(--text-tertiary);
+  font-size: 13px;
+  margin: 40px 0 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.footer .viva {
+  font-weight: 600;
+  color: var(--green);
+}
+
+/* 响应式 */
+@media (max-width: 640px) {
+  .container { padding: 12px; }
+  .header h1 { font-size: 21px; }
+  .topic-card { padding: 18px; margin: 16px 0; }
+  .topic-card h3 { font-size: 17px; }
+  .structure-step { padding-left: 38px; }
+  .structure-step::before { width: 26px; height: 26px; line-height: 26px; font-size: 13px; }
+  .hot-spot-table, .alt-table, .rhythm-table { font-size: 12px; }
+  .hot-spot-table th, .hot-spot-table td,
+  .alt-table th, .alt-table td,
+  .rhythm-table th, .rhythm-table td { padding: 8px 10px; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="container">
+  <!-- 头部 -->
+  <div class="header">
+    <h1>每周自媒体热点选题报告</h1>
+    <div class="subtitle">清风 77（重启人生）</div>
+  </div>
+  <div class="meta-info">
+    <p><strong>日期</strong>: 2026年7月6日（周一）</p>
+    <p><strong>当前热点窗口</strong>: 夏季达沃斯"规模化创新"、ChatGPT份额跌破50%、OpenAI自研芯片Jalapeño、全球数字经济大会AIGC论坛、国家卫健委儿童青少年心理健康专题</p>
+    <p><strong>筛选标准</strong>: 基于四大内容支柱（生命教育、亲子治愈、人生高效重启术、77种人生盲盒），优先选择"康复者视角"可产生差异化解读的热点</p>
+  </div>
+
+  <!-- 热点全景表格 -->
+  <h2 class="section-title">📊 本周热点全景</h2>
+  <table class="hot-spot-table">
+    <thead>
+      <tr><th>#</th><th>热点事件</th><th>热度</th><th>匹配度</th><th>内容支柱</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>ChatGPT全球市场份额跌破50%，Gemini和Claude分走用户</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+      <tr><td>2</td><td>OpenAI发布首款自研AI芯片Jalapeño，9个月流片、成本降50%</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+      <tr><td>3</td><td>OpenAI Q1亏损93亿美元，全年净亏损385亿</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+      <tr><td>4</td><td>夏季达沃斯论坛（大连）"规模化创新"，1700+嘉宾创历史新高</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+      <tr><td>5</td><td>全球数字经济大会AIGC for Future论坛（7月2-5日北京）</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+      <tr><td>6</td><td>国家卫健委+7部门部署"润心伴成长"青少年心理健康</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag red">生命教育</span></td></tr>
+      <tr><td>7</td><td>UNFOLD 2026上海艺术设计节（折纸主题，6月11-14日）</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag blue">77种人生盲盒</span></td></tr>
+      <tr><td>8</td><td>暑假来临，青少年心理健康话题升温</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td><span class="tag green">亲子治愈</span></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Top 5 选题 -->
+  <h2 class="section-title">🏆 精选选题 Top 5 + 文案框架</h2>
+
+  <!-- 选题1 -->
+  <div class="topic-card purple">
+    <h3>选题1：ChatGPT份额跌破50%——垄断也会碎，和癌症一样</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：Sensor Tower 2026年5月数据，ChatGPT全球市场份额降至46.4%，首次跌破50%</p>
+      <p><strong>内容支柱</strong>：人生高效重启术</p>
+      <p><strong>选题价值</strong>：从"垄断瓦解"切入"人生没有垄断"，用清风的抗癌经历做类比——4年前我以为自己人生的垄断也被癌症打破了，后来才知道那不是破碎，是重启</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. ChatGPT份额跌破50%之后</p>
+      <p>2. 垄断也会被打破，就像我的人生一样</p>
+      <p>3. 人类最快破10亿的应用，正在失去它的王座</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>三年前，ChatGPT重新定义了互联网入口。三年后，它正在重新定义什么叫"规模不经济"。<br>46.4%——这是ChatGPT在全球AI助手市场的最新份额，第一次跌破50%。<br>读到这个数据的时候，我愣了三秒。不是因为AI，是因为"第一次跌破50%"这句话——2022年5月，我的体检报告上也有一个数字第一次跌破了某个临界值。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">ChatGPT从垄断到份额跌破50%，AI行业格局重塑，Gemini、Claude分走用户</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">我的人生也曾"份额跌破50%"——确诊那天起，我能掌控的事不到原来的一半了</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">39岁的人设、IT总监的身份、家庭的顶梁柱，癌症一纸诊断全碎了；AI也有今天，只是它的对手多，我的对手只有肿瘤科</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">垄断的恐惧不在于失去，而在于你忘了垄断之外的世界。35岁之前我以为人生就该一路领先，35岁之后才知道，人生允许掉队，允许被超越，允许"不是唯一"</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">人生重启不是保持领先，而是学会在份额下跌之后还能笑——三步心态重建法（接受非唯一→找到新赛道→重新定义成功）</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">垄断瓦解不是失败，是竞争的开始。人生也一样，当你的"份额"在下降的时候，别怕——那是新世界在邀请你入场</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>垄断也会碎，就像我以为永远不会碎的那个人生计划。</p>
+      <p>39岁教会我一件事：人生没有护城河，只有新河道。</p>
+      <p>份额跌破50%不可怕，可怕的是你只认那50%。</p>
+    </div>
+  </div>
+
+  <!-- 选题2 -->
+  <div class="topic-card purple">
+    <h3>选题2：OpenAI每天烧1个亿——有些"烧钱"我不烧，我烧过更狠的</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：OpenAI 2026年Q1运营亏损93亿美元，全年净亏损385亿美元；每天烧掉超过1个亿</p>
+      <p><strong>内容支柱</strong>：人生高效重启术</p>
+      <p><strong>选题价值</strong>：用"烧钱"和"烧命"做对照——OpenAI花385亿美元证明自己，我用9次化疗33次放疗证明了自己活着</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. OpenAI每天烧一个亿之后</p>
+      <p>2. 有些钱我烧不起，但有件事我也没停下</p>
+      <p>3. 烧了385亿美元，OpenAI教会我一件事</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>OpenAI第一季度亏了93亿。全年预计烧掉385亿。<br>每天超过一个亿。<br>我看完这条新闻，第一件事是打开抽屉，翻出2021年底那张确诊单。那天我没花钱，但我觉得自己快被烧完了。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">OpenAI 385亿年亏损、每天烧1亿+，华尔街沉默，市值6000亿靠信仰撑着</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">OpenAI烧的是钱，我烧的是命——33次放疗，每次30秒，加起来不到17个小时，但把我的身体烧成了另一个版本</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">385亿美元的预算，换的是大模型的进化；9次化疗+33次放疗，换的是我的命。谁的投资回报率高？我不敢比</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">烧钱和烧命有一个共同点——你赌的不是"值不值"，而是"舍不舍得"。OpenAI赌AGI，我赌自己能活过2022年。赌徒没有退路，只有信念</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">从抗癌者角度看"投入"这件事——人生的重大投入从来不是计算ROI的，是计算"不投入会怎样"。给出一个"投入评估矩阵"（健康/关系/自我成长三维度）</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">OpenAI能不能回本，交给时间。我能不能重新站起来，我已经用行动回答了——Viva la vida，人生万岁</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>385亿美元买的是未来，33次放疗买的是明天。</p>
+      <p>烧钱的人怕亏，烧命的人怕停。</p>
+      <p>最好的投资不是回报率最高的，是停不下来那个。</p>
+    </div>
+  </div>
+
+  <!-- 选题3 -->
+  <div class="topic-card green">
+    <h3>选题3：和女儿聊"人生份额"——如果爸爸不再是你的唯一，你会害怕吗</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：暑假开始 + 国家卫健委7部门联合"润心伴成长"青少年心理健康活动；高考出分后志愿填报季</p>
+      <p><strong>内容支柱</strong>：亲子治愈</p>
+      <p><strong>选题价值</strong>：从ChatGPT"不再是唯一"的角度切入父女对话——女儿12岁了，已经能听懂"份额"这个词。趁暑假开始，聊聊"爸爸不是你的超级英雄，但永远是你的安全港"</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 暑假第一天，和女儿聊了一个有点丧的话题</p>
+      <p>2. 女儿问我：爸爸，你是不是害怕？</p>
+      <p>3. 爸爸不是你的唯一，但比唯一多一点点</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>暑假第一天，12岁的女儿问我："爸爸，你是不是害怕？"<br>我以为她要问夏令营，结果她说："你是那种……灯一灭就没了的人。"<br>和ChatGPT份额跌破50%那天是同一天。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">暑假来临，国家卫健委7部门部署青少年心理健康专项行动——孩子心理问题正在升温</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">女儿12岁，她比很多大人看得更清——"灯灭了"，这是我22年TEDx演讲开场白的核心意象</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">大人用"别瞎想"糊弄孩子，我用"你说的对"开始一场生死对话；ChatGPT有用户替它担心，我的女儿比我早一步担心我</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">父母最难的功课不是保护孩子远离恐惧，而是教他们带着恐惧依然相爱——"爸爸可能会走，但爸爸已经陪你走过了最好的那段路"</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">给出"亲子深度对话"的3个场景模板（疾病/死亡/分离），每个模板包含：怎么说实话而不吓到她、怎么让她感受到安全感、怎么给她成长的力量</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">暑假很长，对话很短。但一句"爸爸在"，足够孩子走过很多个夏天</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>父母不是孩子的超人，是孩子的安全港。</p>
+      <p>12岁的女儿比我会判断：怕的不是灯灭，是灭了没人开。</p>
+      <p>最好的父爱，不是永远不离开，而是离开前陪你走够路。</p>
+    </div>
+  </div>
+
+  <!-- 选题4 -->
+  <div class="topic-card blue">
+    <h3>选题4：UNFOLD艺术设计节用折纸当主角——一张纸折了三折，人生也是</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：UNFOLD 2026上海艺术设计节（6月11-14日），主视觉"折纸"概念，新天地喇格纳小学旧址</p>
+      <p><strong>内容支柱</strong>：77种人生盲盒挑战</p>
+      <p><strong>选题价值</strong>：折纸作为设计节主视觉——清风参加过世界折纸比赛，从折纸人的角度看"折叠与展开"的人生哲学，结合设计节"回到小学"的主题</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 上海这个设计节，把折纸当成了主角</p>
+      <p>2. 一张纸折了三折，人生也是</p>
+      <p>3. 世界折纸选手路过艺术设计节，想说几句</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>上海新天地有个艺术设计节，海报是一张折纸。<br>作为一个打过世界折纸比赛的人，我看到这张海报，职业病就犯了——折错了三道。<br>笑完之后我哭了，因为那三道折痕，跟我人生的折痕一模一样。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">UNFOLD 2026以上海新天地喇格纳小学旧址为场地，主视觉"折纸"概念，主题"回到小学，回到课堂"</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">别人看到设计灵感，我看到的是折错了三道——折纸人的强迫症vs人生的不完美</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">设计节在呼吁"回到小学"，而我的人生从35岁被硬生生推回小学——从零开始学走路、学说话、学活着</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">折纸的核心不是不折错，而是知道每一道折痕都要有存在的意义。人生也一样，35岁之后的每一道折痕（化疗的、放疗的、复发的恐惧），都是为了让纸张呈现出不一样的光影</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">从折纸原理推导"人生折叠术"——折痕=苦难，展开=成长，折纸大师不是不犯错，而是能把错误折进整体结构</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">纸折多了会破，人经历多了会厚。但破了可以补，厚了可以承重——Viva La Vida</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>折纸大师的手，全是折痕。人生的手，也是。</p>
+      <p>每一道折错的地方，都可能是一个新角。</p>
+      <p>纸不会说话，但折过的地方，永远记得光从哪边来。</p>
+    </div>
+  </div>
+
+  <!-- 选题5 -->
+  <div class="topic-card purple">
+    <h3>选题5：夏季达沃斯说"规模化创新"——一个康复者的创新规模只有1</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：2026夏季达沃斯论坛（6月23-25日大连），主题"规模化创新"，AI落地成核心议题；1700+嘉宾创历史新高</p>
+      <p><strong>内容支柱</strong>：人生高效重启术</p>
+      <p><strong>选题价值</strong>：达沃斯谈"规模化"，而清风的创新规模只有1人——但康复者重启人生的实验，本身就是一件值得被认真对待的事</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 达沃斯谈"规模化创新"，我的规模只有1</p>
+      <p>2. 1700个人谈创新，一个康复者在旁边听</p>
+      <p>3. 规模化创新之外，还有一种创新叫"重新活一次"</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>1700多位嘉宾，90多个国家，在大连谈"规模化创新"。<br>AI要规模化，新能源要规模化，数据经济也要规模化。<br>我坐在那里想——我的创新只有一个人，叫清风，39岁，4年前死了，现在刚复活。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">夏季达沃斯"规模化创新"主题，AI落地成顶流，全球讨论从理论到产业</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">规模化的世界里，一个人算什么？但"一个人从癌症里活过来并重新定义自己"这件事，对我来说就是最大的规模化</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">达沃斯的创新是"从0到N"，我的创新是"从0到1"——N倍容易，从0到1最难；一个产品迭代容易，一个人重生最难</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">规模化思维是工业时代的产物，但人生不是生产线。人生不需要规模化，只需要"完整化"。重新认识一个词：重启——不是复制之前的版本，而是从零写一个全新的内核</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">给普通人一套"个人重启SOP"（结构化思维+产品经理方法）——Step 1定义问题→Step 2最小可行版本→Step 3快速迭代→Step 4找到真实用户</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">达沃斯的创新会改变世界，但世界不会先改变你。你才是自己的第一个创新项目——而一个康复者的重启，本身就是一部最好的产品案例</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>达沃斯谈规模化，我谈从0到1——因为一个人重生，比任何产品都难。</p>
+      <p>人生不是生产线，不需要规模，只需要完整。</p>
+      <p>你是自己的第一个创新项目，也是最后一个。</p>
+    </div>
+  </div>
+
+  <!-- 备选选题 -->
+  <h2 class="section-title">🔖 其他值得关注的选题（备选）</h2>
+  <table class="alt-table">
+    <thead>
+      <tr><th>选题方向</th><th>热点</th><th>优先级</th><th>内容支柱</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>暑假+心理安全：给孩子的生命教育</td><td>多地发布暑假安全提示</td><td>🟢</td><td><span class="tag red">生命教育</span></td></tr>
+      <tr><td>数字经济大会AIGC论坛：内容创作者的焦虑与机遇</td><td>7月2-5日北京</td><td>🟡</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+      <tr><td>教育强国"十五五"规划：12岁女儿的下一代会不会更轻松</td><td>国务院印发</td><td>🟢</td><td><span class="tag green">亲子治愈</span></td></tr>
+    </tbody>
+  </table>
+
+  <!-- 发布节奏建议 -->
+  <h2 class="section-title">📈 发布节奏建议</h2>
+  <table class="rhythm-table">
+    <thead>
+      <tr><th>时间</th><th>选题</th><th>原因</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>周一（7/6）</strong></td><td>ChatGPT份额跌破50%</td><td>周一热点期，AI话题持续发酵，适合人生重启术类深度内容</td></tr>
+      <tr><td><strong>周二（7/7）</strong></td><td>达沃斯"规模化创新"</td><td>周二深度内容日，结构化思维+方法论适合工作日阅读</td></tr>
+      <tr><td><strong>周三（7/8）</strong></td><td>父女聊"人生份额"</td><td>周中情感类内容，缓解周中焦虑，亲子治愈类最佳发布时间</td></tr>
+      <tr><td><strong>周四（7/9）</strong></td><td>UNFOLD折纸设计节</td><td>周四适合偏文化/艺术类轻松内容，折纸是清风的独特标签</td></tr>
+      <tr><td><strong>周五（7/10）</strong></td><td>OpenAI烧钱vs烧命</td><td>周五晚间放松期，带黑色幽默的深度内容适合周末前阅读</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 筛选逻辑 & 特别提示 -->
+  <div class="special-note">
+    <h3>📌 筛选逻辑 & 特别提示</h3>
+
+    <h4>今日筛选逻辑</h4>
+    <ul>
+      <li><strong>时效优先</strong>：重点筛选近一周（6/29-7/5）内发生的事件，包括刚刚落幕的夏季达沃斯（6/23-25）和刚刚开幕的全球数字经济大会（7/2-5）</li>
+      <li><strong>匹配度优先</strong>：所有选题必须至少匹配一个内容支柱，亲子治愈和生命教育方向本周有国家卫健委"润心伴成长"政策加持，权重调高</li>
+      <li><strong>差异化视角</strong>：不追纯科技新闻，而是从"康复者/父亲/折纸人"视角重新解读科技热点</li>
+    </ul>
+
+    <h4>本周独有热点</h4>
+    <ul>
+      <li><strong>全球数字经济大会AIGC for Future论坛</strong>（7月4日刚闭幕）：首次聚焦AIGC领域，对内容创作者有直接参考价值，如时间允许可补充为第6个选题</li>
+      <li><strong>暑假开始</strong>（本周起全国中小学陆续放假）：亲子类话题热度将升温，备选"防溺水+生命教育"具有强时效性</li>
+    </ul>
+
+    <h4>🆕 新角度提示</h4>
+    <ul>
+      <li>本周AI类选题集中（ChatGPT份额、OpenAI芯片、OpenAI亏损、达沃斯AI落地、数字经济大会AIGC），建议从"<strong>康复者视角解读科技</strong>"这一差异化角度切入，区别于常规科技博主</li>
+    </ul>
+  </div>
+
+  <!-- 页脚 -->
+  <div class="footer">
+    报告由小风风自动生成 | <span class="viva">viva la vida 人生万岁</span> ✨
+  </div>
+</div>
+
+</body>
+</html>

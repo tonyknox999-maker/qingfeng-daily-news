@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-07-04</title>
+<style>
+:root {
+  --bg: #0f1117;
+  --bg-card: #1a1d27;
+  --bg-card-hover: #222633;
+  --text: #e4e6f0;
+  --text-dim: #8a8fa8;
+  --accent: #6366f1;
+  --cancer: #ef4444;
+  --origami: #f59e0b;
+  --ai: #10b981;
+  --world: #3b82f6;
+  --phi: #a855f7;
+  --green: #22c55e;
+  --border-radius: 12px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f5f6fa;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f0f1f5;
+    --text: #1a1d27;
+    --text-dim: #6b7280;
+  }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.header {
+  text-align: center;
+  padding: 40px 0 30px;
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 30px;
+}
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.header .subtitle {
+  color: var(--text-dim);
+  font-size: 15px;
+}
+.header .viva {
+  color: var(--accent);
+  font-weight: 600;
+  margin-top: 6px;
+  font-size: 16px;
+}
+.section {
+  margin-bottom: 36px;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid;
+}
+.section-header.cancer { border-color: var(--cancer); }
+.section-header.origami { border-color: var(--origami); }
+.section-header.ai { border-color: var(--ai); }
+.section-header.world { border-color: var(--world); }
+.section-header .emoji { font-size: 24px; }
+.section-header h2 { font-size: 20px; font-weight: 600; }
+.section-header .count {
+  margin-left: auto;
+  background: var(--bg-card);
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--text-dim);
+  border: 1px solid var(--text-dim);
+}
+.news-card {
+  background: var(--bg-card);
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--accent);
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  transition: background 0.2s;
+}
+.news-card:hover { background: var(--bg-card-hover); }
+.news-card.cancer { border-left-color: var(--cancer); }
+.news-card.origami { border-left-color: var(--origami); }
+.news-card.ai { border-left-color: var(--ai); }
+.news-card.world { border-left-color: var(--world); }
+.news-card .title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.news-card .title a {
+  color: var(--text);
+  text-decoration: none;
+}
+.news-card .title a:hover { color: var(--accent); text-decoration: underline; }
+.news-card .summary {
+  font-size: 14px;
+  color: var(--text-dim);
+  margin-bottom: 10px;
+  line-height: 1.8;
+}
+.news-card .source {
+  font-size: 12px;
+  color: var(--text-dim);
+  opacity: 0.7;
+}
+.news-card .source a {
+  color: var(--text-dim);
+  text-decoration: none;
+}
+.news-card .source a:hover { color: var(--accent); }
+.suggestion-section {
+  background: rgba(34, 197, 94, 0.08);
+  border-left: 3px solid var(--green);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 16px;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.suggestion-section strong {
+  color: var(--green);
+  font-weight: 600;
+}
+.suggestion-section ul {
+  margin: 8px 0 0 20px;
+  padding: 0;
+}
+.suggestion-section li {
+  margin-bottom: 4px;
+}
+.phi-section {
+  background: rgba(168, 85, 247, 0.08);
+  border-left: 4px solid var(--phi);
+  border-radius: var(--border-radius);
+  padding: 24px;
+  margin-top: 40px;
+}
+.phi-section .quote {
+  font-size: 18px;
+  font-weight: 500;
+  font-style: italic;
+  margin-bottom: 16px;
+  color: var(--phi);
+}
+.phi-section .author {
+  font-size: 14px;
+  color: var(--text-dim);
+  margin-bottom: 16px;
+}
+.phi-section .interpretation {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--text);
+}
+.footer {
+  text-align: center;
+  padding: 30px 0 20px;
+  color: var(--text-dim);
+  font-size: 13px;
+  border-top: 1px solid var(--text-dim);
+  margin-top: 40px;
+  opacity: 0.6;
+}
+@media (max-width: 600px) {
+  body { padding: 12px; }
+  .header h1 { font-size: 22px; }
+  .news-card { padding: 14px 16px; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="header">
+  <h1>📰 清风 77 每日资讯</h1>
+  <div class="subtitle">2026 年 7 月 4 日 · 星期六</div>
+  <div class="viva">viva la vida 人生万岁 ✨</div>
+</div>
+
+<!-- ==================== 癌症板块 ==================== -->
+<div class="section">
+  <div class="section-header cancer">
+    <span class="emoji">🩺</span>
+    <h2>癌症动态</h2>
+    <span class="count">4 条</span>
+  </div>
+
+  <div class="news-card cancer">
+    <div class="title">
+      <a href="https://www.chinanews.com/jk/2026/07-02/10651589.shtml" target="_blank">鼻咽癌转移风险高 专家提醒"防大于治"</a>
+    </div>
+    <div class="summary">
+      深圳新风和睦家医院肿瘤科主任贾琳 7 月 1 日指出，鼻咽癌与其他头颈部肿瘤生物学行为截然不同，复发转移后几乎都表现为全身性远处转移，常见部位包括骨、肝、肺等。全身药物治疗成为最具挑战性的难题，反复提醒"防大于治"。
+    </div>
+    <div class="source">来源：<a href="https://www.chinanews.com/jk/2026/07-02/10651589.shtml" target="_blank">中新网 · 蔡敏婕</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>复查优先级：</strong>你的放疗结束于 2022 年 5 月，已满 4 年关键过渡节点。建议每半年复查 EB 病毒 DNA 载量 + 颈部 MRI，比一年一次的频率更密一些。</li>
+        <li><strong>身体信号意识：</strong>留意骨痛、持续性咳嗽、不明原因乏力——这些是远处转移的常见早期信号，发现即就医不拖延。</li>
+        <li><strong>内容素材：</strong>这条新闻可以作为"防大于治"主题的笔记素材，结合你自己从确诊到康复的真实经历，写"我是如何把'防大于治'落到每一天"。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card cancer">
+    <div class="title">
+      <a href="https://medfind.link/info/61986" target="_blank">2026 CSCO 鼻咽癌指南重磅更新：从"统一强化"转向"精准分层"</a>
+    </div>
+    <div class="summary">
+      2026 年 CSCO 鼻咽癌诊疗指南迎来重大更新，马骏院士详解"精准分层"核心观点。关键词是"优化"——在不降低疗效的前提下，尽可能减少不必要的治疗负担和毒性。涵盖放疗副作用管理、局部晚期防复发策略、复发转移后新药选择。
+    </div>
+    <div class="source">来源：<a href="https://medfind.link/info/61986" target="_blank">MedFind</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>复查对照：</strong>拿着新指南的"精准分层"框架，对照你目前的复查项目——你是否在用 EB 病毒动态监测 + 调强放疗后的定期评估？没有的话建议下次复查时和医生讨论。</li>
+        <li><strong>结构化思维赋能：</strong>马骏院士的"精准分层"思路和产品经理的"用户分层"方法论异曲同工——这种结构化思维模式值得你在日常工作中借鉴。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card cancer">
+    <div class="title">
+      <a href="https://www.yyxw.com/" target="_blank">气象局：未来 10 天北方多地将有 5 至 9 天高温，局地突破 41℃</a>
+    </div>
+    <div class="summary">
+      中央气象台发布高温预警，未来 10 天北方多地将持续高温，局地最高气温可突破 41℃。这对正常人是舒适性问题，但对放疗康复者特别是唾液腺受损人群，是健康风险。
+    </div>
+    <div class="source">来源：<a href="https://www.yyxw.com/" target="_blank">每日60秒</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>补水策略升级：</strong>你的唾液腺受损，夏天出汗又多，建议随身携带电解质水（如宝矿力 1:1 兑温水），比纯水更能保持水分。</li>
+        <li><strong>外出时间表：</strong>高温日尽量避开 10:00-16:00 外出，上海普陀区下午体感温度更高，建议安排在清晨或傍晚出门。</li>
+        <li><strong>居家降温：</strong>空调温度建议设定在 26℃ 以上（温差太大进出更容易头晕），搭配加湿器缓解口干。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card cancer">
+    <div class="title">
+      <a href="https://rs.yiigle.com/cmaid/1684119" target="_blank">《鼻咽癌免疫检查点抑制剂治疗专家共识（2026 版）》发布</a>
+    </div>
+    <div class="summary">
+      2026 版专家共识针对 ICIs 治疗在临床实践中日益广泛的问题，明确如何筛选获益人群、确定最佳介入时机和疗程、早期识别并规范处理免疫相关不良反应。标志着鼻咽癌免疫治疗进入更加规范化的新阶段。
+    </div>
+    <div class="source">来源：<a href="https://rs.yiigle.com/cmaid/1684119" target="_blank">医脉通</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>知识储备：</strong>你已度过急性治疗期，但了解免疫治疗最新进展能让你在未来的随访中与医生有更高效的沟通——知道他们在关注什么。</li>
+        <li><strong>内容创作角度：</strong>"一个康复者眼中的免疫治疗进化史"——从 2022 年你放疗时的认知，到如今免疫治疗成为标准方案，这种时间线上的对比非常有力量。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 折纸板块 ==================== -->
+<div class="section">
+  <div class="section-header origami">
+    <span class="emoji">📐</span>
+    <h2>现代折纸</h2>
+    <span class="count">4 条</span>
+  </div>
+
+  <div class="news-card origami">
+    <div class="title">
+      <a href="https://www.cfcorigami.com/challenge/summer-daysclimate-change" target="_blank">CFC July 2026 挑战：Summer Days / Climate Change</a>
+    </div>
+    <div class="summary">
+      CFC（Couples Folding Challenge）7 月挑战主题确定为"夏日时光 / 气候变化"。灵感来自 Beth Johnson 在 CFC6 Ann Arbor 大会上的演讲——关于折纸社区如何参与现实世界议题。接受任何格式，可以创作新模型，也可以用现有模型传递环保信息。六月的持续高温为这个主题营造了恰到好处的氛围。
+    </div>
+    <div class="source">来源：<a href="https://www.cfcorigami.com/challenge/summer-daysclimate-change" target="_blank">CFC Origami</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>父女搭档创作：</strong>这个"夏日 + 气候变化"主题非常适合你和女儿一起参与——折一个代表夏日的模型（如蝴蝶、莲花），再加上环保寓意。这本身就是"77 种人生体验"的绝佳素材。</li>
+        <li><strong>CFC 投稿策略：</strong>你参加过世界折纸比赛（IOIO 第 14 名），CFC 的投稿难度远低于 IOIO，是保持手感的好机会。建议选择 20 步以内的基础模型进行创意改编。</li>
+        <li><strong>时间节点：</strong>CFC 月度挑战通常月底截止，建议本周内确定设计方向。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card origami">
+    <div class="title">
+      <a href="https://www.origami.expert/ioio/ioio-2026" target="_blank">IOIO 2026 第十一届 11/15 开赛，倒计时约 4 个月</a>
+    </div>
+    <div class="summary">
+      国际折纸互联网奥林匹克竞赛（IOIO）第十一届确认于 2026 年 11 月 15 日正式开赛。IOIO 已成为全球最具影响力的折纸赛事之一，数千名折纸爱好者参与。比赛任务和纸张选择推荐将陆续公布。
+    </div>
+    <div class="source">来源：<a href="https://www.origami.expert/ioio/ioio-2026" target="_blank">origami.expert</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>备赛规划：</strong>你曾在 IOIO 获得第 14 名，距离开赛还有 4 个月，可以开始针对性练习。建议每周完成 1-2 个模拟题目，保持手感和速度。</li>
+        <li><strong>技术提升方向：</strong>回顾你上届 IOIO 的弱项（通常是折叠精度或复杂图形的识别），有针对性地进行专项训练。</li>
+        <li><strong>内容素材：</strong>"一个抗癌康复者的 IOIO 备战日记"——把备赛过程记录下来，本身就是非常励志的内容。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card origami">
+    <div class="title">
+      <a href="https://cfcorigami.com/convention/cfc6-ann-arbor" target="_blank">CFC6 Ann Arbor 回顾：折纸社区如何参与现实世界</a>
+    </div>
+    <div class="summary">
+      CFC 2026 年度大会（Couples Folding Challenge 6）于 5 月在美国安阿伯举办，Beth Johnson 发表了关于折纸社区参与现实世界议题的精彩演讲。所有演讲视频已公开，激发了 7 月气候变化主题的灵感。CFC 社区继续展现出跨文化、跨年龄的创作活力。
+    </div>
+    <div class="source">来源：<a href="https://cfcorigami.com/convention/cfc6-ann-arbor" target="_blank">CFC Origami</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>看演讲视频：</strong>Beth 的演讲是 CFC 社区最精彩的分享之一，值得花 30 分钟完整观看——她的"折纸与世界连接"理念和你"折纸 + 生命教育"的内容方向高度契合。</li>
+        <li><strong>灵感迁移：</strong>思考如何将"折纸 + 现实议题"的思路融入你的小红书内容——折纸不只是手工，更是表达和思考的媒介。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card origami">
+    <div class="title">
+      <a href="https://grandsettlement.org/news/around-the-settlement-july-2026" target="_blank">Seward Park CFC 家庭折纸活动：中日折纸之旅</a>
+    </div>
+    <div class="summary">
+      Seward Park CFC 家庭在七月参加了日本之旅，学生和家长们一起练习折纸技巧，用水彩放松身心。这段经历展示了折纸作为跨文化、跨代际交流媒介的独特魅力——家庭一起创作、一起旅行、一起成长。
+    </div>
+    <div class="source">来源：<a href="https://grandsettlement.org/news/around-the-settlement-july-2026" target="_blank">Grand Street Settlement</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>亲子折纸旅行：</strong>你和女儿可以考虑在暑假安排一次"折纸主题"的家庭旅行——比如去日本京都（折纸文化深厚）或者上海本地的美术馆折纸工作坊。</li>
+        <li><strong>"折纸 + 旅行"内容系列：</strong>这本身就是小红书非常好的内容方向——"带女儿看世界的折纸之旅"，把两个热爱融合在一起。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== AI 板块 ==================== -->
+<div class="section">
+  <div class="section-header ai">
+    <span class="emoji">🤖</span>
+    <h2>AI 领域</h2>
+    <span class="count">4 条</span>
+  </div>
+
+  <div class="news-card ai">
+    <div class="title">
+      <a href="https://www.marktechpost.com/2026/07/03/nvidia-ai-introduces-aspire-a-self-improving-robotics-framework-reaching-31-zero-shot-on-libero-pro-long-tasks" target="_blank">NVIDIA 提出 ASPIRE：自我改进机器人框架，零样本成功率最高提升 77 分</a>
+    </div>
+    <div class="summary">
+      NVIDIA 联合密歇根大学、UIUC、UC Berkeley 提出 ASPIRE 框架，通过协调器-执行器架构、闭环执行引擎、技能库和进化搜索，持续优化机器人控制程序。编程智能体使用 Claude Opus 4.6（1M token 上下文窗口）。在 LIBERO-Pro 上比最强基线提升 77 分，Robosuite 双手交接成功率从 20% 提升至 92%。成果 7 月 3 日发布。
+    </div>
+    <div class="source">来源：<a href="https://www.marktechpost.com/2026/07/03/nvidia-ai-introduces-aspire-a-self-improving-robotics-framework-reaching-31-zero-shot-on-libero-pro-long-tasks" target="_blank">MarkTechPost</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>产品经理思维：</strong>ASPIRE 的"协调器-执行器"架构和 AI 编程的"自我改进"思路，可以类比到你做产品时的"产品经理-开发团队"协作模式——让执行层有反馈闭环，效率远高于单向指令。</li>
+        <li><strong>内容素材：</strong>"一个产品总监眼中的 AI 自我进化"——把 ASPIRE 框架和你的抗癌康复经历联系起来：康复也是一个"自我改进"的过程，每次放疗都是对身体的"调优"。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card ai">
+    <div class="title">
+      <a href="https://www.ithome.com/0/972/526.htm" target="_blank">我国研制全球首款神经动力学芯片，Science 发表</a>
+    </div>
+    <div class="summary">
+      北京大学杨玉超团队联合中科院上海微系统所，成功研制全球首款基于相变忆阻器的神经动力学系统芯片，将单步运算时延压缩至 2.12 毫秒，较 GPU 提速 50-478 倍。成果 7 月 3 日凌晨发表于《科学》。芯片采用 40 纳米工艺，在脑皮层重建等任务中展现了巨大潜力。
+    </div>
+    <div class="source">来源：<a href="https://www.ithome.com/0/972/526.htm" target="_blank">IT 之家</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>家乡骄傲：</strong>北大团队——你的教育背景 211 院校，对这种"中国智造"的突破天然有共鸣。关注国产芯片进展也是 IT 产品总监的专业敏感度。</li>
+        <li><strong>脑机接口联想：</strong>神经动力学芯片的突破意味着脑机接口技术将更快落地。未来你可能亲眼看到"用意念控制设备"变成现实——这对一个经历过放疗的人而言，意义非凡。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card ai">
+    <div class="title">
+      <a href="https://mp.weixin.qq.com/s/RuukpnoOA2tI0ERCNrLgtQ" target="_blank">生数科技发布 Vidu S1：实时视频生成迈向"实时交互"新时代</a>
+    </div>
+    <div class="summary">
+      7 月 3 日，生数科技在 2026 全球数字经济大会上发布 Vidu S1 实时交互模型，支持实时视频通话和语音控制视频走向，实现无限时长连续互动。540P 分辨率下实现 25FPS（最高 42FPS）实时生成。一张图片即可创建角色并自定义音色，已开启内测。
+    </div>
+    <div class="source">来源：<a href="https://mp.weixin.qq.com/s/RuukpnoOA2tI0ERCNrLgtQ" target="_blank">生数科技（Vidu）</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>小红书内容升级：</strong>Vidu S1 的"一张图片创建角色"功能可以直接用于你的小红书封面和视频——把自己折纸的过程用 AI 视频化，增加视觉冲击力。</li>
+        <li><strong>效率工具：</strong>你一个人做全部内容（选题、文案、拍摄、剪辑），Vidu S1 这类工具可以大幅降低视频制作门槛，让你有更多时间写文案。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card ai">
+    <div class="title">
+      <a href="https://mp.weixin.qq.com/s/l70iUM0bIpG9EdV9Px7QPQ" target="_blank">千问团队朱达：Agent Harness 的"多快好省"工程哲学</a>
+    </div>
+    <div class="summary">
+      千问团队 2026 年 1 月上线通用复杂任务 Agent，总结"多快好省"方法论：执行时间降至初始 1/3，Token 消耗仅为海外产品 1/10。团队探索从被动响应转向主动服务（User Memory、Environment、Task System、Assistant 四大组件），指出"情商"是主动服务最难环节。千问团队负责人朱达也是你的同事——阿里千问的核心工程师。
+    </div>
+    <div class="source">来源：<a href="https://mp.weixin.qq.com/s/l70iUM0bIpG9EdV9Px7QPQ" target="_blank">千问 APP（阿里）</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>同事成果关注：</strong>这是千问团队的核心技术分享，作为阿里生态的用户，了解 Agent Harness 的底层逻辑能帮你更好地使用千问 APP——特别是在"多快好省"框架下，如何设计 Prompt 让 Agent 更高效。</li>
+        <li><strong>内容素材：</strong>"我同事团队写的 AI Agent，让我这个产品总监都佩服"——用产品经理的视角解读千问 Agent 的方法论，既专业又有个人色彩。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 国际板块 ==================== -->
+<div class="section">
+  <div class="section-header world">
+    <span class="emoji">🌍</span>
+    <h2>国际重大事件</h2>
+    <span class="count">4 条</span>
+  </div>
+
+  <div class="news-card world">
+    <div class="title">
+      <a href="https://www.cnbc.com/2026/07/04/-khamenei-funeral-procession-route.html" target="_blank">伊朗开始为期六天的哈梅内伊国葬，预计 2000 万人参加</a>
+    </div>
+    <div class="summary">
+      伊朗 7 月 4 日开始为期六天的最高领袖哈梅内伊国葬仪式，7 月 4-9 日横跨德黑兰、库姆、伊拉克纳杰夫和卡尔巴拉，最终安葬于马什哈德。约 100 个国家派遣代表团，包括至少 8 位国家元首。新任最高领袖穆杰塔巴至今未公开露面。分析称这是"以宗教形式呈现的政治事件"，旨在对内展示合法性、对外展示威慑力。
+    </div>
+    <div class="source">来源：<a href="https://www.cnbc.com/2026/07/04/-khamenei-funeral-procession-route.html" target="_blank">CNBC</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>全局视野：</strong>你运营的账号"生命教育 + 人生重启"需要对世界大势有敏感度。一个运行 40 年的政权更迭，背后是数百万人的命运——这种宏观叙事能力让你的内容不只是"个人故事"。</li>
+        <li><strong>内容角度：</strong>"从一个康复者看世界格局的变化"——把个人命运和国际大事联系起来写，比如"我在放疗室里看到的世界，和现在的世界一样，都在经历'权力交接'和'不确定性'"。</li>
+        <li><strong>父亲视角：</strong>如果女儿问你"为什么伊朗要举办葬礼"，这是一个教她理解世界的机会——用"灯灭了，但光会继续"来比喻。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card world">
+    <div class="title">
+      <a href="https://www.nationpress.com/sports/spain-crush-saudi-arabia-4-0-at-wc-2026" target="_blank">世界杯｜18 岁亚马尔闪耀，西班牙 4-0 大胜沙特重回热门</a>
+    </div>
+    <div class="summary">
+      2026 世界杯小组赛，西班牙 4-0 大胜沙特阿拉伯。18 岁的拉明·亚马尔在重返首发阵容后立刻破门，奥亚萨瓦尔梅开二度。西班牙从首战的失利中反弹，展现出统治级表现。分析称"不用进球也能统治比赛"——亚马尔的价值远超数据本身。
+    </div>
+    <div class="source">来源：<a href="https://www.nationpress.com/sports/spain-crush-saudi-arabia-4-0-at-wc-2026" target="_blank">NationPress / FIFA</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>父亲视角：</strong>你有一个 12 岁的女儿，18 岁的亚马尔和她只差了 6 岁。写一条"12 岁女儿眼里的 18 岁亚马尔"——父女视角对比，温暖又有故事感。</li>
+        <li><strong>体育精神解读：</strong>西班牙从首战失利到 4-0 反弹——这和你的抗癌经历何其相似？"从低谷反弹"的主题永远能打动人。</li>
+        <li><strong>Viva la Vida 精神：</strong>18 岁就站上世界杯舞台，这就是"viva la vida"最好的诠释——活着就要全力以赴。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card world">
+    <div class="title">
+      <a href="https://news.qq.com/rain/a/20260703A084LC00" target="_blank">王毅时隔 15 年访问丹麦，推动全面战略伙伴关系</a>
+    </div>
+    <div class="summary">
+      7 月 2 日，王毅在哥本哈根同丹麦外交大臣拉斯穆森会谈。这是时隔 15 年再有中国外长访问丹麦。双方表示可在绿色经济、科技转型等领域扩大合作。王毅的北欧四国行（丹麦为第一站）释放了中国推动多边合作的信号。
+    </div>
+    <div class="source">来源：<a href="https://news.qq.com/rain/a/20260703A084LC00" target="_blank">腾讯新闻 / 凤凰卫视</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>绿色经济关联：</strong>丹麦是全球绿色经济的标杆——风电、可持续设计。作为关注环保的折纸爱好者，可以关注丹麦的"绿色折纸"（可持续材料 + 折纸）趋势，和你 7 月 CFC 的气候变化主题呼应。</li>
+        <li><strong>"时隔 15 年"的思考：</strong>15 年——你确诊癌症 2021 年，到现在 5 年。"15 年"的时间跨度让你联想到什么？这种个人与时代的共振，是深度内容的素材。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card world">
+    <div class="title">
+      <a href="https://www.theboard.world/articles/geopolitics/iran-after-khamenei-funeral-succession-2026/" target="_blank">伊朗后哈梅内伊时代：新最高领袖穆杰塔巴尚未公开露面</a>
+    </div>
+    <div class="summary">
+      新任最高领袖穆杰塔巴·哈梅内伊自父亲去世以来至今未公开露面。分析指出，伊朗面临深层经济问题、社会不满情绪、潜在军事冲突以及新领导人缺乏经验的多重挑战。穆杰塔巴若出现在国葬现场，将被解读为对美国和伊朗人民的"力量展示"。特朗普同时重申伊朗应从美国购买粮食，遭德黑兰驳斥。
+    </div>
+    <div class="source">来源：<a href="https://www.theboard.world/articles/geopolitics/iran-after-khamenei-funeral-succession-2026/" target="_blank">The Board</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>"未知 vs 已知"的哲学思考：</strong>穆杰塔巴"未露面"带来的不确定性，和你确诊时的"未知"——那种"不知道明天会怎样"的恐惧——是相通的。这种人类共同的情感体验，是你内容最打动人的地方。</li>
+        <li><strong>人生重启的隐喻：</strong>一个政权在经历"生死交接"，一个人在经历"康复重启"。"从废墟中重建"——这个主题可以写得很深。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 哲学家金句 ==================== -->
+<div class="phi-section">
+  <div class="quote">
+    "人类所有的智慧，可以归结为两个词：等待和希望。"
+  </div>
+  <div class="author">—— 大仲马《基督山伯爵》</div>
+  <div class="interpretation">
+    今天这条金句，我选它不是因为浪漫，而是因为它太真实了。<br><br>
+    哈梅内伊国葬开始了，100 个国家在 mourning，世界格局在摇晃——但大仲马在 1844 年就说过，所有事情归根结底只有两件事：<strong>等待和希望</strong>。<br><br>
+    等待，不是被动地熬日子。你放疗 33 次，每一次走进放疗室都是"等待"——等待射线穿过身体，等待癌细胞被杀死，等待下一次。但等待不是目的，<strong>希望才是</strong>。希望是 33 次放疗之后，你站在海边，女儿问"爸爸我们还能再来吗？"你说"能"的那个瞬间。<br><br>
+    亚马尔 18 岁，从失利到 4-0 反弹，他等待了 18 年的成长，希望就在第 90 分钟的那个进球里。<br><br>
+    穆杰塔巴·哈梅内伊在等待——等待合适的时机出现在公众面前。不确定性和恐惧是相通的，但等待本身也是一种力量。<br><br>
+    清风，你 2021 年 12 月确诊，2022 年 5 月结束治疗，到现在已经康复快 4 年了。每一天你都在"等待和希望"中度过——等待下一次复查结果，希望明天能多折一只纸鹤，希望女儿快乐长大，希望小红书的内容能帮到另一个人。<br><br>
+    <strong>viva la vida —— 活着就是最大的希望。</strong>
+  </div>
+</div>
+
+<div class="footer">
+  报告由小风风自动生成 | viva la vida 人生万岁 ✨
+</div>
+
+</body>
+</html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-10-19</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px; flex-wrap: wrap;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; text-align: justify; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong { color: #8a6d1a; font-size: 14px; display: block; margin-bottom: 4px; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; line-height: 1.9; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+  .section-header .tag { display: none; }
+  .news-card { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-10-19 周一</div>
+</div>
+
+<!-- ============ 癌症 · 健康前沿 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🎗️</span>
+    <h2>癌症 · 健康前沿</h2>
+    <span class="tag">鼻咽癌 / 代谢预后 / 终身随访</span>
+  </div>
+
+  <div class="news-card">
+    <h3>1. 代谢状态也被写进预后：MetS 列线图可预测放疗后 1 年转移</h3>
+    <div class="news-summary">一项基于代谢综合征（MetS）的列线图研究显示，局部晚期鼻咽癌（LA-NPC）合并 MetS 者临床结局更差，可能与谷氨酰胺、支链氨基酸代谢相关。研究同时确认：治疗前 BMI &lt; 18.5 kg/m² 者 5 年无失败生存率最低；血浆 EBV-DNA 仍是转移的最强预测因子，十倍差异即可区分生存与进展。模型 C 指数训练集 0.763、验证集 0.715。</div>
+    <div class="source-row">生物通 / 2026-10-13</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>你早已结疗，这条对你是「反向指标」：体重不是越轻越好，BMI 守在 20–24 最稳妥，别为了「健康」过度节食。</li>
+        <li>代谢健康（血糖、血脂、腰围）以后可以和肿瘤复查放在同一张表上看，别只盯影像。</li>
+        <li>复查时主动问一句「这次查不查 EBV-DNA」——它是比影像更早的哨兵。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>2. 十年不复发，仍建议终身随访</h3>
+    <div class="news-summary">南京医科大学第二附属医院朱鲁平主任医师的随访口径：鼻咽癌复发多集中在治疗后 3 年内，5 年后风险明显下降，但 10 年后仍有 3%–7% 的晚期复发；头颈部放疗后第二原发肿瘤（口腔、喉、食管、甲状腺）风险高于普通人群，放射性脑病、颈动脉狭窄、甲减可能在 10–20 年后才显现。指南建议 5 年后每年一次，稳定者可放宽至每 6–12 个月。</div>
+    <div class="source-row">苹果绿 / CSCO 鼻咽癌诊疗指南</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>你已过 4 年（2022-05 结疗），正处在「第二个小高峰」的窗口期，年度复查别偷懒。</li>
+        <li>每年清单固定四样：鼻咽镜 + 鼻咽/颈部 MRI（1–2 年一次）+ EBV-DNA（6–12 个月）+ 甲功。</li>
+        <li>把「颈动脉超声」加进去——放疗后颈部血管狭窄是很多人漏掉的一项。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>3. 放疗后的口腔账，要终身还</h3>
+    <div class="news-summary">江门市中心医院肿瘤科的全周期管理提醒：放疗后 2 年内一般不建议拔牙（放射性骨坏死风险），需提前处理残根、龋齿、阻生牙；口干是发生率最高的晚期反应，需终身坚持张口训练，配合鼻咽冲洗、饭后漱口、含氟护理。IMRT 时代严重口干从二维放疗的 80% 以上降到约 30%。</div>
+    <div class="source-row">江门市中心医院 · 仁济健康365 / 2026-10</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>你每 3 月涂氟、每餐后冲牙这套流程，已经是教科书级别——可以做成一条「放疗后口腔护理 5 步」图文，帮到很多病友。</li>
+        <li>张口训练容易被忽略：每天 3 组、每组 20 次，用压舌板量开口度，比「感觉还行」可靠。</li>
+        <li>秋冬干燥季，室内加湿 + 人工唾液 + 随身水，三件套别断。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>4. 李雪健抗癌 26 年：一条热搜背后的「后遗症账单」</h3>
+    <div class="news-summary">2000 年确诊鼻咽癌（未分化型非角化癌，中晚期），放疗救了命，但射线同时不可逆损伤了听觉神经、唾液腺和声带。26 年后双耳完全失聪，助听器失效，靠语音转写器交流，口干与声沙伴随至今。文章同时给出关键数据：全球约 80% 鼻咽癌病例在中国，华南发病率可达 20–30/10 万，是欧美 20 倍以上，故有「广东癌」之称；早期（I 期）5 年生存率可达 90% 以上。</div>
+    <div class="source-row">医学界 / 深度科普（2026 年 8 月起持续发酵）</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这条是你叙事里最有力量的一块拼图：你和李雪健是同一种癌、同一类后遗症，但你恰好处在 IMRT 普及之后——「技术进步」这句话你有资格讲。</li>
+        <li>别只讲惨，讲「代价的分布」：听力、唾液、牙齿、张口度，四项怎么监测、怎么延缓，这才是利他。</li>
+        <li>可以做一期对比选题：「26 年前的放疗 vs 我的放疗，差在哪」——结构清晰、情绪克制、信息密度高。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 现代折纸 · 科学与创作 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">🦢</span>
+    <h2>现代折纸 · 科学与创作</h2>
+    <span class="tag">航天 / 材料 / 赛事</span>
+  </div>
+
+  <div class="news-card">
+    <h3>5. 折纸工程学上航天：天津大学陈焱团队解了 NASA 的老难题</h3>
+    <div class="news-summary">火箭整流罩只有 4–5 米宽，天线和太阳翼却动辄十几米。韦布望远镜的 6.5 米主镜就是靠折纸塞进 4.57 米罩内、入轨再拼合。传统折纸要求四条折痕交于一点，材料一厚就折不动；陈焱团队放弃这个假设，把折痕错开分布在面板上下表面，用空间机构实现厚板折叠，被同行称为「降维打击」。团队已有 40 多项专利，为航天设计太阳能帆板和固面天线，并正在研究月球基地的折叠建房方案。</div>
+    <div class="source-row">新浪新闻 / 天津大学</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这是「折纸不只是手工」最硬的证据，比任何说教都好用——做一期「一张纸怎么把几十米装进 4 米盒子」。</li>
+        <li>你折了十几年，但公众只见过千纸鹤。用厚板折叠讲「折纸的三次进化」：艺术 → 数学 → 工程。</li>
+        <li>可以带孩子一起做三浦折叠（Miura-ori）：一张纸，一拉展开，是最直观的「工程折纸」入门。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>6. Nature Communications：能「变形又变硬」的光滑双曲率折纸壳</h3>
+    <div class="news-summary">传统折纸折出来的曲面是带棱的，承载力、曲率精度、刚度可编程性三者难以兼得。这项研究设计出一种可拼接折痕图案，能折成光滑双曲面，并通过在不同位置预埋不同预张力的「筋」，实现从极软无定形状态到刚性承载结构的可逆切换，刚度可跨数量级原位调节。潜在应用：可展开骨科植入物、外骨骼、太阳帆、行星探测软体机器人。</div>
+    <div class="source-row">Nature Communications / 2026-10-14</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>「从软到硬可逆切换」这个点很适合做哲学类比：人也是这样，柔软和硬度不是对立，是可调的。</li>
+        <li>折纸 + 医疗植入物，和你的抗癌叙事天然接得上——可以聊「身体里也可以有一张折纸」。</li>
+        <li>想深挖可以读原文的 inverse problem（反问题）部分，那是折纸设计最核心的方法论。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>7. Nature Communications：折纸互锁气凝胶，80% 压缩仍不塌</h3>
+    <div class="news-summary">广西大学团队用「折纸互锁骨架 + 层间增韧」做出纳米纤维气凝胶：80% 应变下压缩强度 548.02 kPa，泊松比接近零，拉伸形变可达约 40% 才发生层间失效，轴向热导率仅 0.035 W/(m·K)，且各向异性明显。面向航空航天与极端环境热防护。</div>
+    <div class="source-row">Nature Communications / 2026-10-14</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这是「折纸改变材料」的绝佳案例：几何结构一改，材料性能翻倍。</li>
+        <li>可以引出你的核心观点——结构决定韧性。人的抗压能力也一样，不靠硬扛，靠结构。</li>
+        <li>适合做成金句卡片：「折纸教会材料的事，也是生活教会我的事」。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>8. arXiv：用群论给折纸「分类」，设计从经验走向可预测</h3>
+    <div class="news-summary">Cheng、Bertoldi、Rocklin 等人用群论中的「层群」（layer groups）对周期性折痕图案做对称性分类，证明一张纸的折叠行为很大程度上由它的空间对称性决定；并给出「存在非线性应变模式」的充分条件（一个对称约束 + 一个拓扑约束），最终转化为可预测的设计原则——能快速设计出具有指定性能的新折面。</div>
+    <div class="source-row">arXiv:2610.08635 / 2026-10-07</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这正是你「正在钻研折纸设计」最该关注的方向：从「试出来的」到「算出来的」。</li>
+        <li>不必啃完整篇，先看它的分类表和图——设计师视角看结论就够了。</li>
+        <li>做内容时可以讲：「以前折纸靠天赋，现在折纸靠对称性」。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>9. BIGGER 艺术展（长沙，10.22–10.25）：日本纸艺双专题首登</h3>
+    <div class="news-summary">第十一届 BIGGER 艺术展 10 月 22–25 日在长沙谢子龙影像艺术馆举行，170 余位艺术家、16 国 40 地区。日本艺术家北田正太郎带来《迁徙劳顿》《纸板小屋》两组纸艺专题，以个人迁徙经历做沉浸式纸艺装置；现场还有纸板面具制作、丝网印、Zine 装订等手作体验。</div>
+    <div class="source-row">长沙晚报 / 2026-10-15</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>纸艺被放进「当代艺术」语境，而不是「手工课」——这个转向值得记录。</li>
+        <li>若去不了，可关注后续图集，做一期「纸板也能做装置」的轻内容。</li>
+        <li>北田正太郎用「迁徙」做主题，你也可以用「治疗」做主题：纸是最便宜、最不吓人的疗愈材料。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI · 工具与前沿 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI · 工具与前沿</h2>
+    <span class="tag">3 个能上手 + 2 个该想一想</span>
+  </div>
+
+  <div class="news-card">
+    <h3>10. Caldera：把你的 Obsidian 库变成一座「可公开的知识花园」</h3>
+    <div class="news-summary">Product Hunt 10-18 上榜（186 upvotes）。Caldera 把 Obsidian vault 转成一个「活的个人档案 + 可分享链接的知识花园」——不是导出静态站点，而是保留双向链接、图谱与更新脉络，可直接对外发布某个子集。对长期用 Obsidian 建库的人，等于给笔记加了一层「对外人格界面」。</div>
+    <div class="source-row">Product Hunt / 2026-10-18</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li><strong>这是今天最该试的一条。</strong>你的「人生知识库」已经有叙事人格、时间线、方法论三层，Caldera 能把它变成可分享的「清风样本库」。</li>
+        <li>具体用法：只公开「77 种人生体验」+「经验方法论」两个子集，人格库和病历类保持私有——边界清晰，还能持续更新。</li>
+        <li>结合账号：「我把 4 年抗癌笔记做成了一个网站」，是很强的一期内容。</li>
+        <li>落地难度：中。需要基本的 vault 目录整理（你的库结构已很规范，反而是优势），免费/低价起步。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>11. VoiceStudio：完全本地跑的开源 ElevenLabs，646 种语言</h3>
+    <div class="news-summary">GitHub 今日 +2082 stars，总星 75k。VoiceStudio 是开源、全本地的语音工作台：声音克隆、音色设计、视频配音、听写、转写、有声书制作，覆盖 646 种语言。全程本地推理，音频不出机器。</div>
+    <div class="source-row">GitHub Trending / 2026-10-19</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>你的口播有个天然限制：唾液腺损伤导致长时间说话口干、声音易沙哑。VoiceStudio 的「声音克隆 + 文本转语音」可以当你的「备用嗓子」。</li>
+        <li>更实用的场景：把小红书文案批量转成配音草稿，先听节奏再决定要不要真人录——省的是你最贵的那部分体力。</li>
+        <li>有声书功能可以接「我的故事」里的长文，做成音频版发到播客/小宇宙。</li>
+        <li>落地难度：偏高。需本地 GPU（8G 显存起体验较好），安装有门槛；建议先让懂技术的人帮你跑通一次。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>12. Huashu-motion：一句「给我的产品做个 30 秒发布片」，Agent 自己写完</h3>
+    <div class="news-summary">中文开源 skill，装在 Claude Code / Codex 上使用。工作流是：Agent 先读你的产品（或联网搜），给出 3 个设计方向让你挑，选定后写完整支片子、自己配乐配音效，最后在浏览器打开编辑器；不满意按 C 在画面上点一下，只改那一处。作者实测：22 秒带配乐音效的片子，半小时内完成，成本 1.95 元（缓存命中 99.4%）。</div>
+    <div class="source-row">网易号 / 2026-10 开源发布</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这条对你不是「做宣传片」，是「做片头/片尾/数据动画」——小红书的 3 秒钩子若能配一个 2 秒动态字卡，完播率会明显不一样。</li>
+        <li>具体用法：把「77 种人生体验」做成一条 20 秒快剪动效，每次体验更新一版，形成固定视觉锤。</li>
+        <li>和折纸结合：用它的「剪纸/纸片」风格做一期折纸科普的示意图动画，比实拍省事。</li>
+        <li>落地难度：中。要装 Claude Code 或 Codex，改一处按 C 很轻，但首次配置要花 1–2 小时。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>13. Brain-IT：一小时的 fMRI，就能重建你脑中正在想的画面</h3>
+    <div class="news-summary">魏茨曼科学研究所团队的新系统，用「反向训练」生成海量合成脑扫描数据，再用扩散模型从 fMRI 反推图像。关键突破是校准成本：过去要几十小时扫描，现在新受试者约 1 小时即可。系统识别出 128 个功能脑区，对不同类别（食物、运动、室内外场景）有稳定响应；偶有误判（把浴缸里的狗认成浴缸里的羊），但整体相似度前所未有。研究者称未来或可「解读梦境」。</div>
+    <div class="source-row">TechNews / 2026-10-18</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这是「大脑隐私」的转折点：当想法可以被重建，「我不同意」还够不够用？</li>
+        <li>特别适合你的生命教育选题：「如果机器能看见我梦里的画面，那我的秘密藏在哪里」。</li>
+        <li>有个温柔的切口：对失语、渐冻、瘫痪的人，这项技术是重新开口的唯一通道——同一技术，两种命运。</li>
+        <li>提醒：目前仍在实验阶段，别被「读心术」标题带跑，它读的是视觉皮层，不是你的价值观。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>14. 布里斯托尔：实验室培养的脑类器官，学会了「读盲文」</h3>
+    <div class="news-summary">英国布里斯托大学团队把培养的脑类器官接上触觉传感器，让它们「读」盲文凸点。单个类器官解码准确率约 61%，三个组合后达 83%，且对噪声的过滤能力优于直接对原始传感器数据做算法解码。研究发于 Frontiers in Artificial Intelligence（10-16），目标是探索低功耗「生物混合计算」——用活体神经元的能耗，对比 GPU 集群。</div>
+    <div class="source-row">InfoHandle / Frontiers in AI / 2026-10-16</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>注意研究者自己的边界声明：类器官不是「迷你大脑」，没有意识，只是有协调电活动的细胞培养物。这点必须讲清楚，否则容易滑向猎奇。</li>
+        <li>可以做成一个好问题：「一堆没有意识的细胞，能替我们做判断吗？」——这就是 AI 伦理的原点。</li>
+        <li>和你「人生无意义、活着就是体验」的观点有个张力：如果智能不需要意识，那「体验」为什么还重要？这个问题值得一期。</li>
+        <li>落地：纯信息，无需动手。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际 · 全局视野 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际 · 全局视野</h2>
+    <span class="tag">中东 / 外交 / 文明</span>
+  </div>
+
+  <div class="news-card">
+    <h3>15. 内塔尼亚胡公布新「国家安全构想」：从遏制防御转向进攻与预警打击</h3>
+    <div class="news-summary">以色列总理称，通过此前从加沙到也门、从黎巴嫩到伊朗的多线战斗，以色列已「清除以伊朗为核心的绞杀圈」；新构想将优先考虑预防和进攻，而非此前的遏制和防御，其中包括采取预警打击行动。</div>
+    <div class="source-row">央视新闻 / 财联社 2026-10-19</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>「从防御转向进攻」是一个可迁移的判断模型：什么时候该守，什么时候该先手，个人处境里同样成立。</li>
+        <li>你在职场和内容上都用过这招——不是等争议来，是先立框架。这是同一种思路。</li>
+        <li>内容角度克制一点：不评立场，只讲「安全感的两种来源」——筑墙，或者出击。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>16. 也门：胡塞称沙特 24 小时发动 110 次空袭；沙特称投射物落入奈季兰致 6 伤</h3>
+    <div class="news-summary">胡塞武装 18 日晚称，过去 24 小时沙特对萨那及荷台达、塔伊兹等 8 省发动 110 次空袭及导弹袭击，造成 30 多人死伤，多数为妇女儿童。同日沙特民防部门称，一枚胡塞发射的投射物落入南部奈季兰市居民区，6 名沙特公民受伤，3 栋住宅、3 辆汽车受损。</div>
+    <div class="source-row">每日经济新闻 / 财联社 2026-10-18/19</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>平民伤亡数字背后是具体的人。不做战况分析师，做「人」的记录者。</li>
+        <li>这条可以接你写女儿的那条线：「怎么跟孩子解释远方的战争」——不回避、不渲染、给出可承受的答案。</li>
+        <li>提醒自己：这类信息看多了会钝化。一天一次足够，别刷。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>17. 泽连斯基与美特使威特科夫、库什纳通话，讨论下一步外交行动</h3>
+    <div class="news-summary">乌方称双方就此前在佛罗里达州会晤的成果及接下来准备采取的外交举措交换意见；泽连斯基强调美国立场对进程至关重要，乌方将继续以建设性态度推进外交工作。</div>
+    <div class="source-row">央视新闻 / 财联社 2026-10-18</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>战争进入「谈」的阶段，往往比「打」的阶段更漫长、更反复——这个规律对人对事都成立。</li>
+        <li>可作随笔：「所有熬过去的关系，最后都是谈出来的」。</li>
+        <li>不必追每日战报，追「结构性变化」就够了：谁在谈、谈什么、谁缺席。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>18. 亚洲文化遗产保护联盟理事会第四次会议在杭州举行，成员增至 26 个</h3>
+    <div class="news-summary">会议批准埃及成为联盟伙伴国、哈萨克斯坦成为观察员国，联盟成员国、观察员国、伙伴国总数达 26 个；官网同日上线。会议专题研讨「濒危文化遗产保护」与「科技赋能、人工智能与文化遗产」。</div>
+    <div class="source-row">新华社 / 央视网 2026-10-18</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>「AI + 文化遗产」这个交叉点，和你的折纸赛道直接相关：折纸技艺的数字化保存、图谱化，正是这个议题的民间版本。</li>
+        <li>可以做一期：「如果折纸只剩视频，它还活着吗」——谈技艺的口传心授 vs 数字存档。</li>
+        <li>这也是一个国家叙事里少见的「建设性」切口，做内容不容易踩线。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 金句 ============ -->
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>技术的本质绝不是某种技术性的东西。</blockquote>
+  <div class="quote-author">—— 马丁·海德格尔《技术的追问》</div>
+  <div class="quote-note">
+    今天的两条 AI 新闻放在一起看很有意思：一边，机器能在一小时内学会重建你脑中的画面；另一边，一堆没有意识的细胞学会了读盲文。技术跑得比伦理快，这是常态，不必恐慌。<br><br>
+    海德格尔想说的是：真正的技术问题，从来不是「能不能做到」，而是「做到了之后，人怎么安置自己」。你比大多数人更早面对过这个问题——2021 年那张诊断书，也是一次「技术能做什么、又能做到哪」的追问。你最后选了体验，而不是等待。<br><br>
+    这大概就是技术读不出来的那部分：它知道你看见了什么，但它不知道你为什么还愿意看。
+  </div>
+</div>
+
+<div class="page-footer">
+  资讯由小风风自动生成 | viva la vida 人生万岁 ✨
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周自媒体热点选题报告 - 2026-08-17</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; line-height: 1.8; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+  h1 { text-align: center; font-size: 24px; color: #333; border-bottom: 3px solid #4a90d9; padding-bottom: 15px; margin-bottom: 10px; }
+  h2 { font-size: 20px; color: #333; margin: 30px 0 15px; padding-left: 12px; border-left: 4px solid #4a90d9; }
+  .meta-info { text-align: center; color: #666; margin: 15px 0 25px; font-size: 14px; }
+  .meta-info p { margin: 4px 0; }
+  .hot-spot-table { width: 100%; border-collapse: collapse; margin: 15px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 14px; }
+  .hot-spot-table th { background: #4a90d9; color: #fff; padding: 10px 12px; text-align: left; font-weight: 600; }
+  .hot-spot-table td { padding: 8px 12px; border-bottom: 1px solid #eee; }
+  .hot-spot-table tr:hover { background: #f9f9f9; }
+  .hot-spot-table tr:last-child td { border-bottom: none; }
+  .topic-card { background: #fff; border-radius: 12px; padding: 25px; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.08); border-left: 5px solid; }
+  .topic-card.purple { border-left-color: #9b59b6; }
+  .topic-card.green { border-left-color: #27ae60; }
+  .topic-card.red { border-left-color: #e74c3c; }
+  .topic-card.blue { border-left-color: #3498db; }
+  .topic-card h3 { margin-top: 0; color: #333; font-size: 18px; }
+  .topic-card .section-label { font-weight: 700; color: #555; margin: 12px 0 4px; font-size: 14px; }
+  .topic-card .section-text { font-size: 14px; color: #444; line-height: 1.9; }
+  .topic-card .titles { list-style: none; padding: 0; }
+  .topic-card .titles li { padding: 4px 0 4px 20px; position: relative; font-size: 14px; }
+  .topic-card .titles li::before { content: '▸'; position: absolute; left: 0; color: #4a90d9; }
+  .structure-steps { counter-reset: step; margin: 10px 0; }
+  .structure-step { position: relative; padding-left: 40px; margin: 12px 0; font-size: 14px; line-height: 1.9; }
+  .structure-step::before { content: counter(step); counter-increment: step; position: absolute; left: 0; top: 2px; width: 28px; height: 28px; background: #4a90d9; color: #fff; border-radius: 50%; text-align: center; line-height: 28px; font-size: 14px; font-weight: bold; }
+  .structure-step strong { color: #333; }
+  .golden-quote { border-left: 4px solid #27ae60; padding: 10px 15px; margin: 8px 0; background: #f0f9f4; font-style: italic; color: #2c7a4b; font-size: 14px; border-radius: 0 6px 6px 0; }
+  .tag { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; margin: 2px; color: #fff; font-weight: 500; }
+  .tag.purple { background: #9b59b6; }
+  .tag.green { background: #27ae60; }
+  .tag.red { background: #e74c3c; }
+  .tag.blue { background: #3498db; }
+  .tag.orange { background: #f39c12; }
+  .source-link { font-size: 13px; color: #4a90d9; word-break: break-all; }
+  .backup-table { width: 100%; border-collapse: collapse; margin: 15px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 14px; }
+  .backup-table th { background: #4a90d9; color: #fff; padding: 10px 12px; text-align: left; }
+  .backup-table td { padding: 8px 12px; border-bottom: 1px solid #eee; }
+  .schedule-table { width: 100%; border-collapse: collapse; margin: 15px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 14px; }
+  .schedule-table th { background: #4a90d9; color: #fff; padding: 10px 12px; text-align: left; }
+  .schedule-table td { padding: 8px 12px; border-bottom: 1px solid #eee; }
+  .special-section { background: #fff; border-radius: 12px; padding: 20px; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+  .special-section h3 { color: #333; font-size: 16px; margin-bottom: 10px; }
+  .special-section p { font-size: 14px; color: #444; line-height: 1.9; margin-bottom: 8px; }
+  .special-section ol { padding-left: 20px; font-size: 14px; color: #444; line-height: 1.9; }
+  .special-section ol li { margin-bottom: 4px; }
+  .footer { text-align: center; color: #999; font-size: 12px; margin: 40px 0; padding-top: 20px; border-top: 1px solid #eee; }
+  @media (max-width: 600px) {
+    body { padding: 12px; }
+    h1 { font-size: 20px; }
+    h2 { font-size: 17px; }
+    .topic-card { padding: 16px; }
+    .hot-spot-table, .backup-table, .schedule-table { font-size: 12px; }
+    .hot-spot-table th, .hot-spot-table td, .backup-table th, .backup-table td, .schedule-table th, .schedule-table td { padding: 6px 8px; }
+  }
+</style>
+</head>
+<body>
+
+<h1>📋 每周自媒体热点选题报告</h1>
+<div class="meta-info">
+  <p><strong>日期</strong>：2026年8月17日（周一）</p>
+  <p><strong>账号</strong>：清风 77（重启人生）</p>
+  <p><strong>热点窗口</strong>：2026年8月10日 - 8月17日</p>
+</div>
+
+<h2>📊 本周热点全景</h2>
+<table class="hot-spot-table">
+  <thead>
+    <tr><th>序号</th><th>热点事件</th><th>热度</th><th>匹配支柱</th><th>匹配度</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>78岁鼻咽癌爷爷33次放疗康复出院，手写4篇文稿</td><td>⭐⭐⭐⭐⭐</td><td>生命教育</td><td>⭐⭐⭐⭐⭐</td></tr>
+    <tr><td>2</td><td>48岁确诊癌症，60岁拿下全国健身冠军</td><td>⭐⭐⭐⭐⭐</td><td>生命教育/重启术</td><td>⭐⭐⭐⭐⭐</td></tr>
+    <tr><td>3</td><td>90后爸爸"想把女儿摁进蛋糕"全网热议</td><td>⭐⭐⭐⭐</td><td>亲子治愈</td><td>⭐⭐⭐⭐</td></tr>
+    <tr><td>4</td><td>14岁确诊晚期癌症，11年后从医学院毕业</td><td>⭐⭐⭐⭐</td><td>生命教育</td><td>⭐⭐⭐⭐</td></tr>
+    <tr><td>5</td><td>"躺平式带娃"火了，父母最清醒的觉醒</td><td>⭐⭐⭐⭐</td><td>亲子治愈</td><td>⭐⭐⭐⭐</td></tr>
+    <tr><td>6</td><td>四川9月起"依法带娃"，家庭教育立法</td><td>⭐⭐⭐</td><td>亲子治愈</td><td>⭐⭐⭐</td></tr>
+    <tr><td>7</td><td>72岁女子抗癌7年，同病房4人只她活下来</td><td>⭐⭐⭐</td><td>生命教育</td><td>⭐⭐⭐⭐</td></tr>
+    <tr><td>8</td><td>2026下半年50件小事清单刷屏</td><td>⭐⭐⭐</td><td>重启术/盲盒</td><td>⭐⭐⭐⭐</td></tr>
+    <tr><td>9</td><td>暑期档票房破100亿</td><td>⭐⭐</td><td>—</td><td>⭐</td></tr>
+    <tr><td>10</td><td>上海百集抗癌短视频项目启动</td><td>⭐⭐⭐</td><td>生命教育</td><td>⭐⭐⭐⭐</td></tr>
+  </tbody>
+</table>
+
+<h2>🏆 精选选题 Top 5 + 文案框架</h2>
+
+<!-- 选题一 -->
+<div class="topic-card red">
+  <h3>选题一：78岁鼻咽癌爷爷33次放疗康复出院</h3>
+  <div class="section-label">备选标题：</div>
+  <ul class="titles">
+    <li>78岁爷爷33次放疗，和我一模一样</li>
+    <li>他写了4篇文章，我做了77件事</li>
+    <li>同样是33次放疗，他78岁我35岁</li>
+  </ul>
+  <div class="section-label">热点来源：</div>
+  <div class="section-text">78岁陶爷爷因鼻咽癌在湖北省肿瘤医院经历33次放疗，康复出院时手写4篇文稿记录心路历程。<br><a href="https://www.toutiao.com/article/7670863093404058122/" class="source-link" target="_blank">原文链接</a></div>
+  <div class="section-label">内容支柱：</div>
+  <div class="section-text"><span class="tag red">生命教育·深度疗愈</span></div>
+  <div class="section-label">选题价值：</div>
+  <div class="section-text">同样是鼻咽癌、同样经历了33次放疗——这个热点和清风的经历堪称"平行宇宙"。78岁 vs 35岁，一个用手写文稿记录，一个用77种人生体验书写。差异化视角极强，自然引爆共鸣。</div>
+  <div class="section-label">开头（3秒抓眼球）：</div>
+  <div class="section-text">"看到这条新闻的时候，我愣了三秒。78岁，鼻咽癌，33次放疗——我把这几个词连起来，发现这就是我的2022年。不同的是，他78岁，我35岁。他写了4篇文稿，我做了77件事。"</div>
+  <div class="section-label">正文结构：</div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：介绍78岁陶爷爷的故事——不抽烟不喝酒却确诊鼻咽癌，EB病毒+不良生活习惯是主因。33次放疗后肿瘤消失，手写4篇文稿感谢医护。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风自己的鼻咽癌经历——同样是33次放疗（光子+重离子），同样的T4N2M0四期，同样的唾液腺不可逆损伤。但清风35岁确诊，正是人生"黄金期"被打断。</div>
+    <div class="structure-step"><strong>情感对比</strong>：陶爷爷78岁，活了大半辈子才遇到癌症；清风35岁，女儿才8岁。一个是"暮年考验"，一个是"中年被腰斩"。但两个人都选择了同一种态度——不认输。陶爷爷把病房变成书房，清风把病床变成"77种体验"的起点。</div>
+    <div class="structure-step"><strong>深度升华</strong>：鼻咽癌的"巧合"不是巧合——EB病毒、基因、环境，癌症是随机事件，和意志无关。但"33次放疗后怎么活"是选择题。有人选择沉默，有人选择书写，有人选择体验。陶爷爷用笔，清风用脚——走到山区支教、站上TEDx舞台、在武康路摆77朵花。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给同路人的3个建议——①治疗期间找一个"出口"（写作/折纸/任何能让你忘记恐惧的事）；②结疗不是终点，是起跑线；③把癌症当勋章，不当伤口。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：78岁的陶爷爷和35岁的我，在33次放疗这个数字上相遇了。他用手写文稿告诉世界"癌症不可怕"，我用77种体验告诉世界"活着，就要热热闹闹去体验"。Viva La Vida。</div>
+  </div>
+  <div class="section-label">金句储备：</div>
+  <div class="golden-quote">"33次放疗，是身体被打碎又重组的次数。"</div>
+  <div class="golden-quote">"他78岁拿起笔，我35岁迈出脚——都是重生的方式。"</div>
+  <div class="golden-quote">"癌症是随机掷出的骰子，但怎么走完这盘棋，是你自己选的。"</div>
+</div>
+
+<!-- 选题二 -->
+<div class="topic-card purple">
+  <h3>选题二：48岁确诊癌症，60岁拿下全国健身冠军</h3>
+  <div class="section-label">备选标题：</div>
+  <ul class="titles">
+    <li>48岁得癌，60岁拿了全国冠军</li>
+    <li>化疗后她推起了60公斤卧推</li>
+    <li>癌细胞怕你凶，你越凶它死越快</li>
+  </ul>
+  <div class="section-label">热点来源：</div>
+  <div class="section-text">陈超48岁确诊乳腺癌，医生建议适当运动，她从卧推开始，12年后60岁拿下2026年全国健身锦标赛大师组冠军。<br><a href="https://dy.163.com/article/L3BLKECA0513A4PD.html" class="source-link" target="_blank">原文链接</a></div>
+  <div class="section-label">内容支柱：</div>
+  <div class="section-text"><span class="tag purple">人生高效重启术</span> <span class="tag red">生命教育</span></div>
+  <div class="section-label">选题价值：</div>
+  <div class="section-text">48岁确诊→60岁全国冠军，12年跨度。和清风"35岁确诊→4年后77种体验"形成完美呼应。核心不是健身，而是"活了大半辈子，第一次找到自己想做的事"——这正是清风"盲盒哲学"的最佳佐证。</div>
+  <div class="section-label">开头（3秒抓眼球）：</div>
+  <div class="section-text">"48岁确诊癌症，60岁拿下全国冠军。这条新闻底下有条评论说'这比我的人生计划还离谱'。但你知道吗？她说了一句让我浑身起鸡皮疙瘩的话——'活了大半辈子，第一次找到自己想做的事。'这句话，我在病床上也说过。"</div>
+  <div class="section-label">正文结构：</div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：陈超的故事——48岁乳腺癌，手术后医生建议运动，从卧推开始，越练越上瘾，60岁拿下全国健身冠军。她是本届比赛年龄最大的选手。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风35岁确诊鼻咽癌，结疗后没有去健身，但做了折纸、戏剧、脱口秀、支教、TEDx演讲……从0到60分很快，从90到91分的精力够学3项新技能——"三分钟热度"不是缺点，是人生策略。</div>
+    <div class="structure-step"><strong>情感对比</strong>：陈超说"活了大半辈子第一次找到想做的事"。清风说"人生无意义，活着就是来体验"。两个人殊途同归——都不是在"战胜癌症"，而是在"重新认识自己"。陈超找到了铁，清风找到了纸。</div>
+    <div class="structure-step"><strong>深度升华</strong>：为什么得癌之后反而"开挂"？因为死亡给你做了一次减法——把所有"应该做的事"全部删掉，只剩下"想做的事"。陈超推的不是60公斤的铁，推的是"我还能活成什么样"。清风折的不是纸，折的是"人生还能展开成什么形状"。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：重启人生SOP——①找到一件"做了就开心"的事（不用有用）；②从0到60分就够了，别追求完美；③把它变成"勋章"而不是"逃避"。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：60岁的陈超站在舞台上，肌肉线条比年轻人还清晰。35岁的我站在TEDx舞台上，讲着"裂缝里种光"。我们都不是"抗癌成功者"，我们是"重启成功者"。Viva La Vida。</div>
+  </div>
+  <div class="section-label">金句储备：</div>
+  <div class="golden-quote">"癌细胞怕你凶，但你不需要去举铁——你只需要去找那件让你眼睛发亮的事。"</div>
+  <div class="golden-quote">"48岁和35岁，都是人生被按了重启键的年纪。"</div>
+  <div class="golden-quote">"铁和纸都是武器，只要你拿起它的时候，心里有火。"</div>
+</div>
+
+<!-- 选题三 -->
+<div class="topic-card green">
+  <h3>选题三：90后爸爸"想把女儿摁进蛋糕"全网热议</h3>
+  <div class="section-label">备选标题：</div>
+  <ul class="titles">
+    <li>爸爸想把女儿摁进蛋糕，我笑了</li>
+    <li>你对孩子的爱，有条件吗？</li>
+    <li>当年我也想发火，但我选择了折纸</li>
+  </ul>
+  <div class="section-label">热点来源：</div>
+  <div class="section-text">90后爸爸在脱口秀中吐槽女儿不感恩，费力买蛋糕却被嫌弃，越想越气甚至"想把她脑袋摁进蛋糕"。引发全网关于"无条件的爱"的讨论。<br><a href="https://www.163.com/dy/article/L3NSKQ3605169KTC.html" class="source-link" target="_blank">原文链接</a></div>
+  <div class="section-label">内容支柱：</div>
+  <div class="section-text"><span class="tag green">亲子治愈·温情陪伴</span></div>
+  <div class="section-label">选题价值：</div>
+  <div class="section-text">清风有一个12岁的女儿，父女关系温情融洽，但一定也有"血压飙升"的时刻。这个热点提供了一个真实的切入点——不是"完美爸爸"人设，而是"真实爸爸"的反差。清风的差异化在于：别人想摁进蛋糕，清风选择折纸。</div>
+  <div class="section-label">开头（3秒抓眼球）：</div>
+  <div class="section-text">"看到一个爸爸说想把女儿摁进蛋糕里，我笑了——不是嘲笑，是共情。因为我女儿8岁那年，我也差点把她的折纸作品揉成一团。但最后我没动手，我做了一件事，现在想起来都觉得那是我做过最正确的决定之一。"</div>
+  <div class="section-label">正文结构：</div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：90后爸爸的脱口秀吐槽——买蛋糕被嫌弃、孩子不感恩、"一家六口养你一个你连蛋糕都不配吃"。引发"无条件的爱"大讨论。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风也有崩溃时刻。女儿小时候把清风花3小时折的作品拆了当飞镖，那一瞬间血压直接飙升。但清风没有发火——他拿起另一张纸，当场折了一只更复杂的，递给女儿说"这个飞得更远"。</div>
+    <div class="structure-step"><strong>情感对比</strong>：得癌之后，清风对"父女冲突"的看法变了。以前可能觉得"孩子不懂事"，后来想通了——"我能活到看她长大，本身就是奇迹。她拆了我的折纸，至少她还在我身边拆。"癌症给了你一个"滤镜"：让你看到"烦人的日常"其实是"奢侈的幸福"。</div>
+    <div class="structure-step"><strong>深度升华</strong>：什么叫"无条件的爱"？不是永远不生气，而是——生气了还能蹲下来。那个90后爸爸说得没错，爱是有条件的，条件是"你得活着让我爱你"。清风的理解更深一层：条件是"我们都还在"。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：父女冲突的"重启三步"——①允许自己生气（不必做圣人）；②把情绪转化成行动（折纸/运动/任何"手忙起来嘴就闭了"的事）；③冲突后主动修复（不是道歉，是"我们一起做点什么"）。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：那位爸爸最后没有把女儿摁进蛋糕，我也没把女儿的飞镖揉成一团。因为我们都明白——这些鸡飞狗跳的日子，就是以后最想回忆的日子。Viva La Vida。</div>
+  </div>
+  <div class="section-label">金句储备：</div>
+  <div class="golden-quote">"想发火的时候，手里有张纸，比嘴里有句话管用。"</div>
+  <div class="golden-quote">"烦人的日常，是病房里做梦都想回去的日常。"</div>
+  <div class="golden-quote">"爱有条件，条件是你还在，我也还在。"</div>
+</div>
+
+<!-- 选题四 -->
+<div class="topic-card red">
+  <h3>选题四：14岁确诊晚期癌症，11年后从医学院毕业</h3>
+  <div class="section-label">备选标题：</div>
+  <ul class="titles">
+    <li>14岁得癌，25岁穿上白大褂</li>
+    <li>活下来不等于治愈，她说</li>
+    <li>幸存者内疚，我也得过</li>
+  </ul>
+  <div class="section-label">热点来源：</div>
+  <div class="section-text">14岁确诊晚期横纹肌肉瘤的英国女孩艾莉，存活率仅20%，11年后从基尔大学医学院毕业，即将成为住院医师。她谈到了"幸存者内疚"——活下来但不开心，觉得"应该感恩才对"。<br><a href="https://so.html5.qq.com/page/real/search_news?docid=70000021_8146a755e7c98752" class="source-link" target="_blank">原文链接</a></div>
+  <div class="section-label">内容支柱：</div>
+  <div class="section-text"><span class="tag red">生命教育·深度疗愈</span></div>
+  <div class="section-label">选题价值：</div>
+  <div class="section-text">"幸存者内疚"是癌症康复者很少被谈论的暗面。清风作为4年康复者，一定也有过这种感受——"我活下来了，凭什么？"这个选题让清风从"正能量博主"走向"真实表达者"，更有深度。</div>
+  <div class="section-label">开头（3秒抓眼球）：</div>
+  <div class="section-text">"14岁得癌，25岁从医学院毕业。这像不像一个励志故事？但她自己说了一句话，让我停了很久——'活下来并不等于治愈。结疗不是终点线，而是一条新的起跑线。'这句话，我在结疗第四年才真正读懂。"</div>
+  <div class="section-label">正文结构：</div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：艾莉的故事——14岁晚期癌症，存活率20%，治疗后遗症持续多年。她发现自己"活下来了但一点都不开心"，后来才知道这叫"幸存者内疚"。最终考入医学院，25岁毕业即将成为医生。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风2022年5月25日结疗。前半年是最开心的——"我活下来了！"但后来有一段时间，说不清为什么就是不对劲。看到别人正常生活，会莫名烦躁；听到有人抱怨小事，会想"你懂什么叫难吗"。这也是幸存者内疚的一种——不是"为什么是我活下来"，而是"我活下来了为什么还不满足"。</div>
+    <div class="structure-step"><strong>情感对比</strong>：艾莉把内疚转化成了动力——学医、帮助患者。清风把内疚转化成了行动——77种体验、折纸教学、公益。但路径不同，内核一样：用"做点什么"来回应"活下来了"。</div>
+    <div class="structure-step"><strong>深度升华</strong>：幸存者内疚的本质是什么？是你觉得"活下来"是一份需要偿还的债。但没人告诉你——活着不是债，是奖。你不需要用"感恩"来偿还"活着"。你可以不开心，可以迷茫，可以觉得"这也不够好"。因为结疗不是终点，是起跑线——起跑线上的人，本来就可以喘口气。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给康复者的3句话——①"你不需要时刻感恩"（允许自己有情绪）；②"找到一件让你忘记'幸存'这件事的事"（体验 > 反思）；③"把经历变成力量，而不是负担"（艾莉当医生，清风当博主，你当什么？）。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：14岁的艾莉穿上白大褂，站在了病床的另一边。35岁的我站在TEDx的舞台上，讲着"裂缝里种光"。我们都从那条起跑线上跑出来了——虽然有时候跑得歪歪扭扭，但至少，我们在跑。Viva La Vida。</div>
+  </div>
+  <div class="section-label">金句储备：</div>
+  <div class="golden-quote">"活下来不是债，是奖——你不需要用感恩来偿还。"</div>
+  <div class="golden-quote">"结疗不是终点线，是你可以喘口气的地方。"</div>
+  <div class="golden-quote">"14岁穿病号服，25岁穿白大褂——人生最酷的变装。"</div>
+</div>
+
+<!-- 选题五 -->
+<div class="topic-card green">
+  <h3>选题五："躺平式带娃"火了，父母最清醒的觉醒</h3>
+  <div class="section-label">备选标题：</div>
+  <ul class="titles">
+    <li>躺平式带娃，我在病床上就会了</li>
+    <li>不鸡娃的家庭，后来怎么样了</li>
+    <li>得癌之后，我终于学会了躺平</li>
+  </ul>
+  <div class="section-label">热点来源：</div>
+  <div class="section-text">"躺平式带娃"成为流量密码——父母不再盯着作业、排满兴趣班，而是允许孩子发呆、搞破坏、有自己的节奏。被批评"不负责任"，但被称为"最清醒的觉醒"。<br><a href="https://www.toutiao.com/article/7670477354740826647/" class="source-link" target="_blank">原文链接</a></div>
+  <div class="section-label">内容支柱：</div>
+  <div class="section-text"><span class="tag green">亲子治愈</span> <span class="tag purple">人生高效重启术</span></div>
+  <div class="section-label">选题价值：</div>
+  <div class="section-text">清风的人生哲学——"人生无意义论""宽废论""盲盒哲学"——和"躺平式带娃"高度契合。但清风的差异化在于：不是"选择"躺平，而是"被癌症教会"了躺平。这个角度比普通育儿博主深10倍。</div>
+  <div class="section-label">开头（3秒抓眼球）：</div>
+  <div class="section-text">"'躺平式带娃'火了，我看了半天，发现这件事我四年前就会了——不过不是我主动选的，是癌症替我选的。化疗第3天，我躺病床上想：以后娃的作业我绝对不盯了，活着就挺好的。"</div>
+  <div class="section-label">正文结构：</div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>："躺平式带娃"刷屏——不排兴趣班、不盯作业、允许孩子发呆。评论区两极分化：有人叫好"终于不卷了"，有人批评"这就是懒"。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风的"躺平"不是跟风，是被癌症逼出来的。化疗期间躺在病床上，唯一能想的就是——"如果我没了，女儿会记得什么？"不是成绩单，不是兴趣班，是"爸爸陪我折的纸飞机"。从此，清风做了一个决定：不鸡娃，只陪娃。</div>
+    <div class="structure-step"><strong>情感对比</strong>：躺平式带娃的父母说"战略上躺平，战术上用心"。清风说"战略上活着，战术上快乐"。别人是"放下完美父母的执念"，清风是"放下完美人生的执念"——得癌之后，"完美"这个词从字典里删掉了。</div>
+    <div class="structure-step"><strong>深度升华</strong>：躺平不是放弃，是"选择性地用力"。清风不盯女儿的成绩，但带她去折纸比赛、带她去武康路摆花、带她上TEDx舞台——用力用在"体验"上，不用在"分数"上。这才是"宽废论"在育儿中的实践：人生不在于长度，而在于宽度。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：清风的"躺平式带娃"三原则——①大原则守住（品行、安全、阅读习惯）；②小事全放开（穿不穿袜子、吃不吃完饭）；③把"盯作业"的时间拿来"一起做一件没用但开心的事"。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：躺平式带娃不是懒，是你终于明白——孩子不需要一个"完美"的父母，需要一个"快乐"的父母。就像我女儿说的那句话："爸爸，你笑的时候最好看。"Viva La Vida。</div>
+  </div>
+  <div class="section-label">金句储备：</div>
+  <div class="golden-quote">"躺平不是放弃，是把力气用在笑上。"</div>
+  <div class="golden-quote">"孩子不需要完美父母，需要一个快乐父母。"</div>
+  <div class="golden-quote">"得癌之后，'完美'从字典里删了，'快乐'加粗了。"</div>
+</div>
+
+<h2>📋 备选选题</h2>
+<table class="backup-table">
+  <thead>
+    <tr><th>优先级</th><th>选题</th><th>内容支柱</th><th>简述</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>🟡</td><td>72岁女子抗癌7年，同病房4人只她活下来</td><td>生命教育</td><td>"我还要继续跟癌症战斗，多活的每一天都是赚的"——和清风的"活着就是bonus"高度契合</td></tr>
+    <tr><td>🟡</td><td>四川9月起"依法带娃"</td><td>亲子治愈</td><td>家庭教育立法——清风可以谈"法律管不了的，是父母的心态"</td></tr>
+    <tr><td>🟢</td><td>2026下半年50件小事清单</td><td>重启术/盲盒</td><td>折纸被列入清单第5项——清风可以出"我的77件 vs 网友的50件"对照版</td></tr>
+  </tbody>
+</table>
+
+<h2>📅 本周发布节奏建议</h2>
+<table class="schedule-table">
+  <thead>
+    <tr><th>日期</th><th>选题</th><th>时间窗口</th><th>原因</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>周一 8/17</td><td>78岁鼻咽癌爷爷33次放疗</td><td>19:00-21:00</td><td>周一新闻热度最高，鼻咽癌+33次放疗=和清风的完美对照，时效性最强</td></tr>
+    <tr><td>周二 8/18</td><td>14岁患癌女孩11年后医学院毕业</td><td>12:00-14:00</td><td>午休时段适合"深度+治愈"内容，幸存者内疚话题需要安静环境阅读</td></tr>
+    <tr><td>周三 8/19</td><td>"躺平式带娃"火了</td><td>19:00-21:00</td><td>工作日晚上父母焦虑感最强，容易引发共鸣和转发</td></tr>
+    <tr><td>周四 8/20</td><td>90后爸爸"想把女儿摁进蛋糕"</td><td>19:00-21:00</td><td>话题讨论性强，适合周中互动，评论区容易爆</td></tr>
+    <tr><td>周五 8/21</td><td>48岁得癌60岁全国冠军</td><td>18:00-20:00</td><td>周五适合"励志+燃"的内容，周末前情绪高，转发意愿强</td></tr>
+  </tbody>
+</table>
+
+<h2>🔍 特别说明</h2>
+<div class="special-section">
+  <h3>今日时效选题</h3>
+  <p><strong>78岁鼻咽癌爷爷33次放疗</strong>——这是本周时效性最强的选题。同为鼻咽癌、同为33次放疗，这种"平行宇宙"级别的巧合不可放过。建议周一当天发布，抢第一波热度。</p>
+</div>
+<div class="special-section">
+  <h3>本周筛选逻辑</h3>
+  <p>本周热点的核心特征是<strong>"数字巧合"</strong>——78岁爷爷33次放疗（和清风一样）、48岁得癌12年后冠军（和清风4年康复呼应）、14岁得癌11年后毕业（幸存者内疚暗面）。三个选题形成"年龄光谱"：78岁→48岁→14岁，覆盖不同人生阶段的癌症重启故事。加上两个亲子热点（躺平带娃+摁蛋糕），构成"生命教育+亲子治愈"双线内容矩阵。</p>
+</div>
+<div class="special-section">
+  <h3>新的内容创新点</h3>
+  <ol>
+    <li><strong>"平行宇宙"叙事</strong>：第一次用"另一个人和我做了同样的事"来对照——不是"我比他惨"或"我比他强"，而是"我们在同一个数字上相遇了"。</li>
+    <li><strong>幸存者内疚</strong>：首次触及癌症康复者的心理暗面——"活下来但不开心"。这是此前内容从未涉及的角度，能吸引更深层的受众。</li>
+    <li><strong>"被癌症教会躺平"</strong>：把社会热点（躺平式带娃）和个人经历（癌症后心态转变）嫁接，比纯育儿博主深10倍。</li>
+  </ol>
+</div>
+
+<div class="footer">报告由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</body>
+</html>

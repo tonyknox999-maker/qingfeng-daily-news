@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-12-01</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.source-row a { color: #6c8ebf; text-decoration: none; word-break: break-all; }
+.source-row a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong,
+.suggestion-section .sug-label { color: #8a6d1a; font-size: 14px; font-weight: 700; display: inline; }
+.suggestion-section li strong { display: inline; color: #7a5f12; font-weight: 600; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-12-01 周二</div>
+</div>
+
+<!-- ============ 癌症前沿 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🎗️</span>
+    <h2>癌症前沿</h2>
+    <span class="tag">鼻咽癌 · 放疗后遗症 · 免疫治疗</span>
+  </div>
+
+  <div class="news-card">
+    <h3>马骏团队把局晚期鼻咽癌五年生存率从 78% 拉到近 90%，下一步是「做减法」</h3>
+    <div class="news-summary">2026 世界生命科学大会（11-28 广州）上，中科院院士、中山大学肿瘤防治中心马骏团队给出了一组完整链条：放疗从二维常规走到精准调强，通过绘制鼻咽癌侵犯与淋巴结转移图谱，建立了靶区勾画和正常器官保护规范；局部晚期确立「诱导化疗序贯同步放化疗」为全球通用标准；国产 PD-1 抑制剂联合化疗成为复发转移一线标准，并前移至局部晚期根治性治疗。局晚期五年生存率由 78% 提升至 88%~90%。下一阶段重心转向精细化个体化分层——低危患者「做减法」降低治疗损伤、保生活质量，高危患者强化化疗或联合免疫，同时攻剩余约 10% 治疗失败的原因，长远目标是让鼻咽癌成为可防可控的慢性病。</div>
+    <div class="source-row"><a href="https://news.ycwb.com/ikimvjjtic/content_54359535.htm" target="_blank">金羊网 2026-11-28</a> / <a href="https://epaper.xkb.com.cn/view/1271070" target="_blank">新快报 2026-11-29</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条和你直接相关，而且是个好消息的方向词：从「加大火力」转向「做减法」。你是 T4N2M0 四期、质子重离子加量到 EQD2 约 75.7Gy，属于当年吃了满负荷甚至超标准剂量的那一类。现在学科主流开始讨论「低危减量」，说明你当年承受的强度在今天的框架里属于最高档，后遗症多不是你没扛住，是剂量本身决定了。</li>
+        <li>可落地的动作：下次复查时主动问医生一句「按现在的分层标准，我这个分期和当年的剂量方案，如果放到今天做，哪些环节是可以省的」。这不是质疑当年治疗，是给自己建立一个坐标——知道自己属于哪一档，才不会被网上各种「鼻咽癌很轻松」的说法带着焦虑或松懈。</li>
+        <li>「做减法」对你是可利用的谈判依据。如果未来出现新的治疗决策（比如某个症状要不要做有创处理），可以拿「现在主流是降低治疗损伤、保生活质量」这条跟医生讨论方案强度，而不是默认选最猛的那个。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>放射性口干不是终身判决：鼻咽癌放疗后唾液腺的恢复以「月甚至年」计，慢不等于停在原地</h3>
+    <div class="news-summary">中国家庭报一篇科普把「放射性口干」讲得比较实在：唾液腺细胞对射线高度敏感，放疗第 2 周就出现口干，疗程中加重，结束后数月仍明显，之后进入漫长恢复期。腮腺整体受高剂量照射且全疗程暴露时，损伤难以逆转；但调强放疗把高剂量集中在靶区、压低腮腺受照剂量后，平均剂量较低的腮腺在放疗后数年仍可恢复体积和功能，唾液分泌缓慢回升。文章点出了三种容易导致「放弃管理」的错误认知：一是早年常规放疗时代的旧说法仍在流传，二是恢复期长达一两年、初期看不到起色就判为永久损伤，三是把「症状完全消失」当成功标准。真正危险的是随之而来的放弃——忽视口腔清洁、饮水不足，牙齿和黏膜加速损坏。</div>
+    <div class="source-row"><a href="https://cfnews.org.cn/newsinfo/11411400.html" target="_blank">中国家庭报</a> / <a href="https://news.qq.com/rain/a/20261130A091CQ00" target="_blank">腾讯新闻·头颈放疗口腔护理 2026-11-30</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>你的情况是这条科普里的「极端版」：三大唾液腺完全破坏不可逆，腮腺整体高剂量照射，属于文章里说的那种「确实难以逆转」的类型。所以别拿它的乐观去自我安慰，但可以拿走它的核心逻辑——目标不是让唾液回到从前，而是保护尚存功能、维护牙齿、维持进食和说话。你现在的每 3 月涂氟、每餐后冲牙，就是这套逻辑执行得很到位的版本，值得给自己记一笔。</li>
+        <li>文章里有一条你也许还没做满：人工唾液要按场景分工。喷雾型适合白天外出即时湿润（你随身带水，但喷雾的即时性比喝水好，尤其在禁水场合如医院、法院）；凝胶或含片适合餐前润食和睡前保湿，成分多为羧甲基纤维素、黏液素。建议各备一份，含糖剂型一律不要——干渴的牙齿最怕糖。</li>
+        <li>咖啡、酒、浓茶这三样会加重口干，辛辣和过烫食物会二次伤黏膜。你如果拍视频需要长时间说话，拍摄前 30 分钟换成温水小口含漱，比事后灌一大杯有效。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>深圳湾实验室《Science》：外周干细胞样 CD4+T 细胞是免疫治疗的关键前体，OX40 激动剂可「补上」冷肿瘤的短板</h3>
+    <div class="news-summary">深圳湾实验室张雷团队在《Science》发表研究，把视角从肿瘤内部移到外周免疫系统，追踪 CD4+T 细胞从淋巴结出发、分化为效应细胞、再进入肿瘤的完整路径。用质谱流式成像发现，治疗响应好的错配修复缺陷型（dMMR）结直肠癌里富集着以 Th1 样 CD4+T 为核心的免疫细胞聚集结构，丰度与疗效密切相关；而肿瘤引流淋巴结中的干细胞样 CD4+T 细胞是这些细胞的重要前体。在错配修复完整型（pMMR）模型里，OX40 激动剂联合 PD-1 抗体能促进外周 CD4+T 细胞增殖和早期效应分化，使其进入肿瘤发育为 Th1 样细胞，重塑出接近 dMMR 型的免疫微环境。这为占多数的「冷肿瘤」提供了新思路。</div>
+    <div class="source-row"><a href="https://jiankang.cctv.cn/2026/11/30/ARTIA4qWc2MfdY1EeeS2w9iT261130.shtml" target="_blank">央视网健康·科技日报 2026-11-30</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>先划清边界：这是结直肠癌的机制研究，不是鼻咽癌的临床结论，不能直接外推到你的治疗上。但它的思路对你理解自己的病史有用——鼻咽癌恰恰是典型的「热肿瘤」，免疫细胞浸润丰富，这正是当年 PD-1 能在鼻咽癌跑出结果、而在 pMMR 肠癌里屡屡碰壁的原因。</li>
+        <li>真正可用的信息是「前体细胞在淋巴结里」这句话。它意味着免疫系统的战斗力不只取决于肿瘤局部，还取决于外周储备——而外周储备跟睡眠、营养、肌肉量高度相关。你如果未来遇到需要免疫治疗的场景（比如复发转移），医生之外你能做的加分项就是维持基础体能和体重，别在治疗前把自己饿瘦。</li>
+        <li>如果你想把这个做成内容，角度挺新：「为什么同一种免疫药，有人有效有人无效」——答案可能不在肿瘤里，在淋巴结里。这类「反直觉的位置感」很适合做短视频。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>FDA 优先审评沃利替尼联合奥希替尼：MET 扩增成为 EGFR 耐药后「必须查」的靶点</h3>
+    <div class="news-summary">11-30 阿斯利康宣布，Orpathys（沃利替尼）联合 Tagrisso（奥希替尼）的新药上市申请获 FDA 受理并进入优先审评，适应症是既往接受奥希替尼治疗期间或之后进展的 EGFR 突变局部晚期或转移性非小细胞肺癌，需经批准检测确认伴 MET 过表达或扩增，PDUFA 目标日期 2027 年第二季度。依据是全球 III 期 SAFFRON 研究（已在 2026 ESMO 主席研讨会公布并同步发表于《新英格兰医学杂志》）：相比含铂双药化疗，联合方案把疾病进展或死亡风险降低 45%（PFS HR 0.55），一年无进展生存率 36% 对 10%；总生存死亡风险降低 32%（HR 0.68），中位 OS 17.8 对 12.9 个月。约三分之一接受三代 EGFR-TKI 后进展的患者会出现 MET 过表达或扩增。</div>
+    <div class="source-row"><a href="https://www.phirda.com/artilce_44367.html" target="_blank">中国医药创新促进会·药研网 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条不是鼻咽癌的新闻，但它的底层逻辑对你有借鉴价值：耐药之后要重新活检、重新找驱动机制，而不是换一个同类药继续试。肺癌领域已经把「进展后二次检测」写进了路径，鼻咽癌也在往这个方向走。</li>
+        <li>如果哪天你的复查出现影像上的新变化，可以主动问一句「要不要做一次再评估（活检或液体活检）看有没有新的可靶向改变」。不是催你做检查，是知道有这个选项存在，避免只被给到「继续观察」或「换化疗」两种答案。</li>
+        <li>顺带一提：这条也是「中国创新药出海」的样本——沃利替尼是和黄医药原研，阿斯利康负责商业化，先在中国基于 SACHI 研究获批，再用全球 III 期数据打美国市场。如果你的内容想讲「中国方案」，从药的角度切入比从情怀切入更硬。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 现代折纸 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">📐</span>
+    <h2>现代折纸</h2>
+    <span class="tag">折纸工程 · 展览 · 创作方法</span>
+  </div>
+
+  <div class="news-card">
+    <h3>北航 MagGami 电磁折纸力反馈手套：靠「几何互锁」锁死指关节，刚度提升 795 倍，而线圈不用一直通电</h3>
+    <div class="news-summary">北航人机交互实验室研制的 MagGami 手套，2026-10-20 在线发表于《Advanced Science》。核心思路很折纸：单个驱动器仅 1.2 克，由铰链连接的 3D 打印树脂薄板组成；自由状态下两侧薄板贴近底座，主折痕随指关节自然弯曲；当结构展平时，一个短电流脉冲驱动侧板翻起，形成几何互锁，限制主折痕继续弯曲——折纸结构与永磁体共同维持锁定，线圈无需持续供电，反向脉冲即可解除。拇指、食指、中指共布置九个独立驱动器，形成不同关节约束组合。实测平均锁定响应时间 102.8 毫秒，锁定状态下有效转动刚度约为自由状态的 795 倍。10 名参与者实验中，单关节约束位置辨识正确率 95.1%，九种预设多关节组合辨识正确率 92.2%。</div>
+    <div class="source-row"><a href="https://haptic.buaa.edu.cn/news/maggami-origami-haptic-glove.html" target="_blank">北航人机交互实验室</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条是你最该认真看的技术方向：它演示了折纸在工程里最值钱的一个性质——用几何形状替代持续能量输入。锁定不耗电，靠的是结构自己卡住。这和你在折纸教学里反复讲的「折痕就是结构」是同一件事，只是尺度从纸换成了工程树脂。</li>
+        <li>如果你要做折纸设计，这个「几何互锁」值得单独研究：不是靠摩擦力、不是靠材料弹性，而是靠侧板翻起后形成的刚性几何阻挡。你玩现代折纸时的「锁扣」（比如某些盒子、某些昆虫的关节）本质就是它。把它提炼成一个可讲的知识点，比讲「折纸很好看」有含金量得多。</li>
+        <li>如果想做短视频选题：「一张纸为什么能锁住不散」——用最简单的折纸锁扣演示，再给 MagGami 的 795 倍刚度做对照。有原理、有数字、有反差，属于能出圈的科普结构。技术门槛为零，不需要你会做手套。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Junior Fritz Jacquet 巴黎双展同月开幕：只用工厂报废纸，揉、塑、扭，不剪不粘</h3>
+    <div class="news-summary">法国纸雕艺术家 Junior Fritz Jacquet（1979 生于海地，1986 移居法国，2004 年获日本折纸协会「折纸大师」称号，是少数获此殊荣的欧洲艺术家）12 月在巴黎大区同时开两个免费沉浸式个展。一是圣莫尔-des-Fossés 的 Villa Médicis，展名《Sens dessus dessous》（纸上颠倒），2026-12-04 至 2027-02-21，用工厂即将丢弃的纸做雕塑，观众在作品之间穿行而非隔着展柜看；12-04 晚 6-9 点开幕夜，12-05 下午 4 点艺术家在场开幕酒会加随到随学折纸工作坊，12-12 与 12-19 有讲故事导览（需预约），12-13 与 12-20 有折纸工作坊。二是 Deuil-la-Barre 的 Maison des Arts，展名《The Lagoon》（潟湖），2026-12-12 至 2027-03-13，整片纸做的潟湖与水生物。他的手法是摞皱、塑形、扭转，不用刀不用胶，常以单张纸完成，作品曾在圣迭戈 Mingei 国际博物馆、萨尔茨堡 Hangar-7 展出。</div>
+    <div class="source-row"><a href="https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/359296-free-origami-exhibition-at-the-villa-medici-paper-turned-upside-down-by-junior-fritz-jacquet" target="_blank">Sortiraparis·Villa Médicis</a> / <a href="https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/359301-the-lagoon-junior-fritz-jacquet-s-free-immersive-origami-exhibition-in-val-d-oise" target="_blank">Sortiraparis·The Lagoon</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这个人值得你专门研究一次。你和 Vincent Floderer 交流过，Floderer 的核心是「褶皱=伤痕」，Jacquet 走的是同一条路而且走得更「野」——他连规整的折痕都不追求，直接揉。两个人的差异在于：Floderer 是让纸自己皱出生命，Jacquet 是把纸当陶土捏。这对你「折纸疗愈」课程的第二阶段很有用：从「折出形状」进阶到「放弃控制形状」，正好对应心理上的从掌控到接纳。</li>
+        <li>最值得抄的是素材观：他专挑工厂要扔的纸。这不是环保姿态，是美学选择——废纸有不服帖的性子，逼着你顺着它走。你如果要设计一门「不完美」主题的课，材料就用废纸（快递箱、旧杂志、印错的打印纸），第一句话就说「今天我们不求好看」。</li>
+        <li>如果哪天去巴黎，12-05 下午那场艺术家在场的开幕加工作坊是性价比最高的（免费、能见到人、能动手）。另外 12-12 和 12-19 的讲故事导览要预约且名额有限，得提前在圣莫尔市线上票务订。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>巴塞罗那「2026 世界建筑之都」收官：用折纸做圣诞建筑，一张纸的小树放大成整栋楼的装置</h3>
+    <div class="news-summary">作为巴塞罗那 2026 世界建筑之都的收官活动，12-11 至 2027-01-06 期间在 Sants-Montjuïc 等多处场馆推出「纸的圣诞建筑」。艺术家 Darío Zeruto 设计了一棵纸质圣诞树，工作坊教市民用一张张纸折出星星、雪花和几何体，通过折叠与互锁成形；参与者先做一个桌面小版带回家，做出来的零件再被汇集进大型版本，由志愿者协助搭建，最终在多个城区场馆形成集体装置。同一系列里还有建筑师 Rosa Llinàs 的「给建筑戴珠宝」项目（12-11 至 12-13），受中国传统灯笼与高迪、Jujol 在帕尔马大教堂的照明改造启发，用折叠咬合做出小灯笼与花环，一部分带回家、一部分悬挂成集体灯饰。两个项目都免费，逻辑一致：小的个人动作累加成大的共享建构。</div>
+    <div class="source-row"><a href="https://www.barcelona.cat/capitalmundialarquitectura/en/programme/capital-year-closing-events-paper-christmas-architectures-dario-ceruto-sants-montjuic" target="_blank">巴塞罗那市政府·Paper Christmas Architectures</a> / <a href="https://www.barcelona.cat/capitalmundialarquitectura/en/programme/capital-year-closing-events-bejewelling-architecture-rosa-llinas-sarri%C3%A0-sant-gervasi" target="_blank">巴塞罗那市政府·Bejewelling Architecture</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这个项目的结构设计值得你直接搬：桌面上一个人能完成的小单元 × 几百个人 × 汇集放大 = 一个建筑尺度的作品。它把折纸从「个人手艺」变成了「公共仪式」，而且每个人带回家的那一份让参与感有了落点。</li>
+        <li>如果你想做一场线下活动（社区、学校、医院、公益场），这是一个几乎零风险的原型：先定一个简单到 10 岁小孩和 70 岁老人都能折的单元（星星、雪花最稳），约定「每人折 3 个，留 1 个带走」，剩下的现场拼成一个大结构。不需要专业设备，不需要审批，成本就是纸。</li>
+        <li>尤其是医院场景——你在康复期做过禅修，知道那种「手上有事做，脑子就能停一下」的状态。肿瘤病房或放疗候诊区放一桌这样的折纸单元，比放杂志有用。如果你要做「折纸疗愈」的公益版本，这是最容易启动的形态。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>MIT 那张 23 英尺的折纸铝雕塑，方法论文已经落到期刊上：单元零自由度，三个人几天装完，刚度是其他结构折纸的 3.5 倍</h3>
+    <div class="news-summary">MIT 比特与原子中心（CBA）的 Alfonso Parra Rubio 团队在《International Journal of Solids and Structures》发表的方法，把 Ron Resch 1960 年代的折纸镶嵌思路工业化：不再用一整张纸折出复杂形体，而是把 Resch 镶嵌里的两个三脚单元组合成一个「零自由度」的刚性积木块——完全锁死，不可能变形；再把大量标准积木块连成互锁梁网络，形成无内柱的承重壳体。配套开发了自动化求解器，把大问题拆成小问题，逐单元验证可折性后全局装配，设计文件直接喂给 CNC 从铝板切出。装配只用螺丝刀一类手工具，不需要焊接设备，且单元设计成「装配过程中自然归位」——每个单元形状不同但接口处处相同，结构只有唯一构型。仿真显示比一些其他结构折纸刚度高约 3.5 倍，材料只用约三分之二。团队用毫无施工经验的人手，几天内在波士顿公共图书馆中庭挂起了一件 23 英尺的折纸铝雕塑。</div>
+    <div class="source-row"><a href="http://www.allusanewshub.com/2026/10/27/origami-based-construction-method-yields-lightweight-load-bearing-structures-on-architectural-scales/" target="_blank">MIT CBA · Int. J. Solids and Structures</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条你之前应该见过成品（波士顿图书馆那件），但这次的重点是方法论落地。真正值得记的是两个词：「零自由度」和「唯一构型」。前者意味着刚性由几何保证，不靠材料；后者意味着装配错误不可能发生——每个单元形状都不一样，但接口完全一致，装错了根本合不上。</li>
+        <li>这是「容错设计」的教科书案例。你在教折纸时可以引入这个思想：好的折纸设计不是要求折的人手稳，而是设计成「手不稳也折不错」。你带过小学生、中学生、大学生、公益课学员，最清楚差距在手上——那就在结构上消掉这个变量。</li>
+        <li>如果你想把折纸往「作品」推进一步（不只是展示），可以考虑做模块化：设计一个 5 厘米的单元，折 50 个，拼成 40 厘米的立体。模块化的好处是允许中断——今天折 5 个，明天折 5 个，一个月后成一件。这对你这种时间碎片化的状态是最友好的创作方式，也是可以拍成系列内容的过程。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI 领域 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI 领域</h2>
+    <span class="tag">上手可用 · 新奇 · 行业刹车</span>
+  </div>
+
+  <div class="news-card">
+    <h3>MiniMind：单张 3090、两小时、三块钱，从零训出你自己的 64M 会聊天小模型</h3>
+    <div class="news-summary">GitHub 上 jingyaogong/minimind 今日 7.36 万星、单日涨 683，是国内 AI 产品热度榜第一。它的定位不是「又一个模型」，而是一套从零训练超小语言模型的开源教学框架：全部代码、数据、流程都给你，在一张 3090 上两小时就能亲手训出一个 64M 参数、能跟你对话的小模型。成本被描述为「三块钱」。它把预训练、SFT、LoRA、蒸馏、MoE 这一整套大厂流程压缩到一个人一个下午能跑完的规模。</div>
+    <div class="source-row"><a href="https://github.com/jingyaogong/minimind" target="_blank">GitHub · jingyaogong/minimind</a> / <a href="https://tokenfly.club/zh/rankings/24h" target="_blank">TokenFly 全球 AI 产品热度榜 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这个对你不是「工具」而是「教具」，而且是极好的内容素材。你账号的隐性优势是结构化思维——别人讲 AI 都在讲「怎么用提示词」，你可以讲「模型是怎么被喂出来的」。亲手跑一遍 minimind，你就有了第一手体验：数据长什么样、loss 怎么降、为什么它聊天很蠢但确实在聊。这种体验写出来，含金量远超转述新闻。</li>
+        <li>落地难度说清楚：需要一张 3090 或同级别显卡（24G 显存），需要会跑 Python 环境和命令行。你有 IT 背景，这个门槛对你几乎是零。但要注意别在 C 盘跑——训练数据和权重都要占几十 G，按你的规矩放 D 盘。</li>
+        <li>选题建议：「我用三块钱、两小时，教会了一台电脑说话」。这个标题的反差足够，而且完全真实。核心不是炫技，是让普通人第一次意识到大模型不是神迹，是一堆数据和一堆矩阵乘法。你讲完这个，再讲 AI 伦理、AI 焦虑，可信度会高一个档次。</li>
+        <li>顺手一提：如果你要做「77 种人生体验」，这可以算一项——「亲手训练一个 AI」。做完了有作品（那个 64M 模型）、有过程（录屏）、有感悟（它蠢但它是我的）。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Claude-BugHunter：681 份公开漏洞报告蒸馏成 85 个技能，单日涨 1514 星，连续多日 GitHub 第一</h3>
+    <div class="news-summary">elementalsouls/Claude-BugHunter 今日 2.99 万星、单日涨 3042（昨日 1514 后加速），是 Claude Code 的一个技能包，专做漏洞挖掘与外部红队工作：85 个技能、16 个斜杠命令、681 份已公开的漏洞报告被蒸馏成 24 类核心漏洞模式，另附企业身份与基础设施攻击矩阵。它不是模型，是一套「把人类专家的经验拆成可调用步骤」的结构化封装。同期榜单上还有 obra/superpowers（33 万星，单日 910，Agent 技能框架与方法论）、cathrynlavery/diagram-design（52 种编辑级图表，纯 HTML 加 SVG，单日 685）、mvanhorn/last30days-skill（跨 Reddit、X、YouTube、HN 研究某话题并综合，单日 768）。</div>
+    <div class="source-row"><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">GitHub · Claude-BugHunter</a> / <a href="https://github.com/trending?since=daily" target="_blank">GitHub Trending 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>注意看它的结构：681 份报告 → 24 类模式 → 85 个技能。这就是「把经验变成可复用资产」的标准做法，和你维护 Obsidian 知识库、做爆款文案拆解流程规范是同一件事。差别在于它做的是安全，你做的是内容。</li>
+        <li>可以直接借鉴的地方：你做过的爆款拆解目前是「一篇一篇」的形式，可以往「模式化」走一步——把已拆的几十篇按钩子类型、结构类型、情绪走向归类，形成不超过 10 类的模式库，再给每类写一个「调用步骤」。以后写稿不是翻旧文，是选模式。这一步做出来，你的写作速度会有质变。</li>
+        <li>不建议你上手用它本身（漏洞挖掘跟你没关系，而且技能包跑起来需要授权环境）。但可以把这个仓库当「技能包设计范本」读一遍，看它怎么定义技能边界、怎么写触发条件。你要是想把自己的拆解流程做成一个真正的 Skill，这是最好的参照。</li>
+        <li>diagram-design 那个更实用：52 种编辑级图表，输出纯自包含 HTML 加 SVG，明确反对 Mermaid 那种「默认丑」。你做资讯页、做课程讲义、做小红书配图里想放结构图时，用它比手画准。免费、无技术门槛。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Anthropic 把下一代模型预训练推迟到明年 1 月，同时公开提议给「自我改进型 AI」装上「限速」</h3>
+    <div class="news-summary">Anthropic CEO Dario Amodei 发文宣布，因需改进安全防护，下一代模型的预训练至少推迟六周、推到 2027 年 1 月；他同时呼吁赋予美国政府以安全为由暂停先进 AI 系统开发的权力，并要求开发商做风险评估、允许外部评估人员进驻，还提议在训练新版本前设置 60~90 天的「不使用最新模型」等待期，以应对 AI 可能开始自我改进并脱离人类控制的担忧。文章发布距公司史上最大规模 IPO 不到两周，股价当日涨约 7%。同期 Google DeepMind 的 Demis Hassabis 承认 Gemini 的进步部分来自递归自我改进（RSI）；Anthropic 另披露模型发现并修复了一个存在 18 年的服务器固件漏洞。</div>
+    <div class="source-row"><a href="https://finance.sina.cn/china/gjcj/2026-12-01/detail-inkaqmau9737666.d.html" target="_blank">新浪财经 2026-12-01</a> / <a href="https://pharma.intelligence-synthesis.com/en/ai-news/2026-12-01.html" target="_blank">AI Daily News 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>把措辞理清楚，别被标题带跑：CNN 写「停止发布先进模型」，实际是「预训练延期」，模型该发还是发，只是训练起点往后推了六周。这个区别在你自己写内容时很重要——你要引这条，就引「推迟预训练」，不要引「停止发布」。</li>
+        <li>真正值得你放进选题库的是那句「六周是重大决定，因为前沿公司之间通常只差几个月」。这句话透露了一个事实：AI 竞赛的领先幅度小到用「周」计量，而这个行业的头部公司主动选择减速。这跟你账号「反功利活着」「宽废论」的调性是通的——不是所有进步都值得抢，有些快是要付代价的。</li>
+        <li>建议的落点：「全世界最急着做 AI 的那家公司，主动停了六周」。这个角度有反差、有具体数字（六周）、涉及所有人关心的事（AI 会不会失控），但又不落入恐慌叙事。你的处理方式可以是：不评判对错，只呈现「最激进的人开始踩刹车」这个信号。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>「AI 破解加密」疯传两天后被密码学界按下去：真正被挑战的是后量子算法，不是你的网银，也不是比特币</h3>
+    <div class="news-summary">11 月底，社交平台传出「Anthropic 攻破现代加密体系」的说法，起因是该公司在 MIT 的格密码前沿研讨会上展示了格分析方面的新进展，经过几轮转述演变成末日叙事。MIT 密码学家 Vinod Vaikuntanathan 公开回应称相关猜测「有些被夸大，另一些则完全错误」，并指出没有任何迹象表明存在针对所有 NP 问题的实用算法；复杂性理论学者 Ryan Williams 从 P vs NP 框架给出解释；应用密码学家 Nadim Kobeissi 表示按目前信息，预计不影响现阶段运行的 BTC 和 ETH，研究也不涉及 RSA。据 WIRED 获知的信息，被指向的是支撑后量子密码学的数学问题——即各国为量子时代准备的那把「新锁」，而非今天保护网银和聊天的 AES、RSA、ECC。Anthropic 计划就此正式发布公告。</div>
+    <div class="source-row"><a href="https://www.techflowpost.com/article/35788/anthropic-cracks-encryption-algorithm-mit-seminar-crypto-panic" target="_blank">深潮 TechFlow</a> / <a href="https://www.yingzheng.com/article/anthropic-post-quantum-encryption-rumor" target="_blank">赢政天下·引 WIRED</a> / <a href="https://news.qq.com/rain/a/20261201A01URT00" target="_blank">腾讯新闻·引路透 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这是一条「信息素养」样本，跟你反复强调的核实原则完全对得上。同一个事实经过三轮转述变成两个相反的故事：原版是「某类后量子方案的安全参数可能需要上调」，传出来是「全世界的加密都失效了」。你如果要写这个题，最值得写的不是加密，是「谣言是怎么在 48 小时里长成末日的」——这是很好的生命教育切入口：人对未知的恐惧，会自动填充最坏版本。</li>
+        <li>实操提醒：你账号密码、支付、微信这些用的是 AES 加 RSA/ECC，跟这次被讨论的对象不是同一套系统，不需要改任何密码，也不需要在任何平台做「安全升级」。看到相关推送可以直接划过去。</li>
+        <li>如果你关心加密资产，这条给的是「暂不影响 BTC/ETH」的判断，但注意说话的人补了限定语「按目前掌握的信息」。引用时把限定语带上，这是你一贯的做法，也是可信度来源。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>AutoClip 1.94 万星、单日涨 737：开源本地版 OpusClip，一个链接一键出片，明确适配小红书</h3>
+    <div class="news-summary">zhouxuoka/autoclip 今日 1.94 万星、单日涨 737。定位是 OpusClip 的开源替代，本地优先的 AI 剪辑加 MCP server，零订阅。功能是把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，发布目标明确列了抖音、小红书、TikTok、Reels 与 YouTube Shorts。配套还有 ffmpeg-skill 一类本地工具（42 个工具、12 个稳定），以及 HKUDS/CLI-Anything（6.87 万星，单日 724，目标是让所有软件都能被 Agent 调用）和 toeverything/AFFiNE（8.08 万星，单日 535，隐私优先的开源知识库，规划、整理、创作一体）。</div>
+    <div class="source-row"><a href="https://github.com/zhouxuoka/autoclip" target="_blank">GitHub · autoclip</a> / <a href="https://github.com/trending?since=daily" target="_blank">GitHub Trending 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条直接对着你最大的痛点：剪辑耗时、素材太乱。AutoClip 的机制是「喂一个链接或长视频，它自己找高光片段、加字幕、出封面和文案」，第一条发布目标就是小红书。你现在一个人做全部内容，这一步如果能省下来，等于每周多出半天。</li>
+        <li>落地难度要讲清楚：本地运行，需要装 Python 环境和 FFmpeg，第一次配置大概半小时到一小时。它是桌面工具不是网页，得在电脑上跑。好消息是零订阅、素材不出本机——你有医疗档案和家庭素材，这一点比省钱重要。</li>
+        <li>建议的试法：别一次性把整个流程换掉。先拿一条已经发过的长素材（比如某次直播录屏或访谈录音）跑一遍，只比对它挑出来的 3 个高光点和你自己会挑的是否接近。如果接近率过 60%，就值得接进流程；如果它总挑错，说明你的内容高光依赖语境，那就只把它当「自动字幕加粗剪」用。</li>
+        <li>和 ffmpeg-skill 组合是更稳的路径：AutoClip 负责找片段，ffmpeg-skill 负责精确切、转码、压缩。两个都是本地，都是免费，都不上传素材。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际重大事件 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际重大事件</h2>
+    <span class="tag">地缘 · 能源 · 全球规则</span>
+  </div>
+
+  <div class="news-card">
+    <h3>中国—东盟自贸区 3.0 版今日正式生效：从「降关税」转向「认标准」</h3>
+    <div class="news-summary">中国—东盟自贸区 3.0 版升级议定书 2026-12-01 正式生效实施，标志双方经贸合作从「要素流动」向「规则协同」跃升。回顾脉络：2010 年 1.0 版全面建成，双方对总体超 90% 产品实施零关税；2015 年签 2.0 版、2019 年全面生效，扩大服务投资开放；2025 年 10 月签 3.0 版。3.0 版的核心变化是首次明确：双方制定自身标准时若无国际标准可参考，可考虑参考对方标准，鼓励承认彼此合格评定结果、联合制定合格评定程序，并把新能源汽车、电子电器列为优先合作领域。企业侧的反馈很具体：以往出口螺蛳粉要按各国标准做定制生产，综合成本上升；东盟各国新能源车与电池认证体系各异，整车与电池常需分别认证，出海合规成本随国别数上升。</div>
+    <div class="source-row"><a href="https://news.china.com.cn/2026-12/01/content_118795331.shtml" target="_blank">新华社·中国网 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你的价值不在经贸本身，在「规则协同」这个说法。1.0 是降价格门槛，2.0 是开市场，3.0 是认标准——三个版本的递进，正好是一个可以讲给普通人听的「合作深化模型」。你做过 17 年 IT 产品，对「标准统一省掉重复适配」这件事有肌肉记忆，讲起来会比财经博主更实。</li>
+        <li>如果要落到内容：可以拿「螺蛳粉不用再为每个国家改配方」做开场。一个具体到能闻到味道的例子，撑得起一个「全球化到底在发生什么」的通俗解释。这比讲关税百分比有效得多。</li>
+        <li>顺带一个观察角度：这次优先合作领域是新能源汽车和电子电器，都是中国的强项。规则往谁的产业优势靠，谁就是这一轮的受益方。这种「谁定标准谁得利」的逻辑，和平台算法、内容赛道的规则制定是同一个道理——你讲自媒体生态时也可以用。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>爱沙尼亚关闭全部 5 个对俄公路口岸，俄方称将在军事规划中考虑其「敌对行动」</h3>
+    <div class="news-summary">当地时间 11-30 晚 19 时，爱沙尼亚关闭与俄罗斯之间全部 5 个公路边境口岸，暂停人员及车辆通行，且不再重新开放；内政部长塔罗称措施不设例外，政府将在六个月后重新评估，铁路货运暂不受影响。此前爱沙尼亚外长 11-15 已宣布自 12-01 起关闭所有对俄口岸。俄外交部副部长格鲁什科 11-30 回应称，俄方一直警告将采取军事措施反击所有敌对行动并在军事规划中予以考虑，「类似行动将给局势带来更大风险」。俄外交部 23 日声明称多次记录到爱沙尼亚暗中允许乌克兰无人机飞越其领空袭击俄西北部；爱方则称一家国防工业企业 14 日凌晨遭未遂纵火，内安全局指俄军事情报机构涉嫌下令，爱外长据此宣布关闭口岸。</div>
+    <div class="source-row"><a href="https://news.qq.com/rain/a/20261201A01XWJ00" target="_blank">央视新闻 2026-12-01</a> / <a href="https://news.yunnan.cn/system/2026/12/01/034207037.shtml" target="_blank">央视新闻·引俄方表态 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条的意义不在「又关了个口岸」，在「波罗的海方向从摩擦变成制度化隔绝」。公路全关、不设例外、六个月后复评——这不是临时措施，是把「不往来」变成默认状态。而俄方用「军事规划」这个词回应，意味着对抗从外交层面下沉到作战层面。</li>
+        <li>对你的内容没用直接的素材价值，但对判断环境有用：欧洲的安全边界正在硬化，这会外溢到能源价格、供应链、旅行成本。你如果有欧洲出行或线下活动的计划，值得把「区域局势」列进决策变量，不是危言耸听，是知道有这么一层。</li>
+        <li>如果要写，角度可以是「边境是怎么一点点关上的」——从无人机越境、到工厂纵火、到口岸关闭、到军事规划。它展示了一个机制：对抗不是一次性爆发，是一串小事件互相锁定。这个机制在人际关系里同样成立，这是你能接到「生命教育」的接口。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>泽连斯基与北约、欧盟三方会晤谈安全保障，安全保障与战后重建开始「打包推进」</h3>
+    <div class="news-summary">11-30，泽连斯基与北约欧洲盟军最高司令格林克维奇、欧盟委员会主席办公室主任塞伯特举行三方会晤，重点讨论乌克兰安全保障的具体方案、实施路径及战后重建计划。泽连斯基强调安全保障正与重建计划统筹推进，未来几周工作团队将完成方案研判与前期准备，并推进乌美高层会晤筹备。同期中东方向：内塔尼亚胡 11-30 称以色列已批准并签署加沙地带国际稳定部队地位协议，将基于特朗普提出的加沙全面计划与「和平委员会」合作，并强调哈马斯必须立即全面解除武装；哈马斯尚未回应。油价方面，11-30 结算 WTI 1 月合约 82.4 美元、跌 0.82%，主力合约 11 月累跌超 19%；布伦特 95.66 美元、涨 0.22%，11 月累跌 12.69%。</div>
+    <div class="source-row"><a href="https://news.qq.com/rain/a/20261201A02QNT00" target="_blank">财联社·腾讯新闻 2026-12-01</a> / <a href="https://news.qq.com/rain/a/20261201A02YIY00" target="_blank">央视新闻·加沙 2026-12-01</a> / <a href="https://news.qq.com/rain/a/20261201A035GR00" target="_blank">财联社·原油 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这里最值得注意的是排序变化：以前是「先停火，再谈安全保障，最后谈重建」，现在泽连斯基把安全保障和重建「统筹推进」。这个措辞变化意味着谈判焦点从「怎么停」转向「停完之后怎么活下去」。战争的结束从来不是签字那一刻，是有人开始算重建账的那一刻。</li>
+        <li>这个逻辑你太熟了。你确诊那年也不是「治好」那一刻结束的——是开始算复查节奏、算牙齿、算体力、算工作怎么办的那一刻，才算进入下一阶段。所以「战后的重建比停火更难」这句话，你有第一手的对应经验，而且是从身体里长出来的，不是从新闻里抄的。</li>
+        <li>如果写内容，可以做一个对照结构：一个国家的战后重建清单（安全保障、住房、电网、排雷、司法），和一个人的病后重建清单（复查、体能、关系、工作、意义）。两个清单并排放，读者会自己看出共同点。这类「大与小互相照亮」的写法，是你账号最擅长的东西。</li>
+        <li>油价那条顺带记一下：WTI 11 月累跌超 19%，原因是美国中期选举后民主党拿下两院、掣肘军事行动，供应风险溢价回落。这个跟「霍尔木兹持续紧张」并存，说明市场在赌「打不起来」。赌注会不会输，是接下来几周的关键变量。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>伊朗恰巴哈尔与贾斯克传出爆炸声，伊方坚决否认参与科威特设施袭击</h3>
+    <div class="news-summary">当地时间 11-30 晚，伊朗恰巴哈尔市居民听到爆炸声，霍尔木兹甘省贾斯克市也传出爆炸声，伊方有消息称推测是针对违规船只的警告性射击，官方尚未表态。同日，伊朗外交部发言人巴加埃坚决否认参与对科威特一处军事设施发动无人机袭击的指控，称此次事件「疑点重重」，强调任何国家都不应在未提供证据的情况下将事件归咎于伊朗，未经核实便重复指控的国家将承担国际责任。此前科威特军方 11-26 称伊朗袭击其重要设施致两名意大利人身亡，意方证实两人为德国莱茵金属旗下意大利公司技术人员，事发时正在为科威特武装部队防空系统维护雷达探测天线。伊朗武装部队发言人同日已否认。另外，伊拉克石油部否认有意退出欧佩克，正与欧佩克谈判希望将原油日产配额提至 590 万桶，沙特能源大臣强调欧佩克不会因此解体。</div>
+    <div class="source-row"><a href="https://news.yunnan.cn/system/2026/12/01/034207042.shtml" target="_blank">央视新闻·伊朗否认 2026-12-01</a> / <a href="https://www.cls.cn/subject/1556" target="_blank">财联社·环球市场情报 2026-12-01</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条的关键是「疑点重重」和「未经核实便重复指控的国家将承担国际责任」这两句。伊朗没有说「不是我干的」，而是说「你没证据就别指认」。这是一种很典型的外交话术——不否认事实，只否认指控的合法性。看国际新闻时学会分辨这两种否认，能少被骗一半。</li>
+        <li>恰巴哈尔和贾斯克两个地点值得记一下：都在霍尔木兹海峡东侧入口附近。这两个地方同时响，不管是警告射击还是别的，都说明这条水道的紧张是持续的、而不是新闻周期性的。你的资讯里连续多天出现霍尔木兹，不是编辑偏好，是它真的没缓解。</li>
+        <li>欧佩克那条可以配着看：伊拉克想增产、又否认要退群，沙特急着说不会解体。产油国在「保价格」和「保份额」之间拉扯，这跟你在公司里见过的「部门要资源 vs 公司要控成本」是同一类博弈。你看得懂这个，就看得懂为什么油价会在跌 19% 之后还能反弹。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>所谓成长，就是把一个又一个「不可能」，慢慢变成「我试过了」。</blockquote>
+  <div class="quote-author">—— 清风 77 的私藏，写给出院那年的自己</div>
+  <div class="quote-note">今天这条不是引自书本，是从你这些年的实际轨迹里抽出来的。2022 年你在放疗床上数次数，2023 年你去当折纸老师、法院旁听、寺院禅修，2025 年你站上 TEDx 讲在裂缝里种下光，2026 年的今天你在看量子密码和折纸机器人。这中间没有哪一步是「准备好才做的」，都是先做了才知道自己能做。所谓重启人生，不是把过去清零，是把「不可能」这个词的适用范围一点点缩小。</div>
+</div>
+
+<div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</div>
+</body>
+</html>

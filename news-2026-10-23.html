@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-10-23</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px; flex-wrap: wrap;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; text-align: justify; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong { color: #8a6d1a; font-size: 14px; display: block; margin-bottom: 4px; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; line-height: 1.9; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+  .section-header .tag { display: none; }
+  .news-card { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="page-header">
+    <h1>清风 77 · 每日资讯</h1>
+    <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+    <div class="date-badge">2026-10-23 周五</div>
+  </div>
+  <div class="section sec-cancer">
+    <div class="section-header">
+      <span class="icon">🎗️</span>
+      <h2>癌症 · 健康前沿</h2>
+      <span class="tag">鼻咽癌 / 终身随访 / 放疗后遗症</span>
+    </div>
+    <div class="news-card">
+      <h3>1. 2026 CSCO 鼻咽癌指南：一线免疫长期生存数据出炉，5 年 OS 率 52.3%</h3>
+      <div class="news-summary">2026 CSCO 鼻咽癌诊疗指南明确：PD-1/PD-L1 抑制剂联合吉西他滨+顺铂（GP）化疗已成为复发/转移性鼻咽癌的一线标准方案。代表性研究 JUPITER-02（特瑞普利单抗联合 GP）成熟随访显示，一线免疫治疗显著延长生存期，5 年总生存率（OS）达 52.3%，对照组为 33.9%——意味着超过半数晚期患者获得 5 年生存。结疗后残留孤立病灶再介入放疗，可进一步延长控制。</div>
+      <div class="source-row">2026 CSCO 鼻咽癌诊疗指南 / JUPITER-02 长期随访（媒体报道汇总）</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你 2022-05 结疗，到今天已超 4 年，这条对你价值在「科普与信心」而非照搬方案——当年那一针，如今被长期数据持续验证靠谱。</li>
+          <li>可做一期「当年那一针，如今被数据说靠谱了」：用真实治疗史接前沿，可信度拉满。</li>
+          <li>语境边界：这些数字是「后来者福音」，你已平稳多年，别焦虑，照旧随访即可。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>2. ADC+IO 新方向：EGFR 抗体偶联药联合 PD-1，重治患者 ORR 71%</h3>
+      <div class="news-summary">中山大学肿瘤防治中心徐瑞华院士团队报告：在铂类与抗 PD-1/PD-L1 均失败的复发/转移鼻咽癌患者中，靶向 EGFR 的抗体-药物偶联物（ADC）维贝柯妥塔单抗联合 PD-1 抑制剂普特利单抗，确认客观缓解率（ORR）71.0%、疾病控制率（DCR）93.5%、中位缓解持续 14 个月、中位无进展生存（PFS）12 个月，为「抗 PD-1 再挑战」提供有前景的策略。</div>
+      <div class="source-row">北京大学肿瘤医院《全球肿瘤快讯》/ J Clin Oncol 2026</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你是康复者不是患者，这条重在「看懂前沿」——知道医学在怎么为后来者铺路，本身就是安心剂。</li>
+          <li>科普角度可讲「再挑战」：一种治疗失效后，科学如何换组合再试一次，正合你「重启人生」的母题。</li>
+          <li>不焦虑、不代入，把它当「行业在进步」的安心信号即可。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>3. EBV DNA 动态监测是复发预警金指标：持续阴性者 3 年 PFS 92.3%</h3>
+      <div class="news-summary">鼻咽癌治疗后，血浆 EB 病毒 DNA（EBV-DNA）是疗效监测与复发预警的核心分子标志物。一项多中心研究显示：放化疗后 EBV-DNA 持续阴性者 3 年无进展生存率 92.3%，持续阳性者降至 61.5%。关键点是「单次阳性≠复发」——免疫功能重建期抗体可一过性升高，需 2–4 周后复查；若连续两次 DNA 上升或超阈值，才需警惕并进一步完善鼻咽镜、增强 MRI。</div>
+      <div class="source-row">CSCO 指南 / 苹果绿养生网（多中心研究综述）2026</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你复查时主动问一句「这次查不查 EBV-DNA」——它比影像更早提示复发，是你最该盯的指标。</li>
+          <li>把「每 3–6 个月查一次 EBV-DNA」排进年度节奏，别因过了高发窗就松懈漏查。</li>
+          <li>随身带水仍是口干刚需，这条顺带提醒：复查日顺手带上水杯，生理必需不矫情。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>4. 放疗远期并发症与生活方式管理：规律作息、营养、口腔护理是长期功课</h3>
+      <div class="news-summary">放疗可致口干、吞咽不适、听力下降、甲状腺功能减退等，部分并发症数年后才显现。生活方式管理要点：每日 7–8 小时睡眠、避免熬夜；蛋白质按 1.0–1.2 g/kg/日摄入；坚持生理盐水鼻腔冲洗、加强口腔清洁；减少腌制食品、戒烟酒；避免人群密集场所以降低上呼吸道感染对免疫指标的干扰。</div>
+      <div class="source-row">鼻咽癌副作用随访 / 放疗后生活管理 2026</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你三大唾液腺已不可逆损伤、咽鼓管置管、牙齿每 3 月涂氟每餐后冲牙——这套「长期功课」正对上上述清单：口腔科（涂氟）、内分泌科（每年甲功）、耳科（听力/咽鼓管）都要排进年度计划。</li>
+          <li>把「带水 / 涂氟 / 冲牙」讲成「和身体长期和解的日常仪式」，比喊口号更有连接力。</li>
+          <li>出现回吸性血涕超 2 周、单侧听力进行性下降、颈部新发肿块，别等既定复查日，立即就诊。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="section sec-origami">
+    <div class="section-header">
+      <span class="icon">🦢</span>
+      <h2>现代折纸 · 科学与创作</h2>
+      <span class="tag">工程 / 公共艺术 / 可持续</span>
+    </div>
+    <div class="news-card">
+      <h3>5. ANTA FOLD 安踏折纸科技登陆巴黎设计周：720 单元折出跑鞋</h3>
+      <div class="news-summary">2026 年 9 月，安踏携「ANTA FOLD 安踏折纸科技」亮相巴黎设计周中国创新馆。大型装置《从平面到回弹》仅由一张纸折叠而成，含 720 个三角镶嵌单元，无需裁剪与胶水，通过自然形变呈现跑鞋轮廓。该项目由安踏创新实验室联合牛津大学由衷教授、天津大学陈焱教授、浙江大学王冠云教授团队研发，将传统折纸智慧与现代工程力学结合，用于跑鞋中底；斩获德国红点奖与美国缪斯设计奖金奖、铂金奖。</div>
+      <div class="source-row">巴黎设计周 / 安踏创新实验室 2026-09</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你参加过世界折纸奥林匹克（第 14 名），这条是「折纸×商业落地」的现成标杆——顶级运动品牌已在用折纸做结构缓震，你的手作经验正是一门被工程界认可的语言。</li>
+          <li>可做一个「折纸×商业」轻内容：一张纸怎么变成能卖的全球跑鞋，现场感比千纸鹤更炸。</li>
+          <li>接 Vincent Floderer「褶皱=人生伤痕」：褶皱既是伤痕，也是结构力——同一道折痕，两种读法。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>6. Aalto 大学用荨麻纤维折纸替代塑料气泡膜：生物基包装新方向</h3>
+      <div class="news-summary">芬兰 Aalto 大学博士研究员 Laureen Mahler 在「Designs for a Cooler Planet」年度展中，探索用荨麻等韧皮纤维（长而柔软、富含纤维素）折成强韧的折纸结构，作为可持续包装替代塑料气泡膜。研究核心是把「几何」纳入可持续性方程：折叠方式不同，材料就能「以少胜多」。其论文把折纸镶嵌（尤其波纹褶皱）当作观察材料、力、运动与空间如何纠缠的方法论。</div>
+      <div class="source-row">Aalto 大学 / Designs for a Cooler Planet 2026</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>可持续折纸材料方向，正好接你「生命教育 / 环保」母题——一张纸的折叠能少用一个塑料泡膜，很小却很实在。</li>
+          <li>可做一期「折纸替塑料」轻科普：把微观折痕与宏观环保并置，温柔又有锋利。</li>
+          <li>调性走「不宏大、只具体」：讲一个你身边就能试的小动作，比喊环保口号更有连接力。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>7. 负泊松比折纸（H1 Waterbomb）中底缓震：从折形状到折物理属性</h3>
+      <div class="news-summary">ANTA FOLD 的核心是一套「结构矩阵平台」：通过参数化调整折纸单元，按人群定制中底构型。其中 H1 Waterbomb 为经典六折痕单元错位组合的负泊松比构型，落地时局部聚集能量、离地时快速释放，实现高吸收与快速回弹；Z1 Square-twist 与 M1 Multi-layer 分别适配滚动与吸能场景。这标志着折纸从「折出形状」走向「折出可量化的力学性能」。</div>
+      <div class="source-row">ANTA FOLD 技术解析 / 折纸力学 2026</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你正钻研折纸设计，这条指明进阶方向：从「折出好看的形」升级到「折出可部署、可变形的物理属性」。</li>
+          <li>技术提升可关注刚性折纸 / 可展结构 / 力学仿真——把美学和工程一起学，正是你和普通折纸爱好者的差异点。</li>
+          <li>做内容时点题一句：「未来上脚、上月亮的，可能正是你桌上那张纸的逻辑。」</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>8. 创作方向：把「褶皱哲学」与「商业 / 可持续」并置</h3>
+      <div class="news-summary">本周折纸主线清晰交叠——一条是 ANTA FOLD 把折纸做成能卖的全球跑鞋（商业），一条是 Aalto 把折痕做成替代塑料的包装（可持续），此前 KAIST/NASA 把折纸做成能扛月面极端环境的轮子（航天）。共同说明：折纸早已跨越手作，成为工程、材料、艺术、商业共享的「变形语言」。</div>
+      <div class="source-row">综合本周折纸报道</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>一个可直接落地的选题：「Vincent Floderer 说褶皱是人生的伤痕；而工程师说，褶皱是让材料能屈能伸的本领。」同一道折痕，两种读法。</li>
+          <li>调性温柔又有锋利：不卖惨、不硬科普，把哲学和工程轻轻搭在一起，正是你账号的差异化。</li>
+          <li>不必自己造轮子，捡 ANTA FOLD、Aalto 这些现成热点，配上你的折纸实拍即可出片。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="section sec-ai">
+    <div class="section-header">
+      <span class="icon">🤖</span>
+      <h2>AI · 工具与前沿</h2>
+      <span class="tag">3 个能上手 + 2 个该想一想</span>
+    </div>
+    <div class="news-card">
+      <h3>9. Claude Duet（Anthropic 主动式 Agent）：会替你盯着邮件日历的「搭档」</h3>
+      <div class="news-summary">Anthropic 推出 Claude Duet 研究预览——一个主动式 Agent 应用：它审视你的邮件和日历，只在真正需要时提醒你，其余时间默默在后台持续工作。这是本周讨论度最高的 AI 产品发布，标志着 Anthropic 切入「主动、日常集成」的 Agent 赛道，也给 Google、OpenAI 的 Agent 界面路线施压。</div>
+      <div class="source-row">Anthropic / Arveum AI Newsletter 2026-10</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这条直接接你的自媒体工作流：把 Claude Duet 当「个人助理」管理选题灵感、日程、待办——你一个人做全部内容，最缺的就是「第二双手」。</li>
+          <li>怎么结合：让它盯着你的选题池和发布节奏，到点提醒，你只做最后的判断和出镜。</li>
+          <li>落地难度低：订阅制、有免费研究预览；概念值得现在就理解，等再傻瓜化一点就能上手。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>10. MoneyPrinterTurbo（GitHub 133.8K 星）：AI 一键把主题变成成品短视频</h3>
+      <div class="news-summary">harry0703/MoneyPrinterTurbo 是一个全栈 AI 工具：输入一个主题或关键词，它自动写脚本、找匹配素材、生成字幕与背景音乐，并渲染出最终 HD 短视频。作为 GitHub 上星标最高的 AI Agent 项目之一，它把「从零做一条口播短视频」的繁琐流程压缩成一步。</div>
+      <div class="source-row">GitHub Trending / AI Agent 项目榜 2026-10</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这条对你小红书短视频创作直接有用：可自动生成口播短视频的草稿（脚本+素材+字幕+配乐），你再二次加工出镜，大大省剪辑时间。</li>
+          <li>怎么和 77 种人生体验结合：每期体验的「素材搜集+粗剪」交给它，你把精力留给真实体验和文案。</li>
+          <li>落地难度中：开源免费，但需本地用 Python 部署（首次配置 1–2 小时）；安卓手机用户可找朋友帮装一次，之后自己用。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>11. Perplexity Computer 完全本地化：模型与执行全在你的 Mac，不传云端</h3>
+      <div class="news-summary">Perplexity 推出 Computer 的完全本地运行版，面向 Pro/Max/Enterprise 订阅用户：AI 模型、任务规划与执行全部跑在 Apple Silicon Mac 本地，不把数据发往云端，可操作本地文件与原生 Mac 应用（备忘录、信息、邮件、Numbers）。运行 Qwen 3.6 或 PPLX Pro 模型，需 36 GB 以上内存。</div>
+      <div class="source-row">Perplexity / Future Tools 2026-10-20</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你重视隐私（父母「隐私零容忍」是你的代际底色），本地运行特别适合处理个人知识库、健康档案等敏感内容——数据不出本机，安心。</li>
+          <li>怎么结合：把 Perplexity 本地版当「私人研究助手」，在你 Obsidian 人生知识库上做检索与整理，不担心隐私外泄。</li>
+          <li>落地难度中：需 Mac + 大内存，Pro 订阅免费可用；若设备不够可先观望，概念值得记一笔。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>12. 联合国神经技术人权报告：警告「读心」技术可能侵蚀思想自由</h3>
+      <div class="news-summary">联合国 10 月发布秘书长报告，警告神经技术（脑机接口、可穿戴脑电图等）发展速度超过保护人权的法律框架。报告指游戏/健康设备收集的脑信号未来可能在法庭被当作证据，威胁隐私权、思想自由与公正审判权；OECD 亦于 10 月 6 日发布《神经数据治理》指南。报告呼吁将神经数据列为「高度敏感个人信息」、禁止胁迫性应用、要求明示同意与独立科学验证。</div>
+      <div class="source-row">联合国日内瓦办事处 / UN News / OECD 2026-10</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这是绝佳的「AI × 人类边界」选题：当技术能读脑，人的尊严红线在哪？天然接你的「生命教育 + 人性思考」。</li>
+          <li>可做一期「如果机器能读心，人还是人吗」——不站技术悲观，只抛一个温柔的追问。</li>
+          <li>和本日 AI 应用三条形成张力：工具越好用，越要守住「人不能被当成数据」这条底线。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>13. McKinsey 2026：AI 生产力普遍提升，但仅 6% 企业成「高绩效」</h3>
+      <div class="news-summary">麦肯锡《State of AI 2026》揭示一个刺眼落差：80% 企业报告个人生产力提升，但仅 37% 看到 EBIT 影响、仅 6% 达到「高绩效」，仅 11% 真正重构了工作流程。结论：没有组织变革与流程重做，AI 投资会蒸发——这对大量押注 AI 的公司是中短期的估值风险信号。</div>
+      <div class="source-row">McKinsey《State of AI 2026》2026-10</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这条接你的「77 种人生体验 / 人生重启」：AI 放大的是已有方法论，不是替代思考——它帮有结构的人更省力，却救不了没想清楚的人。</li>
+          <li>迁移到创作：用 AI 提效（写稿、找素材、做封面）但不丢人味；你的真实经历和判断，才是账号不可替代的资产。</li>
+          <li>可做选题「AI 不是躺平的理由」：呼应你「反功利、重体验」的人设，很贴。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="section sec-world">
+    <div class="section-header">
+      <span class="icon">🌍</span>
+      <h2>国际 · 全局视野</h2>
+      <span class="tag">地缘 / 科学人文 / 治理</span>
+    </div>
+    <div class="news-card">
+      <h3>14. 中东战争升级：霍尔木兹油轮触雷、胡塞空袭也门、法国宵禁、美撤离沙特</h3>
+      <div class="news-summary">美以对伊战争持续发酵：两艘油轮在霍尔木兹海峡触雷起火；胡塞武装称过去 24 小时对也门 8 省发动 93 次空袭，致 8 人死亡，联合国称冲突重燃以来也门已超 25 万人流离失所；法国宣布巴黎部分街区宵禁并将部署反恐部队应对 10 月 24 日示威；美国下令驻沙特「非紧急」政府雇员及家属撤离。</div>
+      <div class="source-row">央视新闻 / 今日头条 / 半岛电视台 2026-10-21</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>离你很远，但「普通人被历史裹挟」这件事，本身是你「生命教育」母题的国际镜像——战乱里每一个流离失所者，都是别人的人生样本。</li>
+          <li>可做轻内容：用「和平不是背景音，是奢侈品」轻轻点题，不消费苦难、不站队。</li>
+          <li>调性克制治愈：讲「世界很大很乱，但今天的饭很香」——宏大不可控，能掌控的只有此刻的体验与身边人。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>15. 2026 诺贝尔揭晓：光遗传学、中微子天文、不对称合成、文学与和平</h3>
+      <div class="news-summary">2026 诺贝尔奖于 10 月揭晓：生理学或医学奖授予 Deisseroth、Hegemann、Nagel（光遗传学——用光开关神经细胞，开启脑科学新纪元）；物理学奖授予 Francis Halzen（冰立方中微子天文台，捕获来自宇宙的高能中微子）；化学奖授予 Kagan、Soai（不对称合成的突破）；文学奖授予加拿大诗人 Anne Carson；和平奖授予 Navanethem Pillay（推动和平与国际法治）。</div>
+      <div class="source-row">NobelPrize.org / 江苏省委新闻网 2026-10</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>接「人生重启 / 科学精神」：这些奖项背后是几十年「好奇心 + 死磕」——冰立方构想 1988 年提出、2010 年建成，正是「长期主义」的注脚。</li>
+          <li>可做「向伟大头脑借力」系列：挑一两位诺奖得主的故事，讲「热爱与坚持如何对抗虚无」。</li>
+          <li>和平奖尤其贴你：在更多战争的年代，法治与和平是「绝对必要」——温柔但有力地讲一句即可。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>16. 巴西大选 10.25 第二轮 + 乌克兰拟 11 月重启三方会谈</h3>
+      <div class="news-summary">巴西总统大选 10 月 25 日进入第二轮，卢拉寻求第四任期，对手为 Flavio Bolsonaro；市场关注任一结果对农产品与 BRICS 定位的影响。另一方面，俄罗斯总统助理 10 月 21 日通报：普京愿于 11 月中旬重启俄美乌三方会谈；泽连斯基接受采访称，愿以保留至少 75% 领土控制权为基础冻结战线。</div>
+      <div class="source-row">Modern Diplomacy / 新华社 / 环球网 2026-10-21</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>全球民主与和平进程，普通人是被裹挟的变量——接「人生重启」：大局不可控，能掌控的只有此刻的选择与体验。</li>
+          <li>可做「谈判桌」比喻：再僵的局也能重新开谈，正如人和人之间再难的关系也有重启可能——治愈但不沉重。</li>
+          <li>调性克制，不评内政，只取「重启」这一普世动作。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <h3>17. 日本高市早苗政府多名阁员连曝丑闻，民众不信任加剧</h3>
+      <div class="news-summary">10 月 21 日共同社报道：日本农林水产大臣武部新上任仅数日便连续被曝多起丑闻（涉及「政治与金钱」问题），高市早苗政府的危机管理能力备受质疑，任命责任或将面临严厉审视。此事件折射出任何系统都需以「信任」为底座。</div>
+      <div class="source-row">共同社 / 上海国家安全教育馆 2026-10-21</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>轻观察一条：无论国家还是个人，「信任」都是最贵的资产——你账号长期主义的底气，正来自真实不演戏。</li>
+          <li>可轻轻落到「真实是连接力的底座」：不卖惨、不编造，长期主义者赢在信任。</li>
+          <li>不深挖日本政局，只借一个普世动作点到为止，保持克制。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="quote-section">
+    <div class="quote-mark">❝</div>
+    <blockquote>人是目的，而不只是手段。</blockquote>
+    <div class="quote-author">—— 伊曼努尔·康德《道德形而上学基础》</div>
+    <div class="quote-note">今天的新闻恰好构成一组互文。联合国警告神经技术可能把人的「思想」变成法庭上的证据与数据——这正是康德那句话的反面：当技术能读脑，人容易被当成可测量的对象，而非目的自身。麦肯锡则补上一刀：AI 放大的是已有方法论，不是替代人的思考——你依然是那个做判断的主体。你的癌症后遗症同样是不可逆的局限：三大唾液腺不会再回来，随访要拉到终身，但你始终是「目的」，不是「病例」。折纸则给出温柔的反例：KAIST 把一张纸折成能上月亮的轮子，ANTA FOLD 把折痕变成能卖的跑鞋，Aalto 把褶皱变成替代塑料的包装——它们都在说，承认局限之后，人依然能把一道折痕折成力量。所以今天的逻辑很清爽：技术不断问「能不能」，哲学不断问「该不该、谁来决定」。Viva La Vida——把「人是目的」过成日常，就是重启人生最朴素的定义。</div>
+  </div>
+  <div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+</div>
+</body>
+</html>

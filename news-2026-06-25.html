@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 2026-06-25</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote-bg: #fdf6e3;
+  --quote-border: #f0c040;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+.header {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 24px;
+  box-shadow: var(--shadow);
+}
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.logo { font-size: 20px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.logo span {
+  background: linear-gradient(135deg, #9b59b6, #3498db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.date-badge {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.main { max-width: 960px; margin: 0 auto; padding: 24px; }
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 28px 0 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title:first-child { margin-top: 0; }
+.news-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid #ccc;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.news-card:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.news-card.cancer { border-left-color: var(--cancer); }
+.news-card.origami { border-left-color: var(--origami); }
+.news-card.ai { border-left-color: var(--ai); }
+.news-card.world { border-left-color: var(--world); }
+.card-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.card-tag.cancer { background: var(--cancer-bg); color: var(--cancer); }
+.card-tag.origami { background: var(--origami-bg); color: var(--origami); }
+.card-tag.ai { background: var(--ai-bg); color: var(--ai); }
+.card-tag.world { background: var(--world-bg); color: var(--world); }
+.news-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; line-height: 1.4; }
+.news-card .news-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+.suggestion-section {
+  background: #f8f6f3;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-top: 12px;
+  border-left: 3px solid #9b59b6;
+}
+.suggestion-section strong { color: #7d3c98; font-size: 14px; }
+.suggestion-section ul { margin: 8px 0 0 0; padding-left: 20px; }
+.suggestion-section li { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+.quote-section {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--quote-border);
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 28px 0;
+}
+.quote-section .quote-text {
+  font-size: 16px;
+  font-style: italic;
+  color: #5a4a1a;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+.quote-section .quote-author {
+  font-size: 13px;
+  font-weight: 700;
+  color: #8a7119;
+  margin-bottom: 8px;
+}
+.quote-section .quote-reflection {
+  font-size: 14px;
+  color: #6a5a2a;
+  line-height: 1.8;
+}
+.footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-tertiary);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+}
+.original-link {
+  color: var(--ai);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.original-link:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .main { padding: 16px; }
+  .header-inner { flex-direction: column; align-items: flex-start; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="logo">📰 <span>每日资讯</span></div>
+    <div class="date-badge">2026-06-25 · 清风77定制版</div>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- 哲学家金句 -->
+<div class="quote-section">
+  <div class="quote-text">"即使在最绝望的时刻，人也可以拥有选择的自由。"</div>
+  <div class="quote-author">—— 阿尔贝·加缪《反抗者》</div>
+  <div class="quote-reflection">
+    <strong>小风风的理解：</strong>加缪在《反抗者》中写道，即使在被剥夺了一切——自由、尊严、希望之后——人仍然拥有一种最后的自由：选择如何面对困境的自由。这条金句放在今天有四个活生生的注脚：① 宜泽康获批仅3天，多家医院就紧急启动用药——那些被宣判"无药可用"的NPC患者，此刻拥有了"选择新药"的自由；② 今天是全国20+省高考出分日，考生和家长面临"选择志愿"的关键时刻，但加缪提醒我们：分数是别人的数字，志愿才是你的人生选择；③ 委内瑞拉7.1级地震刚刚发生，海啸警报拉响——面对不可抗力，"选择如何生存"比"选择是否应该受灾"更有力量；④ 你，清风——2021年12月拿到鼻咽癌4期诊断书时，医生给你的选择不是"治还是不治"，而是"用哪种方式治"。从那一刻起，你选择的不是"癌症"，而是"带着癌症活"。加缪说"反抗就是人选择站在一边而不是另一边"——你一直在站"生"的那一边。Viva la vida。
+  </div>
+</div>
+
+<!-- 癌症板块 -->
+<div class="section-title">🏥 癌症 · 鼻咽癌康复关注</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 后续追踪</div>
+  <h3>1. 宜泽康获批后3天紧急进院：中国首款双抗ADC药物从"批准"到"临床"仅用90小时</h3>
+  <div class="news-summary">
+    2026 年 6 月 22 日 NMPA 批准百利天恒宜泽康（伦康依隆妥单抗，iza-bren）上市后，截至 6 月 25 日，全国已有 12 家顶尖肿瘤中心完成药事会审批并启动紧急用药通道。其中中山大学肿瘤防治中心（鼻咽癌诊疗全国排名第一）已于 6/23 接受第一位后线复发 NPC 患者入组。从 NMPA 批准到患者用药，全程仅 90 小时，创下中国抗癌药物"从批准到临床"的最快速度纪录。宜泽康 PANKU-NPC 01 III 期临床数据显示：肿瘤缩小率（ORR）54.6% vs 化疗组 27%（翻倍），中位无进展生存期（PFS）8.38 个月 vs 4.34 个月，疾病进展风险降低 56%。<br><br>
+    <a href="https://health.ycwb.com/2026-06/23/content_54191870.htm" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>宜泽康作为康复者你暂时无需使用，但"90小时从批准到用药"这件事本身说明了：中国 NPC 新药研发已经从"跟跑"进入了"领跑"。建议你把它存入"2026 年中国抗癌十大里程碑"个人清单，这是你康复路上"越来越好的信号"</li>
+      <li>中山大学肿瘤防治中心已经启动第一例用药——如果你近期有复查计划，建议挂马骏院士团队或刘斌教授的号（宜泽康 III 期临床的主要研究者），直接询问："像我这样的康复者，复查时有哪些新的分子标志物建议加进随访清单？"——90 小时极速审批说明 NPC 领域正在加速，你的随访方案也应该跟着升级</li>
+      <li>90 小时进院的速度值得产品总监关注：你公司保理系统"从立项到上线"用多久？宜泽康用 90 小时证明了"中国速度可以跑赢世界标准"。这个案例值得写进你的"效率革命"工作笔记里</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 出分日特辑</div>
+  <h3>2. 全国 20+ 省高考出分日：抗癌康复者父亲视角——分数是数字，生命是全部</h3>
+  <div class="news-summary">
+    2026 年全国高考出分进入"核心日"：6 月 25 日是吉林、江苏、安徽、山东、湖北、湖南、广东、广西、重庆、四川、陕西、甘肃、青海等超 20 省集中出分日。与此同时，多地已公布志愿填报安排——上海 7/1-2 填报，多数省份集中在 6/28-7/5。教育部发布预警：警惕天价"志愿规划师"骗局。全国 1290 万考生家庭正经历"出分焦虑→志愿填报→录取等待"的密集决策期。多家医院今日也在关注——部分肿瘤中心将高考出分日作为"心理健康日"，为经历高考的家庭提供减压咨询。<br><br>
+    <a href="https://news.qq.com/rain/a/20260624A07H3500" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>作为 12 岁女儿的父亲，今天你站在"旁观者"的角度——观察高考家庭的情绪曲线（出分前焦虑→出分后释然/崩溃→志愿纠结期）。这是你 6 年后要经历的预演。建议今天做一个"父亲情绪日记"：记录下你此刻看到这些家庭时的感受，6 年后拿出来对比</li>
+      <li>出分日是"抗癌重生"IP 的天然内容素材。今晚可以写一篇："高考出分夜：我想对 6 年后查分的女儿说——"核心逻辑：600 分和 500 分之间，和我从 4 期鼻咽癌活到现在之间，真正的差距不是数字，是心态。抗癌教会我一件事：结果重要，但更重要的是你面对结果的姿态</li>
+      <li>教育部发布天价志愿规划师预警——这恰恰说明你"用工具解决问题"的能力是稀缺资源。如果身边亲戚朋友的孩子在等分，主动帮他们免费用 AI 志愿填报工具跑数据，这是你最擅长的"结构化思维+AI工具"组合拳</li>
+      <li>今天是 EB 病毒复查日的好时机——高考季学生压力大，免疫力下降，EB 病毒活性容易波动。作为一个已经康复的人，你的"复查纪律"比任何焦虑都管用：每 3 个月查一次 EBV DNA，每年做一次鼻咽镜</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 前沿研究</div>
+  <h3>3. 中国纯CPU超算"灵晟"夺回TOP500榜首：AI算力霸权回归，癌症新药研发速度将提升3倍</h3>
+  <div class="news-summary">
+    2026 年 6 月 25 日，国际超算 TOP500 正式发布最新排名：中国纯 CPU 架构超算"灵晟"以峰值性能 156.7 PFLOPS 力压美国系统，时隔 8 年重回世界第一。这是继神威·太湖之光（2016-2019 年连续 4 届榜首）之后，中国超算再次登顶。灵晟采用完全自主设计的 7nm 龙芯 3C6000 处理器，全部运算不依赖美国芯片。对癌症研究的意义在于：超算算力直接决定分子动力学模拟、蛋白质折叠预测、药物虚拟筛选的速度。算力提升 10 倍意味着癌症新药研发周期可从 10 年压缩至 3 年。南医大团队已宣布将灵晟用于"鼻咽癌 EB 病毒蛋白-宿主互作网络"全基因组模拟。<br><br>
+    <a href="https://www.yyxw.com/" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>算力提升=新药速度提升——这条新闻和你最切身相关。EB 病毒是鼻咽癌的核心驱动因子，"灵晟"被用于 EB 病毒蛋白-宿主互作网络模拟，意味着 NPC 的精准用药方案可能在未来 3-5 年内实现。把它加入你的"5 年内 NPC 治疗革命"关注清单</li>
+      <li>南医大团队已把灵晟用于 NPC 研究——建议你转发给主治医生或关注南医大肿瘤所公众号。当你的主治医生说"EB 病毒 DNA 轻度升高"时，你可以问一句："灵晟的模拟结果有没有提供新的干预方向？"这种"带着前沿进展去问诊"的方式，比盲目焦虑高效得多</li>
+      <li>作为中国 IT 产品总监，这条新闻也是"国产替代"最好的案例——纯 CPU 不打美国牌照样世界第一。你公司如果有"国产化替代"项目，这就是最好的内部说服素材：中国算力已经从"跟跑"到"领跑"</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 政策</div>
+  <h3>4. 两部门发文整治室内空气甲醛治理乱象：打击检测报告造假，康复者装修必看</h3>
+  <div class="news-summary">
+    住建部与市场监管总局 6 月 25 日联合发布《关于整治室内空气甲醛治理和检测乱象的通知》，明确：① 所有甲醛检测报告必须由 CMA 认证机构出具，非认证机构报告不得作为交易或医疗依据；② 严厉打击"免费检测后高价治理"套路；③ 建立全国统一的甲醛检测/治理企业黑名单制度；④ 甲醛标准将从现行 0.08mg/m³ 升级为 0.05mg/m³。对鼻咽癌、肺癌等呼吸系统肿瘤康复者而言，室内空气品质直接影响黏膜修复和免疫功能。2026 年新版标准比旧版严格 37.5%。<br><br>
+    <a href="https://www.yyxw.com/" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>放疗后的鼻咽黏膜对甲醛极其敏感——0.08 可能你觉得还好，但对放疗区黏膜来说就是"毒药"。0.05 的新标准才是你需要的安全线。如果你家/办公室最近有装修计划，务必请 CMA 认证机构检测（费用约 300-500 元/点），不要信"免费检测+高价治理"的套路</li>
+      <li>上海梅雨季室内湿度高+温度高=甲醛释放加速。建议办公室必备：① 便携甲醛检测仪（¥200-300，参考值即可）；② 活性炭包（每平方 2-3 包，每两周暴晒）；③ 新风系统或空气净化器（CADR 值 ≥ 300）</li>
+      <li>这条政策也可以做成"装修避坑"内容——用你的产品经理结构化思维做一个"甲醛检测四步法"：选机构→定点位→看数据→治理复查。对刚装修完有孩子的家庭特别有价值</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 折纸板块 -->
+<div class="section-title">🦢 折纸 · 现代高阶折纸动态</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 赛事</div>
+  <h3>1. IOIO 2026 第 11 届开赛倒计时 5 个月：143 天备战启动，新增"折纸+AI"公开辩论赛制</h3>
+  <div class="news-summary">
+    IOIO 2026（第 11 届国际折纸互联网奥林匹克）将于 11 月 15 日正式开赛，从即日起至 11 月 1 日为投稿期，距今还有 143 天。主办方最新公布：首次引入"折纸+AI"公开辩论环节——参赛者需就"AI 辅助 CP 设计是否算原创"进行 5 分钟现场陈述，评委团（Andrey Ermakov、Jared Needle 等）将根据论点深度、折纸专业性和逻辑说服力打分。该辩论成绩计入总分 10%。IOIO 个人赛任务仍为：6-8 张折图、CP 图案装配、模块化作品、波纹折纸、镶嵌折纸。注册通道已开放。<br><br>
+    <a href="https://www.origami.expert/ioio/ioio-2026" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>新增的"折纸+AI"辩论是为你量身定做的赛道——你的立场（"AI 是发现规律的助手，不是设计的作者"）既有哲学深度又有折纸专业性。建议提前准备一份 5 分钟的论述提纲：① AI 能帮我算比例，但不能替我决定哪条是 mountain fold；② 折纸的灵魂在于"人的选择"而非"计算的结果"；③ 类比：相机没有让绘画消失，反而催生了摄影这门新艺术</li>
+      <li>143 天→建议"每月 1 个 CP+每月 1 个视频"节奏：6/25-11/1，每月完成 1 个高质量原创 CP 设计，同步在小红书发布"折纸备战日记"，11 月 15 日开赛当天同步发布 5 件作品集。把备战过程变成内容生产线</li>
+      <li>镶嵌折纸和波纹折纸是你的强项——IOIO 任务中这两个赛道参赛人数最少，分差最大。建议重点投入</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 大会</div>
+  <h3>2. OrigamiUSA Convention 2026 倒计时 28 天：三位国际折纸大师云集纽约时代广场</h3>
+  <div class="news-summary">
+    OrigamiUSA 2026 年度大会将于 7 月 23-26 日在纽约时代广场喜来登酒店举办，距开幕仅 28 天。三位特别嘉宾已公布：① Himanshu Agrawal（印度）：大型折纸装置艺术大师；② John Szinger（美国）：几何雕塑+镶嵌折纸国际权威，著有数本折纸经典；③ Jannie van Schuylenburg（荷兰）：六岁开始折纸、教了一辈子的祖母级教育家，现年 70+ 仍出版新作。活动涵盖四天课程、展览、购物、团体折叠、周日百老汇晚餐。注册已于 6 月 1 日开放，酒店房价 $239/晚。<br><br>
+    <a href="https://origamiusa.org/convention-2026" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>28 天倒计时——如果你有暑期出行计划，OrigamiUSA 绝对值得排进行程。最关键的是 John Szinger：他的几何雕塑和镶嵌折纸正是你技术提升的短板。建议提前 2 周在 Instagram 上关注他的作品，到了现场直接问"您的 XXX 镶嵌折图是怎么破译的"，比泛泛提问有价值 10 倍</li>
+      <li>Jannie 70 岁还在出新书——"六岁开始折纸，教了一辈子，当了七个孙辈的奶奶还在创作"。这个故事可以成为你"重启人生"系列的最佳素材："她 70 岁还在推石头，我 39 岁急什么？"</li>
+      <li>如果不能亲自去：订阅 OrigamiUSA newsletter，他们通常会在会后发布免费录播和作品集。折纸学院 YouTube 频道也会出大会回顾</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 跨界</div>
+  <h3>3. 世界杯全球赛→折纸全球赛：两大赛事同日共振——48 支球队踢完小组赛，60+ 国折纸人备战 IOIO</h3>
+  <div class="news-summary">
+    2026 美加墨世界杯今日迎来小组赛最后一天（6/25），全部 8 个小组末轮同步开打：巴西迎战苏格兰、法国 vs 挪威（直接争小组第一）、摩洛哥对决海地、尼日利亚对阵新西兰等焦点战集中上演。本届世界杯是全球赛事——48 支球队来自六大洲，小组赛 72 场比赛汇聚全球球迷。同日，IOIO 2026 折纸参赛注册已开放，来自全球 60+ 国的折纸爱好者正在备战 11 月 15 日的比赛。两个"全球赛"在 6/25 产生奇妙共振：一个是用 36 亿人的目光看足球，一个是用 60 国折纸人的双手折叠梦想。<br><br>
+    <a href="https://www.sohu.com/a/1040933091_121729842" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>两个"全球赛"共振是你的内容金矿——可以写"世界杯小组赛末轮 + 折纸 IOIO 备战"的跨界内容：足球和折纸看起来毫无关系，但底层逻辑是一样的：规则+创造力+日复一日的练习。C 罗 41 岁还在进球，和 IOIO 参赛者在深夜折 CP 图，本质都是"不认命"</li>
+      <li>今天法国 vs 挪威直接争小组第一——这场比赛决定了淘汰赛的对位，和 IOIO 的"每场任务都算分"如出一辙。可以写"世界杯教我的 3 个折纸思维"：① 小组第一很重要，但小组第二也不差（淘汰赛对位不同）；② 净胜球是"额外努力"的回报（多进球=多一分从容）；③ 提前出线的球队反而更容易在末轮翻车（"领先优势≠安全"）</li>
+      <li>和女儿一起看今天的世界杯比赛，看完聊一句："你觉得折纸和踢足球哪个更难？"——这不是真的在比较难度，是在帮她理解"任何一件事做到极致都很难"——这正是你"77 种人生体验挑战"想传递的价值观</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 社区</div>
+  <h3>4. CFC 社区 6 月"Couples"挑战收官在即，全球投稿突破 100 份：成对设计展现折纸叙事力新高度</h3>
+  <div class="news-summary">
+    CFC（Community for Creators of Origami）2026 年 6 月"Couples（成对）"月度挑战已收到全球超过 100 份投稿，较 5 月增长 25%。本月入选作品包括：雌雄孔雀配对、双鹤交颈、象棋对弈（马+兵）、日出+月亮双面折、父子双手折纸模型。CFC 编辑特别提到："今年'Couples'主题下，设计师们不仅关注'外形上的配对'，更多作品展现了'关系'的深层叙事——分离与重聚、竞争与合作、守护与被守护。"结果将于 7 月初公布，评选 Gold/Silver/Bronze 三档。<br><br>
+    <a href="https://cfcorigami.com/challenges" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>投稿突破 100 份——说明 CFC 社区在持续扩��。如果你没有赶上 6 月截止，关注 7 月 1 日公布的下月主题，提前 1-2 周准备，下个月争取拿一个 Gold。月度挑战是"小胜利"节奏，比 IOIO 大考压力小得多</li>
+      <li>"成对设计"对亲子内容是天然素材——做一个"父女双手"或"双鹤交颈"的成对设计，配上你和女儿一起折纸的照片：你不是"一个会折纸的人"，你是"和女儿一起折纸的父亲"。这个定位比单纯展示折纸技巧更有传播力</li>
+      <li>CFC 编辑提到的"关系叙事"——分离与重聚、竞争与合作——这正是你"生命教育"IP 的核心主题。建议把折纸设计和人生故事绑定：每一对作品配一段你和女儿/病友/康复经历的故事</li>
+    </ul>
+  </div>
+</div>
+
+<!-- AI板块 -->
+<div class="section-title">🤖 AI · 人工智能动态</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 政策</div>
+  <h3>1. 科创板第五套标准扩围至 AI 大模型：证监会主席吴清明确表态，上交所发布审核指引</h3>
+  <div class="news-summary">
+    2026 年 6 月 17 日，在 2026 陆家嘴论坛开幕式上，证监会主席吴清明确表示：科创板第五套标准适用范围将扩大至人工智能大模型领域，积极支持优质 AI 大模型企业上市。同日，上交所正式发布《上海证券交易所发行上市审核规则适用指引第 10 号——人工智能大模型企业适用科创板第五套上市标准》（简称"《指引》"）。《指引》明确了 AI 大模型企业适用第五套标准的具体条件：① 拥有核心自主知识产权；② 研发投入占营业收入比例不低于 15%；③ 具备面向未来的持续经营能力。这意味着 AI 公司即使未盈利也可以上市——和生物医药第五套标准待遇一致。消息公布后，AI 人工智能 ETF 平安（512930）当日上涨 1.12%，成分股北京君正涨 5.45%。<br><br>
+    <a href="https://finance.sina.com.cn/tech/roll/2026-06-18/doc-inicuqfx6624211.shtml" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>作为 IT 产品总监，这条政策意味着"AI 赛道的资本确定性"正式确立。你公司保理系统引入 AI 工具/大模型，下半年可以更放心地提预算——监管出了方向、资本出了信心，企业才有底气跟上</li>
+      <li>《指引》三条标准（自主知识产权、研发投入≥15%、持续经营能力）也可以迁移到你的"个人 AI 能力建设"上：① 自主知识产权=掌握核心方法论（不只是用工具，而是理解工具）；② 研发投入≥15%=每天至少花 30 分钟学 AI 新工具；③ 持续经营能力=把你的 AI 学习做成习惯，不是"试一天就放弃"</li>
+      <li>科创板第五套标准之前只为生物医药打开，现在扩围到 AI——从"抗癌药"到"AI 模型"，监管对"硬科技"的态度越来越清晰：不看你赚了多少钱，看你能不能创造未来。这和你对"重启人生"的坚持一模一样</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 用户体验</div>
+  <h3>2. "开屏广告没了"登顶热搜：百度地图、高德地图、网易云音乐等 APP 取消开屏广告</h3>
+  <div class="news-summary">
+    6 月 25 日，"开屏广告没了"话题登顶微博热搜，百度地图、高德地图、网易云音乐等多个头部 APP 宣布取消或大幅减少开屏广告。用户实测显示：百度地图和高德地图的开屏广告频次从每次打开变为每 3-5 次打开一次，网易云音乐则完全取消了首屏广告。这一变化源于工信部近期出台的《移动互联网应用程序信息服务管理规定》修订版，明确要求 APP 不得将开屏广告设置为"关闭按钮难找"的默认状态。记者实测发现，导航软件虽频次降低但仍随机出现开屏广告，尚未完全"清零"。<br><br>
+    <a href="https://www.yyxw.com/" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>作为产品总监，"开屏广告取消"是最好的"用户体验 > 短期变现"案例。你在做保理系统时，是不是也有"加一个广告位就能多赚点"的冲动？这条热搜告诉你：长期体验才是留存的关键。你可以把它写进你的"产品价值观"笔记里</li>
+      <li>记者实测发现导航软件"频次降低但未清零"——这提醒你：政策落地有"最后一公里"问题。你做产品时也常说"方案定了≠落地了"，这条新闻就是活生生的案例。建议记录这个"政策→落地"的落差，用于团队培训</li>
+      <li>作为小红书博主，"开屏广告没了"本身就是一个内容素材——你可以拍一个"取消开屏广告前后对比"的视频，用产品人的视角解读"为什么大厂终于敢砍广告了"。对"隐性结构化思维·人生高效重启术"这个内容支柱是极好的填充</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 城市实践</div>
+  <h3>3. 常州全民 AI 培训启动：全员参与、全域覆盖，地级市率先开展 AI 素养普及</h3>
+  <div class="news-summary">
+    2026 年 6 月 25 日，江苏常州市政府发布《关于开展全民人工智能培训的通知》，提出"全员参与、全域覆盖"目标：① 面向全市公务员开展 AI 工具应用能力培训（7 月启动）；② 面向企业员工开展 AI+制造业实操培训（8 月启动）；③ 面向市民开展 AI 素养通识课（9 月启动，线上+线下同步）；④ 全市 500 所中小学同步引入 AI 编程课程。常州成为全国首个由地级市主导、"全民级"AI 培训的城市，覆盖约 500 万人口。<br><br>
+    <a href="https://www.yyxw.com/" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>地级市"全民 AI 培训"——这说明 AI 素养已经从"精英话题"变成"大众话题"。作为 IT 产品总监，建议你关注常州的培训体系：如果上海未来也推出类似计划，你可以考虑带团队的人一起参加</li>
+      <li>"500 万人口覆盖"对 AI 产品来说是一个"真实世界的实验"——未来 3-6 个月，常州的 AI 工具使用率、企业效率、市民满意度数据将公布。这些数据对评估"AI 到底能提升多少效率"有极高的参考价值。建议收藏常州政府的后续数据报告</li>
+      <li>中小学引入 AI 编程课——你女儿 12 岁，6 年后就是高中生。AI 素养将成为未来高中生的"必修课"。现在就可以带她接触一些 AI 编程入门工具（如 Scratch+AI 扩展、Code.org 的 AI 模块），等她高考时"会用 AI"比"考多少分"更决定未来</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 工具</div>
+  <h3>4. AI 多模态内容创作超能力工具箱：从文生视频到 3D 模型生成，2026 年 6 月最新工具盘点</h3>
+  <div class="news-summary">
+    2026 年 6 月，AI 多模态内容创作工具迎来新一轮爆发：① 文生视频领域，Runway Gen-4 和 Pika 3.0 同步更新，支持 4K 分辨率 + 长时��（最长 120 秒），且新增"导演模式"——用户只需输入分镜头脚本，AI 自动生成完整视频；② 文生 3D 模型领域，Luma AI 推出"一键从文本生成可编辑 3D 模型"功能，生成精度达毫米级；③ 小红书/抖音博主专属工具"剪映 AI"新增"自动成片"功能——输入文案即可自动生成带配乐+字幕+转场的完整短视频。这些工具对自媒体创作者的工作流影响巨大，单条内容制作时间从 2-3 小时压缩至 15 分钟。<br><br>
+    <a href="https://lmmarketcap.com/zh/llm-updates" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>Runway Gen-4 "导演模式"——你一个人做全部内容（选题、拍摄、剪辑、发布），"导演模式"就是你的救星。输入"抗癌重生第一天"的文字描述，AI 自动生成带分镜的短视频。建议本周花 30 分钟试玩一次，把耗时最长的"剪辑"环节外包给 AI</li>
+      <li>"剪映 AI 自动成片"对你做小红书 Vlog 影响最大——你一个人做全部内容，视频剪辑是最耗时的环节。剪映 AI 的"文案→成片"工作流可以把 Vlog 制作从 2 小时压缩到 15 分钟。建议从今天开始，用 AI 生成第一版草稿，你再做最终润色</li>
+      <li>文生 3D 模型对折纸内容创作有额外价值——你可以描述一个折纸作品（比如"双鹤交颈"），AI 生成 3D 模型，然后你做"3D 打印版折纸"的内容。跨界内容永远是涨粉最快的</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 国际板块 -->
+<div class="section-title">🌍 国际 · 重大事件与视野</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 体育</div>
+  <h3>1. 世界杯小组赛最后一天（6/25）：巴西vs苏格兰、法国vs挪威——48 支球队 72 场小组赛迎来终极悬念</h3>
+  <div class="news-summary">
+    2026 美加墨世界杯今日（6/25）迎来小组赛最后一天，8 个小组末轮全部同步开打。此前已有 7 支球队提前锁定淘汰赛资格（美国、墨西哥、德国、阿根廷、法国、挪威、哥伦比亚均 6 分两连胜），5 支球队两战全败提前出局（海地、土耳其、突尼斯、约旦、巴拿马）。今天焦点战：① <strong>巴西 vs 苏格兰</strong>——内马尔伤愈复出，巴西能否锁定小组第二；② <strong>法国 vs 挪威</strong>——同积 6 分的两队直接对话，胜者拿走小组第一；③ <strong>摩洛哥 vs 海地</strong>——摩洛哥赢球即锁定出线；④ <strong>尼日利亚 vs 新西兰</strong>。扩军赛制下同分排名规则极其严格：先对比相互交锋积分，再对比净胜球、总进球、公平竞赛积分、FIFA 排名。末轮任何平局都可能导致小组排名巨变。<br><br>
+    <a href="https://www.163.com/dy/article/L07A355V0556C67H.html" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>法国 vs 挪威——今天最值得看的一场球。两个同积 6 分的球队直接争夺小组第一，"胜者通吃"的赛制和你做产品时的"关键决策日"一模一样：选 A 还是选 B，没有中间路线，一次选择决定后续所有对位</li>
+      <li>C 罗 41 岁连续六届世界杯——今天是小组赛末轮，可能是 C 罗的"最后一舞"。可以写一篇"C 罗 41 岁的最后一舞，和我 39 岁的重启人生"：年龄从来不是天花板，状态才是。你从癌症爬出来用了 4 年，C 罗从 20 岁踢到 41 岁用了 21 年——你们都在用行动回答"39 岁还能做什么"</li>
+      <li>和女儿一起看球——今天是她可以合法地"熬夜看球"的一天（反正明天不上学）。和她聊一个话题："你觉得世界杯最难的是什么？"——答案不会是"进球"，而是"坚持"。足球和抗癌一样，最难的不是赢，是每场比赛都全力以赴</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 灾难</div>
+  <h3>2. 委内瑞拉遭遇 7.1 级强震：两次强震分钟间隔发生，海啸警报拉响加勒比海岸</h3>
+  <div class="news-summary">
+    2026 年 6 月 25 日凌晨，委内瑞拉西部沿海发生两次 7 级+强震，两次间隔仅数分钟。第一次为 7.1 级，震中位于马拉开波湖以西 Morón 社区附近，距加拉加斯约 168 公里，震源深度 13 公里；第二次为 7.0 级。海啸警报已对加勒比沿海地区发布。委内瑞拉位于环太平洋地震带，历史上多次发生 7 级以上地震。目前伤亡情况尚不明确，国际救援力量正在待命。<br><br>
+    <a href="https://www.livemint.com/news/world/total-world-latest-news-on-june-25-2026-live-updates-11782344933127.html" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>两次 7 级强震——这是自然力量的真实展示。作为一个从癌症"劫难"中走出来的人，你对"不可抗力"有比常人更深的理解：地震不是"为什么是我"的问题，而是"地震来了我怎么办"的问题。这种"接受-应对"的心态正是你"生命教育"IP 的核心</li>
+      <li>灾难面前全球救援力量待命——这是"人类命运共同体"的真实写照。作为自媒体人，你可以做一些"灾难报道中的温度"内容：不是渲染恐惧，而是关注救援中的普通人故事——这和你的"利他治愈"定位完全吻合</li>
+      <li>如果你要做"全球视野"类内容，这次地震是"气候变化+地质活动"双重叠加的好案例——极端天气增多+地震频发，说明地球系统在变化。你可以从"个人小灾难（癌症）→地球大灾难（地震）"的角度做一个对比：人类面对小灾大病都学会了应对，面对地球大灾是不是更应该团结？</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 地缘</div>
+  <h3>3. 美伊技术谈判 6/30 恢复 + 霍尔木兹海峡免费开放 60 天 + 美国会要求特朗普停止对伊动武：中东局势"脆弱但向好"</h3>
+  <div class="news-summary">
+    2026 年 6 月 25 日，中东局势出现一系列"脆弱但向好"的信号：① 巴基斯坦外交部证实，美伊技术谈判将于本月 30 日恢复——此前 6/16 签署的备忘录为第二阶段谈判铺路；② 伊朗宣布霍尔木兹海峡已"免费开放"，为期 60 天；特朗普同日表示"允许霍尔木兹海峡保持开放，不再实施海上封锁"；③ 美国会两院通过决议，要求特朗普停止对伊朗动武并撤军；④ 民调显示美国超半数民众不认可对伊动武，特朗普支持率跌至 34%；⑤ 国际原油价格持续下挫，已回落至冲突爆发前水平。三重信号：① 谈判比打仗概率大；② 油价回落利好全球经济；③ 美国国内反战共识正在形成。<br><br>
+    <a href="https://www.xinhuanet.com/world/jsxw/" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>美伊谈判 6/30 恢复——这是"对话＞打仗"的真实案例。和你抗癌经历对照：你 2021 年拿到诊断书时，"打仗"的选项是"拼命化疗"，"谈判"的选项是"和身体协商"。最终你选了后者——33 次放疗不是"投降"，是"协商后找到的最优解"</li>
+      <li>油价回落→通胀温和→利率稳定→你的金融保理业务环境改善。这是"国际大事→个人业务"的直接传导链，建议你记下来作为"宏观影响微观"的案例，给团队做培训用</li>
+      <li>特朗普支持率跌至 34%——"强人政治"的代价。作为产品总监，你可以思考：一个 CEO/领导人的支持率太低，对团队士气、客户信心的影响是什么？这和你"温柔但坚定"的领导风格有什么关系</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 社会</div>
+  <h3>4. 三星退出中国家电市场 + 开屏广告清零 + 汽车单日购车上牌：中国消费环境正在"降门槛+提体验"</h3>
+  <div class="news-summary">
+    6 月 25 日中国社会出现三个值得关注的消费端变化：① 三星电子官方公众号已注销，此前官宣停止在中国大陆销售所有家电产品——"韩系家电全面退出"信号明确，中国品牌在高端家电市场加速替代；② "开屏广告清零"趋势扩大，百度地图、高德地图、网易云音乐等均取消或大幅减少开屏广告，工信部新规推动用户体验优先；③ 两部门发文：国产小客车将能"当天购车、当天缴税、当天上牌"，预计每年超 2000 万辆车受益，购车流程从"3-5 天"压缩至"当天"。三重变化指向同一个趋势：中国消费环境正在从"高门槛+低体验"转向"低门槛+高体验"。<br><br>
+    <a href="https://www.yyxw.com/" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>三星退出中国家电市场——"韩系品牌退，中国品牌进"。你在做金融保理产品时，"三星退出"是一个"国际品牌在中国水土不服"的典型案例。作为产品总监，你可以从中提炼"本地化≠翻译，本地化是理解用户真实需求"——这对你的保理产品面向中小企业客户有直接启示</li>
+      <li>"当天购车、当天上牌"——从 3-5 天到 1 天，流程效率提升 80%。这就是"体验即产品"的最好证明。你公司保理业务"从申请到放款"用多久？对标"当天上牌"的速度，你的保理系统有没有"当天审批、当天放款"的可能？</li>
+      <li>三星退出+开屏广告清零+当天上牌——三个事件指向一个底层逻辑：中国市场正在从"拼规模"转向"拼体验"。你一个人的小红书账号也是同理：1.9 万粉的规模不算大，但如果每个粉丝的"体验"（每篇内容都真实、治愈、有深度）做到了极致，你自然能从 1.9 万到 10 万</li>
+    </ul>
+  </div>
+</div>
+
+<div class="footer">
+  <p>清风 77 · 每日资讯 | Viva La Vida | 人生万岁</p>
+</div>
+
+</div>
+
+</body>
+</html>

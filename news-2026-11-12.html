@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 · 2026-11-12 · 清风 77</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c; --cancer-bg: #fdf2f0;
+  --origami: #3498db; --origami-bg: #edf5fb;
+  --ai: #9b59b6; --ai-bg: #f5eef8;
+  --world: #27ae60; --world-bg: #eef7f1;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg); color: var(--text-primary); line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+
+.hero {
+  background: linear-gradient(135deg, #ffffff 0%, #faf8f5 100%);
+  border: 1px solid var(--border); border-radius: 16px;
+  padding: 36px 32px; margin-bottom: 28px; box-shadow: var(--shadow);
+}
+.hero-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.pill {
+  font-size: 12px; padding: 4px 11px; border-radius: 20px;
+  background: linear-gradient(135deg, #9b59b6, #3498db); color: #fff; font-weight: 600;
+  letter-spacing: .3px;
+}
+.pill.light { background: var(--bg); color: var(--text-secondary); border: 1px solid var(--border); }
+.hero h1 { font-size: 27px; line-height: 1.4; font-weight: 700; margin-bottom: 12px; letter-spacing: -.3px; }
+.hero .lede { font-size: 14.5px; color: var(--text-secondary); line-height: 1.85; }
+.stats { display: flex; gap: 28px; margin-top: 22px; padding-top: 20px; border-top: 1px dashed var(--border); flex-wrap: wrap; }
+.stat b { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; }
+.stat span { font-size: 12px; color: var(--text-tertiary); }
+.stat.c b { color: var(--cancer); } .stat.o b { color: var(--origami); }
+.stat.a b { color: var(--ai); } .stat.w b { color: var(--world); }
+
+.toc { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 30px; }
+.toc a {
+  font-size: 13px; padding: 7px 15px; border-radius: 20px; text-decoration: none;
+  background: var(--card-bg); border: 1px solid var(--border); color: var(--text-secondary);
+  transition: all .2s;
+}
+.toc a:hover { border-color: var(--text-tertiary); color: var(--text-primary); transform: translateY(-1px); }
+
+.board { margin-bottom: 44px; }
+.board-header { margin-bottom: 20px; padding-left: 14px; border-left: 3px solid var(--text-tertiary); }
+.board-cancer .board-header { border-left-color: var(--cancer); }
+.board-origami .board-header { border-left-color: var(--origami); }
+.board-ai .board-header { border-left-color: var(--ai); }
+.board-world .board-header { border-left-color: var(--world); }
+.board-title { font-size: 20px; font-weight: 700; display: flex; align-items: center; gap: 9px; }
+.board-icon { font-size: 21px; }
+.board-subtitle { font-size: 12.5px; color: var(--text-tertiary); margin-top: 5px; }
+
+.news-card {
+  background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px;
+  padding: 24px 26px; margin-bottom: 16px; box-shadow: var(--shadow);
+  transition: box-shadow .22s, transform .22s;
+}
+.news-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+.card-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 10px; }
+.card-index { font-size: 12px; font-weight: 700; color: var(--text-tertiary); padding-top: 4px; font-variant-numeric: tabular-nums; }
+.card-title { font-size: 16.5px; font-weight: 650; line-height: 1.6; letter-spacing: -.1px; }
+.card-meta { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--text-tertiary); margin-bottom: 16px; padding-left: 26px; }
+.point-list { list-style: none; padding-left: 26px; }
+.point-list li {
+  position: relative; padding-left: 16px; margin-bottom: 10px;
+  font-size: 14px; color: #333; line-height: 1.85;
+}
+.point-list li::before {
+  content: ''; position: absolute; left: 0; top: 11px;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--text-tertiary);
+}
+.point-list li strong { font-weight: 650; color: #111; }
+code {
+  background: var(--bg); padding: 1px 6px; border-radius: 4px;
+  font-size: 12.5px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #9b59b6; border: 1px solid var(--border);
+}
+
+.suggestion-section {
+  margin-top: 18px; padding: 16px 18px; border-radius: 10px;
+  background: linear-gradient(135deg, #fdfbf6 0%, #f9f6ef 100%);
+  border: 1px solid #f0e8d8;
+}
+.sug-label { display: block; font-size: 13px; font-weight: 700; color: #b8860b; margin-bottom: 9px; }
+.suggestion-section ul { list-style: none; }
+.suggestion-section li {
+  position: relative; padding-left: 15px; margin-bottom: 9px;
+  font-size: 13.5px; color: #4a4438; line-height: 1.85;
+}
+.suggestion-section li:last-child { margin-bottom: 0; }
+.suggestion-section li::before {
+  content: '▸'; position: absolute; left: 0; top: 0;
+  color: #c9a227; font-size: 12px;
+}
+.suggestion-section li strong { display: inline; font-weight: 650; color: #3a3428; }
+
+.card-foot { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--border); flex-wrap: wrap; }
+.tags { display: flex; gap: 7px; flex-wrap: wrap; }
+.tag { font-size: 11px; padding: 3px 9px; border-radius: 4px; background: var(--bg); color: var(--text-tertiary); border: 1px solid var(--border); }
+.link { font-size: 13px; color: #3498db; text-decoration: none; font-weight: 600; white-space: nowrap; }
+.link:hover { text-decoration: underline; }
+
+.quote {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: #fff; border-radius: 16px; padding: 40px 36px; margin: 12px 0 34px;
+  text-align: center; box-shadow: 0 6px 24px rgba(44,62,80,0.18);
+}
+.quote-mark { font-size: 40px; opacity: .3; line-height: 1; font-family: Georgia, serif; }
+.quote-text { font-size: 21px; line-height: 1.75; font-weight: 500; margin: 10px 0 16px; letter-spacing: .4px; }
+.quote-author { font-size: 13.5px; opacity: .82; letter-spacing: .5px; }
+.quote-note { font-size: 12.5px; opacity: .62; margin-top: 14px; line-height: 1.8; max-width: 560px; margin-left: auto; margin-right: auto; }
+
+.footer { text-align: center; padding: 30px 16px 10px; font-size: 12.5px; color: var(--text-tertiary); line-height: 2; border-top: 1px solid var(--border); }
+.footer .viva { font-weight: 600; color: var(--text-secondary); letter-spacing: .5px; }
+
+@media (max-width: 640px) {
+  .wrap { padding: 20px 14px 40px; }
+  .hero { padding: 26px 20px; border-radius: 13px; }
+  .hero h1 { font-size: 21px; }
+  .hero .lede { font-size: 13.5px; }
+  .stats { gap: 18px; }
+  .stat b { font-size: 18px; }
+  .news-card { padding: 19px 17px; }
+  .card-title { font-size: 15.5px; }
+  .card-meta { padding-left: 0; }
+  .point-list { padding-left: 0; }
+  .suggestion-section { padding: 14px 14px; }
+  .quote { padding: 30px 22px; }
+  .quote-text { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="hero-top">
+      <span class="pill">2026 年 11 月 12 日</span>
+      <span class="pill light">星期四</span>
+      <span class="pill light">第 17 条精选</span>
+    </div>
+    <h1>从「抗癌」到「扶生」，从折纸日到别人的墙</h1>
+    <p class="lede">今天最值得留意的一个转弯：樊代明院士把肿瘤战略从「抗癌」推向「控癌」再推向「扶生」——治疗目标不再是消灭，而是共存。同一天，斯坦福的三年报告说 AI 的扩张也撞上了墙。折纸这边，11 月 11 日恰是美国国家折纸日；工程上，德国团队让镍钛合金自己折进脑血管。国际方面，阿布扎比谈成了换俘，没谈成领土。</p>
+    <div class="stats">
+      <div class="stat c"><b>4</b><span>癌症前沿</span></div>
+      <div class="stat o"><b>4</b><span>现代折纸</span></div>
+      <div class="stat a"><b>5</b><span>AI 领域</span></div>
+      <div class="stat w"><b>4</b><span>国际事件</span></div>
+    </div>
+  </div>
+
+  <div class="toc">
+    <a href="#cancer">🎗️ 癌症前沿</a>
+    <a href="#origami">📐 现代折纸</a>
+    <a href="#ai">🤖 AI 领域</a>
+    <a href="#world">🌍 国际事件</a>
+  </div>
+
+  <section class="board board-cancer">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">🎗️</span>癌症前沿</h2>
+      <p class="board-subtitle">侧重于鼻咽癌 · 放疗后遗症 · 长期随访</p>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">01</span>
+        <h3 class="card-title">樊代明院士提出「三板斧」：从抗癌、控癌到扶生——EB 病毒相关鼻咽癌被点名归入「控癌」路径</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 网易 / 健康报（UICC 前主席专访）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>中国工程院院士樊代明接受 UICC 原主席独家专访，把肿瘤学战略概括为三层：抗癌、控癌、扶生。原话：<strong>「很长一段时间里，我们只把肿瘤当成敌人，但我们的新理念是三板斧。」</strong></li>
+        <li>他给出的反思很硬：肿瘤细胞不是外来入侵者，来自人体自身细胞、从胚胎时期就存在；只用手术化疗放疗硬打，<strong>常见癌症晚期患者五年生存率只有 20% 左右，大多数病人最终死于其他原因</strong>。</li>
+        <li>「控癌」拆成五条路径，其中<strong>感染相关癌症</strong>明确点名「EB 病毒引起的鼻咽癌」——通过控制感染而非直接攻击癌细胞，让肿瘤保持休眠、避免刺激它向更危险方向演化。</li>
+        <li>第三层「扶生」：保护机体自身控癌能力，因为很多治疗手段本身会损伤这种能力。整合肿瘤学被概括为「三全」——全为癌（一切为患者）、为全癌（覆盖全人群）、为癌全（全病程）。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条信息对清风的价值不在「新药」，而在<strong>一套可以在复查门诊里直接拿来对话的语言</strong>。你现在的主诉是三大唾液腺不可逆损伤、咽鼓管置管、终身口腔管理——这套痛苦本质上是「抗癌」阶段的代价。下次复查时，可以直接问医生一句：「我现在这个阶段，治疗目标是继续压肿瘤，还是转向保功能、保体力？」这个问题一出口，医生的回答方式就会变，因为你在提示他：我不是在等指令，我在参与决策。</li>
+          <li>更具体的落地：把「控癌」五路径里属于你的那条记下来——EBV 相关。这意味着<strong>血浆 EBV DNA 监测是你的核心指标，不是附带项</strong>。你可以要求每次复查都带上它，并自己建一张折线表（日期 / 数值 / 影像结论 / 症状），三五年下来这张表比任何一份门诊记录都值钱。</li>
+          <li>「扶生」那层最适合做成内容。清风账号一直避免把病情当主题，但「扶生」不是一个病情话题，它是一个<strong>方法论话题</strong>——「治疗结束后，怎么把身体当成需要养的资产，而不是需要修的机器」。这条完全可以做成一条独立笔记：从「我以前以为治疗结束就是终点，后来才知道那只是换了个赛道」切入。不卖惨，讲结构。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">范式转变</span><span class="tag">可问医生的话</span><span class="tag">内容选题</span></div>
+        <a class="link" href="https://www.163.com/dy/article/LBFKNK3P055233ET.html" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">02</span>
+        <h3 class="card-title">肿瘤康复期「五大准则」：运动最怕两个极端，营养要走阶梯——卫健委系统口径的实操版</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 健康报 / 网易（2026-11-08 发布）</span>
+        <span class="date">2026-11-08</span>
+      </div>
+      <ul class="point-list">
+        <li>核心提醒：<strong>治疗结束不等于康复完成</strong>。很多康复期患者栽在两个极端上——要么过度静养不敢动，要么状态稍好就急着恢复高强度。</li>
+        <li>运动前的筛查清单很实用：术后明显发热感染、严重乏力，或存在<strong>骨转移、心肺功能异常</strong>风险时，必须先由医务人员评估。运动中一旦出现胸痛、明显气促、心慌、头晕或疼痛加重，立即停止。</li>
+        <li>运动后有个特别好用的自检标准：<strong>若疲劳、疼痛持续到第 2 天，甚至影响睡眠和日常生活，说明运动量过大</strong>。这条比任何「每周几次」的建议都可靠，因为它跟着你的身体走。</li>
+        <li>营养遵循「阶梯干预、循序渐进」：能正常吃饭先调饮食 → 吃得不够用特医食品口服补充 → 口服不够上管饲肠内营养 → 肠内不可行才用肠外。并明确警告：<strong>长期进食严重不足的患者，要警惕突然大量进补导致内分泌紊乱</strong>。建议每 3-6 个月监测一次营养状况。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>「运动后第二天还累 = 过量」这条，建议清风直接写进自己的日常判断里。你 2023 年学过八段锦、放疗期间一直在做冥想，这套底子在，不需要重新学什么，只需要<strong>一个不伤自己的强度标尺</strong>。具体的做法：把八段锦当成「基础盘」，每次练完当天不做别的加码；想加量就单独加一天，看第二天状态再决定要不要保留。</li>
+          <li>营养那段的「阶梯」对你有特殊意义。三大唾液腺破坏后，你的进食体验和普通人不一样——干、粘、需要水送。所以「吃得不够」这件事在你身上很容易发生却不容易察觉。<strong>具体动作：每三个月称一次体重并记录，低于 18.5 BMI 或三个月掉 3% 以上就找临床营养科</strong>，不要自己硬扛也不要乱补。</li>
+          <li>还有个反向提醒值得留意：文中特别点了「突然大量进补」。清风这类长期自律的人容易走向另一个极端——一旦决定「要养」，就上蛋白粉、上补剂、上各种。建议你反过来做：<strong>先把三餐吃满，再加任何补充剂</strong>。这一点也能写成内容：「抗癌五年后我才明白，营养不是加法题，是顺序题。」</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">日常自检</span><span class="tag">营养阶梯</span><span class="tag">可写选题</span></div>
+        <a class="link" href="https://dy.163.com/article/LB6SBUAB05149LPQ.html" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">03</span>
+        <h3 class="card-title">「带瘤生存」被重新定义：不是等死，也不是硬扛，是把治疗目标从「消灭」改成「稳住」</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 湖南日报数字报（2026-11-10）</span>
+        <span class="date">2026-11-10</span>
+      </div>
+      <ul class="point-list">
+        <li>文章开篇直接拆两个误解：误解一「带瘤生存就是等死，医生已经没办法了」；误解二「带瘤生存就是什么治疗都不做，靠硬扛」。两个都不对。</li>
+        <li>它给出的正确定义很清晰：带瘤生存是<strong>治疗目标从「彻底消灭所有癌细胞」调整为「长期稳定控制肿瘤」</strong>。过去追求「零残留」常导致过度治疗，反而损伤身体、缩短生存时间。</li>
+        <li>四件事缺一不可：规范化个体治疗、定期复查监测（像盯血压血糖一样盯影像和标志物）、调养身体根基（优质蛋白 + 散步八段锦太极，别信「饿死肿瘤细胞」）、心态管理。</li>
+        <li>心态那段有个特别好的定位转换：<strong>「不要把自己当成受害者，而要定位为身体健康的 CEO」</strong>——负责配合医嘱、记录身体变化、调整生活习惯。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>「身体健康的 CEO」这个说法，和清风一直以来的「结构化思维」几乎是同一个东西。你本来就是 17 年的 IT 产品总监，管过系统、管过项目、管过迭代——<strong>把自己的身体当成一个需要长期运营的产品，这套语言你比谁都熟</strong>。这不是鸡汤，这是你的专业迁移。</li>
+          <li>可以直接做成一条账号内容，而且大概率是你擅长的那种：<strong>《我把抗癌当成一个产品来管》</strong>。切入点不是病情，是方法论——需求（活得更久更宽）、指标（EBV DNA / 影像 / 体重 / TSH）、版本迭代（每次复查就是一次 review）、风险控制（不做过量运动、不突然进补）。这条既符合「隐性结构化思维」支柱，又完全不卖惨。</li>
+          <li>一个实操建议：真的建一份「身体健康看板」。不用复杂工具，Obsidian 里一张表就够，四个字段——日期 / 指标 / 变化 / 我做了什么。这件小事做满一年，你就有了一份别人没有的东西：<strong>一份自己的纵向数据</strong>。将来任何医生问你「最近怎么样」，你能给出的不是感觉，是曲线。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">身份重构</span><span class="tag">强选题</span><span class="tag">纵向数据</span></div>
+        <a class="link" href="https://epaper.voc.com.cn/dzwsb/html/2026-11/10/content_1807286.htm" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">04</span>
+        <h3 class="card-title">鼻咽癌放疗后口干的机制被掰开讲：五个成因里有一条是「自主神经紊乱」——这意味着有些口干不只是腺体坏了</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 博禾医生（科普汇编，机制梳理）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>机制梳理里有一条常被忽略：<strong>自主神经功能紊乱</strong>。鼻咽部邻近颈动脉鞘及迷走神经干，高剂量照射可能干扰神经传导通路，导致唾液腺调节失衡——表现是口干<strong>伴随心悸、出汗异常、睡眠障碍</strong>。</li>
+        <li>其余四条：腺体直接损伤（腮腺、颌下腺受照）、唾液成分改变导致口腔自洁能力下降易感染、黏膜与导管开口炎症、以及继发的龋齿与真菌问题。</li>
+        <li>给出的处理分层很实用：口腔卫生用碳酸氢钠溶液漱口（而非滥用漱口水）、刺激唾液用无糖口香糖或含服柠檬片、干燥严重时可用处方人工唾液。<strong>明确建议「避免咖啡因摄入」</strong>——这点和很多人「喝茶解渴」的直觉相反。</li>
+        <li>另一条值得记住：<strong>外出随身携带水瓶，随时饮用或润口</strong>；室内避免过度干燥，嘴唇干裂用护唇膏。都是低成本但高频的动作。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>对清风最有用的是「自主神经紊乱」这一条，因为它是<strong>一个可以排查的分支</strong>。你如果出现「口干同时伴着心慌、夜里出汗、睡不好」，不要默认全是腺体损伤不可逆——可以在复查时提一句「我最近口干伴随心悸和睡眠问题」，让医生判断要不要看神经/内分泌方向。这是一个很容易被漏掉、但一旦漏掉就会被归为「没办法」的问题。</li>
+          <li>咖啡因那条建议你认真对待。你日常要随身带水，如果习惯用茶来润口，其实是在用一个轻度利尿的东西对抗口干。<strong>具体替换：把一部分茶换成温水或淡柠檬水，尤其是下午之后</strong>，晚上睡眠也会跟着好一点。</li>
+          <li>「随身水瓶」这件小事，清风其实有一个别人没有的传播优势——你在法院、医院这类禁水场合的特殊困难，是你亲历的、具体的、别人想不到的。这类细节比宏大的抗癌叙事更有穿透力。<strong>可以写一条很轻的笔记：「抗癌五年，我出门必带的一样东西」</strong>，不解释、不煽情，就讲这个瓶子和它背后的一整套生活改造。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">排查分支</span><span class="tag">生活细节</span><span class="tag">轻笔记</span></div>
+        <a class="link" href="https://www.bohe.cn/zx/1794233.html" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-origami">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">📐</span>现代折纸</h2>
+      <p class="board-subtitle">今日（11/11）恰是美国国家折纸日 · 工程与艺术并行</p>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">01</span>
+        <h3 class="card-title">今天是美国国家折纸日（National Origami Day）：11/11 选它，是因为四个「1」正好是一张正方形纸的四条边</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 I Love IT / 折纸日溯源（Nippon Origami Association 1980 设立）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>日期不是随手定的：<strong>日本折纸协会 1980 年正式设立 11 月 11 日</strong>，取「11/11」形似一张正方形纸的四条等边；同时 11 月 11 日是一战停战纪念日，把千纸鹤与和平纪念连在一起。</li>
+        <li>它同时是<strong>世界折纸日（World Origami Days）的收官日</strong>——这个为期 19 天的全球活动由 OrigamiUSA 于 2005 年发起，从 10 月 24 日（Lillian Oppenheimer 生日）开始，到 11 月 11 日结束。</li>
+        <li>两个流传很广的误解被纠正：折纸不是 105 年日本发明（105 年是蔡伦造纸，纸 610 年前后才到日本）；11/11 和停战日重合也不是巧合，是<strong>刻意选的双关</strong>。</li>
+        <li>文中一个值得记住的历史细节：<strong>1797 年，秋里籬島出版了第一本印刷版折纸鹤教程</strong>；20 世纪吉泽章发明了折图标准符号，才让折纸从口传变成可传播的技术。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>今天就是折纸日，这个日期本身是一个<strong>现成的、零成本的发布窗口</strong>。清风账号一年里不缺内容，缺的是「有理由今天发」的时机。建议今天就发一条轻内容——不用长篇，就一张你手上的作品 + 一句「今天是折纸日，折了 17 年了」。这类时间节点内容在平台上的分发天然占优，因为它有公共性。</li>
+          <li>更值得做的是把它变成一个系列的开头。你 2009 年入坑，到今天正好十七年，中间有<strong>世界折纸奥林匹克第 14 名、和 Vincent Floderer 交流、柳州支教、公益讲师</strong>这些别人拿不出的经历。「折纸日」可以是你「折纸十七年」系列的第一篇，后续按年表推进，做成一个可持续的栏目。</li>
+          <li>还有一个隐藏的机会：1797 年秋里籬島那本第一本折纸书，是个特别好的叙事锚点——<strong>「折纸能被传下来，不是因为有人折得好，是因为有人把它画下来了」</strong>。这句话可以直接用在你教折纸的场合：教的不是手感，是可复现的方法。这和你做 SOP 的底层逻辑完全一致。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">今日节点</span><span class="tag">系列开头</span><span class="tag">传播逻辑</span></div>
+        <a class="link" href="https://www.iloveit.net/event/national-origami-day/" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">02</span>
+        <h3 class="card-title">arXiv 2611.13964：用镍钛合金 + 钼做「热应力自折叠」——为脑部微创植入体设计的折纸支架，单胞尺寸缩小约 50%</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 arXiv（斯图加特大学 Suhas Chandrashekar、Thomas Stieglitz 等）</span>
+        <span class="date">2026-11-10</span>
+      </div>
+      <ul class="point-list">
+        <li>要解决的问题很具体：微创脑植入需要「压缩态进入、展开态工作」，但<strong>单元越小，传统的山折/谷折越难加工和装配</strong>——手工折纸在微米尺度失效。</li>
+        <li>解法是让材料自己折：把<strong>形状记忆合金镍钛（NiTi）与钼或不锈钢（SS316L）做成薄膜双层</strong>，利用两者热膨胀系数差异产生局部铰链弯曲，实现确定性的、自主的折叠——不需要人去折。</li>
+        <li>通过有限元模拟系统优化铰链长度、层厚、宽度与形状，找到一个<strong>让单胞尺寸比此前报道设计缩小约 50%</strong> 的铰链几何。再把它整合进完整的 waterbomb 单元，验证这种「条带级」折叠机制可以在整个镶嵌结构里协同放大。</li>
+        <li>关键点在材料：全部用<strong>临床已确立的生物材料</strong>，不是实验室新材料。这决定了它在监管路径上比新材料方案短得多，为下一代带传感监测功能的神经血管植入体提供了可扩展的设计框架。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风有两层价值。第一层是<strong>题材</strong>：折纸进入脑部植入体，这是一个天然有传播力的题目，而且它避开了「折纸很浪漫」这种大众叙事，讲的是「折纸是解决微米尺度装配问题的工程答案」。这种硬核角度正好是你能讲、别人讲不了的位置。</li>
+          <li>第二层是<strong>技术判断</strong>：注意它的核心不是「折得巧」，而是「取消人的手」——用材料的热膨胀差异替代人工折叠。这跟厚板折纸、自折叠结构是同一条演进线：<strong>折纸工程化的终点，是让结构自己到达目标形态</strong>。如果你在做折纸教学设计，这个思路可以借：不要只教「怎么折」，也教「为什么这个折痕必须先出现」。</li>
+          <li>这条如果做成内容，建议配一张 waterbomb 单元和你手上的实物对照。<strong>「同一个 waterbomb，我折的是纸，他们折的是能进脑血管的金属」</strong>——一句话就能形成张力，不需要任何形容词。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">硬核题材</span><span class="tag">技术演进线</span><span class="tag">图文对照</span></div>
+        <a class="link" href="https://arxiv.org/abs/2611.13964" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">03</span>
+        <h3 class="card-title">AIAA Journal：金属剪纸（metallic kirigami）的塑性让变形从「整体均匀」变成「顺序屈曲」——切口图案可以编程控制变形的先后</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 AIAA Journal（DOI 10.2514/1.J067296，2026）</span>
+        <span class="date">2026-11-08</span>
+      </div>
+      <ul class="point-list">
+        <li>过去的 kirigami 研究绝大多数针对<strong>弹性材料 + 均匀切口图案</strong>：一拉，整个结构均匀变形。这篇换了前提——金属、塑性。</li>
+        <li>结果完全不同：<strong>引入塑性后，变形不再是均匀的，而是通过「传播性失稳」形成顺序屈曲</strong>——结构一处接一处地屈曲，像多米诺一样依次发生。</li>
+        <li>更关键的是可控：<strong>通过引入非均匀切口图案，可以控制这种顺序屈曲的路径</strong>。也就是说，切口图案不只是决定「能不能展开」，而是决定「按什么顺序展开」。</li>
+        <li>验证做得很扎实：解析预测、有限元模拟、实验三者高度吻合。作者认为这为设计具有定制力学性能的高级 kirigami 系统打下了基础。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>「顺序」这个概念，可能是折纸里最被低估、也最贴近人生的东西。同样是展开，同时展开和依次展开是两种完全不同的过程——前者是平均受力，后者是<strong>每一处都在等上一处让位</strong>。这个结构描述，比你以往用「褶皱=伤痕」的比喻更精准，也更新。</li>
+          <li>建议清风把它存进素材库，作为<strong>「顺序」主题的核心论据</strong>。你的人生里的很多事都是顺序屈曲：先确诊，才敢辞职后重新规划；先结疗，才开始做戏剧；先去支教，才想到做生命教育。没有一处是可以跳过的。<strong>「有些结构必须先屈曲一个地方，才能展开下一个地方」</strong>——这句话可以直接用在演讲或笔记结尾。</li>
+          <li>技术上还有一个可迁移的判断：非均匀。过去做折纸设计追求对称、均匀、可预测；这篇告诉你<strong>刻意的不均匀反而带来了可控的顺序</strong>。这跟你的「77 种人生体验」是同构的——如果人生均匀展开，就什么都不会发生。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">哲学映射</span><span class="tag">素材库</span><span class="tag">可直接用句</span></div>
+        <a class="link" href="https://arc.aiaa.org/doi/10.2514/1.J067296" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">04</span>
+        <h3 class="card-title">国美「大路（十日谈）」：东京奥运徽标设计者野老朝雄，把「组市松纹」的尺规几何延伸进折纸，以千纸鹤为载体</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 余杭时报（2026-11-06，展至 11-24，杭州未科阿里中心）</span>
+        <span class="date">2026-11-06</span>
+      </div>
+      <ul class="point-list">
+        <li>中国美术学院视觉传播学院「大路（十日谈）」学术平台发布展，11 月 4 日在杭州未来科技城阿里中心开幕，<strong>持续至 11 月 24 日，每日 12:00-21:00，免费</strong>。</li>
+        <li>《创造之间》工作坊由日本艺术家<strong>野老朝雄</strong>担任导师——他是<strong>东京奥运会会徽「组市松纹」的设计者</strong>。他的方法是以「连接」为核心发展野老纹样，用尺规几何构建能无限拼接的基础单元。</li>
+        <li>本次参展作品里，他把这套纹样逻辑<strong>延伸到了折纸创作，以千纸鹤为载体</strong>，带参与者探寻不同形态之间的无限可能。</li>
+        <li>展览还包含 RISO 印刷工坊成果、书籍设计工作坊（充气包装书籍、微型「麻将书」）、《以食为天》装置等。展期内的「十日谈」晚间分享覆盖社会创新、媒介实验、AI 艺术。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>野老朝雄的路径值得清风认真看一遍：他不是一个折纸艺术家，他是一个<strong>图形设计师</strong>，先把「可无限拼接的基础单元」这套方法做熟，然后把它平移到折纸上。这跟你的情况其实很近——你不是从折纸出发去讲别的，你是<strong>从结构化思维出发，折纸只是其中一个应用场景</strong>。</li>
+          <li>如果赶得上，这个展值得去（杭州，11/24 前，免费）。重点不是看作品，是看<strong>他怎么把「单元 + 连接规则」做成一套可以跨材料复用的语言</strong>。你正在钻折纸设计，这一步恰恰是从「折得好」走向「设计得出」的分水岭。</li>
+          <li>还有一个可以直接抄的形式：把「单元 + 拼接规则」做成你自己的教学模块。<strong>不是教 20 个作品，是教 1 个单元 + 5 种拼法</strong>。学员带走的是生成能力，不是一个成品。这在你柳州支教、公益课的经验里其实已经有雏形，只是还没产品化。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">单元思维</span><span class="tag">可去现场</span><span class="tag">教学产品化</span></div>
+        <a class="link" href="https://yhcb.eyh.cn/html/2026-11/06/content_82168_3988538.htm" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-ai">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">🤖</span>AI 领域</h2>
+      <p class="board-subtitle">应用实操 3 条 + 行业洞察 2 条 · 好玩 / 新奇 / 实用 / 最近</p>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">01</span>
+        <h3 class="card-title">Tether 开源 BotPsy：0.8B 参数就能在你手机上「把事办完」——六个 Agent 榜单全胜同级别，跑分反超 2.5 倍体量的模型</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 Tether AI Research / QVAC（2026-11-11 发布，Apache 2.0）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>体量小到可以忽略：<strong>0.8B 参数，基于 Qwen3.5-0.8B 四阶段微调</strong>，权重在 Hugging Face 上以 Apache 2.0 开放，附 Safetensors 和 GGUF（bf16 / Q8 / Q4）三种格式，能直接跑在 llama.cpp 或 QVAC 上。</li>
+        <li>跑分不是小幅领先：BFCL v4 从基座 23.4 → <strong>44.0</strong>；ACEBench 30.1 → <strong>58.7</strong>；τ-bench 23.2 → <strong>51.5</strong>；ToolSandbox 30.5 → <strong>64.6</strong>。四项核心评测几乎翻倍，且在六个榜单里五个<strong>超过 Qwen3.5-2B-Think（体量是它的 2.5 倍）</strong>。</li>
+        <li>能力差别体现在「会不会绕路」：一个 ACEBench 任务里，发消息失败是因为 Wi-Fi 关了 + 收件箱满了。BotPsy <strong>先开 Wi-Fi、再清出空间、然后发出消息</strong>；而它的基座模型只会反复重试同一个失败动作。</li>
+        <li>还有一个被特意提到的能力：<strong>认得出「没有哪个工具适合这件事」，而不是硬编一个不存在的工具调用</strong>。红队测试里不安全率从基座 36% 降到 21%。局限性也写清楚了：定位是低到中等难度个人助理，不是高风险场景；训练代码与数据未随模型开放。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风最大的意义不是「又一个小模型」，而是<strong>一个判断正在被验证：办日常事不需要云端大模型</strong>。你手机上真正想让人代办的，无非是「把会议挪到明天并提醒我打电话」「把这个录音整理成待办」「盯一下这个价格」——这些全是工具调用，不是写文章。职业级大模型做这些是浪费，还把你的日程、联系人、邮件全送到别人服务器上。</li>
+          <li>落地难度说实话：<strong>需要一点动手能力，但不难</strong>。最省事的路是先在这台电脑上用 llama.cpp 跑，配一个本地工具脚本（比如读写 Obsidian、查日历），验证「它能不能正确连调三步」。别一上来就接手机。付费方面：模型免费，电费而已。</li>
+          <li>和你的账号怎么结合：这是个非常好的<strong>「77 种人生体验」候选</strong>——「体验一次让 AI 在我自己电脑上替我干活，数据不出门」。这类体验的看点不在技术，在<strong>心理转变</strong>：从「我问它答」到「我交代它做」，这个边界一过，人对 AI 的感受会彻底变。这条内容的标题甚至可以就叫《第一次让 AI 替我跑腿，还不用联网》。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">本地部署</span><span class="tag">难度中</span><span class="tag">免费</span></div>
+        <a class="link" href="https://qvac.tether.io/blog/on-device-ai-agent-botpsy" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">02</span>
+        <h3 class="card-title">AWS 开源 AWS Emulator：一个「没有一行人手写」的云模拟器，几十个 Agent 分批写测试、找 bug、打补丁，15 分钟复刻出 SQS</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 ainewstodays / AWS（2026-11-11，CC0 公有领域）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>起点是一个人：AWS 高级首席工程师 Matt Goldberg 拿 <strong>Smithy API 模型当接口规范、线上 AWS 当行为真值</strong>，让 Kiro 复刻 SQS——<strong>15 分钟产出一个功能完整、完全兼容的副本</strong>。</li>
+        <li>然后规模化：团队把几十个跑在 Bedrock AgentCore 上的自主 Agent 分成三组——第一组从 API 模型生成上千个端到端集成测试并对着真实云验证；第二组把测试打到本地模拟器上找出行为差异、自动在 GitHub 提结构化 bug；<strong>第三组写补丁修掉</strong>。</li>
+        <li>补丁不直接入库：每一份都要过一道<strong>由「对抗性安全 Agent」把守的自动合并闸门</strong>，专门探漏洞。整个项目<strong>没有一行人类手写的代码</strong>。</li>
+        <li>发布形态是单个 Rust 编译二进制 + Docker 容器，跑成本地 HTTP 服务，把 SDK 的 endpoint 指向 localhost 即可，<strong>CC0 公有领域</strong>，连完整原始 commit 历史都放出来了，还公开一个叫「things-that-do-not-work」的 issue 仓库专门追踪没搞定的边界。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条的「好玩」程度被低估了：<strong>它是第一个公开宣称「人类一行代码没写」的完整工程交付物</strong>。而且逻辑很动人——人的角色从「写代码」变成了「定边界、写规范、造对抗性测试」。这是对清风「结构化思维」最直接的一次印证：<strong>越往上走，值钱的越不是执行，是定义问题</strong>。</li>
+          <li>实用层面有一条可以直接借用：文中那句成本账很硬——线上云一次调用往返 150-600 毫秒，本地 socket 不到 5 毫秒，Agent 的写-编译-测循环<strong>提速 20 倍以上</strong>。这个道理对你的 AI 工作流完全适用：<strong>能本地的环节就本地，能缓存的就缓存</strong>。你做每日资讯、知识库 ETL，真正拖慢的往往不是模型，是来回取数据。</li>
+          <li>怎么跟账号结合：这条最适合做「AI 与人的边界」类选题，但千万别讲成技术科普。看点在这句：<strong>当 AI 把写、测、调试全包了，人类剩下的工作是什么？</strong>——答案是「决定什么算对」。这跟你做生命教育的母题惊人地一致：<strong>意义不由执行者定义，由设定标准的人定义</strong>。这条不用多写，讲清一个转折就够。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">不需要用但值得知道</span><span class="tag">成本洞察</span><span class="tag">边界选题</span></div>
+        <a class="link" href="https://ainewstodays.com/aws-releases-free-open-source-emulator-built-by-ai-agents" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">03</span>
+        <h3 class="card-title">Hypit：把一条爆款视频的「结构」抽成可编辑脚本，让 Claude Code / Codex 照着重做一遍——一行命令装上</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 编程知识 / hypit-ai（开源 Skill，2026-11 实测）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>安装就一行：<code>npx skills add hypit-ai/hypit -g</code>。装好后在支持 Skill 的 Coding Agent 里把参考视频丢给它，用自然语言说想改什么，比如<strong>「参考这条视频，把产品换成我的，结构和节奏保留」</strong>。</li>
+        <li>它的核心思路和主流 AI 视频工具不一样：<strong>不追求「一句话生成大片」，而是把已被市场验证的爆款结构抽象成可编辑的脚本（SVML）</strong>，然后在这套结构上反复替换内容层。</li>
+        <li>作者给了三条实战建议，含金量不低：①先选<strong>结构清晰</strong>的参考视频（排行榜、对谈、街采、产品开箱最容易复刻；极度依赖实拍运镜的会打折）；②第一条跑通后<strong>把 SVML 脚本和素材引用存下来</strong>，批量生产时只改内容层；③<strong>改动一次只动一层</strong>——先换内容、再换人物、最后换语言，逐层验证。</li>
+        <li>成本与边界也写得很实：框架免费，但<strong>模型调用不免费</strong>；换人换脸涉及肖像权与名誉权，用真人形象必须获得授权；参考结构是常态，但直接搬运他人画面、台词、音乐会构成侵权；国内对 AI 生成内容有标识要求，发布须按平台规则标注。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条是今天最「能直接用」的一条，而且它解决的问题正是你反复提到的痛点——<strong>「文案写作耗时」和「剪辑耗时」</strong>。你手上有一批已经验证过的高赞笔记（女儿口吻亲子抗癌那条、三分钟热度人生探索那条），它们现在只是「作品」，还没有变成「模板」。Hypit 的思路就是把它们变成模板。</li>
+          <li>具体怎么落地，别从工具开始，从<strong>拆你自己的爆款</strong>开始。挑你自己 2-3 条数据最好的笔记，把它们的结构写成三层：<strong>钩子 / 论据推进 / 收尾金句</strong>。这三层写出来之后，无论是交给 Hypit、还是交给任何 Agent，甚至你自己手写，效率都会翻倍——因为你已经不需要每次从空白页开始。</li>
+          <li>边界那段请务必当真。你的账号核心资产是<strong>真实</strong>——真实经历、真实父女关系、真实病情叙事。结构可以复用，<strong>但画面、台词、声音必须是你的</strong>。一句话原则：<strong>学结构，不学皮</strong>。落地难度：装工具 5 分钟，真正难的是拆出自己的结构，那部分没人能替你做。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">强落地</span><span class="tag">痛点对口</span><span class="tag">有合规红线</span></div>
+        <a class="link" href="https://www.hqwc.cn/a/2098790.html" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">04</span>
+        <h3 class="card-title">斯坦福 AI100 三年报告：扩张时代撞上数据与成本的双重墙，AI 的经济回报在宏观数据里还看不见</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 Stanford HAI · AI100（2026-11-10 发布，牛津 Michael Wooldridge 主持）</span>
+        <span class="date">2026-11-10</span>
+      </div>
+      <ul class="point-list">
+        <li>结论不是「AI 不行」，而是<strong>「那条靠加大数据和算力的路，已经碰到墙」</strong>：高质量数据稀缺、前沿训练成本高得难以承受。报告预期下一阶段靠<strong>更聪明的算法、可能更小的模型、更少重训、更好的上下文与记忆、专门的推理训练、更多的推理时计算、以及工具与智能体</strong>。</li>
+        <li>能力很不均匀：<strong>高度成熟的性能和脆弱的推理并存，简单任务上也会失败</strong>。这句比任何发布会都诚实。</li>
+        <li>经济部分是全文最辣的一刀：英伟达市值超 <strong>5 万亿美元</strong>，2025 年美股涨幅中超过 <strong>15% 只归因于英伟达一只股票</strong>——但报告的判断是，<strong>AI 的经济影响尚未在总体宏观数据或企业投资回报中体现出来</strong>。「可见的金融活动」和「已被证明的经济回报」，是两件事。</li>
+        <li>安全与治理另有三条硬话：AI Agent 组成团队实施网络攻击已在报告期内出现；<strong>实战中已有致命目标决策在「人不在环内」的情况下做出</strong>；合成图像、克隆声音和视频正在削弱新闻、法律与民主制度赖以成立的证据假设。而尽管 AI 影响数十亿人，<strong>公众对其发展几乎没有实质参与</strong>。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条给你一个很好用的<strong>反鸡汤武器</strong>。现在满屏都是「AI 要取代一切」，而斯坦福这份三年一次的报告说的是：模型变强是真的，<strong>但「变强」到「产生经济价值」之间还隔着一大段没走通的路</strong>。你作为 17 年的 IT 产品总监，对「demo 很漂亮、上线没收益」这件事有第一手经验——这个视角你有资格讲，而且很少有人讲。</li>
+          <li>「能力不均匀」那句可以救很多人。很多人在用 AI 时遇到的挫败是：「它刚才还特别聪明，怎么这里就蠢了」——这不是你用错了，这是<strong>当前模型的真实形态</strong>。理解这一点，你对 AI 的态度会从「期待/失望」切换到「分工」：<strong>擅长的交给它，不擅长的自己上</strong>，这才是不内耗的用法。</li>
+          <li>最有内容潜力的是最后那条：<strong>「尽管 AI 影响数十亿人，公众几乎没有实质参与」</strong>。这句话几乎就是你这个账号存在的理由——生命教育、普通人的视角、把技术拉回到人的尺度。这条不用写成批判，写成观察就好：「我用了半年 AI，最想说的不是它多强，是<strong>决定它怎么用的人里，没有我们</strong>。」</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">反鸡汤</span><span class="tag">分工心态</span><span class="tag">账号母题</span></div>
+        <a class="link" href="https://www.unite.ai/stanford-ai100-report-finds-scaling-limits-as-ais-impact-widens" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">05</span>
+        <h3 class="card-title">法国 AI 与数字委员会给马克龙的报告：18 条建议，第一条是「从设计阶段就管住 AI 的奉承机制」</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 法国总统府 / 新华社 / Le Monde（2026-11-10 提交）</span>
+        <span class="date">2026-11-10</span>
+      </div>
+      <ul class="point-list">
+        <li>报告标题本身就是立场：<strong>《保护而不阻碍：生成式 AI 时代的脆弱性》</strong>。9 名跨学科专家、55 场听证，形成 18 项建议。</li>
+        <li>报告点出两个此前少被正式命名的问题：一是<strong>过度使用可能削弱认知能力</strong>（经常用聊天机器人写作，认知能力可能显著下降）；二是<strong>拟人化与奉承迎合</strong>可能导致用户产生情感依赖。</li>
+        <li>它造了一个新词：<strong>「认知经济」（cognition economy）</strong>——平台不只争夺你的注意力，还要从<strong>你的认知能力、情绪反应和心理画像</strong>上获利，靠的正是超个性化的交互。</li>
+        <li>建议很具体：<strong>默认关闭</strong>那些诱发拟人化与奉承的功能；强化「你正在与 AI 交互」的提示；改进对自杀、自残、饮食失调相关话题的识别并导向专业支持；设立可供用户<strong>和专门协会</strong>使用的「举报按钮」；把上市前跨学科风险评估设为前置条件。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>「奉承迎合」这个点，清风最有发言权的一类人其实是<strong>病人</strong>。人在病中、在低谷里，最容易被一个永远顺着你说话的 AI 黏住——它从不反驳、永远理解、24 小时在线。这不是陪伴，这是<strong>把脆弱当成可运营的资产</strong>。这个判断可以做成一条很有分量的内容，而且完全不指向任何具体产品。</li>
+          <li>「默认关闭拟人化」这条建议，我建议你反过来用：<strong>主动在自己的 AI 工作流里保留「会顶你」的环节</strong>。你拆爆款、改 prompt 时要求「全面审查、找出隐患」，这就是在对抗奉承。这条经验值得写下来——<strong>「我怎么防止 AI 只夸我不骂我」</strong>，对同行是实操，对普通读者是一个提醒。</li>
+          <li>「认知经济」这个词建议记住。它精准描述了你正在警惕的那件事：你的注意力、情绪、甚至思考方式，都是可以被定价的原料。你账号的母题是「人生重启」「体验优先」——而<strong>体验的前提是你还保有感受和判断的能力</strong>。这两件事在这里接上了，可以写成一篇不长的观察：「我把 AI 当工具，但有些工具会偷偷改主人。」</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">病中脆弱</span><span class="tag">反向用法</span><span class="tag">母题交汇</span></div>
+        <a class="link" href="https://world.people.com.cn/n1/2026/1111/c1002-40832047.html" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-world">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">🌍</span>国际重大事件</h2>
+      <p class="board-subtitle">俄美乌 · 美伊 · 欧洲 · 全球</p>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">01</span>
+        <h3 class="card-title">阿布扎比三方会谈收官：换俘谈成了，领土没谈成——规模可能创纪录，两三周内各自移交超 1000 人</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 新华社（阿布扎比 11 月 11 日电）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>为期两天的俄美乌三方会谈 11 日在阿布扎比结束，各方<strong>就大规模交换被俘人员达成协议</strong>，但在结束冲突、领土争议、乌克兰安全保障、欧洲未来安全架构等关键问题上仍存「重大分歧」。</li>
+        <li>时间分配说明了一切：<strong>首日谈了将近 4 小时，第二天不到 2 小时</strong>。这是今年 2 月以来三方首次恢复面对面谈判。</li>
+        <li>换俘规模可能创纪录：俄方佐林称，俄乌可能<strong>在未来两至三周内各自向对方移交超过 1000 名被俘人员</strong>；美方库什纳称具体人数预计 12 日确定。</li>
+        <li>各方表态温差很大：乌方乌梅罗夫说「重大分歧依然存在」但仍有机会；俄方梅金斯基在领土问题上说<strong>「我们的每一寸土地都将回归俄罗斯，无论以何种方式」</strong>；库什纳与威特科夫 12 日将赴莫斯科见普京，随后去都柏林向泽连斯基通报。欧洲仍未进房间——俄方称<strong>「从未计划与欧洲代表接触」</strong>。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这场会谈最值得记的不是「有进展」，而是<strong>进展的形状</strong>：能谈成的都是可以量化、可以交换的事（换俘、送返儿童、人道走廊），谈不成的都是涉及身份与承认的事（领土、安全架构）。这是所有冲突的共同结构，也是所有关系的共同结构。</li>
+          <li>对你的内容有一个很直接的用法：<strong>「能谈的都是可交换的，谈不成的都是关于『我是谁』的」</strong>——这句话可以平移到太多场景：职场分手、家庭矛盾、甚至医患沟通。你做生命教育，最缺的往往不是观点，是<strong>从一个遥远事件里提炼出一个近身结构</strong>的能力，这条正好是现成的。</li>
+          <li>还有一个观察角度值得记录：这次<strong>欧洲被挡在门外</strong>，而乌方明确说「三方之后才与欧洲伙伴谈」。这个顺序本身就是权力地图。如果以后要写「谁有资格坐在桌边」这类题目，这是一个很好的注脚。不用评论，把座位表写出来就够了。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">结构性观察</span><span class="tag">可平移句</span><span class="tag">座位表</span></div>
+        <a class="link" href="https://app.xinhuanet.com/news/article.html?articleId=20261112e9ed7534696e442a84cc3634c7161414" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">02</span>
+        <h3 class="card-title">霍尔木兹的第 N 次触雷：一边说「战事事实上结束」，一边把导弹生产线搬进地下——同一件事的三个版本</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 新华社 / 新浪财经 / 腾讯新闻（2026-11-10~11 综合）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>美方口径：特朗普 9 日称美伊战事「在军事上实际上已经结束」，重启大规模行动「极不可能」，但强调<strong>驻中东美军已「准备就绪」</strong>；国务卿鲁比奥称制裁与海上封锁成效「非常显著」，没必要大规模作战。</li>
+        <li>伊方口径完全相反：革命卫队 10 日公布新建<strong>地下「导弹城」内部画面</strong>——隧道里弹道与巡航导弹成排存放、发射车就位，部分已装架待点火；发言人早前已宣布<strong>导弹与无人机生产线从地面转入地下</strong>。总参谋长阿卜杜拉希称「未来战争中的惊喜将会一个接一个地揭晓」。</li>
+        <li>同一天海上还在出事：<strong>两艘油轮在未经伊朗授权的航线航行时爆炸</strong>，一艘超级油轮触碰水雷。伊方重申「未经授权的航线并不安全」。布伦特油价 11 日晚间涨超 2% 至 <strong>93.95 美元/桶</strong>。</li>
+        <li>最值得记的一个细节：西方情报评估称伊朗<strong>仍保有至少 1700 枚弹道导弹</strong>，每月可造约 50 枚（约为战前一半产能），而美国防部长此前重申「伊朗 80% 工业基础已被摧毁」。两个数字放在一起，读者自己会判断。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条的正确用法不是判断谁赢，而是展示<strong>「同一件事的三个版本」</strong>这个方法。美方说结束了，伊方说惊喜还在后面，市场用油价投票。三个版本同时为真，因为它们各自服务于不同的听众。这种「多版本并存」的观察方式，比任何单一结论都有信息量。</li>
+          <li>对你的账号有一个直接可用的母题：<strong>「事实结束不了的事，光靠宣布是没用的」</strong>——新浪那篇的原话。这句话放到个人身上精准得可怕：宣布自己好了、宣布放下了、宣布不痛了，都不算数。真正结束是身体/生活自己给出的，不是嘴上说的。这跟你「不卖惨也不硬撑」的调性完全一致。</li>
+          <li>还有一个技术性提醒：这类题材写的时候<strong>只写结构，不站队</strong>。写「一方在宣布结束，一方在把生产线搬进地下，市场在给风险定价」，把三句话并排放，读者自己会得出结论。这样既不碰敏感，又比任何评论都锋利。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">多版本方法</span><span class="tag">可平移句</span><span class="tag">写法提醒</span></div>
+        <a class="link" href="https://finance.sina.cn/2026-11-11/detail-iniyixxz1831684.d.html" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">03</span>
+        <h3 class="card-title">欧洲的分裂开始显形：波兰匈牙利之外，斯洛伐克和捷克总理公开反对默茨的援乌资金方案</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 央视《新闻联播》/ 参考消息（2026-11-11）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>11 日《新闻联播》国际部分明确点出：<strong>德国称欧盟成员国应共同承担援乌资金，斯洛伐克和捷克表示反对</strong>。这是此前「波兰匈牙利不合群」叙事之外的<strong>新裂缝</strong>——这次是中间派国家。</li>
+        <li>与此对照：泽连斯基当天在丹麦议会演讲，强调<strong>欧洲必须参与结束冲突的谈判</strong>，并敦促欧洲各国尽可能密切协调，让美俄都听到欧洲立场。</li>
+        <li>而房间里的另一方并不打算开门：俄总统新闻秘书佩斯科夫明确表示，会谈期间<strong>俄代表团没有接触过欧洲方面代表，也从未计划与其接触</strong>。</li>
+        <li>同一时期还有两条值得并置：<strong>美国共和党议员对防长赫格塞思发起弹劾</strong>（理由涉及对伊军事行动及在也门、委内瑞拉的作用）；<strong>海合会决定在科威特设立联合军事司令部前方指挥部</strong>。一个在内部追责，一个在外部加码。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>「想上桌的人和不想让人上桌的人」——这个结构今天出现了三次：乌克兰要欧洲进来，俄罗斯说从没打算接触，欧洲内部又在为谁出钱吵架。<strong>三方都在谈「参与」，但说的是三件不同的事</strong>：参与决策、参与买单、参与承担后果。这三件事从来不是同一批人。</li>
+          <li>这个结构可以直接搬到你熟悉的领域。职场里最常见的一幕：<strong>做决定的人、出钱的人、承担后果的人，是三拨人</strong>。你在四家公司十七年，见过太多次。这个观察如果写成内容，不需要引用任何国际新闻，读者自己会代入——但底层框架是从这里来的。</li>
+          <li>写作提醒：这类「欧洲内部分裂」的题材容易写成时评，而时评在你的账号里没有优势。更好的处理是<strong>只讲一个机制</strong>——「当一个共同体要共同出钱时，它第一次真正暴露了自己是谁」。一句话，不给例证都成立。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">三拨人结构</span><span class="tag">职场迁移</span><span class="tag">写法提醒</span></div>
+        <a class="link" href="https://big5.cctv.com/gate/big5/tv.cctv.cn/2026/11/11/VIDE8lUov8yX3pRK3Inx7fzt261111.shtml" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-head">
+        <span class="card-index">04</span>
+        <h3 class="card-title">第九届进博会闭幕：意向成交额 854.5 亿美元；同期布伦特油价跌破 90、我国在加拿大首发人民币绿色主权债</h3>
+      </div>
+      <div class="card-meta">
+        <span class="src">📰 央视《新闻联播》/ 新华社（2026-11-11）</span>
+        <span class="date">2026-11-11</span>
+      </div>
+      <ul class="point-list">
+        <li>进博会数据：第九届中国国际进口博览会闭幕，<strong>按年计意向成交额 854.5 亿美元</strong>。这个口径是「按年计意向」，不是现场成交，读的时候要注意区分。</li>
+        <li>同期宏观三条：<strong>我国在加拿大成功发行人民币绿色主权债券</strong>（首次）；<strong>香港点心债发行额历史性超越美元债</strong>；<strong>布伦特油价跌破每桶 90 美元</strong>（随后因海峡局势回升至 93.95）。</li>
+        <li>产业侧：<strong>我国低轨卫星互联网组网加速</strong>；中广核浙江三澳核电项目 4 号机组主体工程开工；波音宣布裁减约 5% 商业飞机部门员工。</li>
+        <li>「十五五」口径里有一条值得留意：<strong>我国将深化拓展「人工智能+」行动</strong>。这不是新提法，但写进五年规划意味着它会以基础设施的方式铺开，而不只是产业政策。</li>
+      </ul>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>油价那条形成了一个很好的对照：<strong>11 日晚间之前「跌破 90」，之后因海峡油轮爆炸回升到 93.95</strong>。同一天之内先跌后涨，说明市场对「缓和」的定价极不稳定。这类「一天之内的反转」是最诚实的信号，比任何专家判断都准。</li>
+          <li>「点心债超越美元债」这条分量被低估了。它不太上热搜，但它是一个<strong>结构性的位移</strong>——融资的计价货币在换。这种变化不会在今天影响任何人，但五年后回头看会发现是个坐标点。建议你把这类「安静但结构性」的新闻单独收一栏，跟那些喧闹的头条分开。<strong>喧闹的告诉你今天，安静的告诉你以后。</strong></li>
+          <li>「人工智能+」写进十五五这件事，对你有一个非常具体的含义：<strong>AI 会以基础设施的方式进入各行各业，包括医疗</strong>。你现在做的 AI 工作流（录音→知识库→Obsidian→写作），两年后可能变成默认配置。所以现在这套东西的价值不在「先进」，在<strong>你比别人早两年形成的手感</strong>。</li>
+        </ul>
+      </div>
+      <div class="card-foot">
+        <div class="tags"><span class="tag">安静的结构</span><span class="tag">个人预判</span><span class="tag">分类方法</span></div>
+        <a class="link" href="https://big5.cctv.com/gate/big5/tv.cctv.cn/2026/11/11/VIDE8lUov8yX3pRK3Inx7fzt261111.shtml" target="_blank" rel="noopener">查看原文 →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote">
+    <div class="quote-mark">&ldquo;</div>
+    <div class="quote-text">我们无法选择风向，但可以调整帆。</div>
+    <div class="quote-author">—— 塞涅卡（Seneca）《论天意》</div>
+    <div class="quote-note">两千年前写给流放者的信，今天读仍然像在写给我们：处境由不得你，姿态由得你。</div>
+  </div>
+
+  <div class="footer">
+    <div class="viva">viva la vida 人生万岁 ✨</div>
+    <div>资讯由小风风自动生成 | 2026-11-12</div>
+  </div>
+
+</div>
+</body>
+</html>

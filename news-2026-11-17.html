@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-11-17</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1c2024; --ink-2:#4a5259; --ink-3:#7b858d;
+    --line:#e5e8ec; --accent:#1f6feb; --accent-soft:#eaf2fe;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; padding:0 16px 56px; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; font-size:15px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px; margin:0 auto;}
+  header.hero{padding:38px 4px 26px; border-bottom:1px solid var(--line); margin-bottom:26px;}
+  .hero .date-line{font-size:13px; color:var(--ink-3); letter-spacing:.14em; margin-bottom:8px;}
+  .hero h1{font-size:26px; margin:0 0 8px; letter-spacing:-.01em; font-weight:700;}
+  .hero .sub{font-size:14px; color:var(--ink-2);}
+  .opening{
+    background:linear-gradient(180deg,#ffffff,#fbfcfe);
+    border:1px solid var(--line); border-left:3px solid var(--accent);
+    border-radius:var(--radius); padding:20px 22px;
+    margin:26px 0 34px; font-size:15px; color:var(--ink-2);
+    box-shadow:0 1px 3px rgba(16,24,40,.04);
+  }
+  .opening strong{color:var(--ink); font-weight:600;}
+  .board{margin:0 0 40px;}
+  .board-header{display:flex; align-items:flex-start; gap:12px; margin-bottom:18px; padding-bottom:12px; border-bottom:2px solid var(--line);}
+  .board-icon{font-size:24px; line-height:1.3; flex-shrink:0;}
+  .board-title{font-size:19px; font-weight:700; margin:0; letter-spacing:-.01em;}
+  .board-subtitle{font-size:12.5px; color:var(--ink-3); margin-top:2px;}
+  .news-card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:20px 22px; margin-bottom:16px;
+    box-shadow:0 1px 3px rgba(16,24,40,.04);
+    transition:box-shadow .18s ease;
+  }
+  .news-card:hover{box-shadow:0 3px 14px rgba(16,24,40,.07);}
+  .news-tag{
+    display:inline-block; font-size:11.5px; font-weight:600; letter-spacing:.04em;
+    padding:3px 9px; border-radius:6px; margin-bottom:10px;
+    background:var(--accent-soft); color:var(--accent);
+  }
+  .news-title{font-size:16.5px; font-weight:700; line-height:1.5; margin:0 0 8px; letter-spacing:-.005em;}
+  .news-source{font-size:12px; color:var(--ink-3); margin-bottom:12px;}
+  .news-summary{font-size:14.5px; color:var(--ink-2); margin:0 0 14px;}
+  .news-summary ul{margin:0; padding-left:20px;}
+  .news-summary li{margin-bottom:7px;}
+  .news-summary li:last-child{margin-bottom:0;}
+  .news-summary strong{color:var(--ink); font-weight:600;}
+  .suggestion-section{
+    background:#fbfcfd; border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; font-size:14px; color:var(--ink-2);
+  }
+  .sug-label{
+    display:block; font-size:13px; font-weight:700; color:var(--accent);
+    margin-bottom:9px; letter-spacing:.01em;
+  }
+  .suggestion-section ul{margin:0; padding-left:19px;}
+  .suggestion-section li{margin-bottom:8px;}
+  .suggestion-section li:last-child{margin-bottom:0;}
+  .suggestion-section li strong { display:inline; color:var(--ink); font-weight:600; }
+  .quote-box{
+    margin:44px 0 0; padding:30px 28px; border-radius:var(--radius);
+    background:linear-gradient(135deg,#1c2024,#2c3339); color:#f2f5f7;
+    box-shadow:0 6px 24px rgba(16,24,40,.14);
+  }
+  .quote-box .qmark{font-size:30px; line-height:1; color:#8fa0b0; margin-bottom:8px; font-family:Georgia,serif;}
+  .quote-box .qtext{font-size:19px; line-height:1.65; font-weight:500; margin-bottom:12px; letter-spacing:.01em;}
+  .quote-box .qauthor{font-size:13px; color:#a9b7c3; text-align:right; margin-bottom:14px;}
+  .quote-box .qnote{font-size:13.5px; color:#c3ced8; line-height:1.8; border-top:1px solid rgba(255,255,255,.13); padding-top:14px;}
+  .quote-box .qnote strong{color:#ffffff; font-weight:600;}
+  footer{
+    margin-top:38px; padding-top:20px; border-top:1px solid var(--line);
+    text-align:center; font-size:12.5px; color:var(--ink-3); letter-spacing:.02em;
+  }
+  @media (max-width:640px){
+    body{padding:0 12px 44px; font-size:14.5px;}
+    .hero{padding:26px 2px 20px;}
+    .hero h1{font-size:21px;}
+    .news-card{padding:16px 16px;}
+    .news-title{font-size:15.5px;}
+    .board-title{font-size:17.5px;}
+    .quote-box{padding:24px 20px;}
+    .quote-box .qtext{font-size:17px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="date-line">2026-11-17 · 星期二</div>
+  <h1>清风 77 每日资讯</h1>
+  <div class="sub">四大板块 · 17 条精选 · 每条都附一条能落地的建议</div>
+</header>
+
+<div class="opening">今天最值得说的一件事，不是任何一条单独的新闻，而是<strong>「同一天里三个方向同时给出同一个答案」</strong>：浙江省肿瘤医院 1060 例重离子数据里鼻咽癌排第二，说明精准放疗已经在把人从远期毒性里往外捞；而李雪健那张 26 年后"听不见也说不出话"的脸又提醒你，20 多年前那台机器捞不动人。<strong>技术在进步，但进步不溯及既往——它救的是下一个人，不是上一个。</strong>所以我们这些"上一个"，只能靠知道自己该查什么、该练什么，把时间往后拖。</div>
+<section class="board">
+  <div class="board-header">
+    <div class="board-icon">🩺</div>
+    <div>
+      <h2 class="board-title">癌症前沿</h2>
+      <div class="board-subtitle">侧重鼻咽癌 · 放疗远期毒性 · 康复实操</div>
+    </div>
+  </div>
+  <article class="news-card">
+    <span class="news-tag">放疗技术边界</span>
+    <h3 class="news-title">1060 例重离子数据：鼻咽癌排第二（近 160 例），耳蜗、腮腺、海马体受照剂量明显下降——但咽鼓管这一关过不去</h3>
+    <div class="news-source">来源：杭州网 / 浙医在线（2026-11-12，浙江省肿瘤医院头颈放疗科金厅副主任医师专访）</div>
+    <div class="news-summary">
+      <ul>
+        <li>华东地区首台国产碳离子系统（全国第 3 台）2025-02 在浙江省肿瘤医院启用，600 多天累计治疗 <strong>1060 例以上</strong>，按病种排鼻咽癌第二、接近 <strong>160 例</strong>。实测物理参数对比显示，相比常规光子放疗，重离子在<strong>耳蜗、腮腺、海马体</strong>三处受照剂量明显下降。</li>
+        <li>金厅医生解释了两层机制：一是影像诊断（"侦察兵"）现在能靠 MRI 确认肿瘤就是 2cm，高剂量区就是 2cm；20 多年前只能靠临床表现推测，猜成 6cm，高剂量区被迫 6cm。二是照射角度，过去二维放疗左右对穿各 35 单位，现在调强可 9 个角度，TOMO 可 50 多个角度，单角度剂量摊薄。</li>
+        <li>重离子再进一步：布拉格峰让能量在肿瘤位置"引爆"，穿出时迅速回落到低水平；生物学效应是常规射线的 <strong>2–3 倍</strong>，能杀伤乏氧癌细胞、打断 DNA 双链——这一条质子也没有。</li>
+        <li>但作者写清了边界：听力损伤分两型。<strong>感音性耳聋</strong>涉及耳蜗和听神经，一旦重度受损<strong>永久不可恢复</strong>，而鼻咽部肿瘤与耳蜗一般有 1cm 以上距离，重离子能显著降剂量；<strong>传导性耳聋</strong>涉及中耳和咽鼓管，这两处贴肿瘤太近、必须留在高剂量区，<strong>重离子改善有限</strong>——而这恰恰是放疗后听力下降更常见的那一型。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你是"看清自己站在哪一段技术史上"。你 2022 年做的是 IMRT 光子 + 碳离子加量，已经比李雪健那代人的二维对穿好一个量级，但比现在的纯重离子方案仍有差距——这既是事实，也不必后悔，因为你当时做的已是当时最优。</li>
+        <li>真正可用的动作：<strong>下次复查把"听力"当成一项独立指标来查，而不是"顺便问问"。</strong>具体说：纯音测听 + 声导抗。前者查感音性（耳蜗/听神经），后者查传导性（中耳/咽鼓管）。你已置管，中耳积液这条线要单独盯。</li>
+        <li>给自己的判断标准：如果出现<strong>单侧耳鸣加重 + 看电视要调大音量 + 嘈杂环境听不清对话</strong>三件里有两件，就别等年度复查，直接挂耳鼻喉做测听。听力是少数"越早干预越能保住"的功能项。</li>
+        <li>一个可能需要向医生确认的点：你当年碳离子加量的靶区是否覆盖了咽鼓管周边。如果覆盖了，那你的中耳问题属于"已知代价"，重点是定期清理与置管维护；如果没有覆盖，则更该盯影像。这个答案只有你的放疗计划单能给。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">CACA 青年科学家奖</span>
+    <h3 class="news-title">中山大学肿瘤防治中心吕佳蔚获奖：化疗不是只杀肿瘤，它在"重写"免疫微环境；治疗中的风险是动态的</h3>
+    <div class="news-source">来源：中国抗癌协会官网（2026-11-16，CACA 青年科学家奖获奖感悟）</div>
+    <div class="news-summary">
+      <ul>
+        <li>吕佳蔚是中山大学肿瘤防治中心放疗科临床医生兼副研究员，师从孙颖教授，方向是"治疗驱动的肿瘤微环境演进及鼻咽癌适应性治疗策略创新"，2026-11-16 获中国抗癌协会青年科学家奖。</li>
+        <li>她提出的第一个反常识发现：<strong>化疗不只是杀伤肿瘤，它本身是重塑肿瘤微环境的驱动力</strong>——化疗可激活以<strong>先天样 B 细胞</strong>为核心抗肿瘤免疫网络，促进持久免疫应答。</li>
+        <li>由此推出一条对患者极重要的判断：<strong>预后风险不是治疗前就定死的，而是随治疗过程动态变化。</strong>所以她做的第二件事是用液体活检动态追踪——系统揭示血浆游离 EB 病毒 DNA 在全疗程中的变化轨迹，并据此开展多中心<strong>风险适应性临床试验</strong>：治疗中风险升高就加强，风险下降就可能减量。</li>
+        <li>她本人明确说明：目前是二期研究，<strong>还不足以改写指南或真正改变治疗决策</strong>，但结果足以支撑推进三期随机对照试验。这句话的分量要读懂——是"有希望"，不是"已成立"。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你没有当下的治疗动作，但有一个认知升级：<strong>你当年那份"疗程结束=风险定型"的心理账，其实算错了。</strong>风险是流动的，这也意味着"我现在 NED"和"我以后一直 NED"不是同一句话——不是要你焦虑，是要你把复查当成"重新测量"，而不是"重新审判"。</li>
+        <li>对写内容有用：<strong>"化疗居然在帮你建免疫网络"</strong>这个反常识角度，比"化疗很痛苦但要坚持"的故事高一个维度。它把化疗从"受苦"改写成"交易"——你付出毒性，换来的不只是杀伤，还有一套被激活的识别系统。这条可以做一个 30 秒口播。</li>
+        <li>如果要引用，务必带上她那句限定："二期研究，不足以改写指南"。真实感恰恰来自你敢把不确定性说出来——你的读者里有正在治疗的人，他们需要的是判断依据，不是好消息。</li>
+        <li>一个可以问自己医生的问题（如果将来需要）：<strong>我的 EBV DNA 在治疗全程的曲线是什么样的？是持续阴性，还是中途有过波动？</strong>这个数据你的病历里一定有，它比一张"治疗结束"的出院小结信息量大得多。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">放疗口腔黏膜炎</span>
+    <h3 class="news-title">31 例随机对照预实验：富氢水含漱，第 7 天黏膜显著改善，第 14 天疼痛评分下降</h3>
+    <div class="news-source">来源：Integrative Cancer Therapies（2026 年发表随机对照预实验）· 科学网博客中文解读（2026-11）</div>
+    <div class="news-summary">
+      <ul>
+        <li>研究背景数字很硬：头颈部肿瘤放疗患者中<strong>约 80%</strong> 出现口腔黏膜炎，同步放化疗者达 <strong>90%</strong>。黏膜红肿糜烂、溃疡，喝水吃饭像"吞刀片"，严重时被迫中断抗肿瘤治疗。临床上缺简单安全的辅助手段。</li>
+        <li>设计：单中心、单盲、平行分组随机对照<strong>预实验</strong>（pilot study），入组刚完成放疗/同步放化疗的头颈肿瘤患者，排除 2 个月内做过头颈手术者，最终分析 <strong>31 例</strong>（富氢水组 16 例 / 蒸馏水对照组 15 例）。</li>
+        <li>方案：纳米富氢水每次 20mL 含漱 30–60 秒，每 4 小时 1 次、每日至少 3 次，连续 <strong>14 天</strong>；对照组同等操作改用蒸馏水。以放疗结束当日为基线，第 1/3/7/14 天随访。</li>
+        <li>结果：黏膜炎方面富氢水组<strong>第 7 天即显著改善（P=0.04）</strong>，第 14 天更明显（P=0.002）；对照组直到第 14 天才出现组内轻微改善。第 14 天富氢水组<strong>疼痛评分显著下降（P=0.02）</strong>，整体生活质量统计学改善（P=0.03）。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你是"回头看"而不是"现在用"——你的急性黏膜反应期已经过去四年多。它真正的价值在于：<strong>如果将来需要二次放疗（挽救性再程放疗），这是目前成本最低、风险最小的一个候选手段。</strong>把它记进你的健康档案备用。</li>
+        <li>必须如实说的局限：<strong>31 例、单中心、单盲、预实验</strong>。单盲意味着受试者不知道分组但医生知道，存在主观偏倚；样本量小到只能算"信号"，不能算"结论"。任何把它说成"富氢水能治口腔溃疡"的转述都过度了。</li>
+        <li>对内容有价值的角度：<strong>"吞刀片"这个患者自述词</strong>，比任何医学描述都更能让没经历过的人懂。你写过放疗的痛，但"喝水像吞刀片"这种具象，是没病的人唯一能抓住的把手。可以单独做一条"放疗最疼的不是肿瘤，是喝水"。</li>
+        <li>日常仍在用的同类逻辑：你现在每天餐后冲牙、每 3 个月涂氟，本质也是"用极低成本的小动作，换一个高风险并发症不发生"。这条研究和你的习惯是同一套思路——<strong>放疗后的长期管理，靠的不是大招，是把便宜的小事做到不中断。</strong></li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">运动处方</span>
+    <h3 class="news-title">运动从"生活建议"变成"治疗支柱"：肠癌 RCT 证实降低复发、提升生存，且能放大放化疗与免疫治疗应答</h3>
+    <div class="news-source">来源：网易健康 / 学术综述编译（2026-11，引随机临床试验与荟萃分析）</div>
+    <div class="news-summary">
+      <ul>
+        <li>一项随机临床试验给出确定性证据：肠癌患者在抗肿瘤治疗后坚持运动，<strong>复发风险更低、生存概率更高</strong>；乳腺癌、前列腺癌的观察性研究也发现类似生存获益。这推动运动从"可选的生活建议"进入癌症主流治疗视野。</li>
+        <li>机制层面：动物与人体研究提示，运动可<strong>改善肿瘤供氧、激活抗肿瘤免疫细胞</strong>，从而增强化疗、放疗、免疫治疗的应答效果。这解释了一个反直觉的现象——运动不是治疗之外的保养，它在改变治疗本身的效率。</li>
+        <li>缓解<strong>癌因性疲乏</strong>是运动的强项：荟萃分析表明适度运动对抗治疗相关乏力的效果<strong>优于药物与补剂</strong>，同时改善情绪、减轻关节不适。</li>
+        <li>剂量标准（美国癌症协会）：每周累计 <strong>150 分钟中等强度</strong> 或 75 分钟高强度运动，加<strong>两次力量训练</strong>。关键提示是"动起来比动多少重要"——短时散步也好过完全不动，运动量可随治疗周期灵活调整。原文也提醒：肿瘤患者有独特风险（免疫力下降、术后禁忌、放疗皮肤损伤），普通健身教练难把握，建议找肿瘤康复专科医师或理疗师定制。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条最适合你现在做，因为它<strong>没有新药、没有新设备、不花钱、今天就能开始</strong>。而且你有一项别人没有的底子：2023 年学过八段锦、禅修冥想到现在还在做——这说明你不是"运动型"，你是"仪式型"，那就别去健身房，用你已有的仪式感来装载运动。</li>
+        <li>具体到可执行：<strong>150 分钟拆成每天 21 分钟</strong>，比"每周三次一小时"更容易不中断。你现在的问题不是强度不够，是持续性。21 分钟 = 一套八段锦（约 12 分钟）+ 快走 9 分钟，或者反过来。</li>
+        <li>力量训练那两次要当真：放疗后你的颈部纤维化、张口受限是"组织在缩短"，抗阻训练对维持肌肉量和骨骼是唯一有效手段。初期不用器械——弹力带做划船、靠墙静蹲，各两组就够。</li>
+        <li>一条自我提醒：你有唾液腺全毁、随身带水的限制，<strong>运动补水要提前而不是口渴才喝</strong>。别在不能喝水的场合安排运动。另外放疗区皮肤（颈部）避免暴晒和摩擦，户外快走记得护颈。</li>
+      </ul>
+    </div>
+  </article>
+</section>
+<section class="board">
+  <div class="board-header">
+    <div class="board-icon">📐</div>
+    <div>
+      <h2 class="board-title">现代折纸</h2>
+      <div class="board-subtitle">科研前沿 · 展览现场 · 设计方法论</div>
+    </div>
+  </div>
+  <article class="news-card">
+    <span class="news-tag">设计方法论</span>
+    <h3 class="news-title">哈佛 + DeepMind 的折纸 AI 论文：17 个折痕的铰链选择有 4¹⁷ 种组合，"先放松后取整"的做法只成功一半</h3>
+    <div class="news-source">来源：arXiv:2611.17196（2026-11-12 提交）· 作者 Lucy Liu、Leon M. Kamp、Katia Bertoldi、L. Mahadevan（哈佛等）</div>
+    <div class="news-summary">
+      <ul>
+        <li>这是一篇"用 AI 设计折纸"的论文，但它问了一个折纸人一眼就懂的问题：<strong>每一道折痕到底该做成什么类型的铰链？</strong>作者设定每张纸几何固定，用双层优化框架决定 4 种离散铰链类型分别放在哪一道折痕上。</li>
+        <li>核心数字揭示了一个巨大的"落地鸿沟"：连续松弛优化在 <strong>97% 的算例里都能解出来</strong>，但一取整到真实的离散设计，最终成功只有<strong>一半</strong>。也就是说——算法说"我算出来了"，纸说"不，你算的是个假东西"。</li>
+        <li>作者找到了极简的解法：只要在初始化时<strong>整体偏向"硬、平"的铰链</strong>，成功率就从 <strong>49% 提到 69%</strong>，且不增加任何计算量、不改变优化过程。更强的一招是在外层损失里直接惩罚"挫败感（frustration）"和"松垮（floppiness）"，成功率推到 <strong>78%</strong>。</li>
+        <li>结论很有意思：机械设计的损失地形里存在<strong>物理上真实存在、但对离散化不稳健的"坏盆地"</strong>。这些坏盆地有可辨认的物理特征——挫败和松垮。只要盯住这两个特征，哪怕只是加个初始偏置，也能绕开它们。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条是给你这种"手上有功夫"的折纸人看的，不是给搞算法的看的。它其实用数学语言重述了一条老经验：<strong>折得动不等于折得住。</strong>你折过那些"算得通、折出来却软塌塌"的模型吗？这篇论文把那种软塌叫作 floppiness，并且证明它是可以被提前识别的。</li>
+        <li>"先偏向硬铰链"这条启发可以直接搬到手动设计：<strong>新结构起步时，先把关键折痕按"硬折"处理（压死、湿折定型、加衬），确认几何自洽之后，再回头把不需要受力的折痕放松。</strong>这是从"最优"退到"先可行"，正好是你从 0 到 60 分那条效率论。</li>
+        <li>一个可以真正动手的实验：拿你手上一个折起来会塌的模型，找出它"塌"的地方，问一句——<strong>那里的折痕是太软了，还是周围的折痕在互相"对着干"（frustration）？</strong>如果是后者，改铰链没用，得改构型。这个区分，就是这篇论文最实用的部分。</li>
+        <li>落地难度说清楚：<strong>零门槛理解，高门槛复现</strong>。要复现得会 Python + 自动微分 + 会用相关折纸仿真库。但作为"设计判断"来吸收，一篇摘要就够——你已经具备读懂它的全部直觉。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">上海展览 · 就在本地</span>
+    <h3 class="news-title">REVELATIONS CHINA 后天开幕：42 国 200 位艺术家、1000 件作品，就在上海展览中心，离你家不远</h3>
+    <div class="news-source">来源：千龙网 / 南方企业新闻网 / 上海公共艺术协同创新中心（2026-11-13 至 11-16）</div>
+    <div class="news-summary">
+      <ul>
+        <li>首届 REVELATIONS CHINA 国际工艺创新博览会 <strong>2026-11-19 至 11-23 在上海展览中心</strong>举办，展出面积 5500 平方米，汇聚 <strong>42 个国家 200 余位艺术家、逾 1000 件作品</strong>。主办方是法国艺术工会（Ateliers d’Art de France）、中国工艺美术学会、阁爱文化（Global ACE）。</li>
+        <li>结构性变化：自本届起，源自巴黎的 Révélations 国际工艺创新双年展正式确立<strong>"巴黎—上海"双城办展格局</strong>，并纳入第八届上海国际艺术品交易周四大艺术博览会核心矩阵（与西岸艺博会、ART021、上海青年艺博会并列）。</li>
+        <li>和折纸最相关的是"趋势原力"特展<strong>《与古为徒，以技为艺》</strong>（曹丹策展，15 位中国当代艺术家）。官方介绍里有一句话值得抄下来：<strong>"纸张可以通过无数针孔显现地貌，银器能够呈现织物般的褶皱，石头则留住了旧日工具的形状与磨损"</strong>——纸如何获得空间，正是折纸要回答的问题。</li>
+        <li>公众可参与的板块：PACC 联合打造的非遗美育创意工坊（绒花、皮艺花卉胸针、彩色蜡染丝巾、植鞣皮小马、绳艺胸针）；"全城艺动 Craft & City"联动 PSA 当代艺术博物馆、上海玻璃博物馆、SHANGHAI TANG 上下等十余家空间；另有 L’ÉCOLE 珠宝艺术中心讲座《呼之欲出：从平面到立体》。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这是今天最该立刻做的一件事：<strong>11 月 19–23 日，上海展览中心，你人在普陀，通勤成本几乎为零。</strong>五年一遇级别的国际工艺展首秀就在家门口，错过要等下一届（且下一届可能在巴黎）。</li>
+        <li>如果只能去半天，给一个优先级：<strong>先冲"趋势原力"特展《与古为徒，以技为艺》（纸/材料如何获得空间），再逛敦煌以外的工艺区，最后看非遗工坊的现场演示。</strong>理由是——你的创作语言是"纸与结构"，其他材质（银、石、皮）对你最大的价值不是好看，是<strong>提供跨界类比</strong>。</li>
+        <li>这件事的直接内容产出：<strong>一条"折纸人看工艺展"的 vlog 或图文。</strong>你的独特视角不是"这展好看"，是"我用折纸的眼睛看到了什么"——比如银器上的褶皱和 Vincent Floderer 的 crumpling 是不是同一件事。这种视角全上海只有你能拍。</li>
+        <li>如果时间允许，<strong>买一个工坊名额（绒花或皮艺胸针）</strong>。你在《77 种人生体验》里做过篆刻、手语、支教，手作工坊是最贴合你主线的一类体验——而且它有成品带回家，可拍。开放时间与名额建议出发前查官网/公众号确认，不要凭这篇报道的名单直接跑。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">《先进材料》· 4D 打印</span>
+    <h3 class="news-title">北京化工大学用 Miura 折纸做"会变形的电磁材料"：一次形变，从全反射切到宽带吸收</h3>
+    <div class="news-source">来源：Advanced Materials · 腾讯新闻中文报道（2026-11-14）</div>
+    <div class="news-summary">
+      <ul>
+        <li>北京化工大学张好斌教授、闵芃博士团队做了一件很折纸的事：<strong>把 Miura 折纸构型当作"电磁功能开关"</strong>。研究用拓扑 4D 打印，把可编程结构编码进带功能涂层的液晶弹性体，构建可重构电磁材料。</li>
+        <li>工艺拆解得很清楚：两种不同刺激响应的液晶弹性体墨水，一种做<strong>非活性结构框架</strong>，一种做<strong>热活性铰链</strong>；热刺激下铰链沿打印路径变形，驱动整个基底协同重构（折起来或展开）；再在聚多巴胺改性基底上喷涂 MXene 层作为"电磁功能皮肤"。</li>
+        <li>作者给了一个漂亮的比喻——<strong>"电磁结构为骨架、液晶弹性体为驱动肌肉、电磁材料为功能皮肤"</strong>。几何重构直接转化为电磁响应切换，不需要额外控制电路。</li>
+        <li>实测功能：以 Miura 构型实现<strong>从全反射到宽带吸收的可逆无缝调制</strong>；以花形"准法拉第笼"实现信号传输与电磁干扰屏蔽的可逆切换；叠加功能涂层还能做多光谱伪装。应用指向自适应微波隐身。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>别被"隐身"两个字带跑。这条对你真正有价值的地方是：<strong>Miura 又一次证明了它是"通用变形基底"而不是一个具体折法。</strong>过去几周我们看过它做承载（南科大 11000 倍自重）、做机器人关节、现在做电磁开关——同一套折痕几何，换一种物理量就是另一种功能。</li>
+        <li>这给你一个设计思路的升级：<strong>你在设计新模型时，可以问"我这张纸要调制的是什么？"</strong>是刚度、是体积、是透光、是声音？Miura 的厉害不在于它长什么样，在于它的折叠自由度可以映射到任意一个物理量上。这句话可以直接写进你的折纸课讲义。</li>
+        <li>一个可以真做的观察实验：拿一张 Miura 折纸，在灯下从完全展开到完全折起，看<strong>透光率</strong>怎么变。你会得到一条"折叠角度 → 透光"的曲线。这就是这篇论文的光学简化版，成本是一张纸和一盏灯。</li>
+        <li>如实说明：这是<strong>材料学论文</strong>，工艺门槛极高（拓扑 4D 打印 + 液晶弹性体 + MXene 喷涂），个人无法复现。它的价值是"给你一个类比"，不是"给你一个做法"。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">横向洞见</span>
+    <h3 class="news-title">把本周四条折纸论文读成一句话：所有研究都在做同一件事——「让几何干活」</h3>
+    <div class="news-source">来源：综合 arXiv:2611.17196 / Adv. Mater. 4D 电磁材料 / 南科大自锁厚板 Miura / 武大双稳态磁控机器人</div>
+    <div class="news-summary">
+      <ul>
+        <li>第一条：<strong>离散折痕设计</strong>（arXiv 2611.17196）——每一道折痕选什么铰链，决定了结构是"折得动"还是"折得住"。硬铰链先行的策略把成功率从 49% 提到 69%/78%。</li>
+        <li>第二条：<strong>Miura 做电磁开关</strong>（Adv. Mater.）——把折叠状态直接映射成电磁响应，结构自己就是开关，不需要控制电路。</li>
+        <li>第三条：<strong>自锁厚板 Miura</strong>（南科大葛锜 + 港大陆洋，Nat. Commun.）——几何互锁承担载荷，静态承载达自重 11000 倍，受压后自锁不耗能。</li>
+        <li>第四条：<strong>双稳态磁控机器人</strong>（武大李洋，Nat. Commun.）——双稳态让结构分走一部分"控制"的工作，闭合后撤掉磁场也能保持抓取，无需持续供能。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>四条并排看，一句话就出来了：<strong>让几何干活，别让控制干活。</strong>第一、第三条是"让几何承担刚度"，第二、第四条是"让几何承担决策"。所有研究都在把负担从外部（电源、传感器、算法）转移到结构本身。</li>
+        <li>这条洞见对你的折纸课有直接用处，而且是个"高阶视角"。学员通常以为折纸的难点是"折得准"；你可以告诉他们——<strong>真正的难点是"让纸自己撑住、自己锁住、自己切换"。</strong>准是入门，自持是高手。</li>
+        <li>对内容的价值：这是典型的<strong>"把四篇论文读成一句话"的能力</strong>，比逐条转述强十倍。你可以做一个"折纸周报"栏目，每周不列新闻，只给一句洞见加四条证据。这种形式在小红书上稀缺。</li>
+        <li>一句自我提醒：洞见是"横向合并"来的，<strong>不是任何一篇论文自己说的</strong>。写的时候要标清楚这是你的归纳，不是作者结论——这既是诚实，也恰恰是你的原创部分。</li>
+      </ul>
+    </div>
+  </article>
+</section>
+<section class="board">
+  <div class="board-header">
+    <div class="board-icon">🤖</div>
+    <div>
+      <h2 class="board-title">AI 领域</h2>
+      <div class="board-subtitle">好玩 · 新奇 · 实用 · 最近</div>
+    </div>
+  </div>
+  <article class="news-card">
+    <span class="news-tag">AI 应用 · 新奇</span>
+    <h3 class="news-title">高位截瘫患者"重新学会生活"：脑机接口 + AI，独立出行、购物、居家、下棋，连续任务一次连贯完成率 84%</h3>
+    <div class="news-source">来源：科技日报 / 上海证券报 / IT 时报（2026-11-16，脑虎科技"模拟人生"未来试验场）</div>
+    <div class="news-summary">
+      <ul>
+        <li>临床参与者小宋因车祸高位截瘫、肘部以下无法自主运动。在脑虎科技的"模拟人生"试验场里，他用自研的<strong>全植入、全无线、全功能（"三全"）</strong>脑机接口系统，围绕<strong>独立出行、居家、社交、工作</strong>四大真实场景完成连续任务。</li>
+        <li>技术链路是 BCI + AI 双核：脑机接口解"意图"，AI 大模型与智能视觉解"环境"。核心时延<strong>低于 50 毫秒</strong>。买咖啡那个场景是完整闭环——脑控输出移动意图 → 系统识别红绿灯/闸机/货架 → 辅助轮椅避障 → 联动外骨骼手套抓取 → 脑控结算。</li>
+        <li>三个数字：多设备切换任务意图识别准确率<strong>接近 100%</strong>；脑控外骨骼手套抓棋子等小物品成功率<strong>稳定在 95% 以上</strong>；出门、避障、前行等连续任务<strong>一次性连贯完成率 84%</strong>。</li>
+        <li>最值得记的是"学习速度"这一项：在真实物理世界模型的上下文理解支持下，参与者掌握购物这类新连续任务的平均训练时间从 <strong>10.5 小时缩短到 2 小时</strong>——系统把居家场景的经验迁移到了办公场景。试验场可同时容纳 20 人训练，全年预计采集约 1.8 万小时交互数据。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你有两层意义。第一层是内容的：<strong>"一个不能动的人，靠想就能出门买咖啡"</strong>——这就是《77 种人生体验》的极端形态。你的主线是"人生可以重启"，而小宋的重启比你的更彻底，也更值得被看见。</li>
+        <li>第二层更私人：你做过 33 次放疗、经历过身体不受控的阶段。这条新闻里的"意图识别准确率接近 100%"其实说了一件事——<strong>身体坏了，意图还在。</strong>这句话可以做你某篇文章的落点，不煽情，但很重。</li>
+        <li>落地难度：<strong>纯观看，无法参与</strong>（侵入式临床研究，样本极少）。但作为选题素材一流，因为画面感极强：脑控点单、机器人送餐、脑控外骨骼辅助进食——每一帧都是"未来已来"的证据，而且是中国团队。</li>
+        <li>一个必须加的冷静注脚（写内容时也建议带上）：全球植入式受试者总量<strong>不足 200 人</strong>，长期组织相容性、电极退化、医保支付都未解决。别把"84%"说成"康复了"，它准确的含义是"任务链条走通了"。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">AI 赛道 · 实用</span>
+    <h3 class="news-title">字节一次放出 21 个"专业工作台"：给新媒体创作者的那个，把海报、社媒配图、种草视频打包好了</h3>
+    <div class="news-source">来源：智东西 / 凤凰网科技（2026-11-16，豆包工作"工作台"功能上线）</div>
+    <div class="news-summary">
+      <ul>
+        <li>豆包工作上线"工作台"功能，首批 <strong>21 个专业工作台</strong>，覆盖金融投研、医生、教师、创意设计、写作、<strong>新媒体创作</strong>、法律、HR、数据分析、财务行政等场景。</li>
+        <li>逻辑和普通 AI 对话不同：每个工作台<strong>预先配好了常用 Skills、工具与插件</strong>，用户不用从头挑工具、写长提示词，选方向点"使用"就进入——本质上是<strong>垂类 Agent 应用</strong>。</li>
+        <li>和你最相关的"创意设计工作台"整合了<strong>海报设计、社媒配图、品牌视觉、种草视频</strong>等技能；启动任务后系统自动创建画布，方便对比、整理创作内容。"新媒体创作"工作台则对应内容生产流程。</li>
+        <li>除了官方 21 个，用户还能<strong>自己组合 Skills 和插件，DIY 专属工作台并分享</strong>。部分工作台可接外部连接器（如金融投研接万得、同花顺；教师接学科网）。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你的意义是省时间，而不是"又一个 AI"。你现在的痛点写得很清楚：<strong>选题方向不清、文案耗时、剪辑耗时</strong>。前两个痛点，一个配好 Skills 的工作台确实能砍掉一大半试错。</li>
+        <li>具体建议：<strong>先只试"创意设计工作台"里的社媒配图 + 海报</strong>，别一次全上。你的封面和配图是重复劳动，最值得自动化。跑一周，看它出的图能不能直接用在"清风 77"的调性上——大概率需要你给一次参考图 + 一段风格描述才像。</li>
+        <li>一个反向判断：<strong>别指望它替你写正文。</strong>你的文案护城河恰恰是"真实经历 + 结构化"，这块 AI 越帮越稀。可以让它做的是：把一段口播转成三版标题、把一篇长文拆成五条笔记提纲、把你的一段经历改成三种开头。</li>
+        <li>落地难度：<strong>零技术门槛，但需要登录字节账号</strong>（豆包工作为字节产品）。你之前明确说过不愿绑定第三方账号，那就用网页版只在需要时用、不长期挂着，风险可控。付费策略以产品页为准，先摸清免费额度再决定。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">AI 工具 · 工作流</span>
+    <h3 class="news-title">GitHub 今日榜首：ag-ui 一天涨 790 星，把 "Agent 与界面的对话协议"标准化了</h3>
+    <div class="news-source">来源：GitHub Trending 2026-11-17（TypeScript，18,832 星，今日 +790）</div>
+    <div class="news-summary">
+      <ul>
+        <li><strong>ag-ui-protocol/ag-ui</strong>：一句话定位是"AG-UI：Agent-User Interaction Protocol，把 Agent 带进前端应用"。今日新增 <strong>790 星</strong>，总星 18,832，TypeScript 项目。</li>
+        <li>它解决的问题很具体：现在每个 AI 应用都要自己发明一套"Agent 状态怎么传给界面"的方式——流式文字、工具调用、思考步骤、人工确认，每个团队造一遍。AG-UI 想把这层做成协议，让前端不用关心后端是哪个 Agent 框架。</li>
+        <li>同日榜单其他值得看的：<strong>backnotprop/plannotator</strong>（12,464★，+689）连续多日上榜，"先交计划再动手"的 Agent 工作区；<strong>kajisho5/ffmpeg-skill</strong>（6,549★，+475）42 个 FFmpeg 工具封成 MCP，本地剪视频、加字幕、改画幅、无云无 key；<strong>NVIDIA/SkillEvaluator</strong>（2,549★，+953）用来给 Agent Skill 打质量分。</li>
+        <li>另外两个信号：<strong>dream-num/univer</strong> 单日 +1878 星（"给你的产品造一个 AI Office"），<strong>elementalsouls/Claude-BugHunter</strong> 单日 +1057 星（82 个安全测试 Skill），说明"给 Agent 打包的 Skill 集合"正在成为独立品类。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>ag-ui 这条你<strong>不需要装，需要理解</strong>。它标记的是一种趋势：AI 应用正在从"对话框"变成"有界面、有状态、有人工确认环节的工作台"。你每天用的 WorkBuddy 就是这个形态——所以这条新闻其实是给你解释了自己手上这个工具在往哪走。</li>
+        <li>真正可上手的是 <strong>ffmpeg-skill</strong>（本地剪视频那条）。你的第三个痛点就是"剪辑耗时、素材太乱"。42 个 FFmpeg 工具封成 MCP 意味着：批量切片段、加字幕、统一画幅、调响度这些重复动作可以由 Agent 一次跑完，而且<strong>不需要上传素材到云</strong>——对你这种有隐私顾虑的人是加分项。</li>
+        <li>落地难度分层：<strong>ffmpeg-skill 需要一点点命令行勇气（中等）</strong>；ag-ui 是给开发者用的（高）；plannotator 你已经间接在用了（WorkBuddy 的"先出计划再执行"就是同一思路）。</li>
+        <li>一个判断供参考：今天榜单里有 4 个项目是"Skill 集合/评测/协议"，这说明 <strong>2026 年 11 月的竞争焦点已经不是模型，是"Agent 怎么被组织起来干活"</strong>。这条趋势对做内容的人很重要——你可以比别人早半步讲清"AI 不是一个聊天框，是一套分工"。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">AI 治理 · 洞察</span>
+    <h3 class="news-title">同一天三件事：欧盟顾问说"护栏不够了"，日内瓦在吵自主武器，五家 AI 巨头被起诉</h3>
+    <div class="news-source">来源：欧盟委员会新闻稿（2026-11-16）· 路透社（2026-11-16 日内瓦）· MartechAI / 路透社（2026-11-12 旧金山诉讼）</div>
+    <div class="news-summary">
+      <ul>
+        <li><strong>欧盟</strong>：首席科学顾问组与欧洲科学与新技术伦理组<strong>罕见联名发声明</strong>《AI 的下一阶段：为安全、保障与人类自主性而治理》。核心判断是 AI 变得"越来越强大、自主、嵌入日常"，<strong>"传统护栏已不足够"</strong>。四条建议里最实的一条：<strong>欧盟必须建立自己的模型评测能力，不要把这件事委托给商业开发者</strong>——别让厂商给自己判卷。</li>
+        <li><strong>日内瓦</strong>：联合国《特定常规武器公约》第七次审议大会 11-16 开幕，128 个缔约国中多数支持就"致命性自主武器系统（LAWS）"启动<strong>有法律约束力</strong>的谈判。但美国、俄罗斯、以色列反对，主张现行人道法已足够；美国提出五年、非约束性授权。联合国秘书长古特雷斯视频致辞呼吁达成有约束力文书。</li>
+        <li><strong>旧金山</strong>：非营利组织（Irreplaceable Education Fund、Public Citizen、Heat Initiative、Alliance for Secure AI）对 OpenAI、Google、Anthropic、Meta、SpaceX 的 AI 部门提起诉讼，援引加州《反不正当竞争法》，主张其商业模式构成<strong>公共妨害</strong>，要求限制前沿模型继续开发。诉状引用了几位 CEO 本人关于 AI 风险的公开表态。目前<strong>未发出任何禁令</strong>。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这三条合起来有一个非常清晰的信号，值得你单独做一期：<strong>"谁来给 AI 打分"正在成为全球最贵的政治问题。</strong>欧盟说不能让厂商自己判卷；日内瓦说不能让机器决定谁死；旧金山说不能让公司自己决定风险可接受。三个场景，同一个追问。</li>
+        <li>对你账号的连接点很直接：你的主线是<strong>生命教育</strong>。自主武器这条新闻里，人权观察那句"机器永远不应该被允许决定战场上谁生谁死"——它和你写死亡、写"活着"的文本是同一个命题的两端。你写"怕爸爸像灯一样灭了"是在说生命的重量；他们说"不能交给一行代码"也是在说同一件事。</li>
+        <li>一个内容上的提醒：<strong>不要写成"AI 很危险"。</strong>这个结论太便宜了。更有价值的角度是——<strong>所有争论的焦点都不是"AI 会不会害人"，而是"出事了谁负责"。</strong>责任归属是空白，空白才是危险的来源。</li>
+        <li>务实层面：欧盟这条对你的实际影响是"未来你用的 AI 产品可能被要求提供更透明的说明"。这不是坏消息。写作时如果要引用，务必区分三种文本性质——<strong>顾问声明（建议）、审议大会（谈判）、诉讼（指控）</strong>，三者的效力完全不同，混着写会失真。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">AI 科研 · 洞察</span>
+    <h3 class="news-title">AlphaFold 预测出一个"太离奇所以像幻觉"的蛋白质结，波兰团队去验证，结果是真的</h3>
+    <div class="news-source">来源：PNAS（2026）· 华沙大学 Joanna Sułkowska 团队，合作者 Sophie Jackson</div>
+    <div class="news-summary">
+      <ul>
+        <li>AlphaFold 给出一个结构，复杂到很多人第一反应是"这是 AI 幻觉"。华沙大学新科技中心 Sułkowska 教授团队决定去验证，结论发表在 <strong>PNAS</strong>：这个结<strong>是真的</strong>，来自厌氧肠道细菌（梭菌纲与 Tissierellia 纲）。</li>
+        <li>数学背景：蛋白质结按交叉数分类，三叶结 3₁ 是三个交叉，八字结 4₁ 是四个，而这个 <strong>8₃ 结有八个交叉</strong>——意味着要把链的末端<strong>两次</strong>穿过结构。此前的理论模型认为这在自然蛋白质形成过程中"实际上不可能"。</li>
+        <li>验证路径很硬：团队从 <strong>60 多万个</strong>已知打结蛋白里筛出这个图案，理由是它出现在相隔数百万年进化的不同生物中——不像是 AI 编的。随后鉴定菌种、培养、分离蛋白、实验解析结构，结果<strong>与 AlphaFold 预测完全一致</strong>。他们把新家族命名为 <strong>EIGHT fold</strong>（Extraordinarily Intricate Globular Helical Tangled fold）。</li>
+        <li>更深一层意义：这表明 AlphaFold 能预测<strong>训练数据里根本没有类似样本</strong>的超复杂结构。而最大的未解问题是——<strong>一条蛋白质链怎么自己把自己打成一个八交叉的结？</strong></li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你有双倍的亲切：它是一个<strong>打结的蛋白质</strong>。你折了十七年纸，最懂"一条线怎么穿过自己"有多难。而生物学给出的答案目前是"不知道"——一个真实的未解之谜，比任何科普金句都迷人。</li>
+        <li>内容角度我建议这么切：<strong>"AI 说了一个所有人都觉得它在瞎编的答案，结果是真的。"</strong>这是纠正"AI 幻觉"偏见最好的反例。但它同样说明另一件事——<strong>AI 给的答案必须有人去核</strong>，是波兰团队把它证成了，不是 AI 把它证成了。这个双重结论才完整。</li>
+        <li>给你的折纸课一个现成的类比：8₃ 结要穿两次，而折纸里"蛇腹"和"箱形褶皱"的很多结构难点也在于<strong>纸的自穿插</strong>。你可以用"蛋白质打结"作为开场讲"为什么有些结构必须穿两次"——这个跨学科的引子会让学员记住。</li>
+        <li>落地难度：<strong>纯阅读，零门槛</strong>。原文在 PNAS，中文报道目前只有零散转述，建议直接看摘要。注意别把"EIGHT fold"翻译成"八重折叠"——它是家族命名，不是折法。</li>
+      </ul>
+    </div>
+  </article>
+</section>
+<section class="board">
+  <div class="board-header">
+    <div class="board-icon">🌍</div>
+    <div>
+      <h2 class="board-title">国际重大事件</h2>
+      <div class="board-subtitle">全局视野 · 大国内政外交 · 能源与秩序</div>
+    </div>
+  </div>
+  <article class="news-card">
+    <span class="news-tag">历史首次</span>
+    <h3 class="news-title">中俄美三国元首将在深圳首次面对面会晤——外交部定调"开创性意义"，同期 APEC 峰会 18–19 日举行</h3>
+    <div class="news-source">来源：中国外交部例行记者会（2026-11-16，发言人毛宁）· 新华社 / CGTN</div>
+    <div class="news-summary">
+      <ul>
+        <li>11-16 外交部发言人毛宁确认：<strong>这是中俄美三国元首历史上首次面对面会晤</strong>，将围绕"维护世界和平、促进大国关系战略稳定"深入交换意见，具有<strong>开创性意义</strong>。她给出的理由是：三国都是联合国创始会员国和安理会常任理事国，历史上曾并肩赢得世界反法西斯战争胜利。</li>
+        <li>时间地点：APEC 第三十三次领导人非正式会议 <strong>2026-11-18 至 19 日在深圳</strong>举行。工商领导人峰会 11-17 至 18 日先开，<strong>12 位 APEC 经济体领导人</strong>出席，参会政商及媒体超 2000 人、百余家世界 500 强。这是中国继 2001 上海、2014 北京后第三次担任 APEC 东道主。</li>
+        <li>议题线索：日媒记者追问美方称将讨论<strong>核军控与伊朗局势</strong>，毛宁的回应是"三国元首将就事关全球和平的重要问题深入交换意见"，具体议题未披露。双边会晤安排"目前没有可以提供的信息"。</li>
+        <li>同期另一条同期声：李强在马尼拉第 29 次中国—东盟峰会宣布，<strong>中国—东盟自贸区 3.0 版升级议定书将于 2026-12-01 生效</strong>，2027 年定为"中国—东盟 AI 合作年"。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条是你近期最该关注的一条国际新闻，理由是<strong>它具有"历史刻度"属性</strong>：三个核大国元首第一次坐在同一张桌子前。这种"第一次"在人的一生里不会出现太多次，而你的账号做的正是"把人生放进大时代里看"。</li>
+        <li>内容角度建议：<strong>不要做国际关系分析（那不是你的护城河），做"普通人怎么读这种新闻"。</strong>可以用的框架是——一个患过重病的人对"稳定"的理解。你比多数人更清楚，稳定的反面不是混乱，是<strong>不可预测</strong>。三个大国坐在一起，最大的产出可能不是协议，而是"可预测性"。这个角度只有你能写。</li>
+        <li>一个具体提醒：写这条务必守边界。这类题目<strong>只写已公布事实与官方表述</strong>（谁、何时、何地、外交部如何定性），不做立场推演、不做领导人性格分析、不预测结果。你的优势在"人的视角"，不在"地缘判断"。</li>
+        <li>如果要落到可执行：<strong>11-18 至 19 日留意官方通稿与新华社侧记</strong>，那两天出来的细节（有没有联合声明、有没有双边会、会谈时长）是唯一的可靠素材源。别用二手自媒体的"内幕消息"。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">霍尔木兹</span>
+    <h3 class="news-title">两艘满载油轮在海峡触雷、一艘沉没：伊朗说走了"未经授权航道"，三航母同期压境中东</h3>
+    <div class="news-source">来源：SBS 中文（引伊朗 IRNA）· 澎湃 / 财新综编（2026-11-16）· 央视《中国新闻》</div>
+    <div class="news-summary">
+      <ul>
+        <li>一艘运油轮在霍尔木兹海峡触雷后<strong>起火沉没</strong>，是两艘触雷满载油轮中的一艘，其中一艘载油量<strong>超过 200 万桶</strong>。伊朗官媒 IRNA 引革命卫队海军说法：涉事船只使用了<strong>未经授权的航道</strong>，并关闭船舶识别与追踪系统试图避开监察；另有两艘船在遭遇同类事故前放弃穿越、折返波斯湾。</li>
+        <li>军事态势：美军"罗斯福"号航母预计周一抵中东，与"布什"号、"华盛顿"号形成<strong>罕见的三航母战斗群</strong>，配套 20 余艘舰艇支撑对伊朗港口封锁。伊朗外交部表态<strong>排除暂停铀浓缩</strong>的可能、拒绝在战争结束前让 IAEA 核查人员进入受损核设施；副外长称美伊"仍处战争状态"，要求美方提供永久停战保证。</li>
+        <li>经济侧出现一组反向数据：IEA 月报预计随着海湾出口恢复，<strong>全球石油市场第四季度将恢复供应过剩、规模达 170 万桶/日</strong>；油价在 88 美元附近交投，市场在军事升级与供应宽松之间异常冷静。</li>
+        <li>同期外溢：胡塞武装称以弹道导弹袭击利雅得哈立德国王机场与金融中心、击落沙特 CH-4 无人机；也门南方武装撤出曼德海峡附近地区。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条的关键不在"打起来了"，在<strong>"两套叙事又出现了"</strong>——和一週前同一个模式：伊朗在数航道（哪条合法、哪条布了雷），美军在数航母（三艘压境）。同一片海，两套计数方式。这是国际板块最高级的写法，你已经在用了，可以固化成方法。</li>
+        <li>另一个更值得注意的反差：<strong>三航母压境的同时，IEA 说第四季度供应过剩 170 万桶/日。</strong>军事升级与油价冷静并存，说明市场认为"打不起来"或者"打了也不影响供应"。这个矛盾本身就是最好的观察点——<strong>当市场和军舰给出相反信号时，通常其中一个是错的。</strong></li>
+        <li>对你账号的连接：你的读者大多不关心地缘政治，但他们关心<strong>油价、物价、生活成本</strong>。这条可以落到"一个上海普通家庭该关心什么"——不是航母，是加满一箱油多少钱、快递会不会涨。把大事件翻译成生活账本，是你的强项。</li>
+        <li>事实纪律：这条的多方信源里，<strong>船只触雷细节只有伊朗官媒单方面说法</strong>，载油量、航道合法性都来自 IRNA。转发时务必标"伊方说法"，不要说成既定事实。这是能保住你内容可信度的细节。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">一份草案</span>
+    <h3 class="news-title">美方草案要求乌克兰让出顿巴斯：基辅称面临"严峻选择"，欧洲要求"修改"，但要求"必须入席"</h3>
+    <div class="news-source">来源：美联社、路透社（2026-11-15 至 11-16）· 法新社经 France 24 · 塔斯社</div>
+    <div class="news-summary">
+      <ul>
+        <li>美联社取得的草案显示，结束俄乌战争的方案<strong>要求乌克兰让出顿巴斯</strong>。基辅方面称面临"严峻选择"，并公开表示存在<strong>失去美国支持的风险</strong>；欧洲盟友在数小时内集体后撤半步，要求"修改"，同时坚持欧洲必须<strong>参加美方在阿布扎比主持的乌克兰会谈</strong>。</li>
+        <li>俄方反应构成一组反击叙事：克里姆林宫称"欧洲谈判方还没联系俄方"；白宫方面放话特朗普将在华与普京会晤。另有报道称北约因内部分歧拟取消 2027 年阿尔巴尼亚峰会。</li>
+        <li>换俘在推进：阿布扎比三方会谈后，双方计划未来 2–3 周互换<strong>超过 1000 名战俘</strong>，由国际红十字会监督。但领土（克里米亚与顿涅茨克入法化 vs 乌坚持 1991 年边界）与安全架构（俄要求乌永久中立 vs 乌要类北约第五条保障）分歧仍深。</li>
+        <li>战场侧数据：乌方称已发射超 1300 架无人机袭击俄境内（创最大规模纪录）、宣称瘫痪俄超 55% 炼油产能；塔斯社称乌因港口近四个月停摆损失逾 70 亿美元；欧盟正式提议举债 <strong>450 亿欧元</strong>借给乌克兰，但德国以不支持下一轮七年预算作为筹码施压。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条最值得学的不是事件，是<strong>"所有人的表态都变成了报价"</strong>。一份草案把领土、安全保证、欧洲席位、制裁节奏全摆到同一张桌上，于是基辅要价"不能白让"、欧洲要价"必须入席"、莫斯科要价"还没人来谈"。<strong>看国际新闻，先找"谁在出价、出的是什么"。</strong></li>
+        <li>给你内容用的一个转译：这个局面很像<strong>谈判桌上的"沉没成本"困境</strong>——已经付出了这么多，现在退让等于承认之前的代价白付。你在职场那篇写过"合同到期不续签"的处理，本质是同一个心理机制：<strong>人最难接受的不是损失，是"损失没意义"。</strong>这个类比可以用在一条讲"如何体面止损"的内容里。</li>
+        <li>一个写作上的自我约束：<strong>不要预判结局。</strong>这份草案目前是"媒体取得的草案"，不是签署文件；各方的"要求修改"也可能只是谈判姿态。写的时候用"据报道/草案显示"，把不确定性留在句子里。</li>
+        <li>如果要做系列，建议做成"一张纸怎么改变一场战争"——从草案泄露 → 盟友后撤 → 换俘推进 → 欧盟举债，四条线同时走。这种"以文件为轴"的叙事，比按国家罗列清楚得多。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="news-card">
+    <span class="news-tag">经济与秩序</span>
+    <h3 class="news-title">日本三季度 GDP 年率 -0.1%，四个季度来首次负增长；美国 10 月 PPI 同比 6.5%，创近四年新高</h3>
+    <div class="news-source">来源：CGTN / 中国国家统计局（2026-11-16）· 财新 / 彭博综编 · 共同社民调</div>
+    <div class="news-summary">
+      <ul>
+        <li><strong>日本</strong>：第三季度实际 GDP 年率 <strong>下降 0.1%</strong>，时隔四个季度再次负增长。能源进口成本飙升拖累净出口，令日本央行年底加息路径出现变数，日经 225 应声下跌。共同社周末民调显示 <strong>63% 受访者不信</strong>首相的减税能抵消物价上涨。</li>
+        <li><strong>美国</strong>：10 月 PPI 同比上涨 <strong>6.5%</strong>，创近四年最高。美联储官员密集放鹰——芝加哥联储古尔斯比称通胀"正朝错误方向发展"，波士顿联储科林斯称近期可能有必要进一步收紧，堪萨斯城联储施密德称通胀仍"令人不安地"高于 2%。但财长贝森特唱反调，认为核心通胀可控、偏热读数主要来自能源供给冲击。</li>
+        <li><strong>中国</strong>：10 月规上工业增加值同比 <strong>+4.8%</strong>，装备制造业 +10.6%、高技术制造业 +17.6%，分别快于整体 5.8 和 12.8 个百分点；<strong>3D 打印设备产量 +85.9%</strong>、锂离子电池 +30%、工业机器人 +26%。1–10 月货物贸易进出口近 4.87 万亿元、同比增超 31%。10 月城镇调查失业率 5.1%。</li>
+        <li>同日另一条被忽略的数字：美国因停摆压了两个月的 9 月新增就业 <strong>11.9 万</strong>，好于预期。</li>
+      </ul>
+    </div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这三组数字放在一起，其实在说一件和你很相关的事：<strong>"物价"正在全球范围内重新变成政治问题。</strong>日本 63% 的人不信减税能抵消物价、美国 PPI 创四年新高、美联储官员集体转鹰——通胀不是统计，是选票，也是普通人每天的感受。</li>
+        <li>内容角度：<strong>"3D 打印设备产量 +85.9%"</strong> 这个数字你比谁都敏感。你手上就有 3D 打印（厚板折纸、4D 打印那些论文），而这个品类在一年内近乎翻倍——说明增材制造正在从"实验室工具"变成"量产工具"。这条可以和你折纸板块做交叉：<strong>折纸工程的下一步，可能就是 3D 打印一次成型。</strong></li>
+        <li>务实提醒：写经济类内容要极其小心口径。中国这组数据是<strong>工业增加值与进出口的同比</strong>，只有 1–10 月累计和 10 月单月两种口径，别混着用，也别拿"3D 打印 +85.9%"去推"某公司业绩好"——那是个产量增速，不是产值也不是利润。</li>
+        <li>一个可以问自己的问题（也是好选题）：<strong>当所有国家都在为"物价"焦虑时，一个癌症康复者最该焦虑什么？</strong>答案是医疗支出的确定性。你已经把复查节奏排得很稳，这本身就是对抗不确定性的方式——<strong>经济周期你控制不了，但你可以控制"哪笔钱必须先留出来"。</strong></li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<div class="quote-box">
+  <div class="qmark">&ldquo;</div>
+  <div class="qtext">我们无法选择风向，但可以调整帆。</div>
+  <div class="qauthor">—— 塞涅卡《论天意》</div>
+  <div class="qnote">第三天的同一句话，今天读出了新的层次。<strong>重离子能降低耳蜗剂量，降不了咽鼓管</strong>；<strong>一只舰母能压境，压不住油价</strong>；<strong>一份草案能摆上桌，摆不平所有人的要价</strong>。风从来不会按谁的意思吹。<strong>但帆是可以调的——查哪一项、练哪一块、写哪一句，这些全在你手上。</strong></div>
+</div>
+
+<footer>资讯由小风风自动生成 | viva la vida 人生万岁 ✨</footer>
+</div>
+</body>
+</html>

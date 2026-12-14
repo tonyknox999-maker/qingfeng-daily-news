@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 - 2026-06-20</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #f5f3f0;
+  --card: #ffffff;
+  --text: #1a1a1a;
+  --text-secondary: #555;
+  --text-tertiary: #888;
+  --shadow: 0 2px 12px rgba(0,0,0,0.08);
+  --border: #e8e6e3;
+  --cancer: #e74c3c;
+  --cancer-bg: #fef2f0;
+  --paper: #3498db;
+  --paper-bg: #eff6fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eff7;
+  --world: #27ae60;
+  --world-bg: #eefbf3;
+  --quote-bg: #faf7f2;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px 24px 32px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.page-header .date {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+.section {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border);
+}
+
+.section-icon {
+  font-size: 28px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.section-count {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-left: auto;
+  background: var(--bg);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.news-card {
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  transition: transform 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.news-card:last-child { margin-bottom: 0; }
+
+.news-card:hover {
+  transform: translateX(4px);
+}
+
+.section--cancer .news-card { border-left-color: var(--cancer); }
+.section--cancer .section-title { color: var(--cancer); }
+.section--paper .news-card { border-left-color: var(--paper); }
+.section--paper .section-title { color: var(--paper); }
+.section--ai .news-card { border-left-color: var(--ai); }
+.section--ai .section-title { color: var(--ai); }
+.section--world .news-card { border-left-color: var(--world); }
+.section--world .section-title { color: var(--world); }
+
+.news-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: var(--text);
+  color: white;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.news-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.news-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 10px 0;
+  line-height: 1.7;
+  padding-left: 34px;
+}
+
+.news-reason {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  background: var(--card);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 10px 0 0 34px;
+  line-height: 1.6;
+}
+
+.news-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding-left: 34px;
+  font-size: 13px;
+  color: #667eea;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.news-link:hover {
+  text-decoration: underline;
+}
+
+.suggestion-section {
+  font-size: 13px;
+  color: var(--text-secondary);
+  background: linear-gradient(135deg, #faf7f2 0%, #f7f2ea 100%);
+  padding: 14px 16px;
+  border-radius: 8px;
+  margin: 10px 0 0 34px;
+  line-height: 1.7;
+  border-left: 3px solid #b8956a;
+}
+
+.suggestion-section strong {
+  color: #5a3e2b;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.suggestion-section ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.suggestion-section li {
+  margin-bottom: 6px;
+}
+
+.suggestion-section li strong {
+  color: #5a3e2b;
+  font-weight: 600;
+}
+
+.quote-section {
+  background: linear-gradient(135deg, #faf7f2 0%, #f7f2ea 100%);
+  border-radius: 16px;
+  padding: 32px 28px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid #e8dcc8;
+}
+
+.quote-block {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quote-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #5a3e2b;
+  line-height: 1.7;
+  font-style: italic;
+  margin-bottom: 12px;
+  quotes: "\201C" "\201D" "\2018" "\2019";
+}
+
+.quote-text::before { content: "\201C"; color: #b8956a; font-size: 28px; }
+.quote-text::after { content: "\201D"; color: #b8956a; font-size: 28px; }
+
+.quote-author {
+  font-size: 14px;
+  color: #8b7355;
+  margin-bottom: 20px;
+}
+
+.quote-reflection {
+  text-align: left;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  padding: 16px 20px;
+  background: var(--card);
+  border-radius: 12px;
+  border-left: 3px solid #b8956a;
+}
+
+.quote-reflection strong {
+  color: #5a3e2b;
+}
+
+.page-footer {
+  text-align: center;
+  padding: 32px 20px;
+  color: var(--text-tertiary);
+  font-size: 14px;
+}
+
+.page-footer a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background: var(--card);
+  color: var(--text);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: var(--shadow);
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 640px) {
+  .page-header { padding: 28px 16px 24px; }
+  .page-header h1 { font-size: 22px; }
+  .container { padding: 16px 12px 40px; }
+  .section { padding: 18px 16px; border-radius: 12px; }
+  .section-title { font-size: 18px; }
+  .news-card { padding: 14px 16px; }
+  .news-title { font-size: 15px; }
+  .news-summary { padding-left: 0; font-size: 13px; }
+  .news-reason, .news-link, .suggestion-section { padding-left: 0; margin-left: 0; }
+  .quote-section { padding: 24px 18px; }
+  .quote-text { font-size: 17px; }
+  .section-header { flex-wrap: wrap; }
+  .section-count { width: 100%; margin-top: 8px; text-align: center; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="page-header">
+  <h1>📰 每日资讯</h1>
+  <div class="date">2026年6月20日 · 星期六 · 端午安康 世界杯晚高峰 ⚽🐉</div>
+</div>
+
+<div class="container">
+  <a href="index.html" class="back-btn">← 返回日期列表</a>
+
+  <!-- 癌症板块 -->
+  <div class="section section--cancer">
+    <div class="section-header">
+      <span class="section-icon">🩺</span>
+      <span class="section-title">癌症前沿</span>
+      <span class="section-count">4 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>FOXC2/CXCL12/CXCR4 轴：鼻咽癌放疗抵抗与骨转移的分子机制揭晓</div>
+      <div class="news-summary">6月13日发表于《Journal of Radiation Research and Applied Sciences》的研究，整合生物信息学与单细胞RNA测序技术，首次揭示了FOXC2转录因子在鼻咽癌恶性上皮细胞中特异性高表达，通过激活CXCL12/CXCR4趋化因子信号级联促进肿瘤增殖、迁移及侵袭。更关键的是，放疗可下调FOXC2表达，而FOXC2过表达可逆转放疗诱导的抑制效应——这意味着FOXC2通路是放疗抵抗的潜在机制。同时该轴还参与调控骨重建标志物，与鼻咽癌常见的骨转移密切相关。</div>
+      <div class="news-reason">关注理由：放疗抵抗和骨转移是鼻咽癌治疗失败的两大核心难题。FOXC2/CXCL12/CXCR4轴提供了全新的干预靶点，AMD3100（CXCR4拮抗剂）已有临床药物可用，联合靶向有望提高放疗疗效。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>骨健康监测</strong>：鼻咽癌骨转移是远处转移最常见部位之一，建议年度复查中加入骨扫描或脊柱MRI，尤其关注脊柱和骨盆区域</li>
+          <li><strong>放疗后遗症关联</strong>：你已完成33次放疗，FOXC2通路的发现说明放疗机制比你当时认知的更复杂——这不影响你已完成的康复，但说明定期复查不可松懈</li>
+          <li><strong> CXCR4 拮抗剂关注</strong>：AMD3100已有临床获批适应症（血液干细胞动员），未来若开展鼻咽癌联合靶向试验，值得密切关注</li>
+        </ul>
+      </div>
+      <a href="https://www.ebiotrade.com/newsf/2026-6/20260613000848106.htm" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>EP-STAR 试验：ctDNA 动态监测引领鼻咽癌风险适应性治疗新时代</div>
+      <div class="news-summary">中山大学肿瘤防治中心团队发表于《Nature》的EP-STAR临床试验，首次通过动态监测治疗过程中血浆游离EB病毒DNA的清除速度，将鼻咽癌治疗从"一刀切"固定方案升级为"风险适应性治疗"（RAT）。ctDNA清除快的患者可降级治疗减少副作用，清除慢的患者则需升级方案。该范式挑战了传统的固定疗程静态治疗模式，显著改善了患者生存结局。</div>
+      <div class="news-reason">关注理由：这是鼻咽癌治疗范式转换的里程碑。ctDNA动态监测正在从实验室走向临床标准流程，未来5年内有望成为常规。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>EB病毒DNA监测</strong>：你的复查项目中应包含血浆EBV DNA检测，这是鼻咽癌最具特异性的液体活检标志物，敏感度远超传统影像</li>
+          <li><strong>风险分层意识</strong>：未来若发现EBV DNA波动，不必恐慌——ctDNA动态清除速率才是关键指标，单次数值不具诊断意义</li>
+          <li><strong>主动询问主治</strong>：下次复查时可主动询问医生是否已采用ctDNA动态监测方案，如未采用可建议纳入</li>
+        </ul>
+      </div>
+      <a href="https://www.nature.com/articles/s41586-026-10244-w" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>NCCN 鼻咽癌指南中国版（2026）正式发布：塔戈利单抗进入一线优选</div>
+      <div class="news-summary">4月26日在广州正式发布的《美国NCCN鼻咽癌指南中国版（2026）》，由中山大学肿瘤防治中心马骏院士、孙颖教授领衔。指南首次将中国原研PD-L1抑制剂塔戈利单抗（Tagitanlimab）纳入复发/转移鼻咽癌一线优选方案。指南同时整合了EP-STAR的ctDNA动态监测策略，标志着中国鼻咽癌诊疗标准全面与国际接轨并输出中国方案。</div>
+      <div class="news-reason">关注理由：这是全球首个针对鼻咽癌的NCCN中国版指南，由中国专家主导制定，意味着中国鼻咽癌诊疗已从"跟随者"变为"规则制定者"。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>免疫治疗认知升级</strong>：塔戈利单抗已获指南推荐，即使未来出现复发/转移，一线免疫治疗选择已比2022年你治疗时丰富得多——这是医疗进步带来的底气</li>
+          <li><strong>指南更新追踪</strong>：NCCN指南每年更新，建议每年查阅最新版了解治疗方案的迭代方向，知己知彼</li>
+          <li><strong>心理建设</strong>：中国版指南的发布意味着国内鼻咽癌诊疗水平已全球领先，你所在的医疗体系就在最好的诊疗网络内</li>
+        </ul>
+      </div>
+      <a href="https://www.sohu.com/a/1012579332_121124545" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>2026 鼻咽癌诊疗深度解析：从"早期难发现"走向"精准分层与免疫联合"</div>
+      <div class="news-summary">搜狐健康发布2026年鼻咽癌全景诊疗综述：EB病毒血清学检测让无症状筛查成为可能，调强放疗（IMRT）与质子治疗精准"拆弹"，免疫治疗突破使复发/转移患者生存期显著延长。文章系统梳理了从筛查→分期→治疗→随访的全链条精准化路径，特别指出诱导化疗联合免疫的"减毒增效"策略正在改变局晚期鼻咽癌的标准治疗格局。</div>
+      <div class="news-reason">关注理由：全景式梳理适合作为年度知识更新阅读，了解你所经历的疾病领域在2026年走到了哪一步。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>年度知识更新</strong>：建议每年读1-2篇此类全景综述，了解自己疾病领域的最新标准——这是对自己身体最负责的做法</li>
+          <li><strong>唾液腺保护关注</strong>：IMRT和质子治疗已在降低唾液腺损伤方面持续进步，虽然你已完成放疗无法逆转，但关注后续技术迭代可以帮你更好管理口干症状</li>
+          <li><strong>内容创作素材</strong>：这篇综述的信息密度很高，可以提取"鼻咽癌治疗从2015→2026的十年演进"作为小红书生命教育素材，帮助更多人了解早筛价值</li>
+        </ul>
+      </div>
+      <a href="https://www.sohu.com/a/1009076754_122641838" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+  </div>
+
+  <!-- 折纸板块 -->
+  <div class="section section--paper">
+    <div class="section-header">
+      <span class="section-icon">📐</span>
+      <span class="section-title">折纸世界</span>
+      <span class="section-count">4 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>CFC 6月挑战赛"Couples"：双主题叙事的最后冲刺</div>
+      <div class="news-summary">CFC Origami 6月月度挑战主题为"Couples"（双人组），要求作品包含两个主体——可以是双心、亚当与夏娃、日与月等任何双主题组合。这是CFC持续整个月的创作挑战，距月底截止仅剩约10天。本月挑战灵感来源于Neal Elias的经典作品"Last Waltz"（最后一支华尔兹），鼓励折纸设计师探索"关系"与"对称"的叙事表达。</div>
+      <div class="news-reason">关注理由：CFC月度挑战是全球折纸设计师的固定展示平台，"Couples"主题非常适合清风做有故事感的双人作品。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>创作选题方向</strong>：以"父女"为双主题——一个大人一个小人，像你和女儿的剪影，既是折纸作品也是你账号的生命教育表达</li>
+          <li><strong>技术路线</strong>：从Neal Elias的Last Waltz入手研究双人折叠结构，他的双面具系列是Couples主题的教科书级参考</li>
+          <li><strong>截止日期</strong>：6月底截止，约10天时间，如果参与建议本周内完成设计稿，留出折叠和拍摄时间</li>
+        </ul>
+      </div>
+      <a href="https://cfcorigami.com/challenge/couples" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>OrigamiUSA Convention 2026 倒计时 33 天：纽约折纸界年度盛会</div>
+      <div class="news-summary">OrigamiUSA 2026 年会将于7月23日-26日在纽约Sheraton Times Square酒店举办，为期三天三夜。今年的三位特邀嘉宾已公布：印度折纸大师Himanshu Agrawal（大型动物装置）、美国几何折纸艺术家John Szinger（镶嵌与多面体）、荷兰折纸艺术家Jannie van Schuylenburg（星辰与实用模型）。注册已于6月1日开放，酒店协议价$239/晚。日程有重大调整：周四下午注册+晚间集体折叠，周五至周日全天课程+展览+购物。</div>
+      <div class="news-reason">关注理由：这是北美最大规模的折纸年会，是全球折纸社群的年度聚会。清风曾参加过世界折纸比赛，这届年会的嘉宾阵容覆盖了动物、几何、实用三大方向。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>参会决策</strong>：7月23-26日距现在33天，如果有赴美计划现在需立即注册和预订酒店——协议房随时可能售罄</li>
+          <li><strong>研究嘉宾作品</strong>：即使不亲自参会，也建议深入研究三位嘉宾的风格——John Szinger的镶嵌折纸技术对你"结构化思维"的人设标签是绝佳素材</li>
+          <li><strong>内容创作</strong>：可以出一期"折纸世界的三种巅峰"内容，分别解读动物、几何、实用三个方向的极致作品，展现你作为折纸深度玩家的专业度</li>
+        </ul>
+      </div>
+      <a href="https://origamiusa.org/convention-2026" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>IOIO 2026 第十一届国际折纸网络奥林匹克：参赛信息已上线</div>
+      <div class="news-summary">国际折纸网络奥林匹克（IOIO）第十一届赛事信息已在origami.expert上线。IOIO是全球折纸界最具影响力的线上竞赛，被称为"折纸奥斯卡"和"折纸奥运会"。参赛者作品将由知名折纸大师和领域专家组成的评审团进行评价。赛事官网显示，2026年赛程安排和参赛规则已发布，全球折纸爱好者可在线提交作品参赛。</div>
+      <div class="news-reason">关注理由：清风曾参加过世界折纸比赛（获14名），IOIO是另一条高含金量的竞赛路径，线上参赛门槛更低。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>复盘IOIO往届</strong>：立即去origami.expert/ioio/ioio-2026研究往届赛题和获奖作品风格，评估自己的技术定位和参赛级别</li>
+          <li><strong>选品策略</strong>：你擅长的是哪个方向？如果是设计能力，重点准备"自由设计"赛道；如果是折叠精度，重点准备"标准模型"赛道</li>
+          <li><strong>时间规划</strong>：IOIO通常秋季截止提交，现在还有3-4个月准备期——设计一个有个人风格的作品，融入"重生""生命"主题会更有辨识度</li>
+        </ul>
+      </div>
+      <a href="https://www.origami.expert/ioio/ioio-2026" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>折纸+材料科学：可编程水凝胶折纸在 Nature Materials 持续引发关注</div>
+      <div class="news-summary">折纸与材料科学交叉研究持续升温，"可编程折纸水凝胶"方向在Nature Materials等顶级期刊引发广泛关注。研究者利用折纸的几何折叠原理设计可编程变形材料，实现从纳米级到宏观尺度的可控形变。这一交叉领域正在推动软体机器人、生物医学支架、可展开太空结构等多个应用方向的突破，折纸不再只是"纸上的艺术"，而是成为材料科学的底层设计语言。</div>
+      <div class="news-reason">关注理由：折纸从纯艺术走向硬科学，清风作为深度折纸玩家，理解这一趋势对提升创作视野和内容深度都有价值。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>知识拓展</strong>：阅读几篇折纸水凝胶/折纸超材料的综述，你会在小红书内容中拥有"折纸不止是纸"的独特视角——别人讲折叠技法，你讲折叠改变世界</li>
+          <li><strong>内容选题</strong>：做一期"折纸正在改变医疗/航天/机器人"的科普内容，用你的折纸专业度+IT产品思维做跨界解读，差异化极强</li>
+          <li><strong>设计灵感</strong>：理解可编程折纸的几何原理（如Miura-ori折痕图），反过来可以启发你在纯纸折中的设计思路——跨界思维是创造力催化剂</li>
+        </ul>
+      </div>
+      <a href="https://cfcorigami.com/" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+  </div>
+
+  <!-- AI 板块 -->
+  <div class="section section--ai">
+    <div class="section-header">
+      <span class="section-icon">🤖</span>
+      <span class="section-title">AI 前沿</span>
+      <span class="section-count">5 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>DeepSeek-V4 预览版论文上线：1.6T参数MoE，百万Token推理效率革新</div>
+      <div class="news-summary">DeepSeek于arXiv发布DeepSeek-V4系列预览版论文，包含两个MoE模型：DeepSeek-V4-Pro（1.6T参数，49B激活）和DeepSeek-V4-Flash（284B参数）。核心突破在于长上下文效率——在百万Token推理场景下，V4-Pro仅需V3.2的27%单Token推理FLOP和10%的KV缓存。采用创新的注意力稀疏化架构，兼顾超长上下文与计算效率，对代码Agent和长文档分析场景意义重大。</div>
+      <div class="news-reason">关注理由：DeepSeek是中国AI的标杆，V4的百万Token+超高效率直接冲击GPT-5.5和Claude Opus 4.8的长上下文优势。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>产品经理视角</strong>：DeepSeek V4的"27%推理FLOP"意味着API调用成本可能大幅下降——作为IT产品总监，评估是否将DeepSeek接入你们的内部工具链路，成本/收益比正在快速改善</li>
+          <li><strong>效率工具</strong>：百万Token上下文可直接喂入整本合同/全部需求文档做分析，你的保理业务文档处理效率可提升一个量级</li>
+          <li><strong>内容素材</strong>：中国AI开源力量持续突破，可做一期"中国AI正在追平硅谷"的小红书内容，结合你IT产品总监的底层认知做差异化解读</li>
+        </ul>
+      </div>
+      <a href="https://arxiv.org/abs/2606.19348" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>OpenAI 协助解决18例罕见儿科疾病：AI医疗从"演示"走向"临床价值"</div>
+      <div class="news-summary">OpenAI与波士顿儿童医院、哈佛大学联合研究，使用o3 Deep Research模型重新审查376例此前未能确诊的罕见儿科遗传病案例。AI负责检索文献、关联基因与症状、对候选变异进行排序，人类专家随后审核确认。最终成功新增确诊18例，诊断率提升4.8%——这些家庭已穷尽常规诊断路径，4.8%意味着"终于有了病名和方向"。</div>
+      <div class="news-reason">关注理由：AI医疗正从"概念演示"转向"真实临床价值"——压缩搜索空间，让医生把时间花在决策而非信息检索上。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>医疗AI认知</strong>：AI不是替代医生，而是让专业判断更高效——你作为癌症康复者，未来复查时可以关注是否有AI辅助诊断工具纳入你们医院的EBV/ctDNA分析流程</li>
+          <li><strong>账号内容关联</strong>：这18个罕见病家庭的故事极具生命教育价值——"终于有了病名"意味着什么？可以做一期内容解读AI如何给绝望中的家庭带来名字和方向</li>
+          <li><strong>产品思维</strong>：作为IT产品总监，思考AI在医疗诊断流程中的"信息压缩"定位——不是替代决策者，而是让决策者更快触达关键信息</li>
+        </ul>
+      </div>
+      <a href="https://www.theneuron.ai/explainer-articles/-everything-that-happened-in-ai-today-friday-june-19-2026/" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>GLM-5.2 开源发布：MIT协议、百万Token、推理+Agent双模式</div>
+      <div class="news-summary">智谱AI发布GLM-5.2，采用MIT开源协议，支持100万Token上下文，提供两种推理模式，核心优势在编程能力和Agent（智能体）性能。在Agent Arena、Artificial Analysis、Vals AI等多个评测中表现亮眼。Unsloth提供本地运行支持（GGUF权重），大幅降低本地部署门槛。在Anthropic访问限制风波背景下，GLM-5.2被视为"主权模型"的有力替代。</div>
+      <div class="news-reason">关注理由：MIT协议意味着完全自由商用，100万Token+Agent能力+可本地部署，正在重塑开源AI生态。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>本地部署</strong>：用Unsloth的GGUF权重可在本地GPU环境运行GLM-5.2——你的自动化工作流可以不再依赖云端API，降低长期成本和数据泄露风险</li>
+          <li><strong>Agent能力</strong>：GLM-5.2的Agent模式可以用来做你的每日资讯自动化收集——设定Agent定时搜索→分类→生成，比当前方案更灵活</li>
+          <li><strong>内容素材</strong>：开源AI的"主权模型"叙事值得做一期解读——当AI成为国家战略资源，开源意味着什么？结合你IT产品总监的战略视角</li>
+        </ul>
+      </div>
+      <a href="https://lmmarketcap.com/zh/model/z-ai-glm-5-2" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>ChatGPT 全新定时任务功能上线：AI个人助理再进一步</div>
+      <div class="news-summary">OpenAI为ChatGPT逐步推送全新"Scheduled"定时任务功能，替代现有的Pulse功能。新增侧边栏专属页面统一管理任务，支持精确时间或宽泛时段指定，可发送提醒、处理周期性工作及监测事项。研究类任务支持联网检索和应用数据读取，每小时最多运行一次，长时间无交互可能自动暂停。运行速度与稳定性均获提升。</div>
+      <div class="news-reason">关注理由：ChatGPT正在从"对话工具"进化为"自主任务执行体"，定时任务是Agent化的关键一步。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>工作流整合</strong>：作为IT产品总监，可以用ChatGPT定时任务做每日项目简报自动生成、竞品动态监测、会议纪要定时整理——把重复性工作交给AI定时执行</li>
+          <li><strong>自媒体辅助</strong>：设定每日定时搜索小红书热点→生成选题建议→推送到你的邮箱，减少选题焦虑</li>
+          <li><strong>效率边界</strong>：注意"每小时最多一次"和"无交互自动暂停"的限制——复杂多步任务仍需手动驱动，定时任务适合"监测+通知"类轻量场景</li>
+        </ul>
+      </div>
+      <a href="https://the-decoder.com/chatgpt-keeps-creeping-toward-becoming-your-ai-personal-assistant-with-new-scheduled-task-controls/" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">5</span>阿里开放世界模型 HappyOyster 1.0：一句话生成可探索数字世界</div>
+      <div class="news-summary">阿里云上线可实时交互的开放式世界模型HappyOyster 1.0（快乐生蚝），基于原生多模态架构，支持多模态输入与音视频联合生成。区别于传统一次性渲染流程，HappyOyster可在生成过程中持续接收用户指令并实时响应——一句话即可生成完整、可探索、可互动的数字世界。同时火山引擎上线豆包实时语音模型3.0（Seeduplex），判停延迟缩短约250ms，复杂场景抢话比例下降40%。</div>
+      <div class="news-reason">关注理由：世界模型是AI从"生成内容"到"生成可交互世界"的跨越，HappyOyster代表了中国在这一方向的前沿探索。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>产品创新思考</strong>：作为IT产品总监，思考世界模型在金融保理场景的应用——比如生成可交互的供应链金融模拟场景，用于培训或风险评估可视化</li>
+          <li><strong>内容创作赋能</strong>：HappyOyster可以生成可探索的数字世界——未来小红书内容可能不再只是图文/视频，而是"可进入的沉浸式体验"，提前关注这一趋势</li>
+          <li><strong>语音交互</strong>：豆包Seeduplex的"边听边说边办事"能力，可以用于你的语音灵感记录工作流——实时语音转文字+Agent执行，比你当前的录音卡方案更高效</li>
+        </ul>
+      </div>
+      <a href="https://ai-bot.cn/daily-ai-news/" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+  </div>
+
+  <!-- 国际板块 -->
+  <div class="section section--world">
+    <div class="section-header">
+      <span class="section-icon">🌍</span>
+      <span class="section-title">国际视野</span>
+      <span class="section-count">4 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>美伊14点备忘录全文公布：永久停火、海峡重开、3000亿美元重建伊朗</div>
+      <div class="news-summary">6月19日，美伊谅解备忘录正式签署生效，14点备忘录全文公布：永久停火、霍尔木兹海峡重新通航（约700艘船已驶出）、60天谈判窗口期开启。伊朗宣布霍尔木兹海峡通行新规——提前48小时提交申请即可通行。特朗普要求60天内达成最终协议。但瑞士会谈已取消，因以军持续袭击黎巴嫩，伊朗推迟赴瑞士行程。俄方愿与欧洲谈判但要求对方改变态度。</div>
+      <div class="news-reason">关注理由：中东局势出现实质性转折，永久停火+海峡重开将直接影响全球油价和供应链。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>内容创作关联</strong>：美伊从对抗到签署备忘录——"60天窗口期"本质上是"给和平一个期限"。可关联你的"人生重启"主题：你也给过自己时间窗口——9次化疗33次放疗是"战斗窗口"，2022年5月之后是"重启窗口"</li>
+          <li><strong>生命教育视角</strong>：永久停火听起来很美好，但"60天谈判窗口"意味着不确定性仍在——这像极了癌症康复后的"定期复查窗口"，每一次复查都是一场微型谈判</li>
+          <li><strong>全局视野</strong>：海峡重开→油价下行→国内成品油价已两连降（92号重返7元），这些连锁反应值得在内容中做"蝴蝶效应"式解读</li>
+        </ul>
+      </div>
+      <a href="https://finance.sina.com.cn/headline/2026-06-20/doc-iniczanf9035810.shtml" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>世界杯"晚高峰"：70分钟后5球连环炸，加拿大6-0创纪录</div>
+      <div class="news-summary">6月19日世界杯进入白热化阶段——巴西3-0海地、摩洛哥1-0苏格兰、美国2-0澳大利亚。此前加拿大6-0横扫卡塔尔（B组）、瑞士4-1波黑、墨西哥1-0韩国（韩国门将接球脱手送礼）。英格兰4-2克罗地亚、法国3-1塞内加尔、德国7-1库拉索、挪威4-1伊拉克。媒体总结："70分钟后5球连环炸，世界杯等来'晚高峰'"。足彩一周卖出68亿元。</div>
+      <div class="news-reason">关注理由：世界杯进入小组赛第二轮收官阶段，进球潮引爆全球热度，大比分频现。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>内容创作关联</strong>：世界杯的"晚高峰"——70分钟后5球连环炸，像不像人生的"下半场爆发"？结合你"重启人生"的IP，做一期"人生的下半场才是进球高峰"主题内容</li>
+          <li><strong>亲子视角</strong>：和12岁女儿一起看世界杯，是高质量的亲子时光——可以出一期"和女儿看世界杯聊人生"的Vlog选题</li>
+          <li><strong>韩国门将失误</strong>：墨西哥1-0韩国的唯一进球来自韩国门将接球脱手——"一个失误决定一场比赛"。可关联"抗癌路上一个小决定可能改变全局"的生命教育内容</li>
+        </ul>
+      </div>
+      <a href="https://www.sportingnews.com/uk/football/news/world-cup-results-2026-updated-scores-today-yesterday-2026/0aac196507c2f55a95cff893" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>美联储连续第四次维持利率不变，国际金价失守4200美元</div>
+      <div class="news-summary">美联储今年连续第四次宣布维持利率不变，但释放鹰派信号，预期未来会有加息操作。受此影响国际金价惊魂跳水，失守4200美元/盎司，国内金饰克价破1300元。同时香港《2026年世界竞争力年报》排名升至全球第二，创2019年以来新高。北约防长发表罕见声明：将升级核军备并完善相关规划。国内成品油价年内首次两连降，92号汽油重返7元时代。</div>
+      <div class="news-reason">关注理由：美联储利率决议直接影响全球资产定价，黄金跳水+油价下降形成双重信号。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>金融专业视角</strong>：作为海尔金融保理IT产品总监，美联储鹰派信号意味着资金成本可能再度上升——保理业务的风控模型和资金定价需要预留加息缓冲区间</li>
+          <li><strong>黄金跳水关联</strong>：金价从高点回落≠趋势反转——如果关注个人资产配置，这是观察而非操作的窗口期，不追高也不抄底</li>
+          <li><strong>内容素材</strong>：北约升级核军备+美联储鹰派——"不确定性才是唯一确定的事"。可关联你的存在主义阅读（海德格尔/加缪）：在不确定中如何自洽地活着</li>
+        </ul>
+      </div>
+      <a href="https://finance.sina.com.cn/headline/2026-06-20/doc-iniczanc0939316.shtml" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>端午节+高考查分+AI写作涌入：多重社会节点叠加的周末</div>
+      <div class="news-summary">这个周末叠加了多重社会节点：端午假期出游规模同比增长4%，毕业游和龙舟赛成为热点；高考查分正在进行中，1290万考生家庭迎来"命运揭晓"时刻；端午档首日电影票房突破2亿，上映数量创近十年同期新高；同时"AI写作涌入市场"引发热议——'人'的信任和感动何处安放？阿联酋批准新规禁止15岁以下儿童使用社媒。日本宣布7月1日起上调外国人入境签证费用5倍。</div>
+      <div class="news-reason">关注理由：端午节+高考查分+AI写作争议，三个维度都和清风的内容赛道高度相关。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>父亲视角内容</strong>：高考查分正在进行——作为12岁女孩的父亲，你还有6年将面对这一刻。可以做一期"等女儿高考查分那天，我想对她说的话"的预见性内容，情感共鸣极强</li>
+          <li><strong>AI写作 vs 真实感动</strong>：你的账号核心竞争力就是"真实"——AI写作涌入反而让你的"真人真事真感受"更稀缺。可做一期内容直接回应："为什么我不用AI写我的故事"</li>
+          <li><strong>端午+生命教育</strong>：端午节纪念屈原——"路漫漫其修远兮"——可关联你的"重启人生"主题：人生路上的漫长求索，不需要一步到位，但需要一直在路上</li>
+        </ul>
+      </div>
+      <a href="https://www.yyxw.com/" class="news-link" target="_blank">🔗 原文链接</a>
+    </div>
+  </div>
+
+  <!-- 哲学家金句 -->
+  <div class="quote-section">
+    <div class="quote-block">
+      <div class="quote-text">生命不是等待暴风雨过去，而是学会在雨中跳舞。</div>
+      <div class="quote-author">—— 维维安·格林（Vivian Greene）</div>
+    </div>
+    <div class="quote-reflection">
+      <p><strong>为什么选这句话：</strong></p>
+      <p>这周末信息密度极高——世界杯"晚高峰"5球连环炸、美伊60天谈判窗口、端午龙舟赛、高考查分、金价跳水、AI写作争议……如果把它当作"暴风雨"，你会焦虑于"怎么这么多事"；但格林的这句话换了个视角：<strong>不是等它过去，而是在混乱中找到节奏。</strong></p>
+      <p><strong>和你的关联：</strong></p>
+      <p>清风，你比任何人都懂这件事。9次化疗33次放疗的时候，你不可能"等暴风雨过去"——那样会等到绝望。你做的是在暴风雨里"跳舞"：带女儿去海边种夏天、报戏剧演员班、去折纸比赛、学脱口秀、去殡仪馆做志愿者。你就是在雨中跳舞的人。</p>
+      <p>世界杯的"70分钟后5球连环炸"也是同一个道理——前70分钟看似平静，真正的进球潮在最后20分钟。你的"重启人生"也是如此：2022年5月结束治疗不是"暴风雨过去了"，而是你开始"在雨中跳舞"的起点。77种人生体验挑战，就是你编的那支舞。</p>
+      <p><strong>给清风的一句话：</strong>这个周末，不用把所有信息都消化完。挑一两条"值得跳的雨"，就够了。</p>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <p>viva la vida 人生万岁呀 ✨</p>
+    <p>清风 77 · 重启人生 · 每日资讯</p>
+    <p style="margin-top:8px;opacity:0.6;">2026-06-20 17:40 自动生成</p>
+  </div>
+</div>
+
+</body>
+</html>

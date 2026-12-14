@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-07-06</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.7;
+  padding: 20px;
+}
+@media (prefers-color-scheme: dark) {
+  body { background: #0f172a; color: #e2e8f0; }
+}
+.container { max-width: 800px; margin: 0 auto; }
+header {
+  text-align: center;
+  padding: 40px 20px;
+  margin-bottom: 30px;
+}
+header h1 {
+  font-size: 2em;
+  font-weight: 800;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+header .date {
+  font-size: 1.1em;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+header .motto {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #6366f1;
+  font-style: italic;
+}
+.section {
+  margin-bottom: 40px;
+}
+.section-title {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid;
+}
+.news-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  border-left: 4px solid;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  transition: box-shadow 0.2s;
+}
+@media (prefers-color-scheme: dark) {
+  .news-card { background: #1e293b; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
+}
+.news-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.news-card h3 {
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+.news-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.news-card h3 a:hover { color: #6366f1; }
+.news-card .summary {
+  color: #475569;
+  margin-bottom: 12px;
+  line-height: 1.8;
+}
+@media (prefers-color-scheme: dark) {
+  .news-card .summary { color: #94a3b8; }
+}
+.news-card .source {
+  font-size: 0.9em;
+  color: #94a3b8;
+}
+.news-card .source a {
+  color: #6366f1;
+  text-decoration: none;
+}
+.news-card .source a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #f0fdf4;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-top: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  .suggestion-section { background: #1a3a2a; }
+}
+.suggestion-section strong {
+  color: #16a34a;
+}
+@media (prefers-color-scheme: dark) {
+  .suggestion-section strong { color: #86efac; }
+}
+.suggestion-section ul {
+  margin: 8px 0 0 20px;
+  padding: 0;
+}
+.suggestion-section li {
+  color: #166534;
+  margin-bottom: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  .suggestion-section li { color: #bbf7d0; }
+}
+.philosopher {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 40px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+@media (prefers-color-scheme: dark) {
+  .philosopher { background: linear-gradient(135deg, #422006, #451a03); }
+}
+.philosopher .quote {
+  font-size: 1.1em;
+  font-style: italic;
+  margin-bottom: 16px;
+  line-height: 1.8;
+  color: #92400e;
+}
+@media (prefers-color-scheme: dark) {
+  .philosopher .quote { color: #fde68a; }
+}
+.philosopher .source {
+  font-size: 0.9em;
+  color: #a16207;
+  margin-bottom: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  .philosopher .source { color: #fbbf24; }
+}
+.philosopher .interpretation {
+  color: #78350f;
+  line-height: 1.8;
+}
+@media (prefers-color-scheme: dark) {
+  .philosopher .interpretation { color: #fcd34d; }
+}
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  color: #94a3b8;
+  font-size: 0.9em;
+}
+.divider {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 30px 0;
+}
+@media (prefers-color-scheme: dark) {
+  .divider { border-color: #334155; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+<div class="container">
+<header>
+<h1>清风 77 每日资讯</h1>
+<div class="date">2026 年 7 月 6 日 · 星期一</div>
+<div class="motto">viva la vida 人生万岁 ✨</div>
+</header>
+
+
+<div class="section">
+  <h2 class="section-title" style="border-color: #ef4444;">🩺 癌症动态 （4 条）</h2>
+
+
+  <div class="news-card" style="border-color: #ef4444;">
+    <h3><a href="https://www.sohu.com/a/1009076754_122641838" target="_blank" style="color: inherit; text-decoration: none;">1. 2026 鼻咽癌诊疗深度解析：从"早期难发现"到"精准分层与免疫突破"</a></h3>
+
+    <div class="summary">
+
+<p>2026 年鼻咽癌诊疗已全面进入 EB 病毒早筛、精准放疗、免疫治疗、全程康复管理的精准化时代。EB 病毒三抗体联合策略（P85-Ab + VCA-IgA + EBNA1-IgA）灵敏度提升至 95.9%。AJCC 第 9 版分期系统 2026 年起全面实施，质子治疗在头颈肿瘤的 III 期试验显示 5 年总生存率较 IMRT 提升 10%。免疫联合化疗使晚期患者中位生存期翻倍至 60 个月以上。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>你现在处于放疗后 4 年"关键过渡节点"，建议今年加强 EBV 血清学三项联合检测（不只是 EBV DNA），对比 2025 年的基线数据。</li>
+
+        <li>放疗后遗症管理进入系统化时代——如果仍有口干困扰，人工唾液 + 毛果芸香碱联合使用是 2026 年推荐的一线方案，可以咨询放疗科医生是否适用。</li>
+
+        <li>AJCC 第 9 版分期对 T/N 细化调整了，建议下次复查时请医生用新版标准重新评估你的分期，更精准。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：搜狐健康 · 2026-04-13<br>
+
+      原文：<a href="https://www.sohu.com/a/1009076754_122641838" target="_blank">https://www.sohu.com/a/1009076754_122641838</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #ef4444;">
+    <h3><a href="https://news.sciencenet.cn/htmlnews/2026/4/563155.shtm" target="_blank" style="color: inherit; text-decoration: none;">2. 《自然》徐淼团队：高危 EBV 与宿主基因协同塑造鼻咽癌地域风险</a></h3>
+
+    <div class="summary">
+
+<p>2026 年 4 月 15 日，中山大学肿瘤防治中心徐淼团队在《自然》在线发表论文，首次揭示高危 EBV 菌株与宿主特定基因型协同作用，解释了为何鼻咽癌高度集中在华南地区。该研究为精准预防（高危人群的定向筛查）和靶向治疗提供了新的理论依据。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>这项研究解释了"为什么是华南"——你恰好身在这个高发区。了解 EBV 菌株 - 宿主基因协同机制，有助于你更理性地看待"地域高发"这个因素，它不是你的错，是基因与病毒的"巧合"。</li>
+
+        <li>华南地区居民建议每半年做一次 EBV 甲基化标志物检测，比传统抗体更精准。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：科学网 · 2026-04-16<br>
+
+      原文：<a href="https://news.sciencenet.cn/htmlnews/2026/4/563155.shtm" target="_blank">https://news.sciencenet.cn/htmlnews/2026/4/563155.shtm</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #ef4444;">
+    <h3><a href="https://www.sohu.com/a/953431279_122519566" target="_blank" style="color: inherit; text-decoration: none;">3. 《自然》曾木圣团队破解 EB 病毒入侵关键受体 R9AP</a></h3>
+
+    <div class="summary">
+
+<p>中山大学肿瘤防治中心曾木圣教授团队 2025 年在《自然》发表的研究揭示：EB 病毒利用 R9AP 作为感染上皮细胞和 B 淋巴细胞的共有关键受体。这一发现为开发阻断 EB 病毒入侵的靶向药物提供了全新靶点，有望从源头预防 EBV 相关癌症。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>R9AP 靶点的突破意味着未来可能有"防 EBV 感染"的预防性药物。虽然尚在基础研究阶段，但对康复者来说是长期利好——EBV 再激活是复发风险之一。</li>
+
+        <li>关注这个靶点的临床试验进展，未来康复者或许可以优先入组预防性药物试验。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：搜狐健康 · 2025-11-12<br>
+
+      原文：<a href="https://www.sohu.com/a/953431279_122519566" target="_blank">https://www.sohu.com/a/953431279_122519566</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #ef4444;">
+    <h3><a href="https://medfind.link/info/61986" target="_blank" style="color: inherit; text-decoration: none;">4. 2026 CSCO 鼻咽癌指南重磅更新：马骏院士详解"分层精准施治"</a></h3>
+
+    <div class="summary">
+
+<p>2026 年 CSCO 鼻咽癌诊疗指南迎来重磅更新，马骏院士领衔团队提出"分层精准施治"核心原则。要点包括：局部晚期推荐诱导化疗序贯同步放化疗、高危患者放化疗后可考虑辅助免疫治疗、复发转移患者免疫联合化疗成一线标准。多个本土创新药物首次写入指南，可及性大幅提升。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>马骏院士是鼻咽癌领域的领军人物，CSCO 指南更新意味着国内三甲医院的治疗方案与国际接轨的速度更快了。建议收藏这份指南摘要，下次复查时对照查看自己的治疗方案是否符合最新推荐。</li>
+
+        <li>"分层精准施治"理念也适用于康复期——不是所有人都需要同样的复查频率，根据你的初始分期和复发风险个性化定制随访方案会更科学。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：MedFind · 4 天前<br>
+
+      原文：<a href="https://medfind.link/info/61986" target="_blank">https://medfind.link/info/61986</a><br>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<div class="section">
+  <h2 class="section-title" style="border-color: #8b5cf6;">📐 现代折纸 （4 条）</h2>
+
+
+  <div class="news-card" style="border-color: #8b5cf6;">
+    <h3><a href="https://origamiusa.org/convention-2026" target="_blank" style="color: inherit; text-decoration: none;">1. OrigamiUSA 2026 Convention · 纽约时代广场 · 7 月 23-26 日</a></h3>
+
+    <div class="summary">
+
+<p>全球最大折纸盛会 OrigamiUSA 2026 Convention 即将于 7 月 23 日（周四）至 26 日（周日）在纽约 Sheraton New York Times Square 酒店举行。今年三位特邀嘉宾：来自印度的 Himanshu Agrawal（大型折纸装置艺术家）、几何折纸大师 John Szinger、荷兰折纸艺术家 Jannie van Schuylenburg（著有《Let's Fold... and Be Happy》）。活动含全天课程、展览、购物和周日晚宴。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>你参加过世界折纸比赛，这种级别的盛会应该不能错过。虽然线下赴纽约有难度，但建议关注他们是否有线上直播或录播课程——John Szinger 的几何 tessellation 课程对折纸设计能力是质的提升。</li>
+
+        <li>Jannie van Schuylenburg 擅长船只、花朵和 practical models，她的课程可能与你已有的知识体系有重叠，但风格独特，值得学习。</li>
+
+        <li>折纸界的"CFC 大会"概念——把折纸当成一种社区文化来感受，这种氛围对创作力的激发比具体技术更重要。关注他们的线上社群，保持连接。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：OrigamiUSA · 2 天前更新<br>
+
+      原文：<a href="https://origamiusa.org/convention-2026" target="_blank">https://origamiusa.org/convention-2026</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #8b5cf6;">
+    <h3><a href="https://ioio.su/" target="_blank" style="color: inherit; text-decoration: none;">2. IOIO 第十一届 · 11 月 15 日开赛倒计时（距开赛约 4 个月）</a></h3>
+
+    <div class="summary">
+
+<p>国际折纸奥林匹克（IOIO）第十一届赛事将于 2026 年 11 月 15 日开赛，目前距开赛约 4 个月。IOIO 作为"折纸界的奥林匹克"，已发展成为全球最具影响力的折纸赛事，吸引来自 60+ 国家的选手参赛。往届中国选手表现亮眼，比赛涵盖经典折、创意折和速度折多个赛道。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>11 月 15 日开赛，距离现在约 4 个月——这是备赛的黄金窗口。建议每周投入 2-3 天集中练习 IOIO 的指定题型（经典折 + 创意折），保持手感。</li>
+
+        <li>你的世界折纸比赛经验是巨大优势。复盘往届 IOIO 冠军作品，分析他们的折叠逻辑和纸张选择策略，找到可以提升的技术细节。</li>
+
+        <li>考虑以"抗癌重生折纸人"的身份参赛——这不只是一场比赛，更是你"77 种人生体验"的又一个高光时刻，对小红书内容创作也是极好的素材。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：IOIO 官网<br>
+
+      原文：<a href="https://ioio.su/" target="_blank">https://ioio.su/</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #8b5cf6;">
+    <h3><a href="https://cfcorigami.com/" target="_blank" style="color: inherit; text-decoration: none;">3. CFC 2026 · Couples 挑战赛进行中</a></h3>
+
+    <div class="summary">
+
+<p>Couples for Creativity (CFC) 2026 年合作挑战赛仍在进行中。CFC 要求两位设计师随机配对、围绕给定主题各自独立设计同一模型的折叠方案，是折纸界独特的"双人舞"式竞赛。2026 年赛事已展示了多组精彩对决，推动折纸设计向更高创意水平迈进。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>CFC 的魅力在于"同一主题，不同视角"——这正是你作为小红书博主的强项。可以策划一个"父女搭档折纸"系列：你和女儿围绕同一主题各折一个版本，发到小红书上，既温馨又有创意，完美契合"亲子治愈 + 77 种人生体验"两大内容支柱。</li>
+
+        <li>关注 CFC 的参赛图纸设计思路，学习职业设计师如何从简单主题中挖掘创意。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：CFC Origami 官网<br>
+
+      原文：<a href="https://cfcorigami.com/" target="_blank">https://cfcorigami.com/</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #8b5cf6;">
+    <h3><a href="https://cfcorigami.com/" target="_blank" style="color: inherit; text-decoration: none;">4. 折纸 + 可编程材料：跨学科融合趋势持续升温</a></h3>
+
+    <div class="summary">
+
+<p>折纸原理与可编程材料的结合正成为材料科学和机器人学的新热点。NASA 与 MIT 合作将折纸几何用于优化卫星太阳能板展开，而"折纸水凝胶"等新材料的研究也在持续推进。折纸不再只是艺术，而是成为工程、医疗、航天等领域的基础设计语言。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>折纸从艺术走向工程——这个"跨界叙事"本身就是绝佳的小红书素材。可以用"折纸改变世界"为主题，分享 NASA 用折纸设计卫星太阳能板的故事，链接到你的折纸创作，既有知识密度又有视觉美感。</li>
+
+        <li>对你个人而言，了解折纸在航天和医疗中的应用，也能反过来启发你的折纸设计思路——比如尝试"功能折纸"（可展开、可变形的结构设计）。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：CFC / NASA-IT 报道<br>
+
+      原文：<a href="https://cfcorigami.com/" target="_blank">https://cfcorigami.com/</a><br>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<div class="section">
+  <h2 class="section-title" style="border-color: #3b82f6;">🤖 AI 领域 （5 条）</h2>
+
+
+  <div class="news-card" style="border-color: #3b82f6;">
+    <h3><a href="https://x.com/Meituan_LongCat/status/2073768940078317713" target="_blank" style="color: inherit; text-decoration: none;">1. 美团 LongCat-2.0 完全开源（MIT 许可），1.6T MoE 模型开放权重与推理代码</a></h3>
+
+    <div class="summary">
+
+<p>美团 LongCat-2.0 于 7 月 5 日以 MIT 开源协议正式发布，1.6T 参数 MoE 架构，开放完整模型权重与推理代码。这是国产算力集群（五万卡）训练的最大规模开源模型之一，标志着中国 AI 开源生态的重大进展。模型在多语言、代码生成和长文本处理方面表现突出。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>完全开源（MIT 许可）意味着你可以本地部署 LongCat-2.0 用于内容创作。作为 IT 产品总监，你可以用它来做选题生成、文案初稿、数据分析——比云端 API 更灵活、成本更低。</li>
+
+        <li>你的"结构化思维"专业感 + LongCat-2.0 的本地部署 = 建立一套 AI 辅助的内容生产 SOP。试试用它生成小红书选题方向，你做后期筛选和润色，效率会大幅提升。</li>
+
+        <li>国产五万卡集群训练的模型——这个"国产算力"叙事本身也是很好的内容素材。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：X · 美团 LongCat · 2026-07-05<br>
+
+      原文：<a href="https://x.com/Meituan_LongCat/status/2073768940078317713" target="_blank">https://x.com/Meituan_LongCat/status/2073768940078317713</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #3b82f6;">
+    <h3><a href="https://mp.weixin.qq.com/s/RuukpnoOA2tI0ERCNrLgtQ" target="_blank" style="color: inherit; text-decoration: none;">2. 生数科技发布 Vidu S1，推动视频生成迈向"实时交互"新时代</a></h3>
+
+    <div class="summary">
+
+<p>7 月 3 日，生数科技发布视频生成大模型 Vidu S1，主打"实时交互"能力——支持用户在生成过程中实时调整参数、交互式编辑视频内容。Vidu S1 的生成速度和质量达到了行业领先水平，为短视频创作、自媒体制作提供了全新工具。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>Vidu S1 的"实时交互视频生成"对小红书博主来说是神器。你可以先用 AI 生成一段 15-30 秒的短视频作为素材框架，再用手机拍摄补拍片段，最后用 AI 交互调整画面——大大缩短视频制作时间。</li>
+
+        <li>"AI 生成视频 + 真实抗癌经历"结合，可以产出极具冲击力的内容。比如用 Vidu S1 生成一段"2021 年确诊那一刻"的抽象视觉画面，叠加你的真实录音，情感张力极强。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：生数科技公众号 · 2026-07-03<br>
+
+      原文：<a href="https://mp.weixin.qq.com/s/RuukpnoOA2tI0ERCNrLgtQ" target="_blank">https://mp.weixin.qq.com/s/RuukpnoOA2tI0ERCNrLgtQ</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #3b82f6;">
+    <h3><a href="https://www.anthropic.com/news/claude-sonnet-5" target="_blank" style="color: inherit; text-decoration: none;">3. Claude Sonnet 5 发布 · Claude Science 科研工作台上线</a></h3>
+
+    <div class="summary">
+
+<p>7 月 1 日，Anthropic 正式发布 Claude Sonnet 5，性能相比前代显著提升，同时保持合理的推理成本。同日发布 Claude Science 科研工作台，为科研人员和 AI 研究者提供完整的实验环境，支持代码执行、文献检索、数据可视化等功能。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>Claude Science 对你阅读医学文献、理解癌症研究论文非常有帮助。你可以用它在 AI 辅助下快速阅读和总结最新的鼻咽癌研究论文（比如刚才提到的《自然》两篇），帮你跟上医疗前沿。</li>
+
+        <li>Sonnet 5 的定价策略使其成为性价比最高的旗舰模型，值得作为你的日常创作主力工具。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：Anthropic Newsroom · 2026-07-01<br>
+
+      原文：<a href="https://www.anthropic.com/news/claude-sonnet-5" target="_blank">https://www.anthropic.com/news/claude-sonnet-5</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #3b82f6;">
+    <h3><a href="https://x.com/SemiAnalysis_/status/2073874671498387899" target="_blank" style="color: inherit; text-decoration: none;">4. NVIDIA Kyber NVL144 延迟超 12 个月至 2028</a></h3>
+
+    <div class="summary">
+
+<p>SemiAnalysis 报道，NVIDIA Kyber NVL144 大规模 AI 集群交付时间延迟超过 12 个月，最早 2028 年才能交付。这一延迟反映了 AI 基础设施面临的供应链和工程挑战，也可能影响全球 AI 发展的节奏。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>芯片瓶颈→AI 发展节奏可能放缓。对产品经理而言，这意味着"AI 落地"的窗口期会拉长——不是所有 AI 产品都会在明年爆发，你的产品规划可以适当延长到 3-5 年维度。</li>
+
+        <li>延迟反而给了你更多时间学习 AI 工具、建立工作流——"慢就是快"。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：X · SemiAnalysis · 2026-07-05<br>
+
+      原文：<a href="https://x.com/SemiAnalysis_/status/2073874671498387899" target="_blank">https://x.com/SemiAnalysis_/status/2073874671498387899</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #3b82f6;">
+    <h3><a href="https://x.com/Kimmonismus/status/2072718147279335507" target="_blank" style="color: inherit; text-decoration: none;">5. Anthropic 与五角大楼控权之争：Claude 军事用途护栏分歧</a></h3>
+
+    <div class="summary">
+
+<p>Anthropic 与五角大楼就 Claude 军事用途产生护栏分歧——Anthropic 坚持"AI 不应该被用于自主武器系统"的原则，拒绝将 Claude 部署为军事目标识别系统。这场争议暴露了 AI 伦理与国家安全之间的深层矛盾。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>Anthropic 坚守 AI 伦理底线的做法值得点赞——这和你"真实不卖惨"的内容理念异曲同工：在利益面前守住底线，才是真正有力量的人。</li>
+
+        <li>AI 伦理是一个重要的公共话题。作为自媒体博主，你可以策划一期关于"AI 时代，什么是我们不应该做的"的内容，链接到 Anthropic 的选择和你的抗癌经历——"有些底线，我选择不突破"。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：X · Kimmonismus · 2026-07-02<br>
+
+      原文：<a href="https://x.com/Kimmonismus/status/2072718147279335507" target="_blank">https://x.com/Kimmonismus/status/2072718147279335507</a><br>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<div class="section">
+  <h2 class="section-title" style="border-color: #10b981;">🌍 国际重大事件 （4 条）</h2>
+
+
+  <div class="news-card" style="border-color: #10b981;">
+    <h3><a href="https://www.yyxw.com/" target="_blank" style="color: inherit; text-decoration: none;">1. 世界杯 16 强出炉：亚洲全军覆没，欧洲+南美占 11 席</a></h3>
+
+    <div class="summary">
+
+<p>世界杯 16 强正式产生。法国 1-0 淘汰巴拉圭（姆巴佩点球破门）晋级八强。欧洲和南美球队强势占据 11 个席位，三大东道主全部晋级。亚洲球队全部出局，佛得角历史性闯入淘汰赛，收获 1100 万美元奖金（相当于该国 GDP 的 0.3%）。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>世界杯淘汰赛阶段是内容创作的好时机。佛得角"1100 万美元=0.3% GDP"的故事，非常适合链接到你的"生命教育"主题——体育竞技的意义不在于奖金，而在于"敢于站上赛场"。</li>
+
+        <li>亚洲球队全军覆没——但世界杯本身就是关于"不放弃"的故事。可以写一个"从小组出局到淘汰赛 1100 万"的叙事，链接到"人生不是每场比赛都赢，但每场都值得一拼"。</li>
+
+        <li>"Viva La Vida"——这不仅是你的口号，也是世界杯最真实的注脚。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：每日 60 秒 · 2026-07-06<br>
+
+      原文：<a href="https://www.yyxw.com/" target="_blank">https://www.yyxw.com/</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #10b981;">
+    <h3><a href="https://www.yyxw.com/" target="_blank" style="color: inherit; text-decoration: none;">2. 普京与特朗普通话 85 分钟：愿促成尽快结束乌克兰危机</a></h3>
+
+    <div class="summary">
+
+<p>俄罗斯总统普京与美国总统特朗普举行 85 分钟通话，普京表态愿意推动尽快解决乌克兰危机。这是俄乌冲突爆发以来美俄领导人最重要的直接对话之一。同时，俄乌战场仍持续高强度交火，俄方宣称在哈尔科夫州夺取多个居民点控制权。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>85 分钟的通话——对话仍在继续。这与你"生命教育"账号的核心理念高度共振：真正的勇气不是不恐惧，而是在最深的裂痕中，依然选择相信对话的力量。</li>
+
+        <li>国际局势的复杂性可以链接到你与身体的"对话"——确诊癌症后的每一次复查、每一轮治疗，都是在与自己的身体、与疾病进行一场漫长的"谈判"。最终的结果不是"战胜"，而是"共存与重建"。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：每日 60 秒 · 2026-07-06<br>
+
+      原文：<a href="https://www.yyxw.com/" target="_blank">https://www.yyxw.com/</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #10b981;">
+    <h3><a href="https://www.thepaper.cn/newsDetail_forward_33524001" target="_blank" style="color: inherit; text-decoration: none;">3. 天问二号探测器抵达目标小行星，开展科学探测</a></h3>
+
+    <div class="summary">
+
+<p>中国天问二号探测器成功抵达目标小行星，开始开展科学探测任务。这是中国首次小行星采样返回任务，标志着中国深空探测能力迈上新台阶。与此同时，中国成功发射千帆极轨 15 组卫星。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>天问二号——"追问天道二号"，这个名字本身就很有诗意。可以写一个"从地球到小行星"的叙事：人类花了数千年从仰望星空到触摸星辰，而你花了几年从癌症深渊走到"重启人生"——都是关于"走出舒适区，去更远的地方"。</li>
+
+        <li>"千帆极轨"卫星——"千帆过尽"，这个词对你的"77 种人生体验"来说，是绝佳的文学隐喻。</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：澎湃新闻 · 2026-07-06<br>
+
+      原文：<a href="https://www.thepaper.cn/newsDetail_forward_33524001" target="_blank">https://www.thepaper.cn/newsDetail_forward_33524001</a><br>
+
+    </div>
+
+  </div>
+
+
+  <div class="news-card" style="border-color: #10b981;">
+    <h3><a href="https://finance.sina.com.cn/money/future/fmnews/2026-07-06/doc-inifvqsa2040220.shtml" target="_blank" style="color: inherit; text-decoration: none;">4. 霍尔木兹海峡石油出口复苏，"欧佩克+"8 月继续增产</a></h3>
+
+    <div class="summary">
+
+<p>霍尔木兹海峡石油出口通道恢复，"欧佩克+"主要产油国达成共识，决定 8 月维持增产计划。布伦特原油周度下跌 2.26% 至 72.12 美元/桶。全球能源格局正在经历新一轮重构。</p>
+    </div>
+
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+
+        <li>能源格局重构→全球经济→你的投资/理财规划。作为 IT 产品总监，你可能关注个人资产配置。油价走低短期利好消费，但长期 AI 基建（算力→电力→能源）的投资逻辑不变。关注能源转型与 AI 的交叉机会。</li>
+
+        <li>"通道恢复"也是一个很好的隐喻——从确诊到康复，从低谷到重启，你走过的也是一条"从封锁到开放"的通道。</li>
+
+        <li>## 📜 今日哲学家金句</li>
+
+      </ul>
+    </div>
+
+    <div class="source">
+
+      来源：来源：新浪财经 · 2026-07-06<br>
+
+      原文：<a href="https://finance.sina.com.cn/money/future/fmnews/2026-07-06/doc-inifvqsa2040220.shtml" target="_blank">https://finance.sina.com.cn/money/future/fmnews/2026-07-06/doc-inifvqsa2040220.shtml</a><br>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<hr class="divider">
+
+<div class="philosopher">
+  <div class="quote">"人不是生活在真空中，而是生活在具体的关系里。真正的勇气，不是逃避冲突，而是在最深的裂痕中，依然选择相信对话的力量。"</div>
+  <div class="source">—— 汉娜·阿伦特《人的境况》延伸解读</div>
+  <div class="interpretation">
+    <p>阿伦特在《人的境况》中提出，人的存在本质上是"政治性的"——不是指政党政治，而是指我们始终生活在与他人的关系中。今天这条金句，我想从四个维度来理解：</p>
+    <p><strong>第一，国际层面：</strong>普京与特朗普 85 分钟通话——两个曾经处于"冲突状态"的领导者，选择了对话而非对抗。对话不是软弱，而是在最深的裂痕中依然相信沟通的力量。</p>
+    <p><strong>第二，体育层面：</strong>世界杯淘汰赛，亚洲球队虽全军覆没，但每一支球队都曾在场上拼到最后一秒。体育精神不是"不输"，而是"敢于站上赛场"。</p>
+    <p><strong>第三，个人层面：</strong>你与身体的"对话"——确诊癌症后，你不是在"对抗"自己的身体，而是在"重建"与它的关系。放疗、化疗、复查，都是在对话，在协商，在寻找共存的方式。</p>
+    <p><strong>第四，创作层面：</strong>"77 种人生体验"的本质，就是不断建立新的关系——与折纸、与哲学、与镜头、与你的读者。每一个新的体验，都是一次新的对话。</p>
+    <p><strong>Viva La Vida。人生万岁。</strong></p>
+  </div>
+</div>
+
+
+<footer>
+  报告由小风风自动生成 | viva la vida 人生万岁 ✨
+</footer>
+
+</div>
+</body>
+</html>

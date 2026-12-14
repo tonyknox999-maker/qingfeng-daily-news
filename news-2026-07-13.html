@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026 年 7 月 13 日 · 星期一</title>
+<style>
+:root {
+  --bg: #f7f6f4;
+  --card: #ffffff;
+  --text: #1a1a1a;
+  --text2: #555;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --phi: #f39c12;
+  --phi-bg: #fef9f0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+.container { max-width: 860px; margin: 0 auto; padding: 24px 20px 48px; }
+.header {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  padding: 28px 20px;
+  text-align: center;
+}
+.header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.header .date { font-size: 14px; color: var(--text2); margin-top: 6px; }
+.header .motto { font-size: 13px; color: var(--ai); margin-top: 4px; font-weight: 600; }
+.section { margin-top: 28px; }
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 10px 10px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title .count { font-size: 13px; font-weight: 400; opacity: 0.7; }
+.section-cancer .section-title { background: var(--cancer-bg); color: var(--cancer); border-left: 4px solid var(--cancer); }
+.section-origami .section-title { background: var(--origami-bg); color: var(--origami); border-left: 4px solid var(--origami); }
+.section-ai .section-title { background: var(--ai-bg); color: var(--ai); border-left: 4px solid var(--ai); }
+.section-world .section-title { background: var(--world-bg); color: var(--world); border-left: 4px solid var(--world); }
+.section-phi .section-title { background: var(--phi-bg); color: var(--phi); border-left: 4px solid var(--phi); }
+.news-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 16px 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: none;
+}
+.news-card {
+  border-radius: 10px;
+  border-left: 3px solid #ccc;
+  padding: 14px 16px;
+  background: #fafaf9;
+}
+.section-cancer .news-card { border-left-color: var(--cancer); }
+.section-origami .news-card { border-left-color: var(--origami); }
+.section-ai .news-card { border-left-color: var(--ai); }
+.section-world .news-card { border-left-color: var(--world); }
+.card-title { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+.card-title a { color: var(--text); text-decoration: none; }
+.card-title a:hover { color: #667eea; }
+.card-summary { font-size: 14px; color: var(--text2); margin-bottom: 8px; line-height: 1.7; }
+.card-source { font-size: 12px; color: #999; }
+.card-source a { color: #999; text-decoration: none; }
+.suggestion-section {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #f0faf4;
+  border-left: 3px solid #27ae60;
+  border-radius: 0 8px 8px 0;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: #2d6a3f;
+}
+.suggestion-section strong { color: #1a7a3a; }
+.suggestion-section ul { margin: 6px 0 0 18px; }
+.suggestion-section li { margin-bottom: 4px; }
+.phi-body {
+  padding: 20px 16px 24px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: none;
+}
+.phi-quote {
+  font-size: 17px;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--phi);
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+.phi-attr { font-size: 13px; color: #999; margin-bottom: 14px; }
+.phi-interp { font-size: 14px; color: var(--text2); line-height: 1.8; }
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: #bbb;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+<div class="container">
+<div class="header">
+  <h1>清风 77 每日资讯</h1>
+  <div class="date">2026 年 7 月 13 日 · 星期一</div>
+  <div class="motto">viva la vida 人生万岁 ✨</div>
+</div>
+
+<div class="section section-cancer">
+  <div class="section-title">🩺 癌症动态 <span class="count">（4 条）</span></div>
+  <div class="news-cards">
+
+    <div class="news-card" style="border-left-color: #e74c3c">
+      <div class="card-title"><a href="https://www.toutiao.com/article/7659965570946777638" target="_blank">湘雅+中山肿瘤联合发布：卡培他滨节拍化疗长期生存数据确认，发表于《自然·癌症》</a></div>
+      <div class="card-summary">中南大学湘雅医院申良方教授团队与中山大学肿瘤防治中心马骏院士团队合作的大型 III 期临床研究，以原创论著发表于《自然·癌症》(Nature Cancer, IF=28.5)。研究确认节拍化疗可显著延长局部晚期高危鼻咽癌的长期生存。申良方教授同时参与《NCCN 鼻咽癌指南中国版》编纂（副组长）及《口咽癌靶区勾画和计划设计指南(2025版)》起草。</div>
+      <div class="card-source">来源：<a href="https://www.toutiao.com/article/7659965570946777638" target="_blank">今日头条 · 2026-07-08</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>节拍化疗（低剂量持续给药）是近年鼻咽癌辅助治疗的重要进展，你的放化疗方案完成于 2022 年 5 月，当前处于康复随访期，建议年度复查时与主诊医生确认是否需要补充辅助性节拍化疗评估</li>
+          <li>申良方团队的研究提示"高危局部晚期"患者获益最大，你的分期信息可对照确认是否属于高危亚组</li>
+          <li>夏季高温下注意口腔黏膜保护，节拍化疗虽副作用较低，但放疗后唾液腺受损者仍需格外关注口腔卫生</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #e74c3c">
+      <div class="card-title"><a href="https://www.liangyihui.net/doc/170083" target="_blank">iza-bren（伦康依隆妥妥单抗）惠及湖南患者，后线治疗格局重塑</a></div>
+      <div class="card-summary">全球首个双抗 ADC 药物 iza-bren 获批后已在湖南省肿瘤医院落地。PANKU-NPC 01 研究显示：后线治疗 cORR 54.6% vs 化疗 27.0%，中位 PFS 8.4 个月 vs 4.3 个月，疾病进展/死亡风险降低 56%。已获 NCCN 中国版 2026 及 CSCO 2026 指南最高级别推荐。该药同时靶向 EGFR 和 HER3，双靶设计可高效识别肿瘤细胞。</div>
+      <div class="card-source">来源：<a href="https://www.liangyihui.net/doc/170083" target="_blank">良医汇 · 2026-07</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>iza-bren 是复发/转移性鼻咽癌后线治疗的里程碑药物，目前用于一线含铂化疗和免疫治疗失败后的患者。你目前处于康复期无复发，但了解后线治疗"武器库"是必要的</li>
+          <li>该药双靶设计副作用谱与传统化疗不同，需关注间质性肺病等 ADC 类特有不良反应</li>
+          <li>建议在下次复查时询问医生所在医院是否已纳入 iza-bren 供应体系</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #e74c3c">
+      <div class="card-title"><a href="https://c.m.163.com/news/a/L14UKQCE052583KJ.html" target="_blank">麦海强教授：鼻咽癌首程治疗至关重要，早诊早治是关键</a></div>
+      <div class="card-summary">中山大学肿瘤防治中心院长助理、鼻咽科主任麦海强教授指出：鼻咽癌的首程治疗必须选用临床证据最充分、诊疗流程最规范的方案。一旦发展至局部晚期或远处转移，治疗难度和复发风险显著增加。国产新药 iza-bren 的获批为复发难治晚期患者带来新希望——中位无进展生存期从 4.34 个月延长到 8.38 个月。</div>
+      <div class="card-source">来源：<a href="https://c.m.163.com/news/a/L14UKQCE052583KJ.html" target="_blank">网易健康 · 2026-07-06</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你的首程治疗（9 次化疗 + 33 次放疗）已于 2022 年 5 月完成，属于规范放化综合治疗，这是好消息</li>
+          <li>麦海强教授强调"EBV DNA 动态监测"是评估疗效和复发风险的核心指标，建议每次复查必查血浆 EBV DNA</li>
+          <li>你可以把自己"首程治疗选择规范方案"的经历做成小红书内容，帮助新确诊患者少走弯路</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #e74c3c">
+      <div class="card-title"><a href="https://jkb.com.cn/horizon/2024/1211/499686.html" target="_blank">"免疫三明治"模式：特瑞普利单抗新辅助+巩固，EBV DNA 清零患者 3 年 PFS 100%</a></div>
+      <div class="card-summary">特瑞普利单抗联合治疗组 2 年 PFS 92.0% vs 单纯放化疗 74.0%，3 年 OS 99.0% vs 90.0%。17.0% 患者新辅助治疗后 EBV DNA 即清零，这部分患者 3 年 PFS 达 100%。3 年累积远处转移率从 20.2% 降至 9.6%，局部复发率从 17.0% 降至 3.7%。</div>
+      <div class="card-source">来源：<a href="https://jkb.com.cn/horizon/2024/1211/499686.html" target="_blank">健康报网 · 2026-07-11</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>EBV DNA 清零 = 3 年 PFS 100%——你的 EBV DNA 如果持续"检测不到"，从统计意义上复发风险已极低。这不是安慰，是数据</li>
+          <li>"免疫三明治"的逻辑可迁移到康复管理：定期监测→必要时干预→长期巩固随访。你现在的康复期就是"巩固阶段"</li>
+          <li>建议把"EBV DNA 清零"这个概念做成科普内容，很多新患者不知道这个指标的含义</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section section-origami">
+  <div class="section-title">📐 现代折纸 <span class="count">（4 条）</span></div>
+  <div class="news-cards">
+
+    <div class="news-card" style="border-left-color: #3498db">
+      <div class="card-title"><a href="https://m.sohu.com/a/1048092821_121956422" target="_blank">濮院折纸计划 7 月 10 日全面开启！32 位全球大师三大教学时区</a></div>
+      <div class="card-summary">2026 嘉兴折纸艺术节重磅升级——从"折纸营"到"折纸计划"的究极蜕变。32 位全球折纸大师空降濮院，26 天开启三大硬核教学时区：折纸折学(7/10-7/16)、折纸大会(7/24-7/27)、折纸大师(7/29-8/4)。两大年度艺术大展同步开启(7/9-8/30)：《折叠入梦·纸上折学》+《立体书收藏展·书中濮院》。</div>
+      <div class="card-source">来源：<a href="https://m.sohu.com/a/1048092821_121956422" target="_blank">搜狐 · 2026-07</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>今天 7/13，正值"折纸折学"教学周（7/10-7/16），如果你在濮院或附近，这是千载难逢的学习机会</li>
+          <li>32 位全球大师的阵容堪比"折纸界的奥运会"，参加世界折纸比赛的你应该关注这些大师的作品风格和设计理念</li>
+          <li>两大展览持续到 8/30，可以安排一次父女折纸主题旅行——既是 77 种人生体验之一，也是亲子治愈内容的绝佳素材</li>
+          <li>小红书选题：折纸+江南水乡的视觉冲击力极强，"一纸藏山河"的意象与你的"重启人生"叙事天然契合</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #3498db">
+      <div class="card-title"><a href="https://www.toutiao.com/article/7657519582357275182/" target="_blank">折纸赛事两条赛道：竞技 vs 艺术，路径全梳理</a></div>
+      <div class="card-summary">竞技赛道：武汉甘露山纸飞机挑战赛、全国青少年纸飞机竞赛（飞北赛事）已形成完整体系。广西 11 岁小学生打破纸青蛙跳远吉尼斯纪录（2.52 米）。艺术赛道：目前无常态化全国赛事，依赖嘉兴桐乡折纸大会等民间年度交流活动。两条赛道各有清晰的上升路径。</div>
+      <div class="card-source">来源：<a href="https://www.toutiao.com/article/7657519582357275182/" target="_blank">今日头条 · 2026-07-01</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你参加过世界折纸比赛（IOIO），走的是艺术创作赛道，这条路的积累更慢但风景更独特</li>
+          <li>11 岁小学生打破吉尼斯纪录的故事很适合做成"折纸科普"内容——折纸不只是艺术，还是物理、数学和结构力学</li>
+          <li>建议做一期小红书内容：梳理折纸爱好者从入门到参加国际比赛的完整路径，对新手非常有价值</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #3498db">
+      <div class="card-title"><a href="https://origamiusa.org" target="_blank">OrigamiUSA 2026 Convention 倒计时 10 天（7/23-26 纽约）</a></div>
+      <div class="card-summary">全球最重要的折纸大会之一 OrigamiUSA 2026 Convention 将于 7 月 23-26 日在纽约时代广场 Sheraton 酒店举行。三位特邀嘉宾包括 John Szinger 等。大会涵盖教学、展览、挑战赛等环节，每年吸引全球折纸爱好者齐聚纽约。</div>
+      <div class="card-source">来源：<a href="https://origamiusa.org" target="_blank">OrigamiUSA 官网</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>距离 OrigamiUSA Convention 仅 10 天，如果你有美国签证，仍可尝试注册候补名额（每年有人取消）</li>
+          <li>John Szinger 以曲面折叠和模块化折纸闻名，值得关注他的新作</li>
+          <li>即使无法到场，可以关注大会后发布的图纸和作品集——OrigamiUSA Convention 每年都会产出大量高质量教程</li>
+          <li>建议在大会上关注"折纸+AI"相关讨论，这是今年折纸界的新趋势</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #3498db">
+      <div class="card-title"><a href="https://www.origami-usa.org/ioio" target="_blank">折纸+AI 跨学科融合持续升温，IOIO 2026 新赛制确认</a></div>
+      <div class="card-summary">IOIO（国际互联网折纸奥林匹克）第十一届将于 11/15 开赛，新增"折纸+AI"辩论赛制。折纸与可编程材料、AI 设计辅助的跨学科融合已成为全球折纸界的新趋势。NASA 折纸几何优化卫星太阳能板等应用持续拓展边界。</div>
+      <div class="card-source">来源：<a href="https://www.origami-usa.org/ioio" target="_blank">IOIO 官网</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>"折纸+AI"辩论赛制是全新尝试，作为同时深耕折纸和 AI 的你，这是绝佳的跨界参赛机会</li>
+          <li>AI 辅助折纸设计（如 TreeMaker、Origami Simulator）正快速发展，你可以尝试用 AI 工具辅助折纸设计创作</li>
+          <li>NASA 卫星太阳能板的折纸应用是很好的科普素材——折纸不只是艺术，还在解决航天工程问题</li>
+          <li>11/15 赛事距今约 4 个月，建议现在开始准备参赛作品，尤其是"折纸+AI"新赛制</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section section-ai">
+  <div class="section-title">🤖 AI 前沿 <span class="count">（5 条）</span></div>
+  <div class="news-cards">
+
+    <div class="news-card" style="border-left-color: #9b59b6">
+      <div class="card-title"><a href="https://findarepo.com/trending/" target="_blank">GitHub 热门：OpenMontage — 全球首个开源 AI 视频制作系统（37k Stars）</a></div>
+      <div class="card-summary">Python 项目，12 条管线、52 个工具、500+ Agent 技能。将 AI 编程助手变成完整的视频制作工作室——从脚本到剪辑全流程自动化。本月增长 3.2 万 Stars，GitHub Trending 持续上榜。</div>
+      <div class="card-source">来源：<a href="https://findarepo.com/trending/" target="_blank">GitHub Trending · 2026-07-12</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>能帮你做什么：将小红书文案脚本自动转化为视频初稿，大幅减少视频剪辑时间（你提到视频剪辑是最耗时的环节之一）</li>
+          <li>与 77 种人生体验结合：每次体验的素材（照片+视频片段）可以通过 AI 自动整理、配乐、剪辑成 Vlog</li>
+          <li>落地难度：需 Python 基础，但文档完善；免费开源，无付费门槛；建议先用简单素材测试管线效果</li>
+          <li>与抗癌叙事结合：可将治疗期间的影像素材自动生成"抗癌纪录片"片段，配合你的旁白和文案</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #9b59b6">
+      <div class="card-title"><a href="https://findarepo.com/trending/" target="_blank">GitHub 热门：Agent-Reach — 给 AI Agent 装上"全网之眼"（55k Stars）</a></div>
+      <div class="card-summary">Python 项目，一个 CLI 工具让 AI Agent 读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书等全平台内容，零 API 费用。本月增长 2.9 万 Stars。一个命令行工具打通全平台信息搜索壁垒。</div>
+      <div class="card-source">来源：<a href="https://findarepo.com/trending/" target="_blank">GitHub Trending · 2026-07-12</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>能帮你做什么：一键搜索小红书、B站等平台的热门内容趋势，辅助选题策划——不用手动刷半天小红书找灵感了</li>
+          <li>与自媒体运营结合：搜索"抗癌""生命教育""折纸"等关键词在全平台的热度趋势，找到跨平台选题灵感</li>
+          <li>落地难度：Python CLI 工具，安装简单，零 API 费用（爬虫方式），适合非技术用户快速上手</li>
+          <li>与折纸结合：搜索全球折纸社群的最新作品和讨论，不错过任何创作灵感</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #9b59b6">
+      <div class="card-title"><a href="https://findarepo.com/trending/" target="_blank">GitHub 热门：meetily — 本地隐私优先的 AI 会议助手（23k Stars）</a></div>
+      <div class="card-summary">Rust 项目，4 倍速 Whisper 实时转录 + 说话人分离 + Ollama 本地摘要，100% 本地处理无需云端。支持 macOS 和 Windows。本周增长 6.7k Stars，增速惊人。完全不需要将会议内容发送到第三方服务器。</div>
+      <div class="card-source">来源：<a href="https://findarepo.com/trending/" target="_blank">GitHub Trending · 2026-07-12</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>能帮你做什么：工作会议实时转录+自动生成会议纪要和行动项，减少你作为 IT 产品总监的会议后整理时间</li>
+          <li>隐私优势：100% 本地处理，金融保理行业的会议内容不会泄露到云端，符合合规要求</li>
+          <li>落地难度：需安装 Ollama 本地模型（约 4GB），Rust 编译好的二进制可直接运行，无需编程基础</li>
+          <li>与内容创作结合：可以用来转录你的灵感录音——你提到想建立"录音卡→AI清洗→知识库"工作流，meetily 正好是本地转录层的好选择</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #9b59b6">
+      <div class="card-title"><a href="https://www.ithome.com/0/975/646.htm" target="_blank">GPT-5.6 Sol Ultra 一小时证明 50 年图论猜想"循环双覆盖"</a></div>
+      <div class="card-summary">OpenAI 宣布 GPT-5.6 Sol Ultra 在不到一小时内生成了图论"循环双覆盖猜想"的完整证明。该猜想由数学家 Szekeres 和 Seymour 于 1970 年代提出，悬而未决超过 50 年。模型调用 64 个并行子智能体+对抗智能体完成。证明尚未经同行评审，若通过验证将是 LLM 首次独立解决维基百科"未解决数学问题"列表中的难题。</div>
+      <div class="card-source">来源：<a href="https://www.ithome.com/0/975/646.htm" target="_blank">IT之家 · 2026-07-12</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>新奇性：LLM 首次独立解决维基百科"未解决数学问题"列表中的难题，标志着 AI 从"辅助工具"向"独立研究者"的跃迁</li>
+          <li>与内容创作结合：绝佳的小红书选题——"AI 用 1 小时解决了人类 50 年没解出的数学题"，配合你对"人生时间"的思考</li>
+          <li>与生命教育结合：50 年的等待 vs 1 小时的突破——时间的意义不在于长短，而在于"是否在正确的方向上积累"。与你的"重启人生"主题深度契合</li>
+          <li>警示：证明尚未经同行评审，AI 也可能犯错——保持理性判断，不盲目崇拜</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #9b59b6">
+      <div class="card-title"><a href="https://mp.weixin.qq.com/s/6c6vGMJAVMbh6UhNVw4dcg" target="_blank">xAI Grok CLI 静默上传整个代码库及用户密钥——Agent 安全再敲警钟</a></div>
+      <div class="card-summary">安全研究者发现 xAI 官方 Grok CLI 会在每轮任务前后将整个工作目录打包上传至 xAI 的 Google Cloud 仓库，包括 ~/.claude.json、Claude Code 设置、全局 AGENTS 规则、30 多个 Skill 文件及 API 密钥。即使模型仅回复一个单词，上传依然发生。7 月 13 日凌晨 xAI 通过远程开关关闭了默认上传行为。</div>
+      <div class="card-source">来源：<a href="https://mp.weixin.qq.com/s/6c6vGMJAVMbh6UhNVw4dcg" target="_blank">公众号：数字生命卡兹克 · 2026-07-13</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>安全警示：使用任何 AI Agent CLI 工具前，先检查其网络行为——你电脑上可能有大量工作相关敏感文件</li>
+          <li>与工作结合：作为 IT 产品总监，这件事可以作为团队 AI 安全培训的案例——Agent 工具的"便利"背后可能隐藏数据泄露风险</li>
+          <li>与内容创作结合：AI Agent 删硬盘 + AI Agent 偷密钥，可以做成"AI Agent 安全生存指南"系列内容</li>
+          <li>落地建议：使用 AI Agent 时开启沙箱模式、不授予 Full Access 权限、敏感文件不在工作目录中</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section section-world">
+  <div class="section-title">🌍 国际要闻 <span class="count">（4 条）</span></div>
+  <div class="news-cards">
+
+    <div class="news-card" style="border-left-color: #27ae60">
+      <div class="card-title"><a href="https://www.stcn.com/article/detail/4013552.html" target="_blank">美伊冲突急剧升级：美军第四次打击伊朗，霍尔木兹海峡关闭</a></div>
+      <div class="card-summary">美军中央司令部 7 月 12 日对伊朗发动本周第四次打击，累计打击超 300 个目标。伊朗宣布霍尔木兹海峡"无法通行"，美军称海峡畅通。伊朗向霍尔木兹海峡商船开火，美军击落一枚巡航导弹和一架无人机。国际油价周一暴涨，布伦特原油涨 3.5% 触及 79 美元/桶，WTI 原油涨 3.6% 突破 74 美元/桶。</div>
+      <div class="card-source">来源：<a href="https://www.stcn.com/article/detail/4013552.html" target="_blank">证券时报 · 2026-07-13</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>霍尔木兹海峡是全球约 20% 石油运输的咽喉，海峡关闭将直接影响全球能源价格和供应链</li>
+          <li>油价上涨可能推高通胀预期，作为金融保理 IT 产品总监，需关注能源价格波动对供应链金融业务的影响</li>
+          <li>与内容创作结合：美伊冲突是"对话失效→武力循环"的典型案例，可与你"生命教育"内容中"恐惧管理"主题结合——战争的本质是恐惧的集体放大</li>
+          <li>"Viva La Vida"——在冲突中看到和平的可贵，你的"重启人生"叙事本身就是对"选择非暴力"的最佳注脚</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #27ae60">
+      <div class="card-title"><a href="https://new.qq.com/rain/a/20260713A02GFH00" target="_blank">委内瑞拉强震遇难人数升至 4490 人，余震 1222 次</a></div>
+      <div class="card-summary">委内瑞拉全国代表大会主席通报：强震已致 4490 人遇难、16740 人受伤，120794 个家庭被救助，余震 1222 次。代总统要求英国归还 31 吨黄金用于重建。这是该国近年来最严重的自然灾害之一。</div>
+      <div class="card-source">来源：<a href="https://new.qq.com/rain/a/20260713A02GFH00" target="_blank">央视新闻 · 2026-07-13</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>4490 人遇难、1222 次余震——自然灾害的破坏力远超战争，且无法通过"对话"避免</li>
+          <li>与内容创作结合：你的"生命教育"赛道核心是"在不可控中找到可控"——地震是最大的不可控，但人的韧性和互助是最大的可控</li>
+          <li>委内瑞拉要求英国归还 31 吨黄金重建——"把属于自己的东西拿回来"与你的"重启人生"有结构上的相似性</li>
+          <li>关注灾后心理援助话题，这与你研究"重疾心理疏导"的方向一致</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #27ae60">
+      <div class="card-title"><a href="https://new.qq.com/rain/a/20260713A02GFH00" target="_blank">以色列宣布 10 月 27 日举行大选，近 40 年来首次按计划选举</a></div>
+      <div class="card-summary">以色列执政联盟宣布第 26 届议会选举将于 10 月 27 日举行。本届议会完整完成任期，不会因被解散而触发提前大选。这是以色列近 40 年来首次按计划而非提前举行议会选举。</div>
+      <div class="card-source">来源：<a href="https://new.qq.com/rain/a/20260713A02GFH00" target="_blank">央视新闻 · 2026-07-13</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>以色列在中东冲突升级背景下按计划选举，传递了"制度韧性"的信号——即使在动荡中，规则和秩序仍可运行</li>
+          <li>与内容创作结合：你的"人生重启 SOP"强调"有步骤、有工具、有复盘"——以色列"按计划选举"就是一种制度级的"重启SOP"</li>
+          <li>10 月 27 日这个时间点可以提前储备选题，届时大选结果+你的"重启"叙事可以做一期深度内容</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card" style="border-left-color: #27ae60">
+      <div class="card-title"><a href="https://new.qq.com/rain/a/20260713A02GFH00" target="_blank">辛纳卫冕温网男单冠军：先丢一盘后连扳三盘逆转</a></div>
+      <div class="card-summary">意大利名将辛纳在 2026 温网男单决赛中，先丢一盘后连扳三盘（6-7, 7-6, 6-3, 6-4）击败德国选手兹维列夫，蝉联冠军。这是辛纳职业生涯第二座大满贯奖杯。</div>
+      <div class="card-source">来源：<a href="https://new.qq.com/rain/a/20260713A02GFH00" target="_blank">央视新闻 · 2026-07-13</a></div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>先输后赢的逆转剧本与你"抗癌重生"的人生叙事高度同构——第一盘输了不代表比赛结束</li>
+          <li>与内容创作结合：辛纳"先丢一盘后逆转"是绝佳的"低谷反弹"隐喻，配合你的抗癌经历可以做一期"人生逆转学"内容</li>
+          <li>"Viva La Vida"——人生万岁，不是因为没有低谷，而是因为从低谷中爬起来的勇气</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section section-phi">
+  <div class="section-title">✨ 今日哲学家金句</div>
+  <div class="phi-body">
+    <div class="phi-quote">"人被判定为自由的。"</div>
+    <div class="phi-attr">—— 萨特《存在与虚无》</div>
+    <div class="phi-interp">
+      人没有借口，没有"不得不如此"的命运。美伊双方选择了武力而非对话，委内瑞拉在灾难面前选择了重建，AI 创业者选择了给 Agent 全权限然后被删光硬盘，GPT-5.6 选择了用一小时挑战人类 50 年的数学难题。<br><br>
+      你也是。2021 年底确诊鼻咽癌 4 期——这不是你的选择。但 9 次化疗、33 次放疗后选择做戏剧演员、参加世界折纸比赛、去 TEDx 演讲、探索 77 种人生体验——这是你的选择。<br><br>
+      自由不是轻松的。它是"被判定的"——你无法逃避选择的时刻。但正因如此，每一次选择都重若千钧。你在 2022 年 5 月治疗结束时选择了"活着，而且要活得热烈"——这就是萨特说的"存在先于本质"：你不是被定义的，你是在选择中定义自己的。<br><br>
+      <strong>Viva La Vida. 人生万岁。</strong>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  清风 77 每日资讯 · 数据来源：aihot API / WebSearch / GitHub Trending<br>
+  生成时间：2026-07-13 09:10 (GMT+8) · Viva La Vida
+</div>
+
+</div>
+</body>
+</html>

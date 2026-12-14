@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 2026-06-24</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote-bg: #fdf6e3;
+  --quote-border: #f0c040;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+.header {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 24px;
+  box-shadow: var(--shadow);
+}
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.logo { font-size: 20px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.logo span {
+  background: linear-gradient(135deg, #9b59b6, #3498db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.date-badge {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.main { max-width: 960px; margin: 0 auto; padding: 24px; }
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 28px 0 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title:first-child { margin-top: 0; }
+.news-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid #ccc;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.news-card:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.news-card.cancer { border-left-color: var(--cancer); }
+.news-card.origami { border-left-color: var(--origami); }
+.news-card.ai { border-left-color: var(--ai); }
+.news-card.world { border-left-color: var(--world); }
+.card-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.card-tag.cancer { background: var(--cancer-bg); color: var(--cancer); }
+.card-tag.origami { background: var(--origami-bg); color: var(--origami); }
+.card-tag.ai { background: var(--ai-bg); color: var(--ai); }
+.card-tag.world { background: var(--world-bg); color: var(--world); }
+.news-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; line-height: 1.4; }
+.news-card .news-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+.suggestion-section {
+  background: #f8f6f3;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-top: 12px;
+  border-left: 3px solid #9b59b6;
+}
+.suggestion-section strong { color: #7d3c98; font-size: 14px; }
+.suggestion-section ul { margin: 8px 0 0 0; padding-left: 20px; }
+.suggestion-section li { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+.quote-section {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--quote-border);
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 28px 0;
+}
+.quote-section .quote-text {
+  font-size: 16px;
+  font-style: italic;
+  color: #5a4a1a;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+.quote-section .quote-author {
+  font-size: 13px;
+  font-weight: 700;
+  color: #8a7119;
+  margin-bottom: 8px;
+}
+.quote-section .quote-reflection {
+  font-size: 14px;
+  color: #6a5a2a;
+  line-height: 1.8;
+}
+.footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-tertiary);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+}
+.original-link {
+  color: var(--ai);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.original-link:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .main { padding: 16px; }
+  .header-inner { flex-direction: column; align-items: flex-start; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="logo">📰 <span>每日资讯</span></div>
+    <div class="date-badge">2026-06-24 · 清风77定制版</div>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- 哲学家金句 -->
+<div class="quote-section">
+  <div class="quote-text">"朝向高处奋斗本身，就足以填满一个人的心灵。应当想象西西弗是幸福的。"</div>
+  <div class="quote-author">—— 阿尔贝·加缪《西西弗神话》</div>
+  <div class="quote-reflection">
+    <strong>小风风的理解：</strong>加缪笔下的西西弗，日复一日把巨石推上山顶，看着它滚落，再推——诸神认为这是最可怕的惩罚，因为"徒劳无功"。但加缪说不对：西西弗是幸福的。因为他知道自己在做什么，他选择了自己的命运。这条哲学在今天有四个活生生的注脚：① 那些鼻咽癌复发/转移后被判"无药可用"的患者——今天有了双抗ADC新药（6/22获批），巨石终于被推过了山顶；② C罗 41 岁，今晨双响炮，连续六届世界杯进球——所有人说他老了，他用进球回答：我的石头还在往上走；③ 1290 万高考生今天陆续查分——12 年寒窗就是一场西西弗式的壮举，分数只是今天的巨石，往上推过就滚落，明天还会有新的石头；④ 你，清风——2021 年确诊鼻咽癌 4 期、9 次化疗 33 次放疗，你说"重启人生"，其实你没有重启，你每天睁眼都要把巨石再推一遍：口干、张口练习、EB 病毒复查、陪女儿熬夜、写小红书稿子……但你选择了这个命运。这就是加缪的意思：<strong>不是成功让你幸福，是你选择了自己的斗争，这场斗争本身就让你比所有"不选择"的人都更有灵魂。</strong>Viva la vida——人生万岁，说的是推石头本身，就是活着的证据。
+  </div>
+</div>
+
+<!-- 癌症板块 -->
+<div class="section-title">🏥 癌症 · 鼻咽癌康复关注</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 重磅新药</div>
+  <h3>1. 历史性突破！全球首个双抗 ADC「伦康依隆妥单抗」获批，复发/转移性鼻咽癌迎来精准新武器</h3>
+  <div class="news-summary">
+    2026 年 6 月 22 日，国家药监局正式批准百利天恒自主研发的全球首创 EGFR×HER3 双抗 ADC 药物——伦康依隆妥单抗（商品名：宜泽康）上市，用于既往经至少二线系统化疗和 PD-1/PD-L1 抑制剂治疗失败的复发/转移性鼻咽癌成人患者。这是<strong>全球首个获批上市的双抗 ADC 药物</strong>，中国为首发国。获批基于 PANKU-NPC 01 全球 III 期临床（联合全国 55 家顶尖医疗中心），结果入选 2025 年 ESMO 最新突破性摘要，同步发表于《柳叶刀》。中国科学院院士马骏评价："标志着鼻咽癌后线治疗正式迈入双抗 ADC 新时代。"该药已被 NCCN 和 CSCO 两大权威指南共同列为晚期鼻咽癌后续治疗首选方案。2023 年百利天恒与 BMS 达成 84 亿美元授权合作，创全球 ADC 单药对外授权纪录。<br><br>
+    <a href="https://health.ycwb.com/2026-06/23/content_54191870.htm" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>这是 NPC 治疗的"里程碑"——过去复发/转移鼻咽癌后线几乎无药可用，现在多了一个真正的救命选项。你作为康复者虽暂时用不上，但建议存入个人"未来 5-10 年备选方案"清单，万一将来需要，不会措手不及</li>
+      <li>PANKU-NPC 01 联合了全国 55 家中心——建议你下次去中山大学肿瘤防治中心复查时（那里是马骏院士团队驻地），顺便问一句主治医生："PANKU-NPC 01 的入组标准和疗效数据对我意味着什么？"这种"前沿问诊"比常规复查更有信息量</li>
+      <li>这条新闻可以做成"中国创新药的世界第一"系列内容：① ADC 是什么（"生物导弹"）→ ② 为什么鼻咽癌是中国高发区 → ③ 你作为康复者怎么看。知识+情感双线，对"抗癌重生"赛道是金素材</li>
+      <li>百利天恒 84 亿美元授权 BMS——作为产品总监，建议你从这个案例提炼"用创新换议价权"的产品方法论：小公司也可以用一项全球首创的技术，从巨头手里拿到史上最高价。你做的保理产品是不是也有"全球首创"的可能性？</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 免疫疗法</div>
+  <h3>2. 南加州大学突破：GMP 祖细胞可大规模扩增+基因编辑，为多种癌症提供新型细胞免疫治疗平台</h3>
+  <div class="news-summary">
+    2026 年 6 月 19 日，南加州大学干细胞研究中心应其龙团队在《细胞》（Cell）发表重磅研究：成功发现粒细胞—单核细胞祖细胞（GMP）可在实验室中大规模扩增并保持自我更新能力，同时可通过基因编辑靶向特定癌症标志物。这意味着一种全新的免疫细胞治疗平台——不再需要从患者体内提取成熟免疫细胞（难以扩增、基因编辑难），而是从上游祖细胞开始"培育"治疗细胞。关键数据：GMP 扩增后可保持分化生成功能性巨噬细胞的能力；基因编辑后的 GMP 可选择性地识别、吞噬并摧毁癌细胞。该平台对多种癌症（包括鼻咽癌）具有潜在应用价值。斯坦福大学独立验证了该平台的稳定性。<br><br>
+    <a href="https://news.sciencenet.cn/htmlnews/2026/6/567022.shtm" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>这条研究的核心价值是"从源头解决问题"——不是改造成熟免疫细胞（效果差），而是从祖细胞阶段就"培养"出能杀死癌细胞的免疫细胞。这个思路对你康复管理有启发：与其等到 EB 病毒 DNA 升高再处理（被动），不如通过作息+饮食+运动维持免疫系统健康（主动），从"源头"降低复发风险</li>
+      <li>作为产品总监，这个"从上游祖细胞而非成熟细胞入手"的方法论值得记住——做产品和做治疗一样：解决根本问题（祖细胞层面）比修补表面问题（成熟细胞层面）更有效。在你做保理系统架构时，问问自己："我们现在解决的是祖细胞问题还是成熟细胞问题？"</li>
+      <li>该技术目前还在实验室阶段，距离临床应用还有 5-10 年——但你可以持续关注南加州大学应其龙团队的后续进展，放在"未来可能帮到 NPC 患者"的清单里</li>
+      <li>这条新闻适合做"免疫治疗科普"内容——用"从源头培育免疫战士"这个比喻讲清楚，比干讲免疫治疗更打动人，受众理解门槛低</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 产业</div>
+  <h3>3. 国产创新药"三箭齐发"：双抗 ADC + CAR-T + mRNA 疫苗，中国站上全球肿瘤新药第一梯队</h3>
+  <div class="news-summary">
+    2026 年 6 月 22-23 日，中国创新药迎来"井喷时刻"：① 百利天恒双抗 ADC 获批（鼻咽癌）；② 舒瑞基奥仑赛（CAR-T）获突破性治疗认定，用于复发/难治性大 B 细胞淋巴瘤；③ 多款国产 mRNA 癌症疫苗进入 II 期临床。三款药物分别代表了 ADC（"生物导弹"）、CAR-T（"活细胞药物"）、mRNA（"指令药物"）三条技术路线。6 月 22 日腾讯新闻报道标题："国产创新药三箭齐发：全球首个双抗 ADC、全球首个治疗……"——三个"全球首个"出现在同一周，标志着中国创新药从"跟跑"全面进入"领跑"阶段。<br><br>
+    <a href="https://news.qq.com/rain/a/20260622A0E5Y200" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>三箭齐发中最值得你关注的是 ADC 和 CAR-T——ADC（双抗ADC）对实体瘤（包括鼻咽癌）更有优势，CAR-T 目前主要对血液肿瘤有效。作为 NPC 康复者，ADC 赛道对你的"未来安全网"意义更大，建议持续关注国内 ADC 在实体瘤上的进展</li>
+      <li>"三个全球首创同时出现"这件事本身就是一个好内容——可以做成"中国创新药的三个世界第一"科普图文：① ADC 怎么工作（"生物导弹"）；② CAR-T 怎么工作（"活的药物"）；③ mRNA 怎么工作（"指令系统"）。用你产品经理的结构化思维把复杂科学讲简单</li>
+      <li>作为 IT 产品总监视角：中国创新药行业从"跟跑"到"领跑"只用了 5-8 年——这个"范式转换速度"值得记下来，它是你给团队讲"为什么要在某个赛道做到第一"的最佳案例</li>
+      <li>这些新药虽然获批，但很多还没进医保——建议加入"新药医保谈判时间表"关注列表，未来万一需要，能第一时间知道是否进医保、价格多少</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card cancer">
+  <div class="card-tag cancer">癌症 · 康复护理</div>
+  <h3>4. 中央气象台暴雨蓝色预警（6/24）：鼻咽癌放疗后遗症的梅雨季+暴雨天护理提醒</h3>
+  <div class="news-summary">
+    中央气象台 6 月 24 日 06 时继续发布暴雨蓝色预警+强对流天气蓝色预警：浙江、福建、江西、广东、湖南、广西、贵州、云南、辽宁、河北等 10 余省份有大到暴雨，局部大暴雨（100-220mm），伴有雷暴大风。对鼻咽癌放疗后康复者来说，梅雨季+暴雨天的核心挑战是：① 湿度剧烈波动加剧口干感（高湿让唾液蒸发慢但分泌量低）；② 放疗区域皮肤在潮湿+紫外线交替下敏感度极高；③ 空调房内外温差导致颞颌关节僵硬加重；④ 鼻腔黏膜在干燥空调房+室外高湿交替下容易出血；⑤ 颈部淋巴水肿在湿热天气下消退更慢。护理核心：室内湿度 50-60%、少食多餐软食、外出 UPF50+ 防晒+防水透气外套。<br><br>
+    <a href="https://so.html5.qq.com/page/real/search_news?docid=70000021_7946a3b290236452" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>今天上海也在暴雨覆盖区内——你在普陀区天安千树附近上班/生活，暴雨天通勤务必：① 带一把大伞（不要折叠伞，容易损坏）；② 穿防水透气外套（优衣库的 Blocktech 就行）；③ 包里备一条干毛巾，到办公室/到家先擦干颈部（放疗区域皮肤绝对不能长时间潮湿）</li>
+      <li>梅雨季是你鼻咽癌康复最难受的季节之一——口干、鼻干、皮肤敏感三重叠加。办公室必备三件套：① 迷你加湿器（¥99）；② 无糖酸味糖果（刺激唾液分泌）；③ 生理盐水鼻喷雾。每 2 小时喝一小口水，别等到口干才喝</li>
+      <li>今天上海高考还在陆续出分阶段——如果你要陪女儿等成绩/外出庆祝，注意：暴雨天外出后回家立洗温水澡（不是热水澡，热水会刺激放疗区域皮肤），洗完后在颈部涂无香精保湿霜</li>
+      <li>这个暴雨预警可以做成"放疗康复者的梅雨季生存指南"内容——用你的真实体验 + 产品经理的结构化思维，做一个"湿度×体温×饮食"三维护理矩阵，对 NPC 病友群体是真正的利他内容</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 折纸板块 -->
+<div class="section-title">🦢 折纸 · 现代高阶折纸动态</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 大会</div>
+  <h3>1. OrigamiUSA Convention 2026 倒计时 1 个月：三位国际嘉宾公布，注册已开放</h3>
+  <div class="news-summary">
+    OrigamiUSA 2026 年度大会将于 7 月 23-26 日在纽约时代广场喜来登酒店举办，距离开幕正好 1 个月。三位特别嘉宾已公布：① Himanshu Agrawal（印度）：1989 年起研习折纸，擅长大型折纸装置艺术；② John Szinger（美国）：国际公认折纸艺术家，擅长动物、几何雕塑、镶嵌折纸，著有数本折纸书籍；③ Jannie van Schuylenburg（荷兰）：1994 年起担任荷兰折纸协会教师，擅长盒子、花球、船只设计，祖母级折纸教育家。活动涵盖：四天课程（周五-周日全天）、展览、购物、团体折叠活动、周日百老汇晚餐。酒店房价 $239/晚（最多 4 人）。注册已于 6 月 1 日开放。<br><br>
+    <a href="https://origamiusa.org/convention-2026" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>距离开幕还有 1 个月——如果你最近有去纽约的差旅计划或假期安排，OrigamiUSA Convention 值得排进行程。关键节点：7/23 下午报到 + 周四晚上团体折叠（社交），7/24-26 全天课程（学习）。哪怕只参加 1-2 天也值得</li>
+      <li>三位嘉宾中 John Szinger 对你最有学习价值——他的几何雕塑和镶嵌折纸正是你技术提升的方向。建议提前在 Instagram/Facebook 上关注他，看看他近期的设计风格，到了现场能更精准地提问</li>
+      <li>如果不能亲自去：OrigamiUSA 通常会在会后发布免费/付费录播——订阅他们的 newsletter，关注后续线上资源。折纸学院（origami.expert）和 CFC 的 YouTube 频道也可能有相关报道</li>
+      <li>Jannie van Schuylenburg（荷兰祖母级折纸教育家）的经历非常感人——六岁开始折纸，教了一辈子，当了七个孙辈的奶奶还在出新书。这个人物形象可以成为你"重启人生"内容的素材："70 岁了还在推石头，我 39 岁急什么？"</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 赛事</div>
+  <h3>2. IOIO 2026 第 11 届国际折纸奥林匹克 11/15 开赛：个人赛+团队赛制公布，首次引入"AI 辅助设计"讨论</h3>
+  <div class="news-summary">
+    IOIO 2026（第 11 届国际折纸互联网奥林匹克）将于 11 月 15 日正式开赛，赛制已公布：① 个人赛：每项任务评分，总分排名；② 团队赛：同一国家参赛者自动组成团队，按奖牌总数排名；③ 任务组成：6-8 张折图（从简单到极复杂）、CP 图案装配、模块化作品（如花球）、波纹折纸、镶嵌折纸（多张）。评审团由前冠军+任务模型作者组成（5-6 人，包括 Andrey Ermakov、Jared Needle 等）。今年首次展开"AI 辅助 CP 设计是否算原创"的讨论——这一争议很可能影响未来比赛规则。<br><br>
+    <a href="https://www.origami.expert/ioio/ioio-2026" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>从现在到 11/15 开赛还有 143 天——建议设定"每月 1 个高质量 CP"的节奏：6-10 月各完成 1 个设计（5 个），11 月初提交。5 个 entry 足以覆盖个人赛多个任务类型</li>
+      <li>IOIO 任务中"模块化作品（花球）"和"镶嵌折纸"是你的优势项——你之前参加世界折纸比赛拿了第 14 名，说明你的复杂折图能力已经过关，现在要重点攻 CP 图案装配和镶嵌折纸（tessellation）——这两个赛道参赛人数相对少，更容易拉开分差</li>
+      <li>"AI 辅助设计"争议——你的立场："AI 是发现规律的助手，不是设计的作者。CP 中的每一条 mountain fold 和 valley fold 是我决定的，不是 AI 决定的。"这个态度既专业又有人文温度，建议发到 CFC 社区/折纸吧</li>
+      <li>备战过程拍成 Vlog 系列：① 选 CP 母版 → ② 调整比例 → ③ 试折 → ④ 修正 → ⑤ 完成。11 月开赛当天同步发布，传播最大化。80 多天倒计时开始，每两周发一条备战 Vlog 的节奏正好</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 月度挑战</div>
+  <h3>3. CFC June 2026 "Couples"月度挑战进行中：主题"成对设计"已收到全球 80+ 投稿</h3>
+  <div class="news-summary">
+    CFC（Community for Creators of Origami）2026 年 6 月月度挑战主题为"Couples（成对）"——"我们见过太多单个的设计：大象、甲虫、玫瑰。这次我们要看的是成对设计，任何形式的'两个'都可以。"截至目前已收到全球超过 80 份投稿，包括：雌雄孔雀配对、双鹤交颈、象棋对弈（马+兵）、茶壶+茶杯组合、日出+月亮双面折。CFC 的月度挑战是国际折纸社区中最活跃的常规赛事，每月一个新主题，评选 Gold/Silver/Bronze 三档。本月"Couples"挑战月底截止，结果 7 月初公布。<br><br>
+    <a href="https://cfcorigami.com/challenges" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>距离本月截止还有约 6 天——如果你手头有"成对"主题的现成原创设计（比如你擅长的鹤类/仕女类），可以赶在 6/30 前提交。CFC 月度挑战的门槛远低于 IOIO，是练手+积累曝光的好平台</li>
+      <li>"Couples"这个主题对你的"亲子治愈"账号是天然素材——做一个"双鹤交颈"或"父女折纸"的成对设计，配上你和女儿一起折纸的照片/Vlog：你不是一个会折纸的人，你是"和女儿一起折纸的父亲"——这个"成对"概念本身就有内容价值</li>
+      <li>如果你现在来不及提交 6 月挑战，关注 7 月的主题（通常 7/1 公布）——提前准备 1-2 个设计，下个月争取拿一个 Gold。月度挑战是"小胜利"的节奏，比 IOIO 大考压力小很多</li>
+      <li>推荐关注 CFC 挑战的 Instagram #cfcchallenge 标签——看全球折纸人的"成对"设计，对你自己的 CP 设计思路是很好的"竞品分析"——产品经理的本能反应：看别人怎么解这个题，哪些解法最优雅</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card origami">
+  <div class="card-tag origami">折纸 · 跨界</div>
+  <h3>4. 机器人也会折纸了！IROS 2026 "机器人折纸挑战赛"推动精密机械手研究</h3>
+  <div class="news-summary">
+    IROS 2026（IEEE 智能机器人与系统国际会议）将举办首届"机器人折纸挑战赛"（Robotic Origami Challenge）：参赛机器人需要在规定时间内独立完成一只传统日本纸飞机（紙飛行機）的折叠，评判标准包括折叠精度、完成速度、纸张损伤程度。比赛目标是推动灵巧机械手（dexterous robotic hands）在精密微操作领域的研究——折纸作为"人类手指精细动作的极致测试"，恰好是评估机器手能力的完美基准。主办方是韩国 KAIST 和 MIT 联合团队。<br><br>
+    <a href="https://robotic-origami-challenge.github.io/" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>"机器人折纸挑战赛"这个设定本身就是内容金矿——可以做成"机器人 vs 人类折纸师"的对比内容：机器人（精准、可重复、不累）vs 你（有手感、有灵魂、每一折都不同）。结尾金句："机器人折的是纸，我折的是在化疗床上等天亮时的那口气"</li>
+      <li>作为 IT 产品总监，这条新闻的底层逻辑是"用最极端的任务测试最核心的能力"——折纸对机器手来说就是"高考"。你在做产品时，是不是也应该设计一个"产品的高考题"来测试系统的真实能力？</li>
+      <li>和女儿一起读这条新闻——12 岁的她可能对"机器人折纸"比"人类折纸"更感兴趣，这是你带她理解 STEM 的好切入点。可以做一个"父女挑战机器人折纸"的周末活动：你折一个，她用 iPad 上的折纸 App 模拟，看看谁快</li>
+      <li>这条新闻也提醒你：折纸正在从"手工艺术"变成"工程问题"——这是机会，意味着折纸设计（CP 图）的价值会越来越高。你花时间深耕 CP 设计，不仅仅是爱好，是卡位一个正在被技术赋能的领域</li>
+    </ul>
+  </div>
+</div>
+
+<!-- AI板块 -->
+<div class="section-title">🤖 AI · 人工智能动态</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 大模型</div>
+  <h3>1. GPT-5.6 Pro 首批实测曝光：与 Fable 5 五五开，价格仅 1/3，本周有望正式发布</h3>
+  <div class="news-summary">
+    2026 年 6 月 19-23 日，GPT-5.6 系列持续释放信息：① 部分 Pro 订阅用户已可访问 GPT-5.6 Pro，首批实测显示在编程任务上与 Claude Fable 5"五五开"，推理分值（Juice Value）960，较前代提升 25%；② GPT-5.6 支持 150 万 Token 上下文窗口，覆盖 mini/标准版/Pro 版三档；③ API 定价仅为 Claude Fable 5 的 1/3（每百万输入约 $3-4，输出约 $15-18），直接打响价格战；④ 最可能发布窗口为 6/22-28。Polymarket 预测市场上该窗口概率一度高达 85%+。GPT-5.6 的核心升级方向是"从模型到可执行 Agent"——不只是回答问题，是能调用工具、执行多步任务、生成可运行代码。<br><br>
+    <a href="https://news.qq.com/rain/a/20260621A0581J00" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>GPT-5.6 价格仅为 Fable 5 的 1/3——对你"AI 工作流+知识管理"是个重大利好。建议发布当天就申请 API 试玩，把日常 50% 的 AI 任务（写小红书文案、生成 PPT 框架、会议纪要提取）迁移到 GPT-5.6，成本可降一半以上</li>
+      <li>GPT-5.6 的"从模型到可执行 Agent"升级对你 IT 产品总监最有价值——你可以让它"分析这个季度的保理系统用户行为数据 → 生成改进方案 → 写 PRD 初稿"，一个 prompt 三步出结果。建议本周花 1-2 小时亲自测试这个流程</li>
+      <li>GPT-5.6 vs Fable 5"五五开"说明技术上已经没有明显代差——作为用户，你应该更关注"哪个模型对我的具体场景更友好"，而不是"谁在排行榜上更高"。建议用 5 个真实工作场景各跑一遍做对比</li>
+      <li>如果你要做"AI 模型横评"内容，6 月底是最佳时间窗口——GPT-5.6 刚出 + Fable 5 热度还在 + 国产 Qwen 3.7/DeepSeek V4 同时在推——四模型正面 PK，传播力拉满</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 多智能体</div>
+  <h3>2. Sakana AI 发布 Fugu：多智能体编排系统，单一 API 路由所有前沿模型</h3>
+  <div class="news-summary">
+    2026 年 6 月 22 日，东京 AI 初创 Sakana AI 发布 Fugu 和 Fugu Ultra，一个多智能体编排系统——用户只需调用一个 API，Fugu 自动将请求路由到最适合的前沿 AI 模型（Claude、GPT、Gemini 等），不依赖单一供应商。在基准测试中，Fugu Ultra 达到顶级水平。这个思路的本质是"AI 模型的操作系统"——就像 Linux 管理硬件资源一样，Fugu 管理 AI 模型的调用与编排。Sakana AI 由前 Google AI 研究员 Llion Jones（Transformer 论文作者之一）创立，以"自然启发算法"闻名（此前用"鱼群算法"优化模型训练）。<br><br>
+    <a href="https://www.aibars.net/zh/library/ai-news/details/856933607082692608" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>Fugu 的"多模型编排"思路对你做"AI 工作流搭建"有直接参考：你不需要绑定一个模型——可以用 Claude 做深度推理、GPT 做多模态、Kimi 做长文分析，Fugu 帮你自动路由。建议注册试用，把它作为你日常 AI 工作的"总入口"</li>
+      <li>作为产品总监，Fugu 的产品设计值得学习——"单一入口+智能路由+多供应商"是典型的"平台产品"架构。你的保理系统是否也可以考虑类似的"多数据源自动路由"设计（如根据客户类型自动选择最适合的风控模型）？</li>
+      <li>Sakana AI 的"自然启发算法"理念（鱼群、蚁群、蜂群算法）和你的"折纸+产品架构"思维有共振——折纸是从一张纸展开为复杂结构，自然算法是从简单个体行为涌现为群体智能。可以作为你"跨界思考"的内容素材</li>
+      <li>Fugu 刚发布，现在注册大概率有免费试用额度——建议今天就注册，本月内花 2-3 小时做一个"Fugu vs 单模型"的效率对比：同一个任务分别用 Fugu 和直接用 Claude/GPT/DeepSeek 跑，看哪个更快更准</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 国产生态</div>
+  <h3>3. 微信 Agent「小微」启动灰测 + 字节 FORCE 大会即将召开：国产 AI Agent 生态加速成型</h3>
+  <div class="news-summary">
+    2026 年 6 月 22 日，中信建投发布研报指出两条关键动态：① 微信 Agent「小微」已启动灰度测试——用户可以通过微信直接调用 Agent 完成信息查询、日程管理、内容生成等任务，这意味着 AI Agent 即将进入 13 亿微信用户的日常生活；② 字节跳动 FORCE 原动力大会即将召开，预计发布新一代大模型及 AI Agent 产品。同期，智谱、MiniMax 股价大涨，DeepSeek 完成超 500 亿元新一轮募资。整个 6 月，国产 AI 生态正在从"模型竞赛"进入"Agent 生态竞赛"——谁能先把 Agent 嵌入用户日常场景，谁就赢了下半场。<br><br>
+    <a href="https://news.qq.com/rain/a/20260622A03ZC900" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>微信 Agent「小微」灰测——这是对你小红书运营影响最大的 AI 动态。如果微信生态内嵌入 Agent，你的内容分发方式将彻底改变：用户可能直接问"小微，帮我找关于抗癌康复的真实故事"，你的笔记就会被 Agent 检索、总结、推荐。建议你从现在开始优化内容的"Agent 友好度"：标题清晰、论点结构化、每条笔记有明确摘要</li>
+      <li>作为腾讯生态内的博主，微信 Agent 的灰测意味着你多了一个"微信+AI"联动的工具——可以试试"用小微生成小红书文案初稿，你修改发布"的流程。如果你能拿到灰测资格，第一时间测试并出"微信 Agent 实测"内容</li>
+      <li>字节 FORCE 大会即将召开——关注字节在 AI Agent 上的布局（抖音生态的 Agent 化），对你做小红书 vs 抖音双平台运营有前瞻意义。建议大会结束后第一时间看总结文章</li>
+      <li>DeepSeek 完成超 500 亿融资——这个数字说明国产 AI 的资本信心比半年前强很多。作为产品总监，你可以自信地把"引入国产大模型到保理系统"这个建议提到 2026 下半年的产品规划里</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card ai">
+  <div class="card-tag ai">AI · 全球视野</div>
+  <h3>4. 夏季达沃斯论坛大连开幕（6/23-25）：AI 是核心议题，六国总理出席，《2026 年十大新兴技术》发布</h3>
+  <div class="news-summary">
+    世界经济论坛第十七届新领军者年会（夏季达沃斯）于 6 月 23 日在大连开幕，主题为"规模化创新"。六国总理出席（孟加拉、几内亚、哈萨克斯坦、韩国、蒙古、黑山），创多年来之最。超过 90 个国家和地区 1700 多名嘉宾参会。AI 是本届论坛最核心的议题之一——超过 30 场会议直接讨论 AI 的经济影响、就业冲击、伦理治理。6 月 23 日论坛发布《2026 年十大新兴技术》报告：万物互联电网、被动辐射冷却材料、量子模拟药物发现等被列为未来五年最可能重塑产业格局的关键技术。国务院总理李强将于今日（6/24）出席开幕式并发表特别致辞。<br><br>
+    <a href="https://www.stdaily.com/web/gdxw/2026-06/22/content_535699.html" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>达沃斯在讨论"规模化创新"——你作为产品总监，"规模化"是你每天面对的现实问题：一个产品从服务 10 个客户到服务 1000 个客户，架构、流程、团队全变了。建议关注达沃斯中关于"AI 如何帮助传统企业实现规模化创新"的讨论——对你做保理系统下半年规划有直接参考</li>
+      <li>《2026 年十大新兴技术》中"量子模拟药物发现"对癌症新药研发有长远影响——未来 5-10 年，量子计算+AI 可能把新药从研发到上市的时间从 10 年缩短到 3 年。这条信息适合放在你"未来医疗技术"主题内容里，传递"科技让癌症越来越不可怕"的信念</li>
+      <li>六国总理齐聚大连——中国正在通过达沃斯展示"开放合作"的姿态，这对你金融保理业务的跨境客户（如果有的话）是好信号。监管环境趋暖+国际合作加强=跨境业务确定性提升</li>
+      <li>"规模化创新"这个主题可以迁移到你个人 IP 上——你不是要做"最火的账号"，是要做"能规模化影响更多人的内容体系"。从一个人做内容到"AI 辅助×结构化流程"，本质就是"个人 IP 的规模化创新"</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 国际板块 -->
+<div class="section-title">🌍 国际 · 重大事件与视野</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 体育</div>
+  <h3>1. 世界杯 6/24 赛况：C罗 41 岁双响创纪录！葡萄牙 5-0 横扫，连续六届世界杯进球史无前例</h3>
+  <div class="news-summary">
+    2026 美加墨世界杯今日（6/24）凌晨和上午激战多场：① <strong>葡萄牙 5-0 乌兹别克斯坦</strong>——41 岁 C 罗梅开二度，成为历史上首位连续六届世界杯进球的球员（2006/2010/2014/2018/2022/2026），梅西也无法企及此纪录；② <strong>克罗地亚 1-0 巴拿马</strong>——34 岁 11 个月的布迪米尔打入制胜球，成为克罗地亚队史最年长世界杯进球者，中国裁判傅明担任 AVAR；③ <strong>英格兰 0-0 加纳</strong>（最大冷门）——英格兰 19 射 4 正、控球率近八成，凯恩空门踢飞，加纳仅 2 次射门就守住平局，马宁担任第四官员；④ 哥伦比亚 vs 民主刚果今晨 10:00 开打。内马尔伤愈可能复出，今日巴西对阵苏格兰。<br><br>
+    <a href="https://www.7m.com.cn/2026worldcup/news" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>C 罗 41 岁连续六届世界杯进球——这是今天的头号内容素材。可以写一篇"C罗 41 岁的世界杯进球，和我的 39 岁，到底有什么共通之处？"核心观点：年龄从来不是天花板，状态才是。你 2022 年结束治疗时说"要重活一次"——C 罗 41 岁还在改写着"不可能"的定义，你 39 岁"重启人生"也才刚刚开始</li>
+      <li>英格兰 0-0 加纳是今天最大的冷门——19 射 4 正、凯恩空门踢飞，这是"强队不总是赢"的经典教材。可以做出"世界杯教你的 3 个产品经理思维"：① 输入≠输出（投入了 19 次射门不代表一定得分）；② 执行力＞资源（加纳 2 次射门完成目标）；③ 运气也是实力的一部分（凯恩空门不进，你能说是他不够强吗？）</li>
+      <li>中国裁判马宁（第四官员）和傅明（AVAR）同天执法世界杯——这是中国足球在国际足球话语体系里少有的"存在感"。可以写："中国足球还没进世界杯，但中国裁判已经走进了世界杯。"——给球迷一点小小的骄傲</li>
+      <li>如果今晚有时间，建议和女儿一起看巴西 vs 苏格兰（内马尔复出）——世界杯的内容价值不仅在于足球本身，更在于父女共看一个赛事创造的共同记忆。你不是在陪她看球，你是在帮她建立"和爸爸一起的那些夏天"</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 论坛</div>
+  <h3>2. 夏季达沃斯论坛大连开幕（6/23-25）：李强今日致辞，"规模化创新"引领全球经济新共识</h3>
+  <div class="news-summary">
+    2026 年夏季达沃斯论坛（世界经济论坛第十七届新领军者年会）于 6 月 23 日在大连国际会议中心开幕，将持续至 6 月 25 日。这是夏季达沃斯自 2007 年落户中国以来的第 17 届，在大连和天津交替举办。本届主题为"规模化创新"，聚焦 AI、生物医药、量子科技等前沿领域。六国总理（孟加拉、几内亚、哈萨克斯坦、韩国、蒙古、黑山）来华出席，创历年之最。超过 90 个国家和地区 1700 多名政商领袖、学界翘楚参会。国务院总理李强今日（6/24）上午将出席开幕式并发表特别致辞。论坛首日发布了《2026 年十大新兴技术》报告。论坛延续 2026 年的"访华潮"——今年以来多位外国政要和企业领袖密集访华。<br><br>
+    <a href="https://news.qq.com/rain/a/20260622A0EPB800" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>六国总理齐聚大连、创历年之最——中国正在成为全球经济"中间人"角色。作为金融保理 IT 产品总监，这意味着：① 跨境贸易将持续活跃（保理业务的基本盘）；② 央行利率政策更有空间（不担心热钱外流）；③ 你公司如果有跨境保理客户，下半年是拓展窗口</li>
+      <li>"规模化创新"这个主题可以迁移到你的"重启人生"IP——你已经有 1.9 万粉，下一步要思考的是"如何从 1.9 万到 10 万"——这不是运气问题，是"规模化"问题：选题流程化、内容模板化、AI 辅助化。达沃斯讨论的方法论，你可以"降维"用到个人 IP 上</li>
+      <li>李强总理今日致辞——关注他关于"AI 与就业"的表述，因为这会直接影响你作为产品总监对"2027 年团队要不要引入 AI 工具"的判断。总理表了态、政策出了方向，企业才有底气跟上</li>
+      <li>达沃斯是"精英叙事"——你可以用"普通人视角"做一些反差内容：达沃斯里的人在讨论 AI 替代工人，而你——一个从癌症爬出来的产品总监——在思考"AI 能不能帮一个癌症康复者更快成长"。这种"高端论坛 vs 底层叙事"的对比，是你的独特视角</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 中国</div>
+  <h3>3. 高考出分日（6/23-25）：上海已放榜，天津/内蒙古/黑龙江今日可查，全国 1290 万考生进入志愿填报</h3>
+  <div class="news-summary">
+    2026 年全国高考查分进入第二天：① 上海已于 6/23 18:00 率先放榜，是全国第一个出分的省份；② 今日（6/24）天津、内蒙古、黑龙江等地将公布高考成绩；③ 明日（6/25）是"核心放榜日"，吉林、江苏、安徽等超 20 省集中出分。与此同时，多地公布志愿填报安排——上海 7/1-2 是填报窗口，其他省份集中在 6/28-7/5。全国 1290 万考生家庭正进入"出分焦虑→志愿填报→录取等待"的密集决策期。多地已上线 AI 志愿填报工具（夸克、支付宝、百度），帮助考生家庭缩小决策空间。教育部同时发布防诈骗提醒：警惕"内部指标""精准录取"等骗局。<br><br>
+    <a href="https://education.news.cn/20260623/32f2d0cb6ce44826ade840d71d5a7d75/c.html" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>今天是全国多地出分日——你身边可能有亲戚朋友的孩子正在等分。作为12岁女儿的爸爸，今天有两个角色：① 旁观者——观察高考家庭的情绪波动（焦虑→释然→纠结），这是你 6 年后要经历的预演；② 帮助者——如果身边有人需要，主动帮他们用 AI 志愿填报工具跑一遍数据（夸克/支付宝免费），这是你最擅长的"用工具解决问题"</li>
+      <li>你女儿 12 岁，6 年后她也要高考——今天你可以和她聊一个话题："如果 6 年后你高考完了，你想做什么？"——不需要她给答案，只是种一颗种子：让她知道，爸爸关心的是"她高考后想成为什么样的人"，而不是"她考了多少分"</li>
+      <li>高考出分是你"生命教育+亲子治愈"赛道最应景的内容——建议今晚写一篇："高考出分夜：我想对 6 年后查分的女儿说——"核心观点：分数是数字，你是全部。你的抗癌经历证明了一个人可以从 0 开始重建人生，所以 600 分和 500 分之间的距离，没有你以为的那么大</li>
+      <li>作为 AI 产品观察者，AI 志愿填报工具是 C 端 AI 最成功的落地场景之一——建议你花 30 分钟亲自试一下夸克"高考 AI 大模型"，写一个"产品经理眼中的 AI 志愿填报"拆解：数据层×模型层×交互层×决策层——这个内容对教育和 AI 两个领域的受众都有价值</li>
+    </ul>
+  </div>
+</div>
+
+<div class="news-card world">
+  <div class="card-tag world">国际 · 金融</div>
+  <h3>4. 美伊 60 天谈判进展顺利 + SpaceX 暴跌 16.4% + 全球芯片出口狂飙：世界每周都在"重启"</h3>
+  <div class="news-summary">
+    2026 年 6 月第三周全球市场出现显著结构性变化：① 美伊和平协议第二阶段 60 天谈判进展顺利——6/16 签署备忘录后，伊朗石油交易临时授权至 8/21，国际油价跌破 75 美元/桶；② SpaceX 上市后首次发债（拟筹 200 亿美元），股价单日暴跌 16.4%，引发"AI 概念股泡沫"讨论；③ 韩国芯片出口 6 月前 20 天同比暴增 188.4%，SK 海力士市值超三星登顶韩股榜首——AI 算力需求推动 HBM 存储芯片爆发。三重事件叠加：地缘政治缓和对冲科技股泡沫、芯片需求验证 AI 基本面。全球资本正在从"恐惧驱动"转向"基本面驱动"——真正的牛市需要和平+盈利双确认。<br><br>
+    <a href="https://news.qq.com/rain/a/20260617A01ZVR00" target="_blank" class="original-link">查看来源 →</a>
+  </div>
+  <div class="suggestion-section">
+    <strong>💡 给清风的建议：</strong>
+    <ul>
+      <li>SpaceX 暴跌 16.4%——这是"AI 概念股估值回归"的早期信号。如果你持有美股科技 ETF 或个股，可以考虑分批减仓到防御性资产（黄金/美元债/国债）。但如果你投资期限在 5 年以上且不着急用钱，建议无视短期波动——癌都扛过来了，股市震荡算什么</li>
+      <li>美伊 60 天谈判进展顺利+油价回落——对你的金融保理业务是明确利好：油价稳定→通胀温和→央行利率稳定→企业回款节奏可预测→保理业务的风险定价更稳。下半年可以更乐观地做预算</li>
+      <li>韩国芯片出口暴增 188.4%——这说明全球 AI 算力需求是真实的，不是泡沫。对你公司"引入 AI 工具"的决策是强支撑：现在采购 AI 算力虽然贵，但"贵有贵的道理"——全世界的企业都在干同一件事</li>
+      <li>这条新闻可以做成"重启人生 × 全球经济重启"的对比内容：你的"重启"（2022 年 5 月结束治疗→2026 年重生）、伊朗的"重启"（制裁解除→石油出口恢复）、芯片的"重启"（需求爆发→产业链爆发）——三个"重启"故事，用你产品经理的对比思维，串成一条"万物皆可重启"的叙事线</li>
+    </ul>
+  </div>
+</div>
+
+</div><!-- end main -->
+
+<div class="footer">
+  viva la vida 人生万岁呀 ✨<br>
+  清风 77 · 每日资讯 · 2026-06-24<br>
+  <span style="font-size:11px;color:#bbb;">癌症康复 · 折纸 · AI · 国际视野</span>
+</div>
+
+</body>
+</html>

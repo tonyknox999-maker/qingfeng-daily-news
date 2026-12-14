@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh
+
+-CSS">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周自媒体热点选题报告 - 2026-08-03</title>
+<style>
+  /* 基础样式 */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; line-height: 1.8; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+  h1 { text-align: center; font-size: 24px; color: #333; border-bottom: 3px solid #4a90d9; padding-bottom: 15px; margin-bottom: 10px; }
+  h2 { font-size: 20px; color: #333; margin: 30px 0 15px; padding-left: 12px; border-left: 4px solid #4a90d9; }
+  .meta-info { text-align: center; color: #666; margin: 15px 0 25px; font-size: 14px; line-height: 2; }
+  .meta-info p { margin: 2px 0; }
+  .meta-info strong { color: #333; }
+
+  /* 表格 */
+  .hot-spot-table { width: 100%; border-collapse: collapse; margin: 15px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); font-size: 14px; }
+  .hot-spot-table th { background: #4a90d9; color: #fff; padding: 12px 15px; text-align: left; font-weight: 600; }
+  .hot-spot-table td { padding: 10px 15px; border-bottom: 1px solid #eee; }
+  .hot-spot-table tr:last-child td { border-bottom: none; }
+  .hot-spot-table tr:hover { background: #f9f9f9; }
+
+  /* 选题卡片 */
+  .topic-card { background: #fff; border-radius: 12px; padding: 25px; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 5px solid; }
+  .topic-card.purple { border-left-color: #9b59b6; }
+  .topic-card.green { border-left-color: #27ae60; }
+  .topic-card.red { border-left-color: #e74c3c; }
+  .topic-card.blue { border-left-color: #3498db; }
+  .topic-card h3 { margin-top: 0; color: #333; font-size: 18px; margin-bottom: 15px; }
+  .topic-card .topic-meta { font-size: 14px; color: #666; margin: 8px 0; line-height: 1.8; }
+  .topic-card .topic-meta strong { color: #333; }
+  .topic-card .topic-meta a { color: #4a90d9; text-decoration: none; word-break: break-all; }
+  .topic-card .topic-meta a:hover { text-decoration: underline; }
+
+  /* 标题备选 */
+  .title-options { background: #f8f9fa; border-radius: 8px; padding: 12px 15px; margin: 10px 0; font-size: 15px; }
+  .title-options strong { color: #333; }
+
+  /* 开头 */
+  .hook-text { background: #fffde7; border-radius: 8px; padding: 12px 15px; margin: 10px 0; font-size: 15px; border-left: 3px solid #f39c12; }
+  .hook-text strong { color: #333; }
+
+  /* 正文结构步骤 */
+  .structure-steps { counter-reset: step; margin: 15px 0; }
+  .structure-step { position: relative; padding-left: 42px; margin: 15px 0; font-size: 14px; line-height: 1.9; }
+  .structure-step::before { content: counter(step); counter-increment: step; position: absolute; left: 0; top: 2px; width: 28px; height: 28px; background: #4a90d9; color: #fff; border-radius: 50%; text-align: center; line-height: 28px; font-size: 13px; font-weight: bold; }
+  .structure-step strong { color: #333; }
+
+  /* 金句 */
+  .golden-quote { border-left: 4px solid #27ae60; padding: 10px 15px; margin: 8px 0; background: #f0f9f4; font-style: italic; color: #2c7a4b; font-size: 14px; border-radius: 0 8px 8px 0; }
+
+  /* 标签 */
+  .tag { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; margin: 2px; color: #fff; }
+  .tag.purple { background: #9b59b6; }
+  .tag.green { background: #27ae60; }
+  .tag.red { background: #e74c3c; }
+  .tag.blue { background: #3498db; }
+  .tag.orange { background: #f39c12; }
+
+  /* 分隔线 */
+  .divider { height: 1px; background: #eee; margin: 25px 0; }
+
+  /* 特别提示 */
+  .special-note { background: #fff3e0; border-radius: 8px; padding: 15px 20px; margin: 15px 0; font-size: 14px; line-height: 1.9; }
+  .special-note strong { color: #e65100; }
+
+  /* 页脚 */
+  .footer { text-align: center; color: #999; font-size: 13px; margin: 40px 0 20px; padding-top: 20px; border-top: 1px solid #eee; }
+
+  /* 响应式 */
+  @media (max-width: 600px) {
+    body { padding: 12px; }
+    h1 { font-size: 20px; }
+    h2 { font-size: 17px; }
+    .topic-card { padding: 18px; }
+    .hot-spot-table { font-size: 12px; }
+    .hot-spot-table th, .hot-spot-table td { padding: 8px 10px; }
+    .structure-step { padding-left: 36px; font-size: 13px; }
+    .structure-step::before { width: 24px; height: 24px; line-height: 24px; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<h1>每周自媒体热点选题报告</h1>
+<div class="meta-info">
+  <p><strong>日期</strong>: 2026年8月3日（周一）</p>
+  <p><strong>账号</strong>: 清风 77（重启人生）</p>
+  <p><strong>热点窗口</strong>: 濮院折纸大师周 · 早晨运动防癌研究 · 人形机器人家政服务 · 《给阿嬷的情书》票房破21亿 · "废物式养老"热议</p>
+  <p><strong>筛选标准</strong>: 基于四大内容支柱</p>
+</div>
+
+<!-- 热点全景表格 -->
+<h2>📊 今日热点全景</h2>
+<table class="hot-spot-table">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>热点事件</th>
+      <th>热度</th>
+      <th>匹配度</th>
+      <th>内容支柱</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>2026濮院折纸计划第三期·折纸大师周（7.29-8.4），Robert J. Lang等32位国际大师坐镇</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td><span class="tag blue">77种人生盲盒挑战</span></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>浙大研究：早晨运动30分钟可降低癌症风险26%，生物钟调控免疫监视功能</td>
+      <td>⭐⭐⭐⭐</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td><span class="tag red">生命教育·深度疗愈</span></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>人形机器人做家政每小时30美元，优必选CEO称"人类将深耕艺术、哲学、创意"</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>⭐⭐⭐⭐</td>
+      <td><span class="tag purple">人生高效重启术</span></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>电影《给阿嬷的情书》票房破21亿，潮汕侨批文化跨代亲情引发全民共鸣</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>⭐⭐⭐⭐</td>
+      <td><span class="tag green">亲子治愈·温情陪伴</span></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>中国老年人口超3.23亿，"废物式养老"vs"有尊严地活着"全网热议</td>
+      <td>⭐⭐⭐⭐</td>
+      <td>⭐⭐⭐⭐</td>
+      <td><span class="tag red">生命教育·深度疗愈</span></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>香港大学"闪耀的告别"生命教育活动日（8.29），"如何与孩子讨论死亡"亲子讲座</td>
+      <td>⭐⭐⭐</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td><span class="tag red">生命教育·深度疗愈</span></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>第四届中国教育人戈壁生命探索之旅·家庭组（8.6-8.12），敦煌108公里亲子徒步</td>
+      <td>⭐⭐⭐</td>
+      <td>⭐⭐⭐⭐</td>
+      <td><span class="tag green">亲子治愈·温情陪伴</span></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>滨州中医医院肿瘤科推出"五志相胜"情志疗法，中医心理抗癌公益项目</td>
+      <td>⭐⭐⭐</td>
+      <td>⭐⭐⭐</td>
+      <td><span class="tag red">生命教育·深度疗愈</span></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>2026暑期档票房破70亿，连续23天单日过亿，国产片包揽前三</td>
+      <td>⭐⭐⭐⭐</td>
+      <td>⭐⭐⭐</td>
+      <td><span class="tag green">亲子治愈·温情陪伴</span></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>最高检公安部新规：12-14周岁未成年人严重暴力犯罪核准追诉标准细化</td>
+      <td>⭐⭐⭐⭐</td>
+      <td>⭐⭐⭐</td>
+      <td><span class="tag green">亲子治愈·温情陪伴</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Top 5 选题 -->
+<h2>🏆 精选选题 Top 5 + 文案框架</h2>
+
+<!-- 选题1 -->
+<div class="topic-card blue">
+  <h3>选题1：当世界折纸大师在濮院，我在上海折一只纸鹤</h3>
+  <div class="topic-meta">
+    <p><strong>热点来源</strong>: 2026濮院折纸计划第三期"折纸大师"（7.29-8.4），现代折纸泰斗Robert J. Lang坐镇，32位国际大师齐聚浙江桐乡濮院时尚古镇。<a href="https://www.dylzcb.com/archives/146099" target="_blank">原文链接</a></p>
+    <p><strong>内容支柱</strong>: <span class="tag blue">77种人生盲盒挑战</span></p>
+    <p><strong>选题价值</strong>: 清风曾获世界折纸奥林匹克第14名，与法国折纸艺术家Vincent Floderer交流过。当全球顶尖折纸大师齐聚中国，清风以"参赛者+爱好者"的双重视角切入，既有专业深度，又有个人故事——别人讲"大师有多牛"，清风讲"我离大师有多远，以及这段距离值不值得走"。</p>
+  </div>
+  <div class="title-options">
+    <strong>标题（3选1）</strong>：<br>
+    ① 世界第一折纸大师来中国了<br>
+    ② 离世界第14名最近的一次<br>
+    ③ 32位折纸大师聚小镇，我没去
+  </div>
+  <div class="hook-text">
+    <strong>开头（3秒抓眼球）</strong>：<br>
+    "世界折纸第一人罗伯特·朗，此刻正在浙江一个古镇教折纸。而我，世界奥林匹克第14名，正在上海的家里……也折纸。区别是：他折的是艺术，我折的是——'这个折叠步骤怎么他妈的看不懂'。"
+  </div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：2026濮院折纸计划正在举行，32位来自12个国家的大师齐聚，Robert J. Lang亲自授课。这是折纸圈的"世界杯"在中国举办。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风2022年参加了世界折纸奥林匹克，拿了第14名。但那时候他刚结束33次放疗，手指因为放疗后唾液腺损伤、神经末梢敏感，折纸时手会抖。一个手会抖的人，去参加世界折纸比赛——这本身就是行为艺术。</div>
+    <div class="structure-step"><strong>情感对比</strong>：大师们在濮院折出的是展翅欲飞的龙凤、数学般精确的镶嵌结构；清风在病房折的是一只只纸鹤，送给隔壁床的病友。折纸对大师是极限挑战，对清风是救命稻草——放疗结束后什么都吃不下、什么都干不了的那段日子，只有一张纸、一双手，能让他觉得自己还"能做点什么"。</div>
+    <div class="structure-step"><strong>深度升华</strong>：折纸最迷人的不是成品，是"从平面到立体"的那个过程——一张白纸，通过折叠，变成从未存在过的形态。人生也是。35岁之前清风是一张平面的纸——银行IT总监、丈夫、父亲，所有褶皱都被熨平了。癌症是那道折痕，把平面折成了立体。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：三个人生启示——①"每一步折叠都在为最后一步做准备"（化疗时学的呼吸法后来成了TEDx演讲的节奏控制）；②"折错了可以展开重来"（人生重启不是推倒重建，是展开重来再折一次）；③"最复杂的作品都是从一张正方形纸开始的"（别嫌起点低，别怕重新来）。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：罗伯特·朗说过"折纸是在限制中创造自由"。清风加一句：人生也是。你的限制——癌症、年龄、身体损伤——不是让你折不了，是让你的作品独一无二。Viva La Vida。去折吧，去把那张被命运揉皱的纸，折成你想要的样子。</div>
+  </div>
+  <div class="golden-quote">"大师折的是艺术，我折的是——我还活着。"</div>
+  <div class="golden-quote">"一张白纸折出万种可能，就像人生每一次重启都是新形状。"</div>
+  <div class="golden-quote">"折痕不是伤疤，是让平面变立体的那道关。"</div>
+</div>
+
+<!-- 选题2 -->
+<div class="topic-card red">
+  <h3>选题2：浙大说早起运动能防癌，我笑了</h3>
+  <div class="topic-meta">
+    <p><strong>热点来源</strong>: 8月3日，浙江大学医学院等机构在《国际癌症杂志》发表研究：相比午间运动，清晨运动的人癌症风险降低26%；清晨运动且早睡早起的人，癌症风险降低31%。<a href="https://weibo.com/3181336015/5327752179484558" target="_blank">原文链接</a></p>
+    <p><strong>内容支柱</strong>: <span class="tag red">生命教育·深度疗愈</span></p>
+    <p><strong>选题价值</strong>: 全网都在转这条"防癌研究"，但视角单一——都是科普。清风的视角是：一个已经得过癌症、经历过33次放疗的人，看到"防癌"两个字时的复杂心情。不是不认可，是"你说的我都经历过了，我来告诉你真正的防癌是什么"。差异化极强。</p>
+  </div>
+  <div class="title-options">
+    <strong>标题（3选1）</strong>：<br>
+    ① 得过癌的人看到"防癌研究"<br>
+    ② 早起运动降26%癌症风险<br>
+    ③ 防癌研究说得对，但不够
+  </div>
+  <div class="hook-text">
+    <strong>开头（3秒抓眼球）</strong>：<br>
+    "浙大说早起运动30分钟能降低26%的癌症风险。我看了眼发布时间——早上8点。说实话，要是我四年前看到这条，我一定会想：'那我每天早起上班算不算？'结果——还是得了。所以今天我想聊的不是这个研究对不对，而是一个过来人的'防癌补充条款'。"
+  </div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：浙大研究说早晨运动能防癌，降低26%风险。道理也对——生物钟、免疫监视、细胞修复，都有科学依据。清风不否认，甚至支持。但作为一个"已经中过招"的人，他觉得这条研究还少了几条"补充说明"。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风确诊前的生活状态——每天早上6点起床通勤，金融行业高强度工作17年，不算不运动。但还是T4N2M0四期。癌症不是"你不运动"的惩罚，有时候它是随机事件。就像你系了安全带，不代表永远不会遇到车祸。</div>
+    <div class="structure-step"><strong>情感对比</strong>：研究说"早睡早起+清晨运动"风险降31%。清风在放疗期间确实每天早上6点被护士叫醒量体温——这算不算"早起运动"？但那时候他是被推着轮椅去做治疗的。同样是"早起"，一个是主动选择，一个是被动接受。区别不在时间，在心态。</div>
+    <div class="structure-step"><strong>深度升华</strong>：真正的"防癌"不是某个单一行为（早起运动、吃某种食物、规避某种环境），而是一种"对自己诚实"的生活方式。防癌的最高境界，不是恐惧癌症，而是把每一天活得足够充实，充实到"就算明天中招，今天也不后悔"。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：三条"防癌补充条款"——①"运动是为了感受活着，不是为了跟概率较劲"；②"定期体检比任何防癌偏方都管用"（EB病毒抗体筛查）；③"心理健康是免疫力的一部分"（长期内耗才是真正的"致癌因素"）。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：防癌不是一道选择题——"早起运动or不运动"，它是一道论述题——"你打算怎么活？" 答案不在于你几点起床，在于你起床之后，眼睛里有没有光。Viva La Vida。早起也好，晚起也好，动起来就好。</div>
+  </div>
+  <div class="golden-quote">"防癌不是跟概率较劲，是跟自己和解。"</div>
+  <div class="golden-quote">"同样的清晨，有人选择跑步，有人被迫治疗——区别不在时间，在心态。"</div>
+  <div class="golden-quote">"真正的防癌，是把每一天活到不后悔。"</div>
+</div>
+
+<!-- 选题3 -->
+<div class="topic-card purple">
+  <h3>选题3：机器人替你干家务了，你拿省下的时间干嘛</h3>
+  <div class="topic-meta">
+    <p><strong>热点来源</strong>: 8月1-3日，美国旧金山公司Tau Robotics推出人形机器人家政服务，每小时30美元。优必选CEO周剑此前发言刷屏："未来5-20年大量体力劳动会被机器人替代，人类将深耕艺术、哲学、创意类价值领域。"<a href="https://www.163.com/dy/article/L3B93CNU0549HWZA.html" target="_blank">原文链接</a></p>
+    <p><strong>内容支柱</strong>: <span class="tag purple">人生高效重启术</span></p>
+    <p><strong>选题价值</strong>: 全网在讨论"机器人会不会抢饭碗"，清风切的角度完全不同——机器人替你干了家务，省下的时间你拿来干嘛？这个问题对大多数人来说是焦虑，对清风来说是"已经回答过"的题。他35岁得癌后就在想这个问题：如果生命有限，你拿时间换什么？</p>
+  </div>
+  <div class="title-options">
+    <strong>标题（3选1）</strong>：<br>
+    ① 机器人替你干活了，然后呢<br>
+    ② 30美元一小时的家政机器人<br>
+    ③ 优必选CEO说的一句话我四年就懂了
+  </div>
+  <div class="hook-text">
+    <strong>开头（3秒抓眼球）</strong>：<br>
+    "机器人开始给人做家政了，一小时30美元。有人说这是'取代人类'的开始。但我看到优必选CEO说了句话——'未来人类将深耕艺术、哲学、创意'。我愣了一下，因为这句话……我四年前就在践行了。不是我多有远见，是我得了一场癌。"
+  </div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：人形机器人做家政，30美元一小时。旧金山那家公司还给机器人起了名字——Chelsea擅长厨卫清洁，Elon主打定期上门，Tony专攻深度清洁。但更值得讨论的不是"机器人行不行"，而是"机器人替你干活之后，你拿省下的时间干嘛"。</div>
+    <div class="structure-step"><strong>个人反转</strong>：优必选CEO说"人类将深耕艺术、哲学、创意"——清风听了想笑，因为他35岁确诊癌症后，就被迫回答过这个问题。化疗期间，工作停了、社交停了、所有"有用的事"都停了。突然多了大把时间，他开始折纸、写日记、和女儿聊天、想人生的意义。这不是"被机器人解放"，是"被癌症解放"。</div>
+    <div class="structure-step"><strong>情感对比</strong>：大多数人省下时间后的第一反应是——刷手机。清风见过太多病友，化疗结束后不是去体验人生，而是躺在病床上刷短视频。时间被省下来了，但不是用来"深耕艺术、哲学、创意"，而是用来"深耕"信息流。机器人帮你省了2小时家务，你拿1.5小时刷手机，0.5小时焦虑——这不叫被解放，这叫换了种方式被绑架。</div>
+    <div class="structure-step"><strong>深度升华</strong>："时间"不是省出来的，是"换"出来的。你跟什么换，决定你的人生质量。跟短视频换，得到3秒快感；跟折纸换，得到2小时的专注心流；跟女儿换，得到一段你老了会反复回忆的下午。机器人的意义不是帮你省时间，是逼你面对这个问题：省下来之后，你选什么？</div>
+    <div class="structure-step"><strong>利他方法论</strong>：清风的"时间置换清单"——①每天省下的30分钟，分给一件"三分钟热度"的事（学折纸、练手语、写日记）；②每周拿2小时做一件"完全没用"的事（法院旁听、寺院禅修、老年活动中心篆刻）；③每月留一次"父女时间"给一件你们都没做过的事。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：如果有一天机器人真的帮你做了所有家务，你发现省下来的时间不知道干嘛——那就去做一件没用的事吧。人生最值得的，往往是那些"没用"的时刻。你不需要被机器人解放才去体验人生，你现在就可以。Viva La Vida。</div>
+  </div>
+  <div class="golden-quote">"机器人帮你省了时间，你拿什么填——短视频还是人生？"</div>
+  <div class="golden-quote">"被癌症解放和被机器人解放，区别只是一个疼，一个不疼。"</div>
+  <div class="golden-quote">"时间不是省出来的，是你选择跟什么交换。"</div>
+</div>
+
+<!-- 选题4 -->
+<div class="topic-card green">
+  <h3>选题4：给阿嬷的情书破21亿，我想给女儿写一封</h3>
+  <div class="topic-meta">
+    <p><strong>热点来源</strong>: 电影《给阿嬷的情书》全球票房破21亿，以潮汕方言讲述侨批文化中跨代亲情故事，密钥延期至8月31日。<a href="https://new.qq.com/rain/a/20260802A05K0U00" target="_blank">原文链接</a></p>
+    <p><strong>内容支柱</strong>: <span class="tag green">亲子治愈·温情陪伴</span></p>
+    <p><strong>选题价值</strong>: 21亿票房的亲情电影，全网都在说"催泪""感人"。清风的视角是：不是"感动"，是"行动"。他有一个12岁的女儿，他曾经以为自己可能活不到看女儿长大。所以他不需要电影提醒他"写情书"——他从确诊那天就开始写了。</p>
+  </div>
+  <div class="title-options">
+    <strong>标题（3选1）</strong>：<br>
+    ① 21亿的票房不如一封信<br>
+    ② 给阿嬷的情书，我改给女儿<br>
+    ③ 看完这部电影我哭了，但不是因为感动
+  </div>
+  <div class="hook-text">
+    <strong>开头（3秒抓眼球）</strong>：<br>
+    "《给阿嬷的情书》票房21亿了。讲的是一个孙子给奶奶写信的故事。我看完没哭——不是不感动，是这件事我四年前就做了。只不过我写的不是给阿嬷的，是给女儿的。那时候我刚确诊癌症四期，女儿8岁。"
+  </div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：《给阿嬷的情书》破21亿，讲的是"侨批"文化——华侨漂洋过海，把思念写成信、把钱汇回家。核心是"跨越距离的爱"。清风看了，觉得这种"用文字跨越距离"的方式，和他在抗癌期间给女儿写的东西一模一样——只不过他跨越的不是大洋，是生与死。</div>
+    <div class="structure-step"><strong>个人反转</strong>：2021年底确诊鼻咽癌四期。清风做的第一件事不是查治疗方案，是给女儿写了一封信。不是遗书，是"万一"的信。8岁的女儿还不懂什么是癌症，清风用她能看懂的话写："爸爸身体里有个小怪兽，医生叔叔要帮爸爸打败它。如果小怪兽太厉害……爸爸会变成天上的星星。"写完这封信的那天晚上，他哭了很久。</div>
+    <div class="structure-step"><strong>情感对比</strong>：电影里的侨批是"我活着，但我回不去"；清风写的信是"我可能回不去了，但你还在"。同样是用文字传递爱，一个是因为距离，一个是因为死亡。但内核是一样的——当你不能陪在身边的时候，文字就是你这个人留下的"替身"。</div>
+    <div class="structure-step"><strong>深度升华</strong>：清风现在不写"万一"的信了，改写"今天"的信。因为活过来了。但他发现：活着的时候写的信，比"万一"的信难写一百倍。"万一"的信写的是"我爱你"——因为可能是最后一次说。"今天"的信写的是"今天你放学回来跟我说同桌又抄你作业了，我笑得差点把水喷出来"——因为生活太日常了，日常到你觉得不值得写。但恰恰是这些日常，才是女儿真正会记住的。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给家长的建议——①"不要等'万一'才写"（写"今天你在车上睡着了口水流到我袖子上"也行）；②"写给孩子的信不用煽情"（最打动孩子的不是"爸爸永远爱你"，是"你三岁时把我的手机扔进马桶我气了五分钟然后笑了半小时"）；③"用孩子的语言写"（女儿12岁了，信里画折纸示意图、写冷笑话——因为她看得懂、愿意看）。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：《给阿嬷的情书》之所以21亿，不是因为它拍得多好，是因为它提醒了所有人：有些话说出来、写下来，比憋在心里值钱。你不需要等一场大病才开始写情书。现在就写。Viva La Vida。</div>
+  </div>
+  <div class="golden-quote">"侨批跨越的是大洋，我的信跨越的是生死。"</div>
+  <div class="golden-quote">"活着时写的日常，比临终写的遗言更值钱。"</div>
+  <div class="golden-quote">"最好的情书不是'永远爱你'，是'你把手机扔进马桶那天'。"</div>
+</div>
+
+<!-- 选题5 -->
+<div class="topic-card red">
+  <h3>选题5：3亿老人"混吃等死"？我39岁就想明白了</h3>
+  <div class="topic-meta">
+    <p><strong>热点来源</strong>: 7月底，民政部公布中国60岁以上老年人口超3.23亿，"废物式养老"话题全网刷屏。62.7%的城市退休老人存在中度以上"价值缺失感"。<a href="https://www.toutiao.com/article/7667408114617991706/" target="_blank">原文链接</a></p>
+    <p><strong>内容支柱</strong>: <span class="tag red">生命教育·深度疗愈</span></p>
+    <p><strong>选题价值</strong>: "废物式养老"的讨论角度都是"老人该怎么办"。清风的视角完全不同——他39岁，不是老人，但他经历过"被当成废人"的阶段。化疗期间所有人都跟他说"你别管了""你好好休息"——跟那些被子女供起来的老人一模一样。他用35岁得癌后重启人生的经历证明：价值感不是别人给的，是你自己定义的。</p>
+  </div>
+  <div class="title-options">
+    <strong>标题（3选1）</strong>：<br>
+    ① 39岁就体验过"废物式养老"<br>
+    ② 3亿老人混吃等死？我偏不<br>
+    ③ 得癌后所有人都让我别管了
+  </div>
+  <div class="hook-text">
+    <strong>开头（3秒抓眼球）</strong>：<br>
+    "网上说3亿老人'混吃等死'，我突然想起2022年——我35岁，刚确诊癌症。所有人突然把我当老人了：'你别操心了''你什么都别管''你好好养着就行'。我才35岁，就被'废物式养老'了。"
+  </div>
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：中国60岁以上老人超3.23亿，62.7%有"价值缺失感"。"废物式养老"——子女把老人当宝贝供着，什么都不让干，表面是孝顺，实际是剥夺价值感。这话题很热，但讨论的人多是站在"旁观者"角度。清风想从一个"被废物式养老过"的人的角度说说。</div>
+    <div class="structure-step"><strong>个人反转</strong>：化疗期间，所有人都对清风说"你别管了"。工作不用管了、家务不用管了、女儿不用管了——你就负责"养病"。听起来很好对吧？但那种感觉不是被照顾，是被"暂停"了。你活着，但你不被需要了。清风最绝望的时刻不是确诊那天，是有一天他发现自己连"帮女儿检查作业"这件事都做不了了——不是体力不行，是所有人都不让他做。</div>
+    <div class="structure-step"><strong>情感对比</strong>：94岁上海老人独居25年，子女说"妈你别操心"——和清风化疗时听到的"你什么都别管"一模一样。这种"被供养"的痛苦，不分年龄。它本质上是——社会/家人觉得你"没用了"，然后用"关心"的方式把你架到神坛上。神坛上很舒服，但很孤独。</div>
+    <div class="structure-step"><strong>深度升华</strong>："废物式养老"的根源不是子女不孝，是整个社会对"价值"的定义太窄了。我们认为"价值"=赚钱、做事、产出。一旦你不能产出，你就"没价值"了。但清风在抗癌期间想明白了一件事：人生的意义不在于产出，在于体验。他做的那些"没用"的事——折纸、篆刻、当群演、去柳州支教——每一件都不"产出"什么，但每一件都让他觉得自己"活着"。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：三条建议——①"给'被废物式养老'的人一个任务"（清风在病床上让女儿"每天给他折一只纸鹤"——让她觉得自己有用，也让他觉得被需要）；②"允许自己'没用'"（如果活着的每一秒都得被"有用没用"拷问，那活着本身不就成了折磨？）；③"重启不挑年龄"（退休老人完全可以开始他们的"77种体验"——去学折纸、去当志愿者、去拍短视频）。</div>
+    <div class="structure-step"><strong>治愈结语</strong>："废物式养老"这个词很刺耳，但它戳中了一个真相：我们太习惯用"有用没用"来衡量一个人了。你活着本身就是价值。不是因为你能做什么才有价值，是因为你在体验、在感受、在爱、在折腾。哪怕你只是坐在阳台上晒太阳——如果你晒得开心，那就是有价值的一天。别让任何人"废物式"地养你。Viva La Vida。人生万岁。</div>
+  </div>
+  <div class="golden-quote">"35岁就被'废物式养老'了——不是老了才被供着，是没用了就被供着。"</div>
+  <div class="golden-quote">"如果活着每秒都得被'有用没用'拷问，活着本身不就成了折磨？"</div>
+  <div class="golden-quote">"你不需要有用，你只需要活着、开心、去体验。"</div>
+</div>
+
+<!-- 备选选题 -->
+<h2>🔖 其他值得关注的选题（备选）</h2>
+<table class="hot-spot-table">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>选题方向</th>
+      <th>热点来源</th>
+      <th>内容支柱</th>
+      <th>优先级</th>
+      <th>备注</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>如何与12岁女儿聊死亡——香港"闪耀的告别"生命教育活动启发</td>
+      <td>港大"闪耀的告别"亲子讲座（8.12/8.29）</td>
+      <td><span class="tag red">生命教育·深度疗愈</span></td>
+      <td>🟡</td>
+      <td>时效性强，可与清风TEDx女儿同台经验结合</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>敦煌108公里亲子徒步——戈壁生命探索之旅</td>
+      <td>第四届中国教育人戈壁生命探索之旅·家庭组（8.6-8.12）</td>
+      <td><span class="tag green">亲子治愈·温情陪伴</span></td>
+      <td>🟢</td>
+      <td>可作为"77种人生体验"新项目策划</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>中医"五志相胜"情志疗法——心理抗癌新路径</td>
+      <td>滨州中医医院肿瘤科公益项目（8.25）</td>
+      <td><span class="tag red">生命教育·深度疗愈</span></td>
+      <td>🟡</td>
+      <td>可结合清风对中医心理疗法的个人体悟</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- 发布节奏建议 -->
+<h2>📈 发布节奏建议</h2>
+<table class="hot-spot-table">
+  <thead>
+    <tr>
+      <th>时间</th>
+      <th>选题</th>
+      <th>原因</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>周一（8.3）晚上</td>
+      <td>选题2：浙大说早起运动能防癌，我笑了</td>
+      <td>周一研究刚发布，时效性最强；周日晚大家规划新一周，"早起运动"话题天然契合</td>
+    </tr>
+    <tr>
+      <td>周二（8.4）晚上</td>
+      <td>选题1：当世界折纸大师在濮院，我在上海折一只纸鹤</td>
+      <td>濮院折纸计划第三期8.4收官，借势最后一天热度；周二发深度内容，给算法发酵时间</td>
+    </tr>
+    <tr>
+      <td>周三（8.5）晚上</td>
+      <td>选题4：给阿嬷的情书破21亿，我想给女儿写一封</td>
+      <td>电影热度持续中，密钥延期话题仍在发酵；周中适合发情感类内容</td>
+    </tr>
+    <tr>
+      <td>周四（8.6）晚上</td>
+      <td>选题3：机器人替你干家务了，你拿省下的时间干嘛</td>
+      <td>机器人话题持续热度中；周四适合发观点类内容，给周末传播铺垫</td>
+    </tr>
+    <tr>
+      <td>周五（8.7）晚上</td>
+      <td>选题5：3亿老人"混吃等死"？我39岁就想明白了</td>
+      <td>周五适合发深度长文，周末阅读时间充裕；"废物式养老"话题仍在发酵</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- 特别提示 -->
+<h2>📌 筛选逻辑 & 特别提示</h2>
+<div class="special-note">
+  <p><strong>筛选逻辑</strong></p>
+  <p>本周热点筛选围绕四大内容支柱，优先选择满足以下条件的选题：</p>
+  <p>① <strong>清风能提供独家视角</strong>（不只是评论热点，而是用个人经历"反转"热点）</p>
+  <p>② <strong>有明确的热点事件可借势</strong>（有原文链接、有热度数据）</p>
+  <p>③ <strong>能落到利他方法论</strong>（不只是"我的人生故事"，而是"你能从中学到什么"）</p>
+  <p>④ <strong>符合账号调性</strong>（真实、治愈、有深度、带一点黑色幽默，不卖惨不煽情）</p>
+</div>
+<div class="special-note">
+  <p><strong>今日时效选题</strong></p>
+  <p>• <strong>选题1（濮院折纸大师周）</strong> 是本周独有时效——第三期8月4日结束，错过本周热度窗口就无法再借势。建议周二必须发出。</p>
+  <p>• <strong>选题2（浙大防癌研究）</strong> 是今日发布的新研究，8月3日当天发布时效性最强。</p>
+</div>
+<div class="special-note">
+  <p><strong>内容创新点</strong></p>
+  <p>① <strong>"时间置换清单"</strong>（选题3）是此前未用过的利他方法论形式——把抽象的"珍惜时间"变成具体的可执行清单。</p>
+  <p>② <strong>"35岁被废物式养老"</strong>（选题5）是全新的角度——把"老人养老"话题反转到"病患被供着"的平行体验，跨年龄共鸣，此前无人做过。</p>
+  <p>③ <strong>"活着时写的日常比临终遗言更值钱"</strong>（选题4）——此前的抗癌叙事都聚焦"万一走了"的沉重，清风这次翻转到"活过来之后写什么"的轻松日常，有反差感。</p>
+</div>
+
+<div class="footer">
+  报告由小风风自动生成 | viva la vida 人生万岁 ✨
+</div>
+
+</body>
+</html>

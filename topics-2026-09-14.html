@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周自媒体热点选题报告 - 2026-09-14</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; line-height: 1.8; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+  h1 { text-align: center; font-size: 26px; color: #2c3e50; border-bottom: 3px solid #4a90d9; padding-bottom: 15px; margin-bottom: 10px; }
+  h2 { color: #2c3e50; border-left: 5px solid #4a90d9; padding-left: 12px; margin-top: 35px; font-size: 20px; }
+  h3 { margin-top: 0; color: #2c3e50; font-size: 18px; }
+  h4 { color: #2c3e50; font-size: 16px; margin: 15px 0 8px; }
+  .meta-info { text-align: center; color: #666; margin: 15px 0 25px; font-size: 14px; line-height: 2; background: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .meta-info p { margin: 4px 0; }
+  .hot-spot-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 14px; }
+  .hot-spot-table th { background: #4a90d9; color: #fff; padding: 12px 15px; text-align: left; font-weight: 600; }
+  .hot-spot-table td { padding: 10px 15px; border-bottom: 1px solid #eee; vertical-align: top; }
+  .hot-spot-table tr:hover { background: #f9f9f9; }
+  .hot-spot-table tr:last-child td { border-bottom: none; }
+  .topic-card { background: #fff; border-radius: 12px; padding: 28px; margin: 25px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.08); border-left: 5px solid; }
+  .topic-card.purple { border-left-color: #9b59b6; }
+  .topic-card.green { border-left-color: #27ae60; }
+  .topic-card.red { border-left-color: #e74c3c; }
+  .topic-card.blue { border-left-color: #3498db; }
+  .topic-card h3 { margin-top: 0; color: #2c3e50; font-size: 19px; }
+  .topic-card .pillar-label { font-size: 13px; color: #888; margin-bottom: 15px; }
+  .title-options { background: #f8f9fa; padding: 12px 15px; border-radius: 6px; margin: 12px 0; font-size: 15px; }
+  .title-options strong { color: #4a90d9; }
+  .info-block { margin: 12px 0; font-size: 15px; }
+  .info-block strong { color: #2c3e50; }
+  .source-link { word-break: break-all; color: #3498db; text-decoration: none; font-size: 13px; display: block; margin: 4px 0; }
+  .source-link:hover { text-decoration: underline; }
+  .structure-steps { counter-reset: step; margin: 15px 0; padding: 0; list-style: none; }
+  .structure-step { position: relative; padding-left: 42px; margin: 14px 0; font-size: 15px; line-height: 1.8; }
+  .structure-step::before { content: counter(step); counter-increment: step; position: absolute; left: 0; top: 2px; width: 28px; height: 28px; background: #4a90d9; color: #fff; border-radius: 50%; text-align: center; line-height: 28px; font-size: 14px; font-weight: bold; }
+  .structure-step strong { color: #2c3e50; }
+  .structure-step .why-note { display: block; color: #888; font-size: 13px; margin-top: 4px; font-style: italic; }
+  .golden-quote { border-left: 4px solid #27ae60; padding: 12px 16px; margin: 10px 0; background: #f0f9f4; font-style: italic; color: #2c7a4b; border-radius: 0 6px 6px 0; font-size: 15px; }
+  .golden-quote-list { margin: 15px 0; }
+  .opening-hook { background: #fff8e1; border-left: 4px solid #f39c12; padding: 14px 16px; margin: 12px 0; border-radius: 0 6px 6px 0; font-size: 15px; white-space: pre-line; color: #5d4037; }
+  .tag { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; margin: 2px; color: #fff; }
+  .tag.purple { background: #9b59b6; }
+  .tag.green { background: #27ae60; }
+  .tag.red { background: #e74c3c; }
+  .tag.blue { background: #3498db; }
+  .tag.orange { background: #f39c12; }
+  .alt-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 14px; }
+  .alt-table th { background: #27ae60; color: #fff; padding: 12px 15px; text-align: left; }
+  .alt-table td { padding: 10px 15px; border-bottom: 1px solid #eee; vertical-align: top; }
+  .alt-table tr:last-child td { border-bottom: none; }
+  .schedule-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 14px; }
+  .schedule-table th { background: #e67e22; color: #fff; padding: 12px 15px; text-align: left; }
+  .schedule-table td { padding: 10px 15px; border-bottom: 1px solid #eee; vertical-align: top; }
+  .schedule-table tr:last-child td { border-bottom: none; }
+  .schedule-table tr:hover { background: #fef9f5; }
+  .note-section { background: #fff; border-radius: 12px; padding: 25px; margin: 25px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+  .note-section h3 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 8px; }
+  .note-section ul { padding-left: 20px; }
+  .note-section li { margin: 8px 0; font-size: 15px; line-height: 1.8; }
+  .footer { text-align: center; color: #999; font-size: 13px; margin: 40px 0 20px; padding-top: 20px; border-top: 1px solid #eee; }
+  @media (max-width: 600px) {
+    body { padding: 12px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    .topic-card { padding: 18px; }
+    .hot-spot-table, .alt-table, .schedule-table { font-size: 12px; }
+    .hot-spot-table th, .hot-spot-table td, .alt-table th, .alt-table td, .schedule-table th, .schedule-table td { padding: 8px 8px; }
+  }
+</style>
+</head>
+<body>
+
+<h1>每周自媒体热点选题报告</h1>
+<div class="meta-info">
+  <p><strong>日期</strong>：2026年9月14日（周一）</p>
+  <p><strong>账号</strong>：清风 77（重启人生）</p>
+  <p><strong>创作者</strong>：清风，39岁，鼻咽癌康复者（35岁确诊，33次放疗），12岁女儿萌小C，重度折纸爱好者，"77种人生体验挑战"进行中</p>
+  <p><strong>热点窗口</strong>：2026年9月7日 — 9月13日</p>
+  <p><strong>报告类型</strong>：每周一固定选题报告（本周共筛选 7 个热点，精选 Top 5）</p>
+</div>
+
+<h2>📊 本周热点全景</h2>
+<table class="hot-spot-table">
+  <thead>
+    <tr><th>#</th><th>热点事件</th><th>热度</th><th>匹配支柱</th><th>匹配度</th><th>时效性</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>13岁女孩捐髓救白血病父亲，全程一声没哭说"我得救爸爸"</td><td>⭐⭐⭐⭐⭐</td><td>亲子治愈 / 生命教育</td><td>⭐⭐⭐⭐⭐</td><td>9月9日发布，本周爆点</td></tr>
+    <tr><td>2</td><td>胖东来新规：员工合同四年不续签，培养"独立人格"后走向社会</td><td>⭐⭐⭐⭐⭐</td><td>人生高效重启术</td><td>⭐⭐⭐⭐⭐</td><td>9月13日，与清风"合同到期不续签"经历强关联</td></tr>
+    <tr><td>3</td><td>央视主持人敬一丹因病去世，享年71岁，"有感情但不煽情"成绝唱</td><td>⭐⭐⭐⭐</td><td>生命教育</td><td>⭐⭐⭐⭐</td><td>9月13日，本周热点</td></tr>
+    <tr><td>4</td><td>4岁抗癌女孩萌萌攒下8朵"勇敢小红花"，爸爸跨3000公里送外卖撑起一家</td><td>⭐⭐⭐⭐</td><td>生命教育 / 亲子治愈</td><td>⭐⭐⭐⭐⭐</td><td>9月5日起持续发酵</td></tr>
+    <tr><td>5</td><td>16岁深圳小将孙心然夺美网青少年女单冠军，三进大满贯决赛终圆梦</td><td>⭐⭐⭐⭐</td><td>77种人生盲盒挑战</td><td>⭐⭐⭐</td><td>9月13日凌晨夺冠</td></tr>
+    <tr><td>6</td><td>中秋临近，"家宴团圆"主题短视频挑战赛播放量破5亿</td><td>⭐⭐⭐</td><td>亲子治愈</td><td>⭐⭐⭐</td><td>中秋节9月15-17日</td></tr>
+    <tr><td>7</td><td>上海警方通报脱口秀"黄牛"事件，3人被刑拘</td><td>⭐⭐⭐</td><td>77种人生盲盒挑战</td><td>⭐⭐</td><td>9月13日，清风做过脱口秀</td></tr>
+  </tbody>
+</table>
+
+<p><strong>本周筛选逻辑</strong>：本周热点高度集中在"父女+生死+重启"三主线，与清风账号人设形成罕见的三线共振——13岁女孩捐髓救父直接命中"父女+抗癌"双关键词；胖东来"合同四年不续签"几乎是为清风"上一家公司合同到期不续签"经历量身定做的借势点；敬一丹"有感情但不煽情"恰是清风文案调性的精神导师。本周是少有的"热点主动来找你"的窗口。</p>
+
+<h2>🏆 精选选题 Top 5 + 文案框架</h2>
+
+<!-- 选题一 -->
+<div class="topic-card red">
+  <h3>选题一：13岁女孩捐髓救父——"我得救爸爸"</h3>
+  <div class="pillar-label">
+    <span class="tag red">生命教育</span>
+    <span class="tag green">亲子治愈</span>
+    <span class="tag orange">双支柱</span>
+  </div>
+
+  <div class="title-options">
+    <strong>📌 选题标题（3备选）：</strong><br>
+    1. 13岁的她一声没哭，我却哭成了狗<br>
+    2. 爸爸给了她生命，她还了爸爸一条命<br>
+    3. 那句"我得救爸爸"，重过33次放疗
+  </div>
+
+  <div class="info-block">
+    <strong>🔗 热点来源：</strong>江苏扬州39岁陈先生确诊高危髓系白血病，13岁大女儿主动请缨捐髓，全程插管穿刺一声没哭。9月9日苏北人民医院出院，多家媒体跟进报道。
+    <a class="source-link" href="https://news.qq.com/rain/a/20260911A0EGVW00" target="_blank">荔枝新闻：https://news.qq.com/rain/a/20260911A0EGVW00</a>
+    <a class="source-link" href="https://weibo.com/1859158462/5341253342331663" target="_blank">微博热搜：https://weibo.com/1859158462/5341253342331663</a>
+  </div>
+
+  <div class="info-block"><strong>💡 选题价值：</strong>同样是一个父亲，同样是一次"救命"——清风是被33次放疗救回，这位父亲是被13岁女儿的一袋骨髓救回。清风不是旁观者，清风是"另一个版本的陈先生"。这是本周全网最适合清风接的热点，没有之一。</div>
+
+  <div class="opening-hook"><strong>🎬 开头（3秒抓眼球）：</strong>
+"我得救爸爸。"
+这是一个13岁女孩躺在手术台上，插管、穿刺、缝针，一声没哭时，自己给自己打气的话。
+而我，一个35岁确诊癌症、被33次放疗救回来的父亲，看到这句话时，哭得像个孩子。</div>
+
+  <h4>📝 正文结构（6步）</h4>
+  <ul class="structure-steps">
+    <li class="structure-step"><strong>热点切入（共鸣锚点）：</strong>复述事件核心——39岁父亲白血病，骨髓库无匹配，13岁女儿主动请缨捐髓，全程一声没哭。重点放大那句"我得救爸爸"。
+      <span class="why-note">为什么这么写：用一句话钩住所有当爹的人，把读者情绪先拉到最高点。</span></li>
+    <li class="structure-step"><strong>个人反转（身份对调）：</strong>清风切入——"我也是39岁那个年纪被推上手术台的，只不过我是被救的那个，我的女儿当时8岁，只能在外面等我。"
+      <span class="why-note">为什么这么写：把"别人的故事"瞬间变成"我的故事"，建立强情感锚。</span></li>
+    <li class="structure-step"><strong>情感对比（两个女儿）：</strong>把13岁捐髓的女儿和清风女儿萌小C做对比——"她选择用骨髓救爸爸，我女儿选择在我放疗时偷偷把最喜欢的糖塞进我枕头底下。方式不同，都是'我得救爸爸'。"
+      <span class="why-note">为什么这么写：制造两种"救"的反差，既不贬低也不拔高，让读者自己体会。</span></li>
+    <li class="structure-step"><strong>深度升华（父女的秘密契约）：</strong>上升到哲学层——"没有一个父亲会主动告诉女儿自己有多怕死。我们假装坚强，是因为我们怕她们先崩溃。可孩子们比我们想象的勇敢得多——她们甚至敢用自己的命换你的命。"
+      <span class="why-note">为什么这么写：这是清风账号的核心母题——父女之间那些"不说破的爱"。</span></li>
+    <li class="structure-step"><strong>利他方法论（如何跟孩子谈生死）：</strong>给出可落地方法——①不要骗孩子"没事"，孩子能感觉到；②用她能懂的语言讲病情（"爸爸要打怪兽了"）；③允许孩子参与照顾，让她有"我能做点什么"的掌控感；④告诉孩子"无论发生什么，爸爸都爱你"——这句话比任何治疗都重要。
+      <span class="why-note">为什么这么写：清风账号的利他铁律，每篇必须给方法。</span></li>
+    <li class="structure-step"><strong>治愈结语（金句收尾）：</strong>收束——"那个13岁的女孩说'我得救爸爸'，其实每个孩子心里都有一句没说出口的话：'爸爸，你活着，就是我最大的勇敢。'"
+      <span class="why-note">为什么这么写：用孩子视角收尾，把情绪从"父亲感动"翻转到"孩子力量"，留下余味。</span></li>
+  </ul>
+
+  <div class="golden-quote-list">
+    <strong>💎 金句储备（3条）：</strong>
+    <div class="golden-quote">她躺在手术台上一声没哭，我坐在屏幕前哭成了她。</div>
+    <div class="golden-quote">父亲给孩子生命是本能，孩子还父亲一条命是奇迹。</div>
+    <div class="golden-quote">没有一个父亲不怕死，但没有一个父亲敢在孩子面前死。</div>
+  </div>
+</div>
+
+<!-- 选题二 -->
+<div class="topic-card purple">
+  <h3>选题二：胖东来"合同四年不续签"——清风的重启镜像</h3>
+  <div class="pillar-label">
+    <span class="tag purple">人生高效重启术</span>
+    <span class="tag orange">核心支柱</span>
+  </div>
+
+  <div class="title-options">
+    <strong>📌 选题标题（3备选）：</strong><br>
+    1. 胖东来说合同四年不续签，我笑了<br>
+    2. 被公司"不续签"那天，我反而自由了<br>
+    3. 合同到期的那个下午，我决定重启人生
+  </div>
+
+  <div class="info-block">
+    <strong>🔗 热点来源：</strong>9月13日，胖东来创始人于东来宣布新招工准则——员工均为学员性质，合同四年不续签，培养"独立人格"后走向社会。
+    <a class="source-link" href="https://m.gmw.cn/2026-09/13/content_1304563350.htm" target="_blank">光明网：https://m.gmw.cn/2026-09/13/content_1304563350.htm</a>
+    <a class="source-link" href="https://www.toutiao.com/article/7685033422460305930" target="_blank">北京商报：https://www.toutiao.com/article/7685033422460305930</a>
+  </div>
+
+  <div class="info-block"><strong>💡 选题价值：</strong>全网都在讨论胖东来"不续签"是好是坏，只有清风能讲出"我就是那个被不续签的人，而且那是我人生最好的转折点"——这是清风亲身经历（合同到期不续签+因病），与热点形成100%真实镜像，无人可复制。</div>
+
+  <div class="opening-hook"><strong>🎬 开头（3秒抓眼球）：</strong>
+胖东来说，以后员工合同四年不续签，培养完独立人格就放你走。
+网友炸了，说这是"学校式企业"还是"变相裁员"。
+我看着这条新闻，笑了——因为四年前的我，就是那个"被不续签"的人。只不过我的理由更狠：我得了癌。</div>
+
+  <h4>📝 正文结构（6步）</h4>
+  <ul class="structure-steps">
+    <li class="structure-step"><strong>热点切入（事件复述+情绪钩子）：</strong>简述胖东来新规——四年合同、不续签、培养独立人格、合格证书官网可查。抛出争议点：是育人还是甩人？
+      <span class="why-note">为什么这么写：先把热点讲清楚，再用"我笑了"制造悬念，让读者想知道"你笑什么"。</span></li>
+    <li class="structure-step"><strong>个人反转（我就是那个被不续签的人）：</strong>清风切入亲身经历——"我35岁那年，确诊鼻咽癌四期。治疗结束后，回到公司，等来的不是'欢迎回来'，而是'合同到期，不续签'。"（注：此处不点名公司，用"上一家"）
+      <span class="why-note">为什么这么写：这是清风账号第07课"无用之用"的核心论据，真实经历就是最强武器。</span></li>
+    <li class="structure-step"><strong>情感对比（两种"不续签"）：</strong>对比胖东来的"主动不续签"和清风的"被动不续签"——"胖东来是'我把你培养好了放你走'，我经历的是'你病了，我不留你'。一个主动一个被动，但结果是一样的：你被推出了门。"
+      <span class="why-note">为什么这么写：制造结构对比，让读者看到"不续签"这件事的两面性。</span></li>
+    <li class="structure-step"><strong>深度升华（被推出门之后）：</strong>上升到哲学层——"被推出门的那一刻，我以为天塌了。后来我发现，天没塌，是我脚下的路换了方向。癌症拿走了我的合同，却给了我一张'重启人生'的入场券。"
+      <span class="why-note">为什么这么写：这是清风"宽废论"和"盲盒哲学"的具象化——失去不是终点，是另一个盲盒的开启。</span></li>
+    <li class="structure-step"><strong>利他方法论（被"不续签"后怎么办）：</strong>给出可落地建议——①先允许自己难过48小时，别强行正能量；②盘点你"带得走"的东西——技能、人脉、经历，这些比工牌值钱；③把"被不续签"重新定义成"被解雇的人生体验"，写进你的77个盲盒；④用结构化思维做下一步决策：财务能撑几个月？最想做的三件事是什么？⑤记住：公司的合同会到期，你的人生不会。
+      <span class="why-note">为什么这么写：清风账号利他铁律，给方法给步骤给SOP。</span></li>
+    <li class="structure-step"><strong>治愈结语（金句收尾）：</strong>收束——"于东来说，培养完独立人格就放你走。我想补一句：独立人格不是公司培养的，是你被推出门的那一刻，自己长出来的。"
+      <span class="why-note">为什么这么写：用一句话翻转热点叙事，把"公司育人"翻成"自我生长"，留下清风式的锐度。</span></li>
+  </ul>
+
+  <div class="golden-quote-list">
+    <strong>💎 金句储备（3条）：</strong>
+    <div class="golden-quote">合同会到期，人生不会。</div>
+    <div class="golden-quote">被推出门那天，我以为天塌了，后来发现是路换了方向。</div>
+    <div class="golden-quote">独立人格不是公司发的合格证，是你自己长出来的獠牙。</div>
+  </div>
+</div>
+
+<!-- 选题三 -->
+<div class="topic-card red">
+  <h3>选题三：敬一丹去世——"有感情但不煽情"</h3>
+  <div class="pillar-label">
+    <span class="tag red">生命教育</span>
+  </div>
+
+  <div class="title-options">
+    <strong>📌 选题标题（3备选）：</strong><br>
+    1. 敬一丹走了，她活成了我想成为的样子<br>
+    2. "有感情但不煽情"——这八个字值一辈子<br>
+    3. 她向观众鞠了一躬，然后安静地走了
+  </div>
+
+  <div class="info-block">
+    <strong>🔗 热点来源：</strong>9月13日凌晨，央视著名主持人敬一丹因病在北京去世，享年71岁。她主持《焦点访谈》20年、《感动中国》19年，以"有温度且不失锐度，有感情但不煽情"的风格成为一代标杆。
+    <a class="source-link" href="https://www.cnr.cn/newscenter/native/gd/20260913/t20260913_527812830.shtml" target="_blank">央广网：https://www.cnr.cn/newscenter/native/gd/20260913/t20260913_527812830.shtml</a>
+    <a class="source-link" href="https://m.gmw.cn/2026-09/13/content_1304563356.htm" target="_blank">光明网悼念：https://m.gmw.cn/2026-09/13/content_1304563356.htm</a>
+  </div>
+
+  <div class="info-block"><strong>💡 选题价值：</strong>敬一丹的主持风格"有感情但不煽情"，正是清风账号调性的精神坐标。清风讲抗癌、讲父女，最怕的就是"卖惨"和"煽情"。敬一丹的离去，是清风公开认领自己文案导师的最佳时机——这不是蹭热点，是认亲。</div>
+
+  <div class="opening-hook"><strong>🎬 开头（3秒抓眼球）：</strong>
+敬一丹走了。
+白岩松说："她把自己定格在最美丽的年华，再也不会衰老。"
+而我记住她的，是八个字——"有感情，但不煽情。"
+这八个字，是我抗癌四年来，最想做到的事。</div>
+
+  <h4>📝 正文结构（5步）</h4>
+  <ul class="structure-steps">
+    <li class="structure-step"><strong>热点切入（致敬与钩子）：</strong>简述敬一丹生平——《焦点访谈》20年、《感动中国》19年、退休前最后一次主持向观众鞠躬。重点放大白岩松那句"再也不会衰老"。
+      <span class="why-note">为什么这么写：用同行的话做钩子，比直接悼念更有力量。</span></li>
+    <li class="structure-step"><strong>个人反转（她是我没见过面的老师）：</strong>清风切入——"我没见过敬一丹，但她教过我最重要的一课：怎么讲一个悲伤的故事，不让人难受，反而让人有力量。"
+      <span class="why-note">为什么这么写：把国民级人物拉到"我的老师"的距离，建立私人连接。</span></li>
+    <li class="structure-step"><strong>情感对比（两种讲悲伤的方式）：</strong>对比"卖惨派"和"敬一丹式"——"同样是讲苦难，有人让你哭完更绝望，有人让你哭完想好好活。区别在哪？前者把苦难当武器逼你共情，后者把苦难当事实请你理解。"
+      <span class="why-note">为什么这么写：这是清风账号调性的核心辨析，也是对读者的一次"审美教育"。</span></li>
+    <li class="structure-step"><strong>深度升华（不煽情的力量）：</strong>上升到方法论——"抗癌这四年，我收到最多的私信是：'清风，你怎么做到讲癌症不让人难受的？'我的回答一直是：因为我没把自己当受害者。敬一丹在《感动中国》里也是这样——她面对排雷英雄杜富国数度哽咽，但第二天把自己关在屋子里先大哭一场，上台时把眼泪收起来，把光留给对方。这才是真正的温柔：自己先扛住，再把力量递出去。"
+      <span class="why-note">为什么这么写：把敬一丹的方法内化为清风的方法，完成"精神继承"。</span></li>
+    <li class="structure-step"><strong>治愈结语（金句收尾）：</strong>收束——"敬大姐退休前最后一次主持《焦点访谈》，结束时朝镜头轻轻鞠了一躬。我想，这大概就是一个人最好的告别方式——把话说完，把躬鞠好，然后安静地走。Viva La Vida。"
+      <span class="why-note">为什么这么写：用敬一丹的"鞠躬"呼应清风的座右铭，完成两个生命体的精神握手。</span></li>
+  </ul>
+
+  <div class="golden-quote-list">
+    <strong>💎 金句储备（3条）：</strong>
+    <div class="golden-quote">有感情，但不煽情——这八个字，值一辈子。</div>
+    <div class="golden-quote">真正的温柔是：自己先扛住，再把力量递出去。</div>
+    <div class="golden-quote">把话说完，把躬鞠好，然后安静地走。</div>
+  </div>
+</div>
+
+<!-- 选题四 -->
+<div class="topic-card red">
+  <h3>选题四：4岁抗癌女孩萌萌的8朵小红花</h3>
+  <div class="pillar-label">
+    <span class="tag red">生命教育</span>
+    <span class="tag green">亲子治愈</span>
+  </div>
+
+  <div class="title-options">
+    <strong>📌 选题标题（3备选）：</strong><br>
+    1. 4岁女孩攒了8朵小红花，每一朵都是命<br>
+    2. 她还在做公主梦，她还在打怪兽<br>
+    3. 8朵小红花，比任何勋章都重
+  </div>
+
+  <div class="info-block">
+    <strong>🔗 热点来源：</strong>4岁女孩萌萌去年9月确诊恶性横纹肌样瘤，爸爸李建海从新疆到上海再到南京求医，买二手电动车跑外卖撑起一家。萌萌入院4天攒下8朵"勇敢小红花"——打针不哭就能换一朵，集够10朵能换礼物。
+    <a class="source-link" href="https://new.qq.com/rain/a/20260905V0AIMN00" target="_blank">腾讯新闻：https://new.qq.com/rain/a/20260905V0AIMN00</a>
+    <a class="source-link" href="https://weibo.com/1887790981/5339899684979386" target="_blank">微博：https://weibo.com/1887790981/5339899684979386</a>
+  </div>
+
+  <div class="info-block"><strong>💡 选题价值：</strong>清风自己就是"打怪兽的人"——33次放疗、9次化疗，他比任何人都懂"勇敢小红花"的重量。而且萌萌的故事里有一个"跑外卖的爸爸"，清风可以讲"父亲为生病的孩子拼命"和"孩子为生病的大人拼命"的双向救赎。</div>
+
+  <div class="opening-hook"><strong>🎬 开头（3秒抓眼球）：</strong>
+4岁的萌萌，入院4天，攒了8朵小红花。
+规则是：打针不哭，换一朵。集够10朵，换礼物。
+我数了数我当年——33次放疗，9次化疗，一朵小红花都没人给我。
+不是我不配，是大人不配拥有小红花。大人的勇敢，没有奖励。</div>
+
+  <h4>📝 正文结构（6步）</h4>
+  <ul class="structure-steps">
+    <li class="structure-step"><strong>热点切入（数据钩子）：</strong>复述事件——4岁、罕见肿瘤、跨3000公里求医、爸爸跑外卖、8朵小红花。重点放大"8朵"这个数字。
+      <span class="why-note">为什么这么写：数字是最冷的最钩人的，"8朵"比"很勇敢"有冲击力100倍。</span></li>
+    <li class="structure-step"><strong>个人反转（我也是那个打怪兽的人）：</strong>清风切入——"我看到这8朵小红花的时候，第一反应是摸了摸自己放疗后坏掉的唾液腺。我也是打怪兽的人，只不过我是大人版。大人打怪兽没有小红花，只有一张出院小结和一本病历。"
+      <span class="why-note">为什么这么写：用自嘲制造反差，把"我的苦难"轻量化处理，符合"不卖惨"调性。</span></li>
+    <li class="structure-step"><strong>情感对比（两种勇敢）：</strong>对比萌萌的勇敢和大人的勇敢——"萌萌的勇敢是'打针不哭'，大人的勇敢是'打针时还在想房贷'。孩子的勇敢是纯粹的，大人的勇敢是夹着算计的。但有一件事是一样的：我们都怕，我们都选择不哭。"
+      <span class="why-note">为什么这么写：制造"孩子vs大人"的镜像，让读者同时心疼两个人。</span></li>
+    <li class="structure-step"><strong>深度升华（小红花的哲学）：</strong>上升到哲学层——"为什么我们长大后就没有小红花了？因为社会默认大人不需要奖励，大人'应该'坚强。可是谁规定的？我想给所有正在打怪兽的大人发一朵小红花——你今天没崩溃，这就是一朵；你今天笑了，这又是一朵；你今天活下来了，这是最大的一朵。"
+      <span class="why-note">为什么这么写：把"小红花"从一个具体事件升维成"成年人也需要被看见"的普遍议题。</span></li>
+    <li class="structure-step"><strong>利他方法论（给自己发小红花）：</strong>给出可落地方法——①今天做一件难事（哪怕只是起床），给自己记一朵；②用一个本子/备忘录画小红花，可视化你的勇敢；③集够10朵，真的给自己买个小礼物——别等别人奖励你；④如果你身边有正在打怪兽的人（生病、失业、离婚），送TA一朵小红花，比说"加油"管用100倍。
+      <span class="why-note">为什么这么写：清风利他铁律，给方法给工具给仪式感。</span></li>
+    <li class="structure-step"><strong>治愈结语（金句收尾）：</strong>收束——"萌萌还在做公主梦，她还在打怪兽。我也是。只不过我的公主梦，是活着看到女儿长大。我的怪兽，叫复发。但我今天没哭，所以我给自己一朵小红花。"
+      <span class="why-note">为什么这么写：用"我也是"完成身份归位，把热点收回到清风自己，留下余味。</span></li>
+  </ul>
+
+  <div class="golden-quote-list">
+    <strong>💎 金句储备（3条）：</strong>
+    <div class="golden-quote">大人的勇敢没有小红花，只有一张出院小结。</div>
+    <div class="golden-quote">你今天没崩溃，这就是一朵小红花。</div>
+    <div class="golden-quote">孩子打怪兽有人发花，大人打怪兽只能自己画。</div>
+  </div>
+</div>
+
+<!-- 选题五 -->
+<div class="topic-card blue">
+  <h3>选题五：16岁孙心然美网夺冠——三进决赛终圆梦</h3>
+  <div class="pillar-label">
+    <span class="tag blue">77种人生盲盒挑战</span>
+  </div>
+
+  <div class="title-options">
+    <strong>📌 选题标题（3备选）：</strong><br>
+    1. 16岁她赢了，我33次放疗也赢了<br>
+    2. 第三次站上决赛，她没让遗憾重演<br>
+    3. 法网亚军、温网亚军、美网冠军——失败也是体验
+  </div>
+
+  <div class="info-block">
+    <strong>🔗 热点来源：</strong>北京时间9月13日凌晨，16岁深圳小将孙心然在2026美网青少年组女单决赛中，以6-4/4-6/6-0战胜俄罗斯选手普什卡列娃，职业生涯首夺大满贯青少年冠军。此前她连续在法网、温网决赛失利。
+    <a class="source-link" href="https://www.olympic.cn/news/focus/2026/0914/707815.html" target="_blank">中国奥委会：https://www.olympic.cn/news/focus/2026/0914/707815.html</a>
+    <a class="source-link" href="https://www.163.com/dy/article/L6PA80FI05149PH8.html" target="_blank">深圳晚报：https://www.163.com/dy/article/L6PA80FI05149PH8.html</a>
+  </div>
+
+  <div class="info-block"><strong>💡 选题价值：</strong>孙心然的故事完美命中清风"失败也是体验"和"三分钟热度效率论"两大哲学——她三次进决赛，前两次都输了，第三次赢了。清风可以讲"失败不是终点，是体验的另一种形态"，这是77种人生盲盒的精神底色。</div>
+
+  <div class="opening-hook"><strong>🎬 开头（3秒抓眼球）：</strong>
+16岁的孙心然，第三次站上大满贯决赛。
+前两次，法网输了，温网也输了。
+第三次，美网，她赢了。决胜盘6比0。
+我看到这条新闻的时候，正在数我人生的"第三次"——第三次复查、第三次写遗书、第三次跟女儿说"爸爸没事"。</div>
+
+  <h4>📝 正文结构（5步）</h4>
+  <ul class="structure-steps">
+    <li class="structure-step"><strong>热点切入（三次决赛的弧线）：</strong>复述孙心然的三次决赛——法网亚军、温网亚军（被同一对手逆转）、美网冠军（决胜盘6-0复仇）。重点放大"第三次"和"6-0"。
+      <span class="why-note">为什么这么写：用"第三次"制造悬念，用"6-0"制造爽感，两条情绪线同时拉满。</span></li>
+    <li class="structure-step"><strong>个人反转（我的"第三次"）：</strong>清风切入——"我的人生也有无数个'第三次'。第三次化疗时我想放弃，第三次放疗时我吐到脱水，第三次跟女儿说'爸爸没事'时我自己都不信了。但孙心然告诉我一件事：第三次，可以赢。"
+      <span class="why-note">为什么这么写：把体育竞技的"第三次"嫁接到抗癌的"第三次"，完成跨域共鸣。</span></li>
+    <li class="structure-step"><strong>情感对比（两种失败）：</strong>对比孙心然的失败和普通人的失败——"她输两次大满贯决赛，全网说她'未来可期'。我们普通人失败两次，周围人说'算了吧'。区别在哪？她的失败有观众，我们的失败只有自己知道。但有一件事是一样的：失败本身不丢人，丢人的是因为怕失败就不敢再站上去。"
+      <span class="why-note">为什么这么写：制造"聚光灯下vs暗处"的对比，替普通人的失败正名。</span></li>
+    <li class="structure-step"><strong>深度升华（失败也是体验）：</strong>上升到清风哲学——"我常说'失败也是体验'。本来你就没有这个体验，能体验就是很好的体验。孙心然输掉法网和温网的那一刻，她获得的是'怎么在最高舞台上输'的体验——这是赢一辈子都买不到的。所以第三次她能6-0，是因为前两次她'缴过学费'了。"
+      <span class="why-note">为什么这么写：这是清风"反功利活着"和"盲盒哲学"的最佳案例，把失败从"损失"重新定义为"资产"。</span></li>
+    <li class="structure-step"><strong>治愈结语（金句收尾）：</strong>收束——"16岁的她赢了美网，39岁的我赢了今天没复发。我们都是第三次站上去的人。Viva La Vida——人生万岁，失败万岁，第三次万岁。"
+      <span class="why-note">为什么这么写：把16岁少女和39岁康复者并置，用同一个"第三次"完成精神共振，以座右铭收尾。</span></li>
+  </ul>
+
+  <div class="golden-quote-list">
+    <strong>💎 金句储备（3条）：</strong>
+    <div class="golden-quote">第三次站上去的人，不是不怕输，是输怕了。</div>
+    <div class="golden-quote">失败也是体验，能体验就是很好的体验。</div>
+    <div class="golden-quote">她赢了美网，我赢了今天没复发——我们都是赢家。</div>
+  </div>
+</div>
+
+<h2>📋 备选选题（3个）</h2>
+<table class="alt-table">
+  <thead>
+    <tr><th>优先级</th><th>选题</th><th>支柱</th><th>一句话理由</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>🟡 中优</td><td>中秋家宴团圆——"今年中秋，我多了一个座位"</td><td>🟢 亲子治愈</td><td>中秋节9月15-17日，时效性强；清风可以讲"抗癌后第一个完整的中秋"或"女儿给爸爸留座位"的小切口</td></tr>
+    <tr><td>🟢 低优</td><td>上海脱口秀黄牛事件——"我做过脱口秀，我知道那张票意味着什么"</td><td>🔵 77种人生盲盒</td><td>清风做过脱口秀（模仿小佳），可以讲"一张票背后的创作心血"，但热度一般，建议节后发</td></tr>
+    <tr><td>🟢 低优</td><td>金砖峰会"全球南方力量"——"小人物也有大力量"</td><td>🟣 人生重启</td><td>国际议题，与清风人设距离较远，仅作储备，除非本周无其他可发</td></tr>
+  </tbody>
+</table>
+
+<h2>📅 本周发布节奏建议</h2>
+<table class="schedule-table">
+  <thead>
+    <tr><th>日期</th><th>时段</th><th>选题</th><th>支柱</th><th>发布理由</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>周一 9/14</td><td>20:00-21:00</td><td>选题一：13岁女孩捐髓救父</td><td>亲子/生命</td><td>周一流量开盘，热点最新鲜（9/9发布），情绪浓度最高，适合冲爆款</td></tr>
+    <tr><td>周二 9/15</td><td>19:00-20:00</td><td>选题四：4岁萌萌8朵小红花</td><td>生命/亲子</td><td>中秋节当天，团圆+抗癌双情绪叠加，适合节日窗口</td></tr>
+    <tr><td>周三 9/16</td><td>12:00-13:00</td><td>选题三：敬一丹去世</td><td>生命教育</td><td>节假日午间流量好，"有感情不煽情"适合中秋反思氛围</td></tr>
+    <tr><td>周四 9/17</td><td>20:00-21:00</td><td>选题二：胖东来不续签</td><td>人生重启</td><td>假期最后一天晚上，打工人开始焦虑明天上班，"不续签"话题共振最强</td></tr>
+    <tr><td>周五 9/18</td><td>19:00-20:00</td><td>选题五：孙心然美网夺冠</td><td>77种盲盒</td><td>周五轻松向，体育+励志收尾本周，情绪从沉重转向向上</td></tr>
+  </tbody>
+</table>
+<p><strong>节奏逻辑</strong>：本周情绪曲线设计为"沉重→温暖→反思→锐利→向上"，前三天借中秋窗口压情绪浓度，后两天转向锐度和励志，避免一周全沉重导致掉粉。</p>
+
+<h2>📌 特别说明</h2>
+<div class="note-section">
+  <h3>1. 今天独有的时效选题</h3>
+  <p><strong>13岁女孩捐髓救父</strong>是本周最强时效点——9月9日发布，9月14日（今天）仍在发酵期，且与清风"父亲+抗癌"双身份形成100%镜像，建议<strong>今天即发</strong>，抢占第一波情绪红利。中秋节（9/15-17）三天窗口适合发"萌萌8朵小红花"和"敬一丹"两篇，借团圆氛围放大共鸣。</p>
+
+  <h3>2. 今天的筛选逻辑</h3>
+  <p>本周热点罕见地"主动来找清风"——三个Top热点（捐髓救父、胖东来不续签、敬一丹去世）分别命中"父女+抗癌""合同到期不续签""不煽情调性"三个清风核心标签，匹配度均为⭐⭐⭐⭐⭐。筛选标准从"热点适不适合清风"反转为"清风能不能讲出别人讲不出的角度"——每个选题都必须有清风亲身经历做锚，否则不上榜。</p>
+
+  <h3>3. 新的内容创新点（此前未用过的角度）</h3>
+  <ul>
+    <li><strong>"镜像法"结构</strong>：选题一（捐髓救父）和选题四（萌萌小红花）都采用了"别人的故事→我就是那个版本的TA"的镜像结构，比以往"热点切入→个人经历"的单向结构更有冲击力，建议本周测试后固化进写稿SOP（待数据验证）。</li>
+    <li><strong>"认亲式"借势</strong>：选题三（敬一丹）不是蹭热点，是"公开认领精神导师"——这种"借热点认亲"的写法此前未用过，可以建立清风与"有感情不煽情"流派的强绑定，形成差异化标签。</li>
+    <li><strong>"第三次"叙事弧</strong>：选题五（孙心然）用"第三次"做叙事主线，把体育竞技和抗癌经历用同一条弧线串起来，比以往"单点借势"更有结构感，值得复用。</li>
+  </ul>
+</div>
+
+<div class="footer">报告由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</body>
+</html>

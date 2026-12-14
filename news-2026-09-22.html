@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-09-22</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.source-row a { color: #6c8ebf; text-decoration: none; word-break: break-all; }
+.source-row a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong { color: #8a6d1a; font-size: 14px; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-09-22 星期二</div>
+</div>
+
+<!-- ============ 癌症板块 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🎗️</span>
+    <h2>癌症板块</h2>
+    <span class="tag">鼻咽癌视角 · 4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>JAMA 大规模研究：确诊后才开始运动也来得及——口腔癌死亡率降 61%、肺癌降 44%</h3>
+    <div class="news-summary">《JAMA Network Open》发表的国际团队研究（Rees-Punia E 等）：合并 6 个美国大型队列、17,141 名癌症幸存者（膀胱、子宫内膜、肾、肺、口腔、卵巢、直肠 7 种癌症），平均随访 11 年。结果显示：确诊后的体力活动与多种癌症的死亡风险显著相关——口腔癌幸存者死亡风险降低 61%，肺癌降低 44%，子宫内膜癌降低 38%，膀胱癌降低 33%。最鼓舞人心的发现：确诊前不运动的人，确诊后开始规律运动，肺癌死亡风险降低 42%、直肠癌降低 49%——"什么时候开始都不晚"。美国癌症协会建议幸存者逐步达到每周 150-300 分钟中等强度有氧运动 + 每周 2 次力量训练。</div>
+    <div class="source-row">来源：JAMA Network Open（经 Health Medicine Network 报道） · <a href="https://healthmedicinet.com/physical-cancer-survivors-longer" target="_blank">How physical activity may help cancer survivors live longer</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>你的八段锦+快走+折纸"轻运动组合"拿到了最硬的循证支撑：这条研究的核心结论是"确诊后才开始也来得及"——和你"人生重启"叙事完全同构，数据 + 亲历就是你"结构化思维讲抗癌"的黄金组合。</li>
+        <li>具体可量化：把每周运动量记进复查档案（哪怕从每天 10 分钟快走起步），复查时给医生看趋势线，比口头说"我有在运动"有力得多。</li>
+        <li>选题：「确诊后我才学会运动」/「医生没写进处方的抗癌药」——61% 和 42% 这两个数字自带传播力，利他属性拉满。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>鼻咽癌放射增敏策略国际综述：EBV DNA 仍是"临床就绪度最高"的风险分层标志物</h3>
+    <div class="news-summary">《Oncology Letters》9 月 8 日在线发表湖南中医药大学第一附属医院团队的机制引导放射增敏策略综述：含铂同步放化疗仍是最成熟的增敏手段；尼妥珠单抗加入同步放化疗未改善 2 年无进展生存（81.0% vs 80.8%）；替雷利珠单抗联合化疗在复发/转移场景显著改善 PFS（HR 0.52），但不应与根治性放疗中的"放射增敏"混为一谈。综述明确：血浆 EBV DNA 是目前临床就绪度最高的风险分层生物标志物，其余多数预测性标志物仍处研究阶段；未来治疗强化应"生物标志物指导、按分期与患者体能定制"。</div>
+    <div class="source-row">来源：Oncology Letters · <a href="https://www.spandidos-publications.com/10.3892/ol.2026.15851" target="_blank">Mechanism-guided radiosensitization strategies for NPC</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>继 2026 版专家共识之后，国际期刊综述再次确认 EBV DNA 的"金标准"地位——你的复查清单不用纠结加项，EBV DNA + 影像就是核心组合，按时查就是最优策略。</li>
+        <li>"生物标志物指导下的个体化治疗"是鼻咽癌的大方向——下次复查可以顺口问医生一句"我目前的分层属于哪一档"，把被动复查变成主动管理。</li>
+        <li>写稿角度：「我的血里住着一个侦探」——把 EBV DNA 讲成在身体里巡逻的"哨兵"，复查指标也能讲成故事。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>EBV DNA 风险分层指导"加量决策"：只有高危患者从推量中获益</h3>
+    <div class="news-summary">《Blood Cancer Journal》8 月 26 日发表回顾性研究：整合临床分期与放疗后 EBV DNA 状态建立的风险分层模型显示，仅高危患者可能从 ≥600 cGy 的推量中获得总生存获益，低危/中危患者从进一步剂量递增中无获益——直接挑战"残留病灶一律加量"的传统做法，为风险适应性推量策略提供依据。</div>
+    <div class="source-row">来源：OncoJ Review · <a href="http://oncojreview.cn/a3d790" target="_blank">Risk stratification and boost dose optimization for LA-NPC</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>与 9-18 讲过的马骏团队"放疗降阶研究"同一方向：鼻咽癌放疗正从"统一剂量"走向"按风险定量"——低危不滥照、高危才加量，对幸存者的远期副作用管理是系统性利好。</li>
+        <li>你的肿瘤区 EQD2 ≈75.7Gy 属于当年方案框架内的足量照射；这类新研究说明"更精准的加减法"正成为标准，未来的幸存者会少受不必要的剂量——你不需为"当年的剂量"背负任何担心。</li>
+        <li>观察角度：鼻咽癌治疗十年演进的暗线是"活得久 + 活得好"两条腿走路，这是你写"医学在进步"类内容时最扎实的叙事框架。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>生活方式医学综述：运动、饮食、睡眠、减压"六支柱"降低复发风险</h3>
+    <div class="news-summary">《Current Opinion in Oncology》发表 Cleveland Clinic 等机构的生活方式医学综述：随着幸存者生存期延长，心血管代谢疾病、疲劳、认知受损、心理困扰与第二原发癌成为幸存期的核心挑战，而传统随访只盯着复发、漏掉了这些可干预风险。证据显示：运动持续改善疲劳与心肺适能；植物优先饮食模式与生存改善相关；睡眠优化与循证减压有利调节炎症信号通路；戒烟限酒直接降低复发风险与癌症死亡率。作者呼吁把生活方式干预与数字健康工具整合进幸存者照护模型。</div>
+    <div class="source-row">来源：Current Opinion in Oncology（DOI: 10.1097/CCO.0000000000001243） · <a href="https://longevitytoday.com/articles/lifestyle-medicine-transforms-cancer-survivorship-beyond-symptom-management" target="_blank">Lifestyle Medicine Transforms Cancer Survivorship</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这篇给了你"人生重启 SOP"一个医学骨架：把六支柱（运动/植物优先饮食/睡眠/压力管理/戒烟/限酒）直接改造成你的生活检查表——冥想、八段锦、规律作息你已在做，"植物优先饮食"可以渐进补齐。</li>
+        <li>内容差异化武器：别人讲"心态好病就好"是鸡汤，你讲"六支柱循证框架"是方法——"结构化思维讲抗癌"的现成模板，建议存入选题库。</li>
+        <li>小步落地：本周只挑一根支柱（如一顿红肉换豆制品+深色蔬菜）并记录感受——符合你"从 0 到 60 分很快"的三分钟热度效率论。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 折纸板块 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">🦢</span>
+    <h2>折纸板块</h2>
+    <span class="tag">4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>第 48 届世界技能大赛今日在上海开幕："一生只能参赛一次"的世界级舞台</h3>
+    <div class="news-summary">央视新闻今日报道：9 月 22-27 日，第 48 届世界技能大赛在国家会展中心（上海）举行，81 个国家和地区、1385 名选手、64 个赛项，规模创历届之最。看点：绝大多数项目选手参赛当年不得超过 22 岁（部分项目放宽至 25 岁），且每名选手一生只能参赛一次；新增无人机系统、智慧安防、软件测试、数字交互媒体设计等 7 个赛项；奖牌以中国传统榫卯结构为设计语言。中国 71 名选手平均年龄 21 岁，超六成来自技工院校；中国已连续四届居金牌榜和团体总分第一。部分赛项还有"神秘模块"——比赛当天才现场宣布任务，考验临场应变。</div>
+    <div class="source-row">来源：央视新闻 · <a href="https://news.cctv.cn/2026/09/22/ARTIHabS2RxQTYZ0439Vydsm260921.shtml" target="_blank">"一生只能参赛一次"，世界大赛，今日开幕！</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>今天开幕、就在上海、可现场观赛——天然的"77 种人生体验"素材：去看一场"世界最年轻的手艺人"的比赛，感受 0.01 毫米精度世界，顺手拍素材（9.23-26 竞赛日，注意提前查公众观展安排）。</li>
+        <li>你和这个赛场有共同基因：折纸奥林匹克第 14 名 + "一生只能参赛一次"的稀缺感——"把别人一辈子想做的事压缩到三年"的你，最能讲懂这群 22 岁以下的年轻人。</li>
+        <li>选题：「22 岁以下才能参加的世界大赛」/「手艺人的世界没有 35 岁危机」——技能改变命运 + 反年龄焦虑，直击你的受众情绪。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>14 岁少年 Ishaan Gupta 在德里办个人折纸展：五年的"折纸奥德赛"</h3>
+    <div class="news-summary">9 月 25-27 日，14 岁的 Ishaan Gupta 将在新德里 India Habitat Centre 举办个人展 'An Origami Odyssey'，展出镶嵌（tessellations）、几何形态、动物、墙艺、灯光雕塑等作品，由探索折纸×建筑关系的知名艺术家 Ankon Mitra 揭幕。他从五年前的简单折叠起步，逐步走向复杂创作——展览本身就是他探索形式、图案与结构的旅程记录。</div>
+    <div class="source-row">来源：PNI News · <a href="https://www.pninews.com/amp/14-year-old-ishaan-gupta-showcases-five-years-of-origami-artistry-in-delhi" target="_blank">14-Year-Old Ishaan Gupta Showcases Five Years of Origami Artistry in Delhi</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>与昨日"折纸十年男孩"同题材的强化样本：又一个"青少年 × 长期专注 × 折纸"的故事——你在小学中学大学做折纸公益讲师时教过的孩子里，或许就有下一个 Ishaan。</li>
+        <li>他的作品类型（镶嵌 + 几何 + 灯光雕塑）正是你钻研折纸设计可借鉴的方向：纸与光结合是低成本高表现力的创作路径，一件作品就能撑起一条视频。</li>
+        <li>选题灵感：「折纸五年，14 岁办个展」——用他的故事讲"三分钟热度其实是深度探索的开端"，为你自己的"三分钟热度正名论"再添一证。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Peabody Essex 博物馆 "Origami Unfolded" 大展 12 月启幕：折纸如何影响机器人、医学与可持续</h3>
+    <div class="news-summary">美国塞勒姆 Peabody Essex Museum（PEM）宣布：2026 年 12 月 5 日至 2028 年 9 月 17 日举办 "Origami Unfolded" 大展——从 Michael G. LaFosse 等世界顶级折纸大师的作品，到极其复杂的艺术模型、折叠纳米结构、折纸启发的应急避难所，再到机器人、医学与可持续发展领域的折纸突破，配互动装置与视频教学，覆盖全年龄段。</div>
+    <div class="source-row">来源：Peabody Essex Museum · <a href="https://www.pem.org/exhibitions/origami-unfolded" target="_blank">Origami Unfolded</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>国际一线博物馆把"折纸 × 科技 × 医学"做成近两年的大展——这是"折纸不只是手艺"的权威背书，做课程宣传或写稿引证时可直接引用。</li>
+        <li>你的折纸疗愈课程 v2.0（EOT 方法论）可以接上这条叙事线：折叠结构已在工程、医疗（支架）、航天（太阳帆）落地，"折纸疗愈"是同一棵树在身心维度开出的另一朵花。</li>
+        <li>展期长达近两年：若 2027 年有赴美行程可作一站；短期则关注 PEM 的线上内容与社媒发布，搬运策展叙事。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>全球折纸社群日历：World Origami Days 倒计时一个月</h3>
+    <div class="news-summary">OrigamiUSA 官方活动日历显示：9 月 26 日（周六）Kids &amp; Teens Origami Meet-up 线上聚会；9 月 27 日 Folding Sunday 纽约线下聚会；10 月 24 日至 11 月 11 日 World Origami Days 全球折纸日进入倒计时一个月。另有 2027 年两场大型活动已排期：BOS 60 周年大会（2027 年 9 月，诺丁汉）与 OrigamiUSA 年会（2027 年 7 月，纽约）。</div>
+    <div class="source-row">来源：OrigamiUSA Calendar · <a href="https://www.origamiusa.org/calendar" target="_blank">Calendar of Events</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>World Origami Days 倒计时 1 个月：这是你每年做"折纸内容季"的固定锚点——现在就可以排期（比如发起"77 人折纸打卡"、连更折叠教程），别等 10 月底临时起意。</li>
+        <li>9.26 的 Kids &amp; Teens 线上聚会可旁听：看美国青少年折纸社群怎么运营线上活动，为你自己的折纸教学（尤其青少年方向）找玩法灵感。</li>
+        <li>建议在知识库"折纸赛事与活动"页补一条：10.24-11.11 World Origami Days；2027 年 BOS 60 周年大会可纳入长期规划。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI 板块 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI 板块</h2>
+    <span class="tag">3 应用 + 2 洞察 · 5 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>Kimi 发布 Kimi Code Desktop 1.0：macOS 与 Windows 双平台同步上线</h3>
+    <div class="news-summary">月之暗面发布桌面端工具 Kimi Code Desktop 1.0，macOS 与 Windows 版同步上线。国产大模型厂商的桌面 Agent 产品线进一步铺开，主打本地文件操作与自动化。</div>
+    <div class="source-row">来源：公众号：月之暗面（Kimi） · <a href="https://mp.weixin.qq.com/s?__biz=MzkzMTY4NTIyNA%3D%3D&amp;mid=2247484344&amp;idx=1&amp;sn=047cf702ff02" target="_blank">Kimi Code Desktop 1.0 发布</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>不写代码也能用：桌面端 AI 工具的核心价值在"操作本地文件 + 自动化重复劳动"——批量整理素材文件夹、把视频文稿转成知识库笔记，正是你 AI 工作流（录音→知识库→Obsidian）里缺的一环。</li>
+        <li>与千问订阅形成组合：千问做对话与生成、Kimi Desktop 做本地文件自动化，国产免费阵营基本凑齐，先小场景试水。</li>
+        <li>落地难度：低——免费下载、图形界面、无需技术背景；第一周就拿"整理下载文件夹"练手。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>colibri：纯 C 语言零依赖，在自家电脑上跑前沿 MoE 大模型</h3>
+    <div class="news-summary">GitHub 本周热门（36.8k 星，本周 +7.4k）：JustVugg 的 colibri 是纯 C 语言写的 MoE 推理引擎——零依赖、专家权重从磁盘流式加载，"小引擎、大模型"，让你在已有硬件上跑前沿混合专家模型。</div>
+    <div class="source-row">来源：GitHub · <a href="https://github.com/JustVugg/colibri" target="_blank">JustVugg/colibri</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>好玩 + 新奇拉满：不买 API、不租云，普通电脑就能本地跑前沿大模型——把 AI 从"订阅制"变回"家用电器"。这种"用极简方案驾驭复杂系统"的气质和折纸（一张纸不剪不裁出万物）完全同构，本身就是一条内容。</li>
+        <li>实用场景：本地跑模型 = 敏感素材不出机器——你的抗癌档案、家庭录音可以让本地模型先做摘要整理，再决定哪些上云。</li>
+        <li>落地难度：中——要下载几个 GB 的模型文件、命令行启动；可以让 AI 带你一步步配，当作"77 种人生体验"的一次科技体验项。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>orca：用你已有的订阅，编排一支"并行 AI 舰队"</h3>
+    <div class="news-summary">GitHub Trending（74.6k 星，本周 +5.8k）：stablyai 的 Orca 被称为"并行智能体的 ADE（开发环境）"——用你自己的 AI 订阅同时驱动多个 agent，支持桌面、移动与远程运行时。</div>
+    <div class="source-row">来源：GitHub · <a href="https://github.com/stablyai/orca" target="_blank">stablyai/orca</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>直接对应你的痛点：一个人做自媒体 = 选题、写稿、剪视频分身乏术——并行 agent 的思路是"让 AI 同时开工"：一个查资料、一个整理素材、一个出初稿，你只做终审。</li>
+        <li>与你的 AI 工作流项目契合：录音转写→IMA→Obsidian→写稿的流水线里，"编排层"正是缺的一块。</li>
+        <li>落地难度：中偏高——产品迭代快，建议先观望或用最小场景（两个 agent 并行查资料）试验，不必全家桶上。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>亚马逊封禁 Meta Muse 智能体代用户购物：AI Agent 的"平台边界"之争升级</h3>
+    <div class="news-summary">亚马逊封禁 Meta 的 Muse 智能体代表用户购物，双方争端升级。AI Agent 从"帮你搜"进化到"替你买"，"谁是客户、谁担责"的平台之争浮出水面。</div>
+    <div class="source-row">来源：IT之家 · <a href="https://www.ithome.com/1/005/418.htm" target="_blank">亚马逊封禁 Meta Muse 智能体代用户购物</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>行业洞察：AI Agent 替人下单引发的边界之争，未来两年会在电商、出行、内容平台反复上演——值得关注格局，不用急着战队。</li>
+        <li>选题：「当 AI 开始替你花钱」——AI 自主权 × 消费者控制的轻科普，和"算法替你决定看什么"一脉相承，适合做一期视频。</li>
+        <li>实操提醒：用任何 Agent 做自动化（尤其涉及账号、支付）时保持"人在环上"——你的账号是吃饭家伙，授权类操作一律手动确认。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>加拿大 BC 省起诉 OpenAI：枪击案前未将"被标记"的 ChatGPT 活动转介警方</h3>
+    <div class="news-summary">不列颠哥伦比亚省政府起诉 OpenAI，指控其在枪击案发生前未将 ChatGPT 上被标记（flagged）的用户活动转介警方。AI 平台"什么情况下必须上报"的法律责任首次被推上法庭。</div>
+    <div class="source-row">来源：X · Rohan Paul · <a href="https://x.com/rohanpaul_ai/status/2102128625126605059" target="_blank">BC sues OpenAI over flagged ChatGPT activity</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>行业洞察：这是"用户隐私 vs 公共安全"的经典两难进入司法程序——平台必须在"保护隐私"和"阻止伤害"之间划线，无论怎么划都有代价，和你"边界感优先"的判断框架高度同构。</li>
+        <li>选题素材：「你的 AI 助手该举报你吗？」——科技伦理 × 生命教育的交叉选题，罕见且能引发深度讨论，符合你"深度不口水"的调性。</li>
+        <li>此案刚立案、会持续数月：建议在选题库挂"追踪"标签，等关键节点（听证/判决）再做内容。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际板块 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际板块</h2>
+    <span class="tag">5 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>习近平主席 9 月 23-25 日对美国进行国事访问</h3>
+    <div class="news-summary">外交部官宣：应美方邀请，国家主席习近平将于 9 月 23 日至 25 日对美国进行国事访问，就中美关系及全球重大议题深入磋商。此前中美经贸团队已在多轮磋商中围绕关税、市场准入等议题交换意见。</div>
+    <div class="source-row">来源：Economic Times（综合报道） · <a href="https://m.economictimes.com/news/new-updates/school-assembly-news-headlines-september-22-top-national-international-sports-and-business-news/amp_articleshow/134388917.cms" target="_blank">China confirms Xi Jinping's US visit this week</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>中美关系是接下来一周全球最大的确定性事件——盯住会晤成果里"关税、AI 管制、人文交流"三个关键词：前两个影响科技与消费行业走向，第三个可能松动出行与签证。</li>
+        <li>对内容创作者：中美互动的暖意/寒意会传导到平台生态（广告、出海、限流），不用追热点，但值得在月度复盘中留一行观察记录。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>名古屋亚运会：中国队 23 金领跑，19 岁杭州姑娘王子菲的"扒门缝"故事</h3>
+    <div class="news-summary">名古屋亚运会进入第三个比赛日，中国代表团以 23 金 10 银 5 铜暂居金牌榜与奖牌榜第一。最受瞩目的故事之一：19 岁的杭州姑娘王子菲与队友夺得女子 10 米气步枪团体赛冠军——2015 年，读小学二年级的她扒着门缝看射击队训练，执着打动了启蒙教练，从此走上射击之路并飞速成长。</div>
+    <div class="source-row">来源：综合报道（据国内媒体；奖牌榜截至 9 月 21 日） · <a href="https://english.mathrubhumi.com/education/news/school-assembly-headlines-22-september-2026-news-tm61jz2a" target="_blank">Mathrubhumi 亚洲运动会报道汇总</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>"小学二年级扒门缝看训练 → 亚运金牌"是完美的"热爱叙事"样本——十年的隐性积累只在一个瞬间被看见，和你"从 0 到 60 分"的效率论、TEDx"在裂缝里种下光"一脉相承。</li>
+        <li>选题：「金牌之前的那 10 年」——用王子菲的故事讲"被看见之前的日子怎么过"，比直接讲励志更治愈，符合你"真实不鸡汤"的调性。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>俄罗斯国家杜马选举落幕：统一俄罗斯党获创纪录 355 席</h3>
+    <div class="news-summary">俄罗斯第九届国家杜马选举计票完成：普京支持的统一俄罗斯党在 450 席中获得创纪录的 355 席。这是 2022 年俄乌冲突全面爆发以来俄罗斯首次议会选举，投票历时三天。</div>
+    <div class="source-row">来源：Mathrubhumi（据 Euronews） · <a href="https://english.mathrubhumi.com/education/news/school-assembly-headlines-22-september-2026-news-tm61jz2a" target="_blank">Putin-backed United Russia party wins record 355 seats</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>全球视野：俄议会格局高度固化意味着俄乌冲突的国内政治约束减弱，东欧+中东两条地缘线都进入"长期化"模式——理解"世界在变硬"，是做生命教育内容时不必明说的时代底色。</li>
+        <li>观察框架：看国际新闻时练习区分"事件"（选举结果）与"结构"（政治周期的锁定），后者才决定普通人的生活——这正是你"表演者心态：从受害者跳到观察者"的用法。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>迪拜王室变故：Sheikh Ahmed bin Rashid Al Maktoum 去世，全酋长国哀悼 10 天</h3>
+    <div class="news-summary">迪拜统治者 Sheikh Mohammed 的弟弟 Ahmed bin Rashid Al Maktoum 于 9 月 21 日晨去世，享年 76 岁。迪拜宣布全酋长国官方哀悼 10 天，公共机构与政府部门降半旗。</div>
+    <div class="source-row">来源：Mathrubhumi（据 Dubai Media Office） · <a href="https://english.mathrubhumi.com/education/news/school-assembly-headlines-22-september-2026-news-tm61jz2a" target="_blank">Dubai declares 10-day mourning</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>中东棋盘上每个变量都会传导到油价与航运（胡塞袭红海已让商船绕行好望角、国际航运成本上涨）——"远方的雪"最终落到每个人的油价单与出行成本上。</li>
+        <li>写稿可用：「一场葬礼如何影响你的油箱」——把地缘政治的蝴蝶效应讲成一个普通人能感知的故事，这是国际新闻做内容转译的好模板。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>中东紧张再升级：美国发布伊朗旅行警告，卡塔尔斡旋美伊重启谈判</h3>
+    <div class="news-summary">美国发布伊朗旅行警告并敦促美国公民撤离西西亚地区；卡塔尔透露正斡旋美伊双方、推动重启相关谈判，呼吁各方避免局势进一步升级。同日，也门胡塞武装称境内多地持续遭空袭，红海航运袭扰未止。</div>
+    <div class="source-row">来源：综合报道（据 Economic Times 与新闻简报） · <a href="https://m.economictimes.com/news/new-updates/school-assembly-news-headlines-september-22-top-national-international-sports-and-business-news/amp_articleshow/134388917.cms" target="_blank">US issues Iran travel warning</a></div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>一条主线、两个方向：冲突升级（旅行警告 + 红海袭扰）与斡旋降温（卡塔尔调解）同时为真——训练自己读国际新闻时不落入单一叙事，这正是"把对方当 NPC、从观察者角度看戏"框架在国际版的应用。</li>
+        <li>对生活的实际影响：若年底有出行计划，中东航线与油价波动值得提前留 margin；不出行则只需保持关注。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>臣之所好者道也，进乎技矣。</blockquote>
+  <div class="quote-author">—— 庄子《养生主·庖丁解牛》</div>
+  <div class="quote-note">今天世界技能大赛在上海开幕，一个 14 岁少年在德里办折纸个展，一个 19 岁姑娘十年前扒着门缝看训练。顶尖的手艺人从不只是"手熟"——庖丁解牛十九年、刀刃若新，因为他爱的是"道"，超越于"技"。你折纸十七年、从爱好走向设计与疗愈，走的正是"进乎技"的路。把一件事做深，它自会带你看见别处看不见的东西。</div>
+</div>
+
+<div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</div>
+</body>
+</html>

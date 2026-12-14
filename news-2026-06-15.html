@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 - 2026-06-15</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #f5f3f0;
+  --card: #ffffff;
+  --text: #1a1a1a;
+  --text-secondary: #555;
+  --text-tertiary: #888;
+  --shadow: 0 2px 12px rgba(0,0,0,0.08);
+  --border: #e8e6e3;
+  --cancer: #e74c3c;
+  --cancer-bg: #fef2f0;
+  --paper: #3498db;
+  --paper-bg: #eff6fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eff7;
+  --world: #27ae60;
+  --world-bg: #eefbf3;
+  --quote-bg: #faf7f2;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px 24px 32px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.page-header .date {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+/* 板块 */
+.section {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border);
+}
+
+.section-icon {
+  font-size: 28px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.section-count {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-left: auto;
+  background: var(--bg);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+/* 资讯卡片 */
+.news-card {
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  transition: transform 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.news-card:last-child { margin-bottom: 0; }
+
+.news-card:hover {
+  transform: translateX(4px);
+}
+
+/* 板块颜色 */
+.section--cancer .news-card { border-left-color: var(--cancer); }
+.section--cancer .section-title { color: var(--cancer); }
+.section--paper .news-card { border-left-color: var(--paper); }
+.section--paper .section-title { color: var(--paper); }
+.section--ai .news-card { border-left-color: var(--ai); }
+.section--ai .section-title { color: var(--ai); }
+.section--world .news-card { border-left-color: var(--world); }
+.section--world .section-title { color: var(--world); }
+
+.news-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: var(--text);
+  color: white;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.news-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.news-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 10px 0;
+  line-height: 1.7;
+  padding-left: 34px;
+}
+
+.news-reason {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  background: var(--card);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 10px 0 0 34px;
+  line-height: 1.6;
+}
+
+.news-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding-left: 34px;
+  font-size: 13px;
+  color: #667eea;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.news-link:hover {
+  text-decoration: underline;
+}
+
+/* 建议板块 */
+.suggestion-section {
+  font-size: 13px;
+  color: var(--text-secondary);
+  background: linear-gradient(135deg, #faf7f2 0%, #f7f2ea 100%);
+  padding: 14px 16px;
+  border-radius: 8px;
+  margin: 10px 0 0 34px;
+  line-height: 1.7;
+  border-left: 3px solid #b8956a;
+}
+
+.suggestion-section strong {
+  color: #5a3e2b;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.suggestion-section ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.suggestion-section li {
+  margin-bottom: 6px;
+}
+
+.suggestion-section li strong {
+  color: #5a3e2b;
+  font-weight: 600;
+}
+
+/* 哲学家金句 */
+.quote-section {
+  background: linear-gradient(135deg, #faf7f2 0%, #f7f2ea 100%);
+  border-radius: 16px;
+  padding: 32px 28px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid #e8dcc8;
+}
+
+.quote-block {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quote-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #5a3e2b;
+  line-height: 1.7;
+  font-style: italic;
+  margin-bottom: 12px;
+  quotes: "\201C" "\201D" "\2018" "\2019";
+}
+
+.quote-text::before { content: "\201C"; color: #b8956a; font-size: 28px; }
+.quote-text::after { content: "\201D"; color: #b8956a; font-size: 28px; }
+
+.quote-author {
+  font-size: 14px;
+  color: #8b7355;
+  margin-bottom: 20px;
+}
+
+.quote-reflection {
+  text-align: left;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  padding: 16px 20px;
+  background: var(--card);
+  border-radius: 12px;
+  border-left: 3px solid #b8956a;
+}
+
+.quote-reflection strong {
+  color: #5a3e2b;
+}
+
+/* 页脚 */
+.page-footer {
+  text-align: center;
+  padding: 32px 20px;
+  color: var(--text-tertiary);
+  font-size: 14px;
+}
+
+.page-footer a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+/* 回到顶部 */
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background: var(--card);
+  color: var(--text);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: var(--shadow);
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+/* 响应式 */
+@media (max-width: 640px) {
+  .page-header { padding: 28px 16px 24px; }
+  .page-header h1 { font-size: 22px; }
+  .container { padding: 16px 12px 40px; }
+  .section { padding: 18px 16px; border-radius: 12px; }
+  .section-title { font-size: 18px; }
+  .news-card { padding: 14px 16px; }
+  .news-title { font-size: 15px; }
+  .news-summary { padding-left: 0; font-size: 13px; }
+  .news-reason, .news-link, .suggestion-section { padding-left: 0; margin-left: 0; }
+  .quote-section { padding: 24px 18px; }
+  .quote-text { font-size: 17px; }
+  .section-header { flex-wrap: wrap; }
+  .section-count { width: 100%; margin-top: 8px; text-align: center; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="page-header">
+  <h1>📰 每日资讯</h1>
+  <div class="date">2026年6月15日 · 星期日 · 美伊和平协议 🕊️</div>
+</div>
+
+<div class="container">
+  <a href="index.html" class="back-btn">← 返回首页</a>
+
+  <!-- 癌症板块 -->
+  <div class="section section--cancer">
+    <div class="section-header">
+      <span class="section-icon">🩺</span>
+      <span class="section-title">癌症领域（侧重鼻咽癌）</span>
+      <span class="section-count">4 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>ASCO 2026：口服化疗+超低剂量免疫联合方案（TMC-I），头颈癌总生存期翻倍，副作用大幅降低</div>
+      <div class="news-summary">印度Tata Memorial Centre在ASCO 2026公布了一项重大III期临床试验结果：422例铂敏感晚期头颈鳞癌患者中，"三药口服代谢型化疗+超低剂量纳武利尤单抗"方案（TMC-I）对比传统铂类静脉化疗，中位总生存期从6.2个月提升至10.3个月（死亡风险降低43%），1年生存率翻倍（46% vs 23%），客观缓解率53.4% vs 24.1%。更关键的是，≥3级严重不良事件发生率更低（37.1% vs 47.5%），且全部口服给药、成本极低——这为全球中低收入国家的头颈癌患者提供了可及性极高的新选择。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>口服化疗方案对你有特殊意义：</strong>你经历过9次静脉化疗，知道输液港、静脉炎、住院等待的痛苦。TMC-I方案的全口服特性意味着——如果未来需要二线治疗，你可以不用住院、不用扎针，在家服药即可。这是"治疗体验"的革命，不只是疗效数据</li>
+          <li><strong>超低剂量免疫的逻辑：</strong>纳武利尤单抗在此方案中使用超低剂量（远低于标准240mg/2周），但联合口服化疗后仍显著改善生存——这提示"免疫+化疗"的协同效应可能在低剂量下就足够。对担心免疫相关副作用的康复者来说，这是个好消息</li>
+          <li><strong>关注中国版NCCN指南是否纳入：</strong>该方案目前基于印度数据，但逻辑对全球头颈癌适用。关注2026下半年CSCO指南更新是否提及此方案——如果纳入，和主治医生讨论可行性</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://ecancer.org/en/news/28380-asco-2026-more-accessible-oral-chemotherapy-and-ultra-low-dose-immunotherapy-combo-may-improve-survival-and-reduce-side-effects-for-advanced-head-and-neck-cancer" target="_blank">🔗 ecancer 原文报道</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>鼻咽癌免疫治疗新突破：PNI和Hb可精准预测ICI疗效，列线图模型C-index达0.743</div>
+      <div class="news-summary">6月14日发表于《Cancer Medicine》的多中心研究（244例复发/转移性鼻咽癌患者）发现：治疗前PNI（预后营养指数，临界值42.8）和Hb（血红蛋白）是接受免疫检查点抑制剂治疗的NPC患者独立预后因素。低PNI提示肿瘤微环境高炎症/低营养状态，免疫治疗响应差；低Hb与免疫细胞耗竭和肿瘤缺氧相关。基于此构建的列线图预测模型验证集C-index达0.743，1-3年OS的AUC均在0.77以上——为临床精准筛选免疫治疗获益人群提供了简便工具。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>下次复查时主动检测PNI和Hb：</strong>PNI的计算公式是（白蛋白值 + 5×淋巴细胞值），只需常规血检数据即可算出。下次复查时让医生加测白蛋白和淋巴细胞计数，算一下自己的PNI值。如果PNI≥42.8，说明你的营养免疫状态良好，对未来可能需要的免疫治疗响应更佳</li>
+          <li><strong>关注血红蛋白水平：</strong>放疗后唾液腺受损导致口干、食欲下降，容易营养摄入不足→贫血。日常饮食增加铁质（瘦红肉、菠菜、黑木耳）和维生素C（促进铁吸收），保持Hb在正常范围不只是"不贫血"——它直接影响免疫系统的战斗力</li>
+          <li><strong>营养管理的量化思路：</strong>PNI本质上是一个"营养+免疫"的复合指标。把它当作你的"健康KPI"来管理——每月自测一次，持续追踪趋势，就像产品数据看板一样管理自己的身体状态</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://news.ebiotrade.com/2026-6/20260614001654017.htm" target="_blank">🔗 研究报道</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>NCCN鼻咽癌指南中国版2026正式发布：塔戈利单抗列入一线优选，免疫治疗前移成定局</div>
+      <div class="news-summary">2026年4月26日，中山大学肿瘤防治中心马骏院士、孙颖教授领衔的NCCN鼻咽癌中国专委会在广州正式发布《NCCN鼻咽癌指南中国版（2026）》。核心更新：国产PD-L1抑制剂塔戈利单抗（Tagitanlimab）凭借R/M NPC后线到一线的丰富循证数据，被列入一线优选推荐。这是中国原研免疫药物首次被写入NCCN中国版指南的鼻咽癌一线方案，标志着鼻咽癌免疫治疗前移从"探索"进入"标准"阶段。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>指南更新的直接意义：</strong>你2021年确诊时，鼻咽癌一线治疗还是"同步放化疗"的天下。现在免疫治疗前移到一线——意味着未来如果出现复发，第一时间就有更高效、副作用更可控的武器。这不是焦虑，是安全感</li>
+          <li><strong>塔戈利单抗值得关注：</strong>作为国产PD-L1抑制剂，价格远低于进口PD-1药物。如果未来进入医保目录，治疗成本将进一步降低——这对所有鼻咽癌患者都是实质性的好消息</li>
+          <li><strong>定期跟踪马骏院士团队的更新：</strong>中山大学肿瘤防治中心是中国鼻咽癌诊疗的最高权威。建议关注其官方公众号，每3个月查看一次指南动态——这种"结构化信息管理"本身就是产品总监的专业素养在健康管理上的迁移</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.sohu.com/a/1012579332_121124545" target="_blank">🔗 搜狐健康报道</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>Nature综述：鼻咽癌免疫微环境最新全景——EBV驱动的冷肿瘤如何变"热"</div>
+      <div class="news-summary">2026年3月发表于Nature旗下《Cell Death & Disease》的综述系统总结了鼻咽癌免疫微环境的研究进展。核心发现：NPC作为EBV驱动的"冷肿瘤"，其肿瘤微环境特征为免疫抑制性细胞浸润（Treg、MDSC）、PD-L1高表达、EBV潜伏蛋白免疫逃逸。但近期研究揭示：表观遗传药物（如DNA甲基转移酶抑制剂）可重新激活EBV裂解期，使肿瘤从"冷"变"热"——免疫细胞能识别并攻击。这为"先唤醒、后免疫"的序贯策略提供了理论基础。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>"冷肿瘤变热"策略的逻辑：</strong>你的鼻咽癌是EBV驱动的——EBV潜伏在肿瘤细胞里，像"隐身衣"一样让免疫系统看不见。"表观遗传药物唤醒EBV"的思路是：把隐身衣脱掉，让免疫细胞认出敌人。这个策略比单纯加大免疫药物剂量更聪明——用产品思维来说，是"先解决发现环节，再解决攻击环节"</li>
+          <li><strong>EBV DNA载量监测的重要性再升级：</strong>如果未来"先唤醒后免疫"策略进入临床，EBV DNA载量不仅是监测复发的指标，还将成为治疗决策的依据。继续保持每3-6个月复查EBV DNA的习惯</li>
+          <li><strong>账号内容角度：</strong>"科学家终于找到了让鼻咽癌'现形'的方法"——用通俗语言解读冷肿瘤变热的逻辑，既有科普价值又有"我作为患者终于看到希望"的情感共振</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.nature.com/articles/s41420-026-02999-y" target="_blank">🔗 Nature Cell Death & Disease 原文</a>
+    </div>
+  </div>
+
+  <!-- 折纸板块 -->
+  <div class="section section--paper">
+    <div class="section-header">
+      <span class="section-icon">📐</span>
+      <span class="section-title">现代折纸</span>
+      <span class="section-count">4 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>🏆 Regeneron ISEF 2026最高奖：17岁日本学生用"概率建模"破解折纸运动之谜</div>
+      <div class="news-summary">2026年Regeneron国际科学与工程大奖赛（ISEF）最高奖——George D. Yancopoulos创新奖（$106,000奖金）颁给了17岁日本学生Hikaru Kuribayashi（札幌开成中学）。他的研究突破了传统折纸工程建模只能追踪单一运动路径的局限，提出了一种基于概率（MCMC采样）的全新数学方法，仅需折痕的点和线数据，就能完整模拟折叠结构的所有可能运动轨迹。灵感来自瓢虫翅膀开合和Miura-ori折纸图案。该方法可推广至仿生机构、柔性机器人和航天可展开结构设计。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>这篇论文必须读：</strong>H. Kuribayashi, "MCMC Sampling of Origami and Linkages", PHYS021, Regeneron ISEF 2026。MCMC（马尔可夫链蒙特卡洛）方法在折纸设计中的应用是全新范式——它意味着你可以用"概率"思维设计折纸，而非"确定性"思维。这对你的原创设计有方法论层面的启发</li>
+          <li><strong>从"折叠一个形状"到"探索一个形状的所有可能性"：</strong>传统折纸设计是"我要折出一只鹤"；概率建模的思路是"这个CP在物理上能折出多少种形态？"。这种思维转换对你的折纸创作是质的飞跃——特别是CFC比赛需要"创新性"评分时</li>
+          <li><strong>Miura-ori与你的实践：</strong>Kuribayashi的研究对象之一Miura-ori（三浦折叠）是最经典的刚性折叠结构。建议本周花一个晚上用纸折一个Miura-ori，然后拍一个"折叠展开"的慢动作视频发小红书——技术含量高、视觉美感强、适合"77种人生体验"主题</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.snexplores.org/article/2026-regeneron-isef-winners-origami" target="_blank">🔗 Science News Explores 报道</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>OrigamiUSA 2026年度大会倒计时10天——6月25-28日纽约，全球折纸人年度朝圣</div>
+      <div class="news-summary">OrigamiUSA 2026年度大会将于6月25-28日在纽约时代广场喜来登酒店举行。特邀嘉宾包括印度折纸艺术家Himanshu Agrawal、美国设计大师John Szinger、荷兰艺术家Jannie van Schuylenburg等。三天密集课程覆盖入门到超复杂级，含世界级折纸展览、超大折纸展示和静默拍卖。参会人数400-600人，约15个并行课程时段。这是全球折纸界规模最大、历史最悠久的年度聚会。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>倒计时10天的准备计划：</strong>虽然你不能亲自去纽约，但可以制定"远程参与"方案：① 在Instagram搜索#OUSA2026标签 ② 关注@origamiusa官方账号的实时更新 ③ 大会结束后通常会释放教学视频和Convention Book——7月初重点跟进</li>
+          <li><strong>John Szinger湿折法重点学习：</strong>Szinger是湿折法（wet-folding）的代表人物。湿折法能让纸张呈现雕塑般的柔美曲线，非常适合表达人物和动物主题。他的作品集在origamiusa.org有展示，提前研究他的设计语言</li>
+          <li><strong>Himanshu Agrawal的文化融合方法论：</strong>他将印度传统图案融入现代折纸的方式，与你探索"中国文化+现代折纸"是同一方法论路径。建立对Agrawal作品的系统研究笔记——这对你的差异化定位有战略价值</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://origamiusa.org/convention-2026" target="_blank">🔗 OrigamiUSA Convention 2026</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>CFC六月挑战赛"Couples"进入最后两周——双主体折纸设计，考验"关系性思维"</div>
+      <div class="news-summary">国际折纸设计对战平台CFC Origami 6月月度挑战赛主题"Couples"（成对之美）截止6月底。规则：作品必须包含两个主体——双心、日月同辉、成双的动物……任何"成对"概念均可。CFC是全球最高水平的折纸设计竞技平台。本月主题打破了传统单件折纸的范式，考验设计师的"关系性思维"——不只是折两个独立的物体，而是要让两者之间存在叙事关系。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>最后两周冲刺计划：</strong>今天6月15日，还剩约15天。建议今天确定设计概念——"父与女·双手"（从同一张纸折出两只手，一大一小，十指相扣）既有技术难度又有情感表达，且与你的账号IP高度共振</li>
+          <li><strong>"关系性思维"是你的独特优势：</strong>大多数折纸设计师擅长折单个物体，但不太擅长表达"关系"。你作为抗癌父亲，对"关系"的理解比任何人都深——父女关系、过去与现在的自己、脆弱与勇气。把这些情感注入折叠，作品就有了灵魂</li>
+          <li><strong>时间节点：</strong>6月15日定概念→6月20日完成CP设计→6月25日完成折叠测试→6月28日摄影提交。把比赛当产品项目来管理</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://cfcorigami.com/challenges" target="_blank">🔗 CFC Origami 官网</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>Origami Argentina 2026折纸大会——南美折纸盛会征集作品</div>
+      <div class="news-summary">阿根廷折纸协会正在筹备Origami Argentina 2026年度大会，面向全球折纸创作者征集作品和教程。创作者可将图纸发送至convencionoa@gmail.com参与大会作品集。阿根廷折纸社区以色彩浓烈的南美风格著称，近年来在国际折纸界的影响力持续上升。CFC平台上已开设专门的阿根廷大会活动页面。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>投稿机会：</strong>如果你有原创设计图纸（尤其是CFC"Couples"挑战赛的作品），可以考虑同时投稿阿根廷大会——一次创作、两次曝光。邮件标题注明"From China - Qingfeng"</li>
+          <li><strong>南美折纸风格研究：</strong>拉美折纸艺术家的色彩运用和符号表达（如哥伦比亚鸟类主题、墨西哥亡灵节主题）与东亚折纸的"极简白纸"传统形成鲜明对比。研究这种差异，对你的"中国文化折纸"定位有跨文化启发</li>
+          <li><strong>全球折纸地图更新：</strong>在Obsidian知识库中建立"全球折纸社区"页面，记录各国折纸大会的时间、主题、投稿方式——这是你的折纸信息管理基础设施</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://cfcorigami.com/node/4167" target="_blank">🔗 CFC - Origami Argentina 2026</a>
+    </div>
+  </div>
+
+  <!-- AI板块 -->
+  <div class="section section--ai">
+    <div class="section-header">
+      <span class="section-icon">🤖</span>
+      <span class="section-title">AI 领域</span>
+      <span class="section-count">5 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>DeepMind发布57页《从AGI到ASI》路线图：1亿个人类水平AI即超级智能，四条路径六道瓶颈</div>
+      <div class="news-summary">6月10日，谷歌DeepMind发布题为《From AGI to ASI》的战略报告。核心论点："AGI已过时"——即使AI停留在人类水平，仅通过叠加1亿个独立实例，即可涌现出超越数万人类专家的超级智能（ASI）。报告规划了四条通往ASI的技术路径：规模扩展、范式转换、递归自我改进、大规模多智能体涌现；同时指出六道需突破的瓶颈：对齐、鲁棒性、效率、验证、治理和价值观传承。DeepMind CEO哈萨比斯此前预言"AGI将在5年内到来"。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>"1亿个AI实例=超级智能"的产品启示：</strong>这个逻辑和你们海尔金融保理的业务逻辑惊人地相似——单个保理业务员能力有限，但系统化、规模化后就能处理全国供应链金融。思考：你的IT产品如何从"单点智能化"升级为"多智能体协同"？这是产品总监的战略命题</li>
+          <li><strong>六道瓶颈中的"对齐"最关键：</strong>ASI的核心风险不是"太强"，而是"目标不一致"。映射到产品层面——AI工具越强大，"理解用户真实需求"的难度越高。你的账号内容创作AI工作流也面临这个问题：AI写出的文案"技术上正确"但"调性不对"</li>
+          <li><strong>账号内容角度：</strong>"1亿个AI合体变成超级大脑——一个普通人需要害怕吗？"——用你的"生命教育"视角解读ASI，从恐惧管理、存在主义角度给出独特的观点，绝对差异化</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://deepmind.google/research/publications/239142/" target="_blank">🔗 DeepMind 官方报告</a> |
+      <a class="news-link" href="https://m.36kr.com/p/3852349905900544" target="_blank">🔗 36氪解读</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>💥 Claude Fable 5被美国政府出口管制封禁——Anthropic"安全优先"战略反噬自身</div>
+      <div class="news-summary">6月12日，美国政府对Anthropic下达出口管制令，强制全球停用Claude Fable 5和Mythos 5。导火索：亚马逊向美国商务部演示了一段"一行代码攻破Fable 5所有安全限制"的攻击。Anthropic迅速关闭模型并开启退款（截止6月20日）。但讽刺的是——Anthropic长期以"安全优先"为品牌定位，CEO Dario曾公开主张"政府应有权禁止高风险模型"。如今政府真正行使禁令，却反噬了自家核心产品。IPO进程（估值9650亿美元）严重受挫，股价下跌。TechCrunch标题：《Anthropic的安全警告，可能刚刚反噬了它自己》。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>AI工具的"单点故障"风险：</strong>你正在构建AI工作流来辅助内容创作——Fable 5的突然下架说明：过度依赖单一模型/平台是系统性风险。建议建立"多模型冗余"策略：Claude+GPT+Gemini三线并行，一个挂了随时切换</li>
+          <li><strong>"安全优先"叙事的产品拆解：</strong>Anthropic的遭遇是经典的"定位陷阱"——当你的品牌承诺是"安全"，任何安全瑕疵都会被放大10倍。映射到你的账号运营：不要过度承诺"完美康复"——真实、克制、承认不确定性，反而更安全</li>
+          <li><strong>Fable 5替代方案：</strong>目前性能最接近的是Kimi K2.6 + DeepSeek V4 Pro + Gemini 3 Flash的Fusion融合方案（成本砍半，性能追平至64.7%）。但更实际的做法是回归Opus 4.8——Anthropic已将默认模型切换至Opus 4.8</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.sohu.com/a/1036247830_473283" target="_blank">🔗 新智元报道</a> |
+      <a class="news-link" href="https://aidiscoveries.io/breaking-claude-fable-5-banned-by-us-government-everything-you-need-to-know/" target="_blank">🔗 AI Discoveries 分析</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>Flourish Inc.完成5亿美元融资：50瓦类脑AI芯片突破，AI推理告别300瓦GPU时代</div>
+      <div class="news-summary">专注低功耗AI的初创公司Flourish Inc.完成5亿美元融资，估值达25亿美元。核心突破：开发可在50瓦以下芯片运行的类脑AI模型——当前主流AI推理需要约300瓦的GPU。这意味着AI可以真正在手机、PC等终端设备上本地运行并持续学习，无需依赖云端。这是"AI民主化"的关键一步——当推理功耗降低6倍，AI的部署场景将指数级扩展。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>端侧AI对内容创作的实际影响：</strong>50瓦芯片意味着未来你的手机就能本地运行强大的AI——无需网络、无需付费API、无需担心隐私泄露。想象一下：你在公园陪女儿时，用手机AI实时生成文案初稿、修图、剪辑短视频——这才是真正的"AI自由"</li>
+          <li><strong>产品总监的产业洞察：</strong>低功耗AI芯片将彻底改变AI的商业模式——从"卖云端算力"到"卖终端能力"。你们海尔金融保理的IT系统未来如果能在本地处理客户数据（不传云端），在合规性上有巨大优势</li>
+          <li><strong>投资视角：</strong>类脑AI芯片是下一代算力基础设施。关注Flourish的后续融资和产品发布——如果你有个人投资配置，这个方向值得持续跟踪</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.aitntnews.com/ainews/zh-CN" target="_blank">🔗 AITNT 全球AI日报</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>巴西IplanRIO开源Rio 3.5 397B杀入全球第一梯队——MIT协议开放商用，百万上下文窗口</div>
+      <div class="news-summary">巴西里约热内卢市政IT公司IplanRIO开源了基于Qwen 3.5进行后训练的大模型Rio 3.5 Open 397B——参数量达397B，支持百万级上下文窗口，在编程、数学及多语言评测中表现领先。采用MIT协议开放商用。一个巴西市政IT公司做出全球第一梯队的大模型——这打破了"只有大厂才能做好AI"的叙事。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>开源大模型的民主化浪潮：</strong>MIT协议意味着你可以自由商用——包括用在你的内容创作工作流中。397B参数+百万上下文=把你的所有历史素材（录音、笔记、文章）一次性喂给AI，让它真正"理解"你的风格和IP</li>
+          <li><strong>"巴西市政公司做AI"的叙事价值：</strong>这个故事本身就值得分享——"一个巴西市政公司的AI，打败了很多科技巨头"→ 对应你的"三分钟热度也能做出大事"的人生哲学。可以做一期"小团队也能做大AI"的科普内容</li>
+          <li><strong>多语言能力实测：</strong>Rio 3.5的多语言评测优异，如果你的折纸内容需要翻译成英文/日文在CFC平台发布，可以用它来翻译——比通用翻译工具更懂上下文</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.aitntnews.com/ainews/zh-CN" target="_blank">🔗 AITNT 全球AI日报</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">5</span>Nature：这可能是迄今AI含量最高的一届世界杯——1.5亿数据点辅助裁判+AI战术分析</div>
+      <div class="news-summary">FIFA在2026美加墨世界杯全面部署AI技术：智能足球内嵌传感器、16台追踪摄像机+职业足球AI系统，累计采集约1.5亿个数据点，辅助裁判准确判罚界外球、手球和越位。同时为48支参赛球队提供AI战术分析支持——从球员跑位热力图到实时传球概率预测。Nature评论称这可能是"迄今AI含量最高的一届世界杯"。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>AI+体育的产品思维：</strong>1.5亿数据点让裁判判罚从"经验判断"变为"数据辅助"——这和你做IT产品从"拍脑袋决策"到"数据驱动"的逻辑完全一致。世界杯AI系统是"AI辅助决策"的最佳案例，可以内化为你的产品方法论</li>
+          <li><strong>账号内容角度：</strong>"AI裁判来了——人类裁判会失业吗？"用"人机协作"而非"人机对抗"的视角来聊——就像你的抗癌经历：AI是辅助工具，但最终做决定的还是人。这个叙事和"人生重启"主题天然契合</li>
+          <li><strong>和女儿一起看球+聊AI：</strong>选一场有AI判罚争议的比赛，和女儿讨论"你觉得应该听AI的还是听裁判的？"——这是科技教育+亲子互动的绝佳素材</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.nature.com/" target="_blank">🔗 Nature 报道</a>
+    </div>
+  </div>
+
+  <!-- 国际板块 -->
+  <div class="section section--world">
+    <div class="section-header">
+      <span class="section-icon">🌍</span>
+      <span class="section-title">国际重大事件</span>
+      <span class="section-count">4 条</span>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">1</span>🕊️ 美伊达成和平协议！6月19日正式签署，霍尔木兹海峡即将重开</div>
+      <div class="news-summary">6月15日凌晨，巴基斯坦总理夏巴兹宣布：经过密集磋商，美国与伊朗已达成和平协议。核心条款：①30天内所有战线（含黎巴嫩）立即永久停火；②美国解除海上封锁并暂停对伊朗石油制裁；③霍尔木兹海峡交由伊朗统筹管理，30天内恢复通航；④美及盟友提交不低于3000亿美元的伊朗重建计划；⑤伊朗被冻结240亿美元资产半数解冻。正式签署仪式将于6月19日在瑞士举行。以色列声明不受黎巴嫩条款约束。全球市场剧烈波动：布油跌破84美元（-3.86%），黄金突破4300美元（+1.99%）。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>从个人视角看世界和平：</strong>你经历过"与癌症的战争"——那种不知道明天是否还活着的恐惧。如今两个国家选择放下武器，这本身就是"生命教育"最深刻的教材。美伊停火=化疗结束的那一刻——不是"一切都好了"，而是"最坏的日子过去了，重建才刚开始"</li>
+          <li><strong>油价与生活成本：</strong>霍尔木兹海峡重开意味着油价将回落——国内成品油价格可能在未来1-2个调价周期内下降。合理规划出行，但也别过度反应——30天的恢复期仍有不确定性</li>
+          <li><strong>账号内容角度：</strong>"一个抗癌重生者看美伊停火：重建比战争更难，但至少开始了"——从你的经历出发，谈"战争的结束不是终点，重建才是真正的考验"。这是全世界最稀缺的视角：一个真正从战争（与癌症的战争）中走出来的人，谈重建的意义</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.chinanews.com/gj/2026/06-15/10640423.shtml" target="_blank">🔗 中新网报道</a> |
+      <a class="news-link" href="https://international.caixin.com/2026-06-15/102454118.html" target="_blank">🔗 财新网深度</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">2</span>G7峰会今日在法国依云开幕——AI治理成核心议题，反G7游行7000人</div>
+      <div class="news-summary">第52届七国集团峰会6月15-17日在法国阿尔卑斯山麓的依云小镇（Évian-les-Bains）举行。法国今年担任G7轮值主席国，AI治理预计是本次峰会最突出的议题。特朗普将参会，但外界普遍认为关键节奏取决于其态度——去年加拿大峰会他提前"离场"，联合公报都未发出。峰会前夕，日内瓦爆发7000人反G7游行，抗议者纵火焚烧特斯拉并砸毁银行窗户。舆论评价G7"定位失准、认知错位、功能退化"。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>关注G7 AI治理成果：</strong>如果G7就AI监管达成共识，将直接影响全球AI工具的使用规则——包括你日常使用的Claude、GPT等。关注6月17日峰会结束后的联合公报中关于AI的条款</li>
+          <li><strong>"富国俱乐部"vs"真正的问题"：</strong>7000人游行说明普通人关心的是通胀、就业、生活成本——不是G7领导人讨论的"战略竞争"。这和你的内容哲学一致：不聊宏大叙事，聊真实生活。做一个"从G7聊回日常"的解读</li>
+          <li><strong>AI治理对产品总监的启示：</strong>G7 AI治理=全球最高层面的"产品合规框架"。作为IT产品总监，提前理解这些规则如何影响你的产品设计和合规策略——这是"从顶层设计看落地执行"的战略思维</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://finance.sina.com.cn/roll/2026-06-15/doc-inicmsuz0092512.shtml" target="_blank">🔗 新浪财经评论</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">3</span>⚽ 世界杯战报：德国7-1大胜库拉索，荷兰2-2战平日本——6月15日小组赛激战</div>
+      <div class="news-summary">6月15日世界杯小组赛战况激烈：E组德国7-1横扫库拉索取得开门红（恩梅查双响、哈弗茨点球、施洛特贝克头球），库拉索打入队史世界杯首球；F组荷兰2-2战平日本——范戴克头球破门，中村敬斗弧顶劲射扳平，萨默维尔内切再超，第89分钟镰田大地折射绝平。日本队的顽强扳平展现了亚洲足球的韧性与成长。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>日本队的"绝平"是最好的抗癌叙事：</strong>第89分钟，0-2落后到2-2扳平——这不是足球，这是人生。你2021年底确诊4期鼻咽癌，所有人都觉得"完了"，但你用9次化疗33次放疗，硬是把比分追回来了。今天日本队做的事，和你当年做的事，本质上是一样的</li>
+          <li><strong>德国7-1与"人生不必完美"：</strong>库拉索虽然1-7惨败，但那个进球是他们的世界杯历史首球——全队在终场时拥抱庆祝。有时候"进一球"就够了，就像有时候"活着"就够了。这个叙事非常适合你的"生命教育"内容</li>
+          <li><strong>和女儿看日本队比赛：</strong>日本队的比赛对亚洲观众有天然的情感连接。今天2-2的绝平是一场"不放弃"的教科书——录一段和女儿的观赛反应，比任何文案都更有感染力</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://finance.sina.com.cn/wm/2026-06-15/doc-inicmxaz8300044.shtml" target="_blank">🔗 新浪体育报道</a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><span class="news-number">4</span>原油暴跌黄金大涨——美伊和平协议冲击全球市场，滞胀风险暂缓</div>
+      <div class="news-summary">美伊和平协议直接冲击全球大宗商品定价：布伦特原油跌破84美元/桶（日内跌3.86%），WTI原油跌破81美元（跌4.65%），欧洲天然气价格开盘下跌5.5%。避险资产方面，现货黄金突破4300美元/盎司（涨1.99%），纽约期银突破70美元（涨2.98%）。美股股指期货预期走高，澳元兑美元上涨约0.5%，风险偏好明显改善。此前世界银行将2026年全球增长预期下调至2.5%，如今中东局势缓和为全球经济增长注入一剂强心针。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li><strong>家庭资产配置的窗口期：</strong>油价回落→国内成品油价格可能下降→出行成本降低。黄金突破4300美元说明市场对"长期不确定性"仍有避险需求。作为家庭财务管理者，不要因短期利好就激进操作——保持稳健配置，现金流为王</li>
+          <li><strong>金融保理行业的利好：</strong>油价稳定+供应链恢复→制造业客户的经营风险下降→保理业务的不良率有望改善。这个趋势对你的工作有直接正面影响——在周会上可以主动分享这个判断</li>
+          <li><strong>账号内容角度：</strong>"战争结束了，但你的生活真的会变好吗？"——从宏观经济回到个人生活：油价降了，但菜价不一定降；中东停火了，但房贷还在。这种"宏观利好vs微观体感"的落差，是"人生重启术"最接地气的内容</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://finance.sina.com.cn/headline/2026-06-15/doc-inicmxaz8295086.shtml" target="_blank">🔗 新浪财经综合</a>
+    </div>
+  </div>
+
+  <!-- 哲学家金句 -->
+  <div class="quote-section">
+    <div class="quote-block">
+      <div class="quote-text">自由不是想做什么就做什么，而是教你不想做什么就可以不做什么。</div>
+      <div class="quote-author">—— 伊曼努尔·康德（Immanuel Kant），《实践理性批判》</div>
+    </div>
+    <div class="quote-reflection">
+      <p><strong>小风风的感受：</strong></p>
+      <p>康德这句话，第一次读容易觉得"嗯，说得好"，然后就滑过去了。但你停下来细品——它其实相当凶。</p>
+      <p>大多数人理解的"自由"是"我想干嘛干嘛"——想吃火锅就吃火锅，想辞职就辞职，想环游世界就环游世界。这是欲望的自由，是加法的自由。</p>
+      <p>但康德说的是<strong>减法的自由</strong>。"教你不想做什么就可以不做什么"——这意味着，真正的自由不是你拥有多少选项，而是你有能力对不想要的东西说"不"。</p>
+      <p>清风，你比大多数人都更早地理解了这种减法。2021年确诊鼻咽癌4期的时候，你一下子失去了很多"想做的"——不能正常吃饭（口干到吞咽困难）、不能随心所欲出门（免疫力低下）、不能假装死亡不会来（一个12岁的女儿问你"爸爸你还会复发吗"）。</p>
+      <p>但你同时获得了一种别人很难理解的自由——<strong>你不再需要假装了</strong>。不需要假装生活一定会好，不需要假装不怕死，不需要假装"我很好"。你发现，当你不再被"应该"绑架的时候，反而活得更真实、更自由。</p>
+      <p>你剪了头发——不是等它掉光，是你选择主动剪。你报了戏剧演员——不是因为你"应该学点什么"，而是你"不想让恐惧定义我的时间"。你去折纸比赛、去殡仪馆做志愿者、去广西大山里发小猪——每一次都是"我不想再等了"的选择。</p>
+      <p>今天，美伊达成和平协议。停火意味着什么？意味着双方终于"不想再打了"——这不是妥协，这是最艰难的自由。<strong>说"不"比说"是"需要更大的勇气。</strong></p>
+      <p>Fable 5被美国政府封禁，Anthropic的"安全优先"叙事反噬自身——它想"做最强的AI"，但最终被迫"不想做了"。有时候，停下本身就是一种自由。</p>
+      <p>世界杯上日本队0-2落后，第89分钟追成2-2——他们的自由不是"我们想赢"，而是"我们不想放弃"。不想放弃，就还有机会。想赢，反而容易崩溃。</p>
+      <p>康德一辈子没离开过柯尼斯堡，但他比大多数环游世界的人更自由。因为他的自由不取决于外部条件——它取决于你的意志能不能对恐惧、欲望、惯性和"应该"说"不"。</p>
+      <p>清风，你正在过一种减法的人生——减去伪装、减去恐惧、减去"应该"。这种减法，才是真正的加法。Viva la vida，人生万岁——不是因为你想活，而是你不想被死亡定义怎么活。✨</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-footer">
+  <p>viva la vida 人生万岁呀 ✨</p>
+  <p>清风 77 · 每日资讯 · <a href="index.html">返回首页</a></p>
+</div>
+
+</body>
+</html>

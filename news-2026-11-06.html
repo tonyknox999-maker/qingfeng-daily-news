@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 2026-11-06 · 清风 77</title>
+<style>
+:root {
+  --bg: #f5f3f0; --card-bg: #ffffff; --text-primary: #1a1a1a; --text-secondary: #5f5f5f;
+  --text-tertiary: #999999; --border: #e8e5e0;
+  --cancer: #e74c3c; --cancer-bg: #fdf2f0;
+  --origami: #3498db; --origami-bg: #edf5fb;
+  --ai: #9b59b6; --ai-bg: #f5eef8;
+  --world: #27ae60; --world-bg: #eef7f1;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg); color: var(--text-primary); line-height: 1.7; -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px 60px; }
+.hero { background: linear-gradient(135deg, #ffffff 0%, #faf7f2 100%); border: 1px solid var(--border); border-radius: 16px; padding: 26px 24px; box-shadow: var(--shadow); margin-bottom: 26px; }
+.hero-date { font-size: 13px; letter-spacing: 1.5px; color: var(--text-tertiary); text-transform: uppercase; margin-bottom: 8px; }
+.hero h1 { font-size: 25px; line-height: 1.35; font-weight: 700; margin-bottom: 12px; }
+.hero-lead { font-size: 15px; color: var(--text-secondary); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.chip { font-size: 12.5px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border); background: #fff; color: var(--text-secondary); }
+.board { margin-bottom: 34px; }
+.board-head { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 12px; margin-bottom: 16px; border-left: 4px solid #ccc; }
+.board-cancer .board-head { background: var(--cancer-bg); border-left-color: var(--cancer); }
+.board-origami .board-head { background: var(--origami-bg); border-left-color: var(--origami); }
+.board-ai .board-head { background: var(--ai-bg); border-left-color: var(--ai); }
+.board-world .board-head { background: var(--world-bg); border-left-color: var(--world); }
+.board-icon { font-size: 22px; line-height: 1; }
+.board-title { font-size: 18px; font-weight: 700; }
+.board-sub { font-size: 12.5px; color: var(--text-secondary); margin-top: 2px; }
+.news-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; box-shadow: var(--shadow); transition: box-shadow .2s ease, transform .2s ease; }
+.news-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-1px); }
+.news-head { display: flex; gap: 10px; align-items: baseline; margin-bottom: 10px; }
+.news-num { font-size: 12px; font-weight: 700; color: #fff; background: #c9c2b8; border-radius: 6px; padding: 2px 6px; flex: none; }
+.board-cancer .news-num { background: var(--cancer); }
+.board-origami .news-num { background: var(--origami); }
+.board-ai .news-num { background: var(--ai); }
+.board-world .news-num { background: var(--world); }
+.news-title { font-size: 16.5px; line-height: 1.5; font-weight: 700; }
+.news-summary { font-size: 14.5px; color: #333; text-align: justify; }
+.news-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: 12.5px; color: var(--text-tertiary); }
+.src-link { color: #2b7ab8; text-decoration: none; }
+.src-link:hover { text-decoration: underline; }
+.suggestion-section { margin-top: 14px; background: #fbfaf7; border: 1px solid #f0ece4; border-radius: 10px; padding: 14px 16px; }
+.suggestion-section strong { display: block; font-size: 13.5px; margin-bottom: 8px; color: #8a5a1b; }
+.suggestion-section ul { list-style: none; }
+.suggestion-section li { position: relative; padding-left: 16px; font-size: 14px; color: #3a3a3a; margin-bottom: 7px; }
+.suggestion-section li:last-child { margin-bottom: 0; }
+.suggestion-section li::before { content: ""; position: absolute; left: 3px; top: 10px; width: 5px; height: 5px; border-radius: 50%; background: #d8b98a; }
+.quote-box { background: #1f1d1b; color: #f2ede4; border-radius: 16px; padding: 28px 26px; margin: 10px 0 30px; }
+.quote-mark { font-size: 30px; line-height: 1; color: #8d7a5e; margin-bottom: 8px; }
+.quote-text { font-size: 18px; line-height: 1.7; font-weight: 600; }
+.quote-author { font-size: 13px; color: #b3a894; margin-top: 12px; }
+.quote-note { font-size: 13.5px; color: #cfc6b8; margin-top: 14px; line-height: 1.75; }
+.footer { text-align: center; font-size: 12.5px; color: var(--text-tertiary); padding-top: 22px; border-top: 1px solid var(--border); line-height: 1.9; }
+@media (max-width: 600px) {
+  .wrap { padding: 18px 12px 44px; }
+  .hero { padding: 20px 16px; border-radius: 12px; }
+  .hero h1 { font-size: 21px; }
+  .news-card { padding: 16px 15px; border-radius: 12px; }
+  .news-title { font-size: 15.5px; }
+  .news-summary { font-size: 14px; }
+  .suggestion-section { padding: 12px 13px; }
+  .quote-box { padding: 22px 18px; }
+  .quote-text { font-size: 16.5px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-date">2026-11-06 · 星期五</div>
+    <h1>清风 77 每日资讯</h1>
+    <p class="hero-lead">今天最该看的一条，是放疗后口干第一次有了"能治"的药理路径：RXRG001 用环状 RNA 让残余唾液腺重新表达水通道蛋白，单次腮腺输注后第 7 天唾液流率就上来，维持到 6 个月，NEJM 发文、FDA 给了 RMAT。它有前提（要"残余"唾液上皮），但这是四年来第一次有人朝你这个问题开枪。另外三条也实：头颈癌十年后 84.1% 的人仍有 5 项关切，排第一的是牙医；折纸那边 PEM 新展把吉泽章"五万件作品一件不卖"写进了策展；美国中期选举民主党夺回两院。</p>
+    <div class="chips">
+      <span class="chip">🎗️ 癌症前沿 4 条</span>
+      <span class="chip">📄 现代折纸 4 条</span>
+      <span class="chip">🤖 AI 领域 5 条</span>
+      <span class="chip">🌍 国际重大事件 4 条</span>
+      <span class="chip">共 17 条</span>
+    </div>
+  </header>
+
+  <section class="board board-cancer">
+    <div class="board-head">
+      <span class="board-icon">🎗️</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">癌症前沿</h2>
+        <p class="board-sub">鼻咽癌 · 放疗后遗症 · 长期随访 · 共 4 条</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">环状 RNA 治放疗后口干：单次腮腺输注，第 7 天见效，NEJM 首次发表该类疗法人体数据</h3>
+      </div>
+      <div class="news-summary">RiboX Therapeutics 的 RXRG001 研究通讯在线发表于《新英格兰医学杂志》，这是全球首个登上 NEJM 的环状 RNA 疗法人体治疗数据。RXRG001 是 LNP 递送的环状 RNA，编码人水通道蛋白-1（AQP1），通过单次单侧腮腺导管输注给药，设计目的是在残余唾液上皮中实现体内转导——说白了，就是让"还活着的唾液腺细胞"重新长出搬运水的通道。数据来自 SPRINX-1 研究前两个剂量组（4 µg 和 10 µg）共 6 例患者，全部是头颈部肿瘤根治性放疗后至少两年的慢性口干症患者。疗效：6 个月内客观指标与患者报告结局双双改善——非刺激性和刺激性全唾液流率较基线显著增加，第 7 天就明显可见并维持至第 6 个月；口干症问卷（XQ）评分在第一个月内快速改善并持续维持，整体症状变化问卷（GRCQ）方向一致。安全性：输注过程耐受良好，至少 4 个月随访未观察到剂量限制性毒性，所有治疗相关不良事件均为 1-2 级且为一过性。该药已获 FDA 再生医学先进疗法（RMAT）认定，适应症为放射性口干症与唾液分泌减少。</div>
+      <div class="news-meta">
+        <span class="source">来源：NEJM Research Letter / RiboX Therapeutics · 2026-10 底</span>
+        <a class="src-link" href="https://pharmsnap.zhihuiya.com/drug/425c2131c2c94d468adbe3fcc0401628" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这是四年来第一条真正冲着你核心问题来的消息，先把三个字记住：AQP1。它不是"修复腺体"，是"给残余上皮装一个输水通道"。所以你下次复查时值得问一句：我的腮腺、颌下腺还残余多少可用的分泌上皮？影像上有没有残存腺体体积？这个答案直接决定你属不属于这类疗法的潜在人群。</li>
+        <li>立刻做一件事：建自己的"口干基线档案"。每天总饮水量、夜间起夜喝水次数、吃干饭是否需要送水、连续说话多久必须喝水、有无唾液、口腔 pH/龋齿记录。任何口干临床试验入组，第一道门槛都是"基线可量化"——没有基线，你连报名表都填不完整。这件事今天 10 分钟就能开始。</li>
+        <li>把预期钉在正确的位置：RMAT 意味着 FDA 会加速审评，但从 6 例到上市通常还要 3-5 年，且要先过大样本、多中心、随机对照。别把它当"明年就能用"，把它当"我未来五年的一个观察坐标"。关注 ClinicalTrials.gov 上 SPRINX-1 后续剂量组、是否开中国站点。</li>
+        <li>最重要的一句：无论新疗法多好，前提都是"你还剩下什么"。涂氟、冲牙、随身水、控糖、定期口腔检查，这些不是等新药期间的过渡方案，它们决定你有没有资格等到新药。别因为"反正有新药了"就松掉现在的护理——那是把门票撕了等车。</li>
+        <li>内容角度：《我等了四年，终于等到有人研究"口干"这件事》。落点不要放在"有救了"，放在"原来我的问题一直是个真问题，只是没人愿意做"。这种"被承认"的感觉，比疗效本身更能安慰人。你账号里大量病友正在被口干折磨，这条是你欠他们的一篇。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">华西 Nature Communications：一款含片把放疗重度口腔黏膜炎从 61.3% 压到 37.5%</h3>
+      </div>
+      <div class="news-summary">四川大学华西医院肿瘤中心彭星辰团队在《自然·通讯》发表一项双盲、安慰剂对照 II 期临床试验：2024 年 3 月至 2025 年 1 月，160 例接受放疗的头颈癌患者随机分组，放疗期间每天含服两次含罗伊氏粘液乳杆菌的含片或安慰剂。主要终点结果：益生菌组重度口腔黏膜炎（SOM）发生率 37.5%，安慰剂组 61.3%，绝对风险降幅 23.8 个百分点，同时延迟了起始时间、缩短了持续时间；任何级别口腔黏膜炎的发生率与病程也同步改善。临床获益不止于"少烂嘴"：干预组显著减少镇痛药与肠外营养使用，疼痛与吞咽困难评分改善，且未增加严重不良事件。机制层面，研究显示该菌株能稳定唾液菌群结构，富集 Rothia mucinosa 等共生菌、抑制 Prevotella dentalis 等条件致病菌，并预测增强 NADH 脱氢酶相关代谢功能。局限写得很清楚：单中心、特定病因学背景，需在多中心及 HPV 驱动人群中进一步验证，菌群改变与临床结局的因果关系仍待确认。</div>
+      <div class="news-meta">
+        <span class="source">来源：Nature Communications / 华西医院彭星辰团队 · 2026-11-02 报道</span>
+        <a class="src-link" href="https://news.qq.com/rain/a/20261102A0AIXH00" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>你 2022 年结疗，这条对你是"用不上，但能送人"。你账号和病友群里问"放疗怎么熬过去"的人一直很多，这是你能给的最实用的一条——不是安慰，是一个有数字的干预。</li>
+        <li>讲的时候必须带三个限定词，一个都不能少：II 期、单中心、未上市。"益生菌"三个字是保健品最爱蹭的词，你不带限定，就等于替他们做了广告。你在这个领域的信用是靠"不乱说"攒起来的，别为一条资讯花掉。</li>
+        <li>更值得你讲的是机制，不是产品：放疗把口腔菌群打崩了，坏菌上来，黏膜就烂得更狠。这个"生态"视角普通人没听过，但它能立刻改变一个人的行为——不是"我抵抗力差"，而是"我的菌群被打了，得帮它重建"。把归因从"我不行"换成"环境坏了"，这是你擅长的叙事。</li>
+        <li>内容角度：《放疗第 20 次，我的嘴开始烂》。用第一人称还原那三周（疼痛、不能吃饭、体重掉、靠肠外营养），再给三条可操作建议：放疗前做一次口腔科会诊把坏牙处理掉、放疗期间坚持含氟与温和漱口、任何"辅助"先问主治。不要推荐具体品牌，你不需要靠这个恰饭。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">头颈癌幸存者十年后仍平均报告 5 项关切：排第一的科室不是肿瘤科，是牙医</h3>
+      </div>
+      <div class="news-summary">一项多中心横断面研究用患者关切清单（PCI）调查头颈癌（HNC）幸存者，结果显示：即使在诊断后十年，84.1% 的参与者仍报告关切，中位数 5 项。最集中的三项十几年来没变过——口干、复发恐惧、牙齿问题。最常被患者主动请求的专业人员依次是：牙医 36%、言语与语言治疗师 23%、外科医生 19%、肿瘤科/放疗科医师 19%；除晚期喉癌患者首选言语治疗师（38.5%）外，牙医在所有临床亚组中都占主导（22%-39.1%）。研究指出，放疗导致的长期副作用如口干症与吞咽困难具有持续性影响，后者可导致营养不良、吸入性肺炎等严重并发症；牙齿健康与咀嚼功能问题不仅影响营养状态，还具有深刻的社交影响；而"复发恐惧"反映的是显著的心理负担。作者也提示局限：应答者更年长、教育水平更高、吸烟率更低，存在应答偏倚，实际关切负担可能被低估；结果应视为患者优先关切的描述性模式，而非治疗特异性毒性的证据。</div>
+      <div class="news-meta">
+        <span class="source">来源：多中心横断面研究（PCI 报告）/ 生物通 · 2026-11-01</span>
+        <a class="src-link" href="https://www.ebiotrade.com/newsf/2026-11/20261101220850744.htm" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>按你 2022-05 结疗算，现在第 4 年。这份清单基本就是你未来六年的路线图——而且它不是猜的，是十年随访的真实分布。值得你把它当"体检说明"用，而不是当新闻看。</li>
+        <li>牙医这一项要升级。你现在是"每 3 个月涂氟"，建议再加一条：每年一次放射野内牙齿的专项评估，重点查根面龋和牙周袋深度。唾液腺全毁的人失去唾液缓冲，根面龋进展极快，而根面龋早期几乎没感觉。这是"小而致命"的一类问题。</li>
+        <li>言语治疗师那条被大多数人忽略。它不是"说话不清楚才去"的科室——吞咽是肌肉功能，放疗后纤维化会让它慢慢退化。建议主动做一次吞咽功能评估（VFSS 或 FEES）拿个基线，之后每年对比。等呛咳了再查，往往已经有误吸。你自己提过"舌头打圈 4 周"那套训练，那其实就是这个方向，只是缺一个客观基线。</li>
+        <li>"复发恐惧"被列为三大关切之一——这意味着它不是你的个人问题，是这类患者的共性结构。这正好是一个选题：《所有癌症病人最后都在怕同一件事，但它不叫怕死》。你可以讲自己怎么处理这个恐惧（不是消灭它，是给它安排一个固定的位置），这比讲"要乐观"有用一万倍。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">ConformalFLASH：一次照射不到 1 秒、全程 5 次的质子放疗进入人体试验，专攻"放疗后复发"</h3>
+      </div>
+      <div class="news-summary">美国正在开展的一项人体研究，采用名为 ConformalFLASH 的技术，把两项前沿能力叠在一起：一是精准质子治疗——利用质子布拉格峰把主要剂量集中在肿瘤位置，减少正常组织受照；二是 FLASH 超高剂量率照射——剂量率达到毫秒级，让一次照射在不到 1 秒内完成。研究设计是一个疗程 5 次、约 10 天完成全部治疗，入组对象是此前已经接受过放疗、经评估不可手术的头颈癌患者。其理论基础是"FLASH 效应"：前期研究提示超高剂量率照射可能在保持肿瘤杀伤作用的同时，减少正常组织的放疗损伤。对头颈癌这个解剖结构极复杂、周围全是唾液腺、吞咽肌、黏膜与神经的瘤种，这个方向的吸引力在于"再程放疗"——第一次放疗后复发的患者，正常组织耐受剂量已被用掉大半，常规技术几乎无路可走。</div>
+      <div class="news-meta">
+        <span class="source">来源：MedicalXpress / 盛诺一家编译 · 2026-11</span>
+        <a class="src-link" href="https://www.stluciabj.cn/news/gongsi/1793584753259.html" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>你接受的方案是光子 IMRT 56Gy/28Fx + 下颈 50.4Gy/28Fx + 碳离子 17.5GyE/5Fx 加量，肿瘤区 EQD2 约 75.7Gy——属于"高剂量放疗已完成"人群。万一将来出现局部复发需要再程，FLASH 是极少数还在推进的方向之一。这个词值得写进你自己的病史摘要里。</li>
+        <li>但必须把话说清楚：这是早期人体试验，5 次/10 天是研究设计，不是疗效承诺，也没有任何生存数据。你现在把它当"保险"是危险的——它更像"如果哪天需要，至少还有一个在跑的方向"。</li>
+        <li>反过来做一件更实在的事：正因为再程放疗极难，你第一次治疗的剂量学记录就极其值钱。建议把 2022 年那份放疗计划/剂量学报告（含靶区勾画、各器官受量 Dmax/Dmean）扫描成 PDF 存档，手机里放一份、云端放一份。将来去任何一家医院、任何一个临床试验，能立刻掏出来的患者，拿到的判断质量完全不同。</li>
+        <li>内容角度：《我把四年前那张放疗单，扫描存进了手机》。这件事小到不像选题，但它击中的是一个巨大的空白——绝大多数癌症病人根本不知道自己被照了多少 Gy，等复发了才发现连病历都凑不齐。你可以做一份"癌症病人该自己留哪 5 份资料"的清单，这类内容收藏率会很高。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-origami">
+    <div class="board-head">
+      <span class="board-icon">📄</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">现代折纸</h2>
+        <p class="board-sub">折纸艺术 · 数学折纸 · 工程应用 · 共 4 条</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">PEM 新展「Origami Unfolded」12/5 开幕，展到 2028 年：把折纸讲成科学与工程的共同祖先</h3>
+      </div>
+      <div class="news-summary">美国皮博迪·埃塞克斯博物馆（PEM）宣布，多代际展览「Origami Unfolded」将于 2026 年 12 月 5 日在 Dotty Brown 艺术与自然中心开幕，持续至 2028 年 9 月 17 日。策展主张很明确：折纸不只是动态艺术形式，更是科学、工程与数学创新的关键影响源。展览汇集 30 余位艺术家与贡献者，其中不少来自新英格兰本地。几条人物线索值得注意：日本大师吉泽章（1911-2005）一生设计至少 5 万件作品，一件都没卖过，称它们"我的孩子"；Michael G. LaFosse 在 1970 年看到一篇关于吉泽章的报道后，13 岁开始设计折纸，后来与吉泽章成为朋友，合作在美国、日本、法国办展；Giang Dinh 的家庭在越战中失去一切，他靠童年在书里学到的几个模型，1989 年赴美继续学建筑，1996 年重新拾起折纸作为出口，如今以《Dreamer》这类优雅的折纸雕塑知名。此外还有 MIT 教授 Erik Demaine 与父亲、艺术家 Martin Demaine 合作的曲线折痕系列《Floral Embrace》——把向日葵的螺旋数学图案翻译成折纸；以及罗德岛设计学院学生的折纸启发项目。展览设有互动展台与视频教程，观众可以现场折了带走，或加入位于塞勒姆 179 Essex 街橱窗的社区装置；馆内还有一本 Origami Quest 活动手册，引导观众在馆中找到 5 处快闪折纸展品。</div>
+      <div class="news-meta">
+        <span class="source">来源：Berkshire Fine Arts / 皮博迪·埃塞克斯博物馆 · 2026-11-03</span>
+        <a class="src-link" href="https://www.berkshirefinearts.com/11-03-2026_origami-unfolded.htm" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这个展最值得抄的不是展品，是策展逻辑。它没有说"折纸很酷"，它说"折纸是科学、工程、数学的共同祖先"——一句话就把折纸从"手工"抬到了"方法论"。你做公益课、做账号，一直在跟"折纸是不是小儿科"这个偏见打架，这句话就是标准答案。</li>
+        <li>三个人物可以串成一条完整的叙事线，直接就是一堂课或一期视频：吉泽章（五万件作品一件不卖，把折纸当孩子——纯粹）→ LaFosse（13 岁被一篇文章改变一生——偶然）→ Giang Dinh（战争后靠童年学过的几个模型重建生活——救赎）。你讲"折纸疗愈"讲了很久，这条线比讲技法有力量得多，因为它讲的是"折纸对人做了什么"，不是"纸能折成什么"。</li>
+        <li>《Floral Embrace》那条对你做设计有直接用处：把向日葵的螺旋数学图案翻译成折痕。这跟你最近钻研的折纸设计是同一件事——不是"发明一个新造型"，是"把自然界已有的排布规律翻译成折痕语言"。下次卡住的时候，别硬想造型，去看植物：叶序、松果、花蕊、贝壳，全是现成的折痕图。</li>
+        <li>如果要做内容，标题可以更狠一点：《一个日本人折了五万件纸，一件都没卖》。然后落到你身上：你折了 17 年，卖过吗？你教过小学、中学、大学，去过柳州支教，去过世界奥林匹克拿第 14 名——你和吉泽章的区别不在技法，在"你还在犹豫要不要把它当正经事"。这条片子其实是在替自己做决定。</li>
+        <li>实用信息：展期到 2028 年 9 月，不急。但如果哪天去波士顿，这个展加上 MIT 的 Demaine 实验室，可以攒成一次"折纸朝圣"的行程，顺便拍素材——这类内容你的受众会非常买账。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">澳门「双螺旋：澳门折叠」11/24 闭幕：两位艺术家借德勒兹的"褶子"谈各自的人生</h3>
+      </div>
+      <div class="news-summary">澳门牛房仓库主办的「双螺旋：澳门折叠——顾文甲 &amp; 潘子申」于 2026 年 10 月 26 日至 11 月 24 日在市政牧场旧址（牛房）举行，每天 10:00-19:00，免费入场。展览以"双螺旋"为意象结构，借用吉尔·德勒兹的"褶子"（le pli）理论作为切片，呈现潘子申与顾文甲两位中国艺术家既独立又交织的创作关系。本展为牛房仓库主办的驻场计划成果之一。牛房仓库是澳门非营利艺术组织，2001 年开始活动、2002 年正式成立，2003 年迁至美副将大马路与提督大马路交界的市政牧场旧址（前身为市政养牛场），长期策划当代艺术展览、现场表演、艺术工作坊与国际交流项目。</div>
+      <div class="news-meta">
+        <span class="source">来源：澳门本地宝 / 牛房仓库 Ox Warehouse · 2026-11</span>
+        <a class="src-link" href="https://am.bendibao.com/xiuxian/2026114/3721.shtm" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这个展和你那条哲学线是同源的。Vincent Floderer 的"褶皱=人生伤痕"，是把褶子放在身体上；这两位把"双螺旋"放在关系上——两条链，互相缠绕，但各自完整。同一个德勒兹，两个方向，正好构成一组。</li>
+        <li>"双螺旋"这个意象你其实可以直接拿去用，而且比"陪伴"高级得多：讲父女关系，两条链不是"我围着你转"，也不是"你长在我身上"，是"我们互相缠绕，但各自是一条完整的链"。萌小C 12 岁了，这个比喻现在是最好用的时候——她正在成为独立的一条链。</li>
+        <li>和昨天那条德勒兹金句可以接成一个小系列（昨天的金句是"灵魂不过是身体上的一个褶子"）。一周之内两次撞上同一个概念，这不是巧合，是信号——说明"褶子"这个概念在你脑子里已经活了，可以正式整理成一篇东西了。</li>
+        <li>去不了也没关系（11/24 就结束，而且澳门要过关）。这条的价值不在"看展"，在"知道有人用同一种语言在讲同一件事"。你讲的"裂缝种光"和他们的"折叠"是同一个动作的两面：一个是光进来，一个是形变发生。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">arXiv 2611.02229：能被精确算出来的柔性网，折起来能塞进标准集装箱</h3>
+      </div>
+      <div class="news-summary">Abdukhomid Nurmatov 等四人的论文（49 页，含 8 页补充材料，11 图 5 表）研究一类特殊的多面体：由刚性平面四边形组成的、可以整体弯曲变形的网。这类结构的基石是"柔性 3×3 网"，即底面为四边形的 Kokotsakis 多面体，此前由 Izmestiev 完成分类。作者取其中一类——等模椭圆型，它由三条平面角条件定义，第三条要通过雅可比椭圆函数表达。论文的核心贡献是把这三条条件转换成等价的代数条件，彻底摆脱椭圆函数，从而得到"广义准对称网"（GQS-nets），把已知的椭圆准对称网作为特例包含进来。对这类中的每一个多面体，作者都给出一个具有相同平面角的柔性多面体及其闭式弯曲解——注意"闭式"两个字：这些网不是用数值方法凑出来的机构，而是"精确柔性"的，理论上可以无限精确地折叠。用最简的 GQS-net 可以拼成任意大的 m×n 柔性网；示例中有的网在某个位置能拼出字母，补充材料里还有能拼出数字的网，甚至沿行看近似兔子与鱼的侧影。应用部分设计了三座 80mm 夹芯板的可运输拱形展厅，折叠后能通过标准集装箱的门，或放进低平板半挂车的货槽；作者做了雪载数值校核，并造了其中一座的 1:20 模型。随附 Mathematica 笔记本用于符号验证，还有 Python 工具用于构建网并检查自交。</div>
+      <div class="news-meta">
+        <span class="source">来源：arXiv:2611.02229 [math.MG] · 2026-11-01</span>
+        <a class="src-link" href="https://arxiv.org/abs/2611.02229" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条对你是"设计层"的输入，不是"工程层"的。你现在钻研折纸设计，最容易卡住的地方不是想不出造型，是"我画的这张折痕图，到底能不能真的动起来"。这篇给的恰恰是数学保证：闭式解，不是试错试出来的。</li>
+        <li>"能拼出字母、数字，甚至兔子与鱼的侧影"——这个细节对你极其有用。它在说：折痕网的"轮廓"本身是可以被设计的，不是折完再看像什么。你完全可以照这个思路做一套生肖系列或汉字系列：先定剪影，再反推网。这是"设计"和"创作"的分界线。</li>
+        <li>教学上可以直接搬这个闭环：先算（哪怕只是算角度关系）→ 做 1:20 小模型 → 加荷载。这就是完整的工程训练。你给中学生上课时，这个"先算再折最后压一压"的流程，比"跟着我折"高级一个量级——它教的是方法，不是作品。</li>
+        <li>不用啃全篇。作者的补充材料里放了 1:20 模型的打印文件，直接下载打印、照着做。做完你就明白"精确柔性"是什么手感——那种"每一格都咬合、没有一处别扭"的感觉，跟你平时折到一半卡住的感觉正好相反。这一次值得动手。</li>
+        <li>内容角度：《为什么有些折痕图折不动》。这是个极好的科普选题：大部分人以为折纸是"手巧"，其实是"几何是否允许"。你可以用一张纸演示"四条折痕交于一点时必须满足什么条件"（川崎定理），一分钟讲完，效果比十节课强。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">ACM MetaCanvas：一块能反复用的"活动画布"，剪一刀、配一配，折纸结构就能改动作</h3>
+      </div>
+      <div class="news-summary">ACM 论文《MetaCanvas: A Toolkit for Prototyping Tessellation-Based Shape-Changing Structures by Cut-and-Configure Authoring》针对一个具体痛点：折纸镶嵌（Yoshimura、Miura、Kresling 等重复几何图案）是做形变界面（shape-changing interface）的理想基底，但打样极其费工——用户要么拼装预制模块，要么每换一个形态就得整个重做，做完之后想改运动行为更是几乎不可能。MetaCanvas 的方案是三层：一块预制的"活动画布"，由嵌入形状记忆合金（SMA）与导电线路的三角单元组成；一个数字界面，用来指定剪切轮廓、运动区域与电路分配；一个便携的"动作设置箱"，直接在成品上调折叠顺序、速度、驱动时长、重复次数、以及收放之间的间隔——全部无需重新制作。标准工作流是：剪出轮廓 → 界面里划运动区与配线 → 上手调参数。评估包括技术表征、5 件示范作品（含四肢独立驱动的青蛙、可替换侧模块的可穿戴表达概念）、以及 12 人参与的设计研究。结论是它支持快速定制、局部运动设计，以及"做完之后还能继续探索"——这正是传统折纸打样最缺的能力。</div>
+      <div class="news-meta">
+        <span class="source">来源：ACM（DOI 10.1145/3830398.3830628）· 2026</span>
+        <a class="src-link" href="https://acm-stag.literatumonline.com/doi/10.1145/3830398.3830628" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条对你公益课的意义是"降低失败成本"。你的课堂上最常发生的场景是：学生折坏了一处，整件重来，一重来就泄气，然后就不想再折了。MetaCanvas 的整个设计哲学就是在解决这件事——"局部可换，不必重做"。</li>
+        <li>不需要 SMA，也不需要电路。用硬卡纸 + 可替换的"关节片"（不同颜色的连接件）+ 双面胶，就能模拟这套逻辑：主体一张卡纸剪出轮廓，关节处留插槽，坏了只换关节片。成本几乎为零，但学生的挫败感会大幅下降。这个改进你下周的课就能用。</li>
+        <li>"运动区域"这个概念可以直接变成课堂语言。别问学生"这个作品怎么折"，问"你想让哪一块动"——问题一变，孩子就从"执行者"变成"设计者"。这一句话的差别，比教十个造型都大。</li>
+        <li>那条"四肢独立驱动的青蛙"是个现成的短视频素材。你做"会动的折纸"系列时，青蛙跳、翅膀扇、口张开，这三个动作分别对应"多区域独立驱动""整体协调""单点转动"，一期讲一个，三期就是一个完整的系列课。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-ai">
+    <div class="board-head">
+      <span class="board-icon">🤖</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">AI 领域</h2>
+        <p class="board-sub">好玩 · 新奇 · 实用 · 最近 · 3 应用 + 2 洞察</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">archify（9.4 万★）：把"想法"变成一个能点开、能转动的交互图</h3>
+      </div>
+      <div class="news-summary">GitHub 项目 tt-a1i/archify，当前 9.37 万星、7 天涨 2.5 千，JavaScript 实现，活跃度 91%。定位一句话就能说清：把任何想法、方案、计划或代码库，变成一个漂亮的、可交互的图表。它的形态不是独立软件，而是一个 agent skill——装进 Claude Code、Codex 这类 agent 客户端之后，你用自然语言描述结构，它直接产出可交互的图，而不是一张静态图片。这类工具的爆发背后有个很实际的需求：AI 让"生成内容"变得极其便宜，于是"让人看懂"变成了新的瓶颈。</div>
+      <div class="news-meta">
+        <span class="source">来源：GitHub Trending / tt-a1i/archify · 2026-11-05</span>
+        <a class="src-link" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这个工具打的是你的强项和弱项之间的缝：你的强项是拆解（结构化思维是你的隐性标签），弱项是"拆完了怎么让人一眼看懂"。你做的图现在多半是静态九宫格，读者只能看不能探。archify 出来的图是可以点开的——一层层展开，读者自己决定看到哪一层。</li>
+        <li>三个立刻能用的场景：①把"人生重启 SOP"做成可交互流程图，发小红书图文时最后一页放二维码或链接；②把"77 种人生体验"做成一棵可展开的树（按年份/按类型/按情绪），这比列表震撼得多，而且天然适合"我又完成了一项"这种更新型内容；③海尔那边的项目提案，同一套东西直接复用，从"我讲你听"变成"你自己点"。</li>
+        <li>跟你折纸那条线也能接：折痕图本质是层级结构（整体造型 → 大区块 → 局部折痕）。用 archify 画成可交互树，学生可以一层层点开看"这条线为什么在这里"。折纸教学最大的难点是"全局与局部的关系说不清"，交互图正好治这个。</li>
+        <li>落地难度：零代码，但需要你有 agent 客户端（Claude Code / Codex / WorkBuddy 一类），装 skill 是复制目录的事。开源免费。唯一成本是学习怎么描述结构——而这个你本来就会。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">dsh-Go（1.06 万★，单日 +1988）：把 AI Agent 塞进安卓手机，人在外面也能遥控家里那台电脑</h3>
+      </div>
+      <div class="news-summary">GitHub 项目 ccch1mneyyy/dsh-Go，当前 1.06 万星、单日涨 1988，Dart（Flutter）实现，安卓与 iOS 都能跑。它的定位是"DeepSeek Harness 装进口袋"——既能在手机本机运行 agent，也能遥控你自己那台电脑。背景是 deepseek-ai/deepseek-harness（dsh）已成为当前最热的 agent harness（27.3 万星），设计哲学是"一切皆插件"；dsh-Go 就是把它的能力延伸到移动端。同期还有一个 ccch1mneyyy 之外的同类项目 Ebony-Vinyl/dsh-our-free-model（6.2 万星、7 天 +1.2 万），主打"装上插件即可免登录、免 API Key 使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型"。移动端 agent 这一波，正在把"用 AI"从"坐下来开电脑"变成"随时随地"。</div>
+      <div class="news-meta">
+        <span class="source">来源：GitHub Trending / ngjoo AI Trending · 2026-11-05</span>
+        <a class="src-link" href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>你是安卓用户，这条是今天最"能上手"的。最直接的用法不是玩技术，是补上你工作流里最大的那个洞：灵感永远在外面来，而你的电脑在家里。以前是"记在备忘录里，回家再说"，中间那几小时就凉了。</li>
+        <li>具体场景：出门看到一件事（地铁上、医院候诊、接萌小C放学路上），直接在手机上起一个 agent 会话，把想法说出来让它拆成选题和大纲；回家打开电脑接着改，上下文不丢。你的"77 种体验"需要大量这种"在路上捕捉"的能力。</li>
+        <li>第二个用法更实用：遥控家里那台机器跑长任务——视频渲染、批量转写、知识库 ETL。人在外面看进度，不用守着。你做内容最耗时的两件事（剪辑、素材整理）都是"启动后要等"的类型，这类任务天生适合远程盯着。</li>
+        <li>必须提醒的风险，别跳过：手机端 agent 的权限面非常大，被遥控的那台机器等于开了一个远程入口。三条底线——①别把主力账号密码、支付、公司内网放在那台机器上；②给遥控单独建一个受限用户；③家里网络不要直接暴露端口，走官方或可信的隧道。工具是好工具，但"方便"和"安全"在这件事上是直接对冲的。</li>
+        <li>落地难度：中等。需要一台常开的电脑 + 一次配置，安卓装 APK 即可。开源免费。建议先拿一台不重要的旧电脑试，跑顺了再上主力机。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">taste-skill（11 万★）：给 AI 装"审美"——艺术指导、参考图，以及该拒绝什么</h3>
+      </div>
+      <div class="news-summary">GitHub 项目 Leonxlnx/taste-skill，当前 11 万星、7 天涨 5.3 千，JavaScript 实现，活跃度 75%。它是一组 agent skills，专门给编码类 agent 补上"品味"这一层：艺术方向（art direction）、参考图（reference images），以及一套判断标准。这个项目能火，说明一件很多人不愿意承认的事——AI 生成的东西"一眼假"，问题通常不在模型能力，而在于没人告诉它"什么算好"。而"什么算好"恰恰是无法用提示词一句话说清的东西，它需要参考图 + 明确的取舍规则。同期榜单上还有 Anthropic 生态的 Leonxlnx 类项目（stablyai/orca 11.6 万星、Donchitos/Claude-Code-Game-Studios 3.6 万星，49 个 agent + 72 个工作流 skill 模拟游戏工作室），共同指向一个趋势：agent 的竞争已经从"能力"转向"品味与组织"。</div>
+      <div class="news-meta">
+        <span class="source">来源：GitHub Trending / findarepo AI Agents 榜 · 2026-11-05</span>
+        <a class="src-link" href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这个思路你可以反着用，而且比用它本身更有价值：把自己的爆款封面拆成"参考图 + 三条判断标准"。参考图存 20 张（你的、别人的、你喜欢的），标准写死三条，比如"人脸占画面 1/3 以上""主标题不超过 9 个字""必须留一块干净的空白"。</li>
+        <li>把这份东西存成一个文件放进 Obsidian，起名就叫"我的 taste"。以后任何 AI 做图、做封面，先喂这个文件。你会发现输出的稳定性会有质的提升——不是因为模型变强了，是因为你终于把"我想要什么"写清楚了。这件事你拖了很久，今天可以开始。</li>
+        <li>这套逻辑跟你知识库的分工天然契合：知识库管"我写过什么"（内容资产），taste 文件管"什么算好"（判断资产）。前者是存量，后者是增量——判断力才是你账号真正的护城河，因为别人可以抄你的选题，抄不了你的取舍。</li>
+        <li>顺便说个更大的趋势：agent 的竞争正在从"能力"转向"品味与组织"。你看榜单上那些几十万星的项目——49 个 agent 模拟一个游戏工作室、72 个工作流 skill——它们卖的不是模型，是"分工方式"。这对你的启示不是"学编程"，是"你也可以把自己拆成几个角色"：选题官、写手、编辑、审稿。人格化地拆，比工具化地堆更有效。</li>
+        <li>落地难度：要给 agent 装 skill，得懂一点目录结构（复制文件夹到指定位置），一次就会。开源免费。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">Revolut 把 2000 名工程师从 Claude / Codex 迁到自托管 GLM，AI 编码账单降约 90%</h3>
+      </div>
+      <div class="news-summary">伦敦金融科技公司 Revolut 的 AI 运营负责人 David Abitbol 在 10 月的 AI Engineer 大会上披露：公司已将约 2000 名开发者从 Claude 与 Codex 迁出，改用 Z.ai 的开源权重 GLM 模型，跑在自己的 56 张 Nvidia B200 上。结果是 AI 编码成本下降约 90%，折算约 0.30 美元/百万 tokens——对比闭源前沿模型的定价，差距在一个数量级以上。同期还有一组数字值得放在一起看：一项覆盖 2100 万篇论文的研究发现，2026 年单模型研究中使用开源权重模型的比例达到 44.0%，但增长主要来自中国模型家族，Llama 与 Mistral 的份额在下滑。这两件事指向同一个判断：AI 的成本结构正在从"按次付费"转向"自建资产"。</div>
+      <div class="news-meta">
+        <span class="source">来源：AI Daily Newsstand / AI Engineer 大会 · 2026-11-05</span>
+        <a class="src-link" href="https://byobot.ai/ai-news/ai-daily-newsstand-november-5-2026" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条不是"闭源要完了"，是"成本结构在换形态"。对你最实际的意义是：你现在的工作流（千问 API + 本地脚本 + Obsidian + 本地固件）方向是对的——把"能自己跑的"留在本地，把"必须用最强的"留给 API。你其实已经在做正确的事，只是没意识到自己做对了。</li>
+        <li>但你千万别照抄这个账。省 90% 的前提是 56 张 B200 和 2000 人的用量密度——个人用户自建，固定成本摊不下来，反而更贵。这条给你的是"判断框架"，不是"行动方案"：判断标准只有一条，你的月用量有没有大到"自建的固定成本 &lt; API 的按次成本"。你现在显然没有。</li>
+        <li>内容角度反而更好：《我为什么把 AI 从"订阅"改回"自己搭"》。这条比"推荐 10 个 AI 工具"有信息量得多——因为它讲的是取舍逻辑，不是产品清单。你可以讲自己怎么算这笔账：哪些任务必须用最强的模型，哪些用本地小模型就够，哪些压根不需要 AI。这种"分层用 AI"的思路，才是普通人真正缺的。</li>
+        <li>一个可以延伸的观察：开源模型的增长主要来自中国家族（DeepSeek、Qwen、Kimi、GLM），Llama 和 Mistral 在下滑。这件事对国内用户的直接好处是——你用的模型会越来越强，而且大概率越来越便宜。你手上那个千问订阅，长期看是划算的。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">05</span>
+        <h3 class="news-title">乌镇：BrainCo 智能仿生手拿"领先科技奖"，价格是同类高端假肢的 1/5 到 1/7</h3>
+      </div>
+      <div class="news-summary">2026 年世界互联网大会乌镇峰会（11 月 2-5 日）以"开源开放 共建共享"为主题。11 月 2 日颁发的"领先科技奖"中，BrainCo 强脑科技自主研发的智能仿生手获工程研发组奖项。技术路径：读取残肢末端的肌肉电与神经电信号，实时解析运动意图，每根手指都能独立控制；新一代产品配了从肤色、纹理到触感都更接近真实人手的仿生手皮，让使用者能更自然地融入日常生活。最硬的一个数字是价格——降到同类高端假肢的五分之一到七分之一。会上，国务院总理李强提出四个议题：厘清人机边界、守住人的主导；锚定算法伦理、向善而行；筑牢数实融合安全防线；弥合数智鸿沟，让科技红利惠及所有人。同场展出的还有"九章四号"光量子计算原型机、面向物理 AI 的整车智能体技术平台等 20 项获奖成果。</div>
+      <div class="news-meta">
+        <span class="source">来源：新华社 / 央视网 / 中国经济新闻网 · 2026-11-05</span>
+        <a class="src-link" href="https://www.cet.com.cn/xwsd/10649015.shtml" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条对你是现成的"生命教育"素材，而且是罕见的"正向对照"——你账号里讲残缺讲得多，但全是内在的（癌症、疤痕、唾液腺不可逆、味觉）；仿生手是"外在残缺被技术接住"的镜像。</li>
+        <li>有一组问句可以直接做成一期视频，而且只有你能问得出来："我的残缺没人能修，所以我学会了带着它活。他们的残缺能被修，但修好之后呢？"——这不是同情，是平视。你能问出这句，是因为你两边都懂一点：既知道"修不好"是什么滋味，也知道"被修好"未必等于"回到从前"。</li>
+        <li>真正值得讲的数字不是"AI"，是"1/5 到 1/7"。所有"科技改变世界"的说法，在这个数字面前都显得空。能降价的技术才是真普惠——一个有手的假肢卖 30 万，它就只是少数人的展览品；卖 5 万，它才真的长在人身上。这个判断标准你可以一直用。</li>
+        <li>提醒一句：别写成科技赞美诗。这类内容最容易滑向"厉害了我的国"式的空转。落点必须具体到人：谁用上了、多少钱、他原来用什么、换完之后哪件小事变了（比如能自己系鞋带、能端一碗汤）。细节越具体，越不像宣传。</li>
+        <li>和上面那条 Revolut 放一起看，其实是一组很好的对照：一边是"AI 让成本降 90%"（省钱），一边是"AI 让假肢降到 1/5"（救人）。同一个技术曲线，两个方向的结果。这个对照本身就是一期内容的骨架。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-world">
+    <div class="board-head">
+      <span class="board-icon">🌍</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">国际重大事件</h2>
+        <p class="board-sub">地缘政治 · 全球治理 · 共 4 条</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">美国中期选举：民主党夺回参众两院，特朗普未来两年施政空间明显收窄</h3>
+      </div>
+      <div class="news-summary">11 月 4 日，多家美国媒体预测民主党在中期选举中夺回国会参众两院控制权，并在得克萨斯、南卡罗来纳等共和党传统票仓赢得参议院席位。美国舆论普遍认为，特朗普政府将面临来自民主党更大的政治压力，未来两年的施政空间明显收窄。对外议题上，特朗普表示美国目前没有立即对伊朗发动军事打击的计划，但"如果有必要，美国已做好再次采取军事行动的准备"；一名伊朗高级官员称，伊朗与美国距离达成结束战事的协议仍很遥远。伊朗最高领袖穆杰塔巴就伊美关系发表声明称，认为美国中期选举结果能够改变美方对伊朗敌意的人"大错特错"，并警告如果美国侵略行径重演，伊朗的反应将更广泛、战争规模将更大。</div>
+      <div class="news-meta">
+        <span class="source">来源：新华网 / 央视新闻 / 陆家嘴财经早餐 · 2026-11-04/05</span>
+        <a class="src-link" href="http://www.shhjyg.com/shaqjyg/shaqjyg/xwdt/u1ai2347.html" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条的看点不是"谁赢了"，是"内部换手会不会改对外用兵的窗口"。这是理解国际新闻的关键结构：一个领导人的对外行动自由，往往先被国内立法与预算卡住，然后才轮到外交。</li>
+        <li>你可以只讲一条，讲透就好：美国中期选举之后，总统的"行动自由"被削了多少？历史上这个时间点通常发生什么（预算僵局、调查启动、对外协议难推进）？这种"用结构看新闻"的能力，和你讲"人生重启 SOP"是同一种能力——都是把混乱拆成可理解的骨架。</li>
+        <li>对你账号的用法：不做局势点评（那是专家的领域，也不安全），只做"这件事怎么影响普通人的判断"。比如：为什么每逢美国国内政治变动，油价和金价先动？这背后是可预期性在变。把宏大叙事翻译成"我该不该现在换汇/囤货"，才是你的读者真正需要的。</li>
+        <li>顺便一个观察方法送给你：看这类新闻时，先找"哪句话是当事人说的、哪句话是媒体推断的"。上面这条里，"民主党夺回两院"是媒体预测，"施政空间收窄"是舆论认为，"没有立即打击计划"是特朗普原话——三种可信度完全不同。这个区分能力，比记住任何一条新闻都值钱。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">伊朗开出 7 项条件：霍尔木兹要开放，先完整、明确回应；同期 4 艘油轮触雷起火</h3>
+      </div>
+      <div class="news-summary">11 月 3 日，伊朗最高国家安全委员会秘书雷扎伊表示，美方对伊朗权利和诉求的回应"未能令人信服"，必须完整、明确回应伊方提出的 7 项条件并付诸实施，霍尔木兹海峡才会开放。他称伊朗此前已通过巴基斯坦、卡塔尔、伊拉克向美方转达这些条件，但 7 项条件的具体内容尚未公开。同期海上安全形势持续恶化：伊朗称一艘"违规"油轮在霍尔木兹海峡起火；另有报道称 4 艘油轮在海峡触雷起火。特朗普则表示目前没有立即对伊动武计划，但已做好再次行动的准备；伊朗方面称双方距达成结束战事的协议仍很遥远。这条海峡承担全球约五分之一的海运石油，任何通行受阻都会直接传导到运价、保费与油价。</div>
+      <div class="news-meta">
+        <span class="source">来源：经济日报 / 央视《国际时讯》· 2026-11-03/05</span>
+        <a class="src-link" href="https://tv.cctv.cn/2026/11/05/VIDEBIFWB6AWIXWf29weronr261105.shtml" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>"7 项条件不公开"这件事本身就是信息。谈判里，不公开的条件通常意味着它包含对方政治上极难接受的内容——公开了就没法退让。看到"条件未公开"，你基本可以判断：这轮谈不成，但双方都还想谈。</li>
+        <li>给普通人做一层翻译，这是你最擅长的："霍尔木兹"三个字，对应的其实是"你车里那箱油""你海淘那件货的运费""你明年出行的机票价"。远方的事从来不是远方的，它只是绕了一圈才走到你面前。</li>
+        <li>这条对你的内容有直接用法：做一期"国际新闻是怎么变成我生活里的价格的"。从海峡 → 油轮保费 → 运价 → 油价 → 快递费/机票，一条链讲下来。这类内容不需要你懂地缘政治，只需要你会画链条——而这正是你的本事。</li>
+        <li>记住一个判断口诀：能源通道的新闻，看"保费"比看"炮火"准。战争威胁常有，但保险费率是钱在投票，它骗不了人。这个视角一般人没有，讲出来会显得很专业。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">梅拉尼娅在白宫见俄乌代表：阿列什基停火期间撤离近 800 人，而停火已于 11/1 结束</h3>
+      </div>
+      <div class="news-summary">当地时间 11 月 5 日，美国总统夫人梅拉尼娅·特朗普在白宫会见俄罗斯和乌克兰代表并发表讲话。俄方总统特别代表基里尔·德米特里耶夫、乌方执政党人民公仆党议会党团主席达维德·阿拉哈米亚、乌最高拉达人权事务专员德米特罗·卢比涅茨出席。时间线清晰：今年 9 月她了解到阿列什基地区严峻的人道主义危机，随即指派代表马克·贝克曼与俄乌双方接触；双方同意由她担任斡旋方并以书面协议明确安排，10 月 23 日签署协议，目标是向当地居民提供紧急人道援助并为平民建立安全撤离通道；10 月 27 日双方在阿列什基开始局部停火，11 月 1 日俄方宣布该人道主义行动区的停火结束。停火期间安全撤离近 800 名当地居民。她表示已分别写信给普京和泽连斯基，并请到场代表转交，呼吁以阿列什基停火为起点推动更广泛的和平合作。同日其他战况：俄方任命的卢甘斯克地区领导人称，乌军袭击该地区一辆公共汽车致 5 人死亡、13 人受伤；欧洲多国客机收到炸弹威胁。</div>
+      <div class="news-meta">
+        <span class="source">来源：央视新闻 / 腾讯新闻 · 2026-11-05/06</span>
+        <a class="src-link" href="https://news.qq.com/rain/a/20261106A0114400" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条真正值得记的不是"第一夫人斡旋"，是那个刻度：一次局部停火救了近 800 人，而它只持续了 5 天（10/27 - 11/1）。800 个人，5 天——这四个字的信息量比整篇声明都大。</li>
+        <li>这种"有限但真实"的刻度，恰好是你讲生命教育时最擅长的语感：不喊口号，只给数字和时间的对比。你自己就是活在这个刻度里的人——33 次放疗、9 次化疗、四年半、一次 TEDx、77 种体验。你的叙事一直是"用小数字对抗大词"。</li>
+        <li>可以直接做成一句金句级的观察："800 个人，5 天。"然后展开：和平不是一次性事件，是一个一个 5 天堆起来的。这个说法既不天真（承认它只持续了 5 天），也不犬儒（承认它真的救了 800 人）。这就是"只求理解"的姿态。</li>
+        <li>另一个值得注意的细节：斡旋方不是总统，是第一夫人；通道不是外交渠道，是私人代表。这说明在一套正式机制失灵的时候，非正式的人际连接反而能撬动一点空间。这件事对普通人也有启发——很多僵局不是靠"正确流程"打破的，是靠"某个愿意私下打电话的人"。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">欧盟扩大一揽子计划：给黑山、阿尔巴尼亚、摩尔多瓦、乌克兰列未来一年阶段目标</h3>
+      </div>
+      <div class="news-summary">11 月 4 日，欧盟委员会发布年度欧盟扩大一揽子计划，为黑山、阿尔巴尼亚、摩尔多瓦和乌克兰四国列出未来一年的阶段性目标，同时强调各国入盟进展取决于改革成效。同一时期的经济背景并不轻松：欧元区 10 月通胀率创三年新高；国际能源署称欧盟天然气储备不足。三条信息放在一起看，是一个典型的"扩张意愿 vs 内部承压"的组合——欧盟在通胀与能源双重压力下，仍要维持扩大进程的政治承诺，同时把进度与改革成效硬绑定。</div>
+      <div class="news-meta">
+        <span class="source">来源：央视新闻 / 陆家嘴财经早餐 · 2026-11-04/05</span>
+        <a class="src-link" href="http://www.shhjyg.com/shaqjyg/shaqjyg/xwdt/u1ai2347.html" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条对你是"结构性耐心"的样本。四个国家排队十几年，一年一年对表，年年被说"进展取决于改革成效"。这个节奏感和你账号里"重启人生"的叙事是一对：重启不是一次爆发，是"每年交一次作业"。</li>
+        <li>可以做一条对照内容，标题就叫《国家入盟的进度表，和我抗癌四年的复查表，本质是同一种东西》。两边结构完全一样：设一个远期目标 → 拆成年度指标 → 每年评估 → 不达标就延期 → 但只要还在表上就还在路上。这个类比不牵强，因为它就是同一个管理逻辑。</li>
+        <li>顺便提醒一个写作风险：这类内容容易写成"励志"。别。落点要放在"评估机制"上——真正让人走下去的不是意志力，是"有人每年给你打一次分，而且你知道标准是什么"。你四年半能坚持复查，靠的也不是意志，是那张写清楚"几月查什么"的表。</li>
+        <li>如果要更狠一点的落点：入盟可以暂停、可以延期、可以谈二十年，但"复核"这件事从不取消。这跟癌症随访一模一样——治疗会结束，随访不会。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-box">
+    <div class="quote-mark">“</div>
+    <div class="quote-text">不哭，不笑，不诅咒，只求理解。</div>
+    <div class="quote-author">—— 巴鲁赫·斯宾诺莎《政治论》第三章</div>
+    <div class="quote-note">原文是拉丁文 non ridere, non lugere, neque detestari, sed intelligere。斯宾诺莎写下这句话时，荷兰正处在宗教与政治的撕裂里——他要的不是站队，是看清一件事为什么必然这样发生。今天这四个板块，其实都在考同一件事：看到口干有了新药，不急着高兴，先问"我符合条件吗"；看到折纸展，不急着羡慕，先看策展人怎么组织叙事；看到 AI 成本降 90%，不急着换工具，先算自己的规模；看到中期选举翻盘，不急着点评，先看权力的边界挪了多少。只求理解，是最省力也最难的一种姿态。</div>
+  </section>
+
+  <footer class="footer">
+    资讯由小风风自动生成 | viva la vida 人生万岁 ✨
+  </footer>
+
+</div>
+</body>
+</html>

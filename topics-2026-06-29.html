@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日自媒体热点选题报告 - 2026-06-29</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --text-tertiary: #888888;
+  --border: #e8e5e0;
+  --purple: #9b59b6;
+  --green: #27ae60;
+  --red: #e74c3c;
+  --blue: #3498db;
+  --orange: #f39c12;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 头部 */
+.header {
+  text-align: center;
+  padding: 30px 0 20px;
+  border-bottom: 3px solid var(--blue);
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.meta-info {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 12px 0 6px;
+}
+
+.meta-info p {
+  margin: 4px 0;
+}
+
+.meta-info strong {
+  color: var(--text-primary);
+}
+
+/* 热点全景表格 */
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 30px 0 15px;
+  color: var(--text-primary);
+}
+
+.hot-spot-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0 25px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+
+.hot-spot-table th {
+  background: linear-gradient(135deg, var(--blue), #5dade2);
+  color: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.hot-spot-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--text-secondary);
+}
+
+.hot-spot-table tr:last-child td {
+  border-bottom: none;
+}
+
+.hot-spot-table tr:hover {
+  background: #fafafa;
+}
+
+.hot-spot-table td:first-child {
+  color: var(--text-tertiary);
+  font-weight: 600;
+}
+
+/* 标签 */
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin: 2px 4px 2px 0;
+  color: #fff;
+  font-weight: 500;
+}
+.tag.purple { background: var(--purple); }
+.tag.green { background: var(--green); }
+.tag.red { background: var(--red); }
+.tag.blue { background: var(--blue); }
+
+/* 选题卡片 */
+.topic-card {
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 28px;
+  margin: 24px 0;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.07);
+  border-left: 6px solid;
+}
+
+.topic-card.purple { border-left-color: var(--purple); }
+.topic-card.green { border-left-color: var(--green); }
+.topic-card.red { border-left-color: var(--red); }
+.topic-card.blue { border-left-color: var(--blue); }
+
+.topic-card h3 {
+  font-size: 19px;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.topic-card .meta {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.topic-card .meta p {
+  margin: 3px 0;
+}
+
+/* 标题备选 */
+.titles-alternative {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+
+.titles-alternative strong {
+  display: block;
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.titles-alternative p {
+  font-size: 15px;
+  color: var(--text-primary);
+  margin: 6px 0;
+  padding-left: 8px;
+  border-left: 2px solid #ddd;
+}
+
+/* 正文结构步骤 */
+.structure-steps {
+  counter-reset: step;
+  margin: 14px 0;
+}
+
+.structure-step {
+  position: relative;
+  padding-left: 44px;
+  margin: 14px 0;
+  min-height: 28px;
+}
+
+.structure-step::before {
+  content: counter(step);
+  counter-increment: step;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(135deg, var(--blue), #5dade2);
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.structure-step .step-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.structure-step .step-desc {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* 金句 */
+.golden-quote {
+  border-left: 4px solid var(--green);
+  padding: 12px 16px;
+  margin: 12px 0;
+  background: #f0f9f4;
+  font-style: italic;
+  color: #2c7a4b;
+  border-radius: 0 8px 8px 0;
+}
+
+.golden-quote p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.golden-quote p::before {
+  content: '"';
+  font-size: 20px;
+  color: var(--green);
+  margin-right: 4px;
+}
+
+.golden-quote p::after {
+  content: '"';
+  font-size: 20px;
+  color: var(--green);
+  margin-left: 4px;
+}
+
+/* 备选选题表格 */
+.alt-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0 25px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+
+.alt-table th {
+  background: linear-gradient(135deg, var(--orange), #f5b041);
+  color: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.alt-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--text-secondary);
+}
+
+.alt-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* 发布节奏表格 */
+.rhythm-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0 25px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+
+.rhythm-table th {
+  background: linear-gradient(135deg, var(--green), #58d68d);
+  color: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.rhythm-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--text-secondary);
+}
+
+.rhythm-table tr:last-child td {
+  border-bottom: none;
+}
+
+.rhythm-table tr:hover {
+  background: #fafafa;
+}
+
+/* 特别提示 */
+.special-note {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 20px 0 30px;
+  box-shadow: var(--shadow);
+}
+
+.special-note h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.special-note h4 {
+  font-size: 15px;
+  margin: 14px 0 8px;
+  color: var(--purple);
+}
+
+.special-note ul {
+  margin: 8px 0 8px 20px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.special-note li {
+  margin: 6px 0;
+}
+
+.special-note p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+/* 页脚 */
+.footer {
+  text-align: center;
+  color: var(--text-tertiary);
+  font-size: 13px;
+  margin: 40px 0 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.footer .viva {
+  font-weight: 600;
+  color: var(--green);
+}
+
+/* 响应式 */
+@media (max-width: 640px) {
+  .container { padding: 12px; }
+  .header h1 { font-size: 21px; }
+  .topic-card { padding: 18px; margin: 16px 0; }
+  .topic-card h3 { font-size: 17px; }
+  .structure-step { padding-left: 38px; }
+  .structure-step::before { width: 26px; height: 26px; line-height: 26px; font-size: 13px; }
+  .hot-spot-table, .alt-table, .rhythm-table { font-size: 12px; }
+  .hot-spot-table th, .hot-spot-table td,
+  .alt-table th, .alt-table td,
+  .rhythm-table th, .rhythm-table td { padding: 8px 10px; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="container">
+  <!-- 头部 -->
+  <div class="header">
+    <h1>每日自媒体热点选题报告</h1>
+  </div>
+  <div class="meta-info">
+    <p><strong>日期</strong>: 2026年6月29日（周一）</p>
+    <p><strong>账号</strong>: 清风 77（重启人生）</p>
+    <p><strong>热点窗口</strong>: 高考志愿填报季、国产芯片崛起、AI繁荣反思、极端高温、四川地震</p>
+    <p><strong>筛选标准</strong>: 基于四大内容支柱，优先选择能与抗癌康复、父女陪伴、人生重启、多元体验产生天然连接的热点</p>
+  </div>
+
+  <!-- 热点全景表格 -->
+  <h2 class="section-title">📊 今日热点全景</h2>
+  <table class="hot-spot-table">
+    <thead>
+      <tr><th>#</th><th>热点事件</th><th>热度</th><th>匹配度</th><th>内容支柱</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>高考志愿填报季开启，AI决策工具走红</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span><span class="tag green">亲子治愈</span></td></tr>
+      <tr><td>2</td><td>国产芯片市占率大幅跃升，华为拿下八成份额</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+      <tr><td>3</td><td>澎湃：AI繁荣背后的代价</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span><span class="tag red">生命教育</span></td></tr>
+      <tr><td>4</td><td>每5个孩子就有1个"小胖墩"</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td><span class="tag green">亲子治愈</span><span class="tag red">生命教育</span></td></tr>
+      <tr><td>5</td><td>四川宜宾5.5级地震，13人轻微伤</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag red">生命教育</span></td></tr>
+      <tr><td>6</td><td>法国高温3天超额死亡约千人</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag red">生命教育</span></td></tr>
+      <tr><td>7</td><td>低龄整容乱象该踩刹车</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td><span class="tag green">亲子治愈</span></td></tr>
+      <tr><td>8</td><td>三条世界级产线在我国投产</td><td>⭐⭐⭐</td><td>⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Top 5 选题 -->
+  <h2 class="section-title">🏆 精选选题 Top 5 + 文案框架</h2>
+
+  <!-- 选题1 -->
+  <div class="topic-card purple">
+    <h3>选题1：和女儿聊高考志愿——爸爸选了35年"错的"，这次想让你选"对的"</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：高考志愿填报季开启，AI决策工具走红，多地分数线公布</p>
+      <p><strong>内容支柱</strong>：人生高效重启术 + 亲子治愈</p>
+      <p><strong>选题价值</strong>：用39岁抗癌重生者的"人生选错了几次，但每次都能重启"视角，对比年轻人"第一次就要选对"的压力，给出不同维度的思考</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 《和女儿聊高考志愿，我说了一句她不懂的话》</p>
+      <p>2. 《39岁才搞明白的事，不想让女儿22岁就懂》</p>
+      <p>3. 《女儿的高考志愿，我一个"过来人"给不了建议》</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>"爸，AI都说我适合去深圳学计算机，你去不去？"女儿举着手机给我看她用AI工具分析的志愿方案。屏幕上一堆数据、概率、就业率——然后我突然停住了。因为我知道，任何AI都不会在模型里放入一个变量：人生，是可以重启的。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">描述女儿拿AI志愿方案来找我的场景，点出AI工具流行的现象，以及"选对人生"的社会焦虑</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">坦白自己35岁之前的人生选择——按"最优路径"选专业、按"应该的样子"做选择，然后35岁确诊癌症，AI能预测概率但没预测到癌症</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">女儿12岁活在"必须选对"的世界里，而我用8年换来的认知是：人生不是一次选择题，是道开放题</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">讲弗兰克尔的意义疗法——意义不在"选对"里，是在无法选择的环境中找到意义</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">给出3个给家长的志愿填报"反焦虑"建议</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">"选深圳吧，爸爸等你去看海"</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>人生不是高考志愿，填错了可以复读。</p>
+      <p>AI能算出99%的概率，但算不出1%的奇迹。</p>
+      <p>最好的志愿填报，不是选对路，是走错了也能回家。</p>
+    </div>
+  </div>
+
+  <!-- 选题2 -->
+  <div class="topic-card blue">
+    <h3>选题2：国产芯片拿下了80%市场，像极了35岁之后的我</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：华为、寒武纪等国产厂商在AI与通用芯片市场拿下近八成份额，英伟达份额腰斩</p>
+      <p><strong>内容支柱</strong>：人生高效重启术（借国产芯片隐喻人生重启）</p>
+      <p><strong>选题价值</strong>：将"被卡脖子"从芯片迁移到人身上，35岁被癌症"卡脖子"后重建人生的路径高度相似，差异化极强</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 《国产芯片拿下八成市场，像极了35岁的我》</p>
+      <p>2. 《被卡脖子的时候，国产芯片做对了什么？》</p>
+      <p>3. 《39岁看国产芯片逆袭，我眼泪下来了》</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>新闻说国产芯片拿下了八成市场。我盯着那条热搜看了很久，突然想起2021年12月确诊那天，医生也说我是"被卡脖子"的人。区别只是——芯片能靠技术突围，而我靠的是别的东西。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">引用国产芯片市占率跃升的具体数据，提到英伟达份额腰斩</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">把"被卡脖子"迁移到人身上——35岁确诊癌症那天，人生也被"卡脖子"了</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">国产芯片突围的3步 vs 我抗癌的3步——不追领跑的制程/做自己能做的；从底层重构；默默投入等风口</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">"没有退路就是胜利之路"，引入弗兰克尔意义疗法：意义在被卡住的那个瞬间</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">给出3个"人生重启SOP"——识别卡脖子点、不追领跑赛道、把重建当日常</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">人生万岁的不只是赢了的人，还有那些被卡住但没趴下的人</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>被卡脖子的时候，芯片学会了自己发光。</p>
+      <p>人生不是等风口来，是等自己成为风。</p>
+      <p>35岁之前我以为在爬坡，35岁之后才知道我在重生。</p>
+    </div>
+  </div>
+
+  <!-- 选题3 -->
+  <div class="topic-card purple">
+    <h3>选题3：AI繁荣背后的代价——一个产品经理的清醒</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：澎湃新闻《H5｜临界点》第四十二期：AI繁荣背后的代价</p>
+      <p><strong>内容支柱</strong>：人生高效重启术（借产品经理视角反思AI）</p>
+      <p><strong>选题价值</strong>：直接引用澎湃新闻深度报道，用"经历过人生重启的产品经理"身份讨论效率与代价，自然引申到人生命题</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 《AI繁荣的背后，澎湃新闻问了个好问题》</p>
+      <p>2. 《我是做IT产品的，但我最近不想用AI了》</p>
+      <p>3. 《澎湃这篇关于AI的报道，让我沉默了》</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>澎湃发了篇东西，叫"AI繁荣背后的代价"。我看完了，然后关了电脑。不是因为愤怒，是因为它说了一件事：我们正在用最贵的代价，换最快的效率。作为一个做过10年IT产品的人，我想说——这像不像我的人生？</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">介绍澎湃报道核心观点：AI繁荣的代价——能源消耗、注意力碎片化、深度思考的缺失</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">34岁之前也追求极致效率，连陪女儿都要"有效陪伴"，然后癌来了系统崩了</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">AI追求毫秒级响应 vs 康复期的"慢"——唾液腺受损连说话都要慢慢说，39岁最感谢的恰恰是34岁时最痛恨的</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">引用加缪《西西弗神话》——意义不在效率里，在推石头的那个人本身</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">3个"反效率"生活实践：每天15分钟无目的时间、陪女儿不带手机、做决定问"快了5分钟代价是什么"</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">AI不会做的一件事——在某个下午看着阳光，突然觉得"啊，活着真好"</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>AI能帮我做决定，但做不了我的决定。</p>
+      <p>人生的意义不在效率里，在发呆的那个下午。</p>
+      <p>有时候，慢下来不是退步，是重启。</p>
+    </div>
+  </div>
+
+  <!-- 选题4 -->
+  <div class="topic-card green">
+    <h3>选题4：每5个孩子就有1个"小胖墩"——一个抗癌父亲的无声焦虑</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：儿科专家数据：每5个孩子有1个"小胖墩"，11岁男孩确诊重度脂肪肝</p>
+      <p><strong>内容支柱</strong>：亲子治愈 + 生命教育</p>
+      <p><strong>选题价值</strong>：不是医学科普，而是"经历过生死的人"的角度——我比任何人都懂什么叫身体被掏空</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 《每5个孩子有1个小胖墩，我第一个想到的是女儿》</p>
+      <p>2. 《11岁男孩确诊重度脂肪肝，作为一个抗癌父亲我沉默了》</p>
+      <p>3. 《我的身体35岁就垮了，不想让女儿11岁就重复》</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>新闻说每5个孩子就有1个"小胖墩"。我刷到这条的时候，女儿在旁边吃薯片。我没说话，但心里咯噔了一下。因为我知道，"胖"不是唯一的敌人——"不健康"才是。而我比任何人都懂什么叫身体被掏空。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">引用儿童肥胖率数据和11岁男孩案例</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">不讲医学知识，讲35岁之前也觉得自己"还行"，加班熬夜外卖，身体直接掀桌子</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">女儿12岁青春期，希望她明白健康不是"看起来胖瘦"，是"器官在跟你说话你得听"</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">身体是信使——癌症是最后一次报警，肥胖是第一声哨音</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">3个家庭健康习惯：全家一起吃晚饭不外卖、周末做流汗的运动、饭桌上不聊学习</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">健康不是KPI，是一天一天的选择。从今天的晚饭开始</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>身体不会撒谎，它只是偶尔不说话。</p>
+      <p>我不教女儿减肥，我教她尊重自己的胃。</p>
+      <p>35岁时的放纵，60岁时会连本带利还回来。</p>
+    </div>
+  </div>
+
+  <!-- 选题5 -->
+  <div class="topic-card red">
+    <h3>选题5：四川宜宾5.5级地震——康复者的"不可控"</h3>
+    <div class="meta">
+      <p><strong>热点来源</strong>：四川宜宾高县5.5级地震，多地有感，13人轻微伤</p>
+      <p><strong>内容支柱</strong>：生命教育</p>
+      <p><strong>选题价值</strong>：地震和癌症都是"不可控"的——从抗癌康复者视角讲"当不可控的事情发生时，我们怎么活下去"</p>
+    </div>
+    <div class="titles-alternative">
+      <strong>标题（3选1）</strong>
+      <p>1. 《四川地震了，作为一个康复者我想说点不一样的》</p>
+      <p>2. 《地震和癌症有个共同点：它们不说就来》</p>
+      <p>3. 《当不可控的事情来临时，一个抗癌重生者知道该怎么办》</p>
+    </div>
+    <p><strong>开头（3秒抓眼球）</strong></p>
+    <p>看到四川地震的新闻时，我第一反应不是看伤亡数字。我想起2021年12月体检报告出来的那一刻。那时候我知道一件事：人生里有两种东西是绝对不可控的——地震，和癌症。而我能做的，只有一件。</p>
+    <p><strong>正文结构</strong></p>
+    <div class="structure-steps">
+      <div class="structure-step"><div class="step-title">热点切入</div><div class="step-desc">简述地震基本情况，提到现场视频里鱼群惊跳的画面感细节</div></div>
+      <div class="structure-step"><div class="step-title">个人反转</div><div class="step-desc">地震不可控，但反应可控。和癌症一样——不知道为什么会得癌，但知道放疗那天穿什么鞋</div></div>
+      <div class="structure-step"><div class="step-title">情感对比</div><div class="step-desc">普通人的恐惧 vs 康复者的恐惧——前者是一次性的，后者是每时每刻的，但本质是同一件事：对"不知道"的恐惧</div></div>
+      <div class="structure-step"><div class="step-title">深度升华</div><div class="step-desc">引用史铁生——"死是一个必然会降临的节日"，在那之前决定自己怎么活</div></div>
+      <div class="structure-step"><div class="step-title">利他方法论</div><div class="step-desc">3个面对"不可控"的心理锚点：应急包、可控清单、告诉身边的人"我在"</div></div>
+      <div class="structure-step"><div class="step-title">治愈结语</div><div class="step-desc">地震会停，但"重生"是一辈子的事</div></div>
+    </div>
+    <p><strong>金句储备</strong></p>
+    <div class="golden-quote">
+      <p>地震不说就来，癌症也是。但人不能说不动就动。</p>
+      <p>不可控的不是发生什么，是发生之后你变成什么样。</p>
+      <p>最好的预案不是"怎么办"，是"我在"。</p>
+    </div>
+  </div>
+
+  <!-- 备选选题 -->
+  <h2 class="section-title">🔖 其他值得关注的选题（备选）</h2>
+  <table class="alt-table">
+    <thead>
+      <tr><th>选题</th><th>热点</th><th>热度</th><th>优先级</th><th>内容支柱</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>法国高温3天超额死亡1000人</td><td>极端天气</td><td>⭐⭐⭐</td><td>🟡 备选3</td><td><span class="tag red">生命教育</span></td></tr>
+      <tr><td>低龄整容乱象该踩刹车</td><td>未成年人医美</td><td>⭐⭐⭐</td><td>🟡 备选2</td><td><span class="tag green">亲子治愈</span></td></tr>
+      <tr><td>三条世界级产线投产</td><td>高端制造</td><td>⭐⭐⭐</td><td>🟡 备选1</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+    </tbody>
+  </table>
+
+  <!-- 发布节奏建议 -->
+  <h2 class="section-title">📈 发布节奏建议</h2>
+  <table class="rhythm-table">
+    <thead>
+      <tr><th>时间</th><th>选题</th><th>原因</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>周一 早 7:30-8:30</strong></td><td>和女儿聊高考志愿</td><td>周一早高峰流量好，填报窗口期热度峰值，家长群体活跃</td></tr>
+      <tr><td><strong>周二 晚 19:00-20:00</strong></td><td>AI繁荣背后的代价</td><td>周二晚上是深度内容最佳时段，产品经理视角+澎湃背书</td></tr>
+      <tr><td><strong>周三 中午 12:00-13:00</strong></td><td>国产芯片拿下八成市场</td><td>周三"人生重启"型内容午间传播好，角度差异化极强</td></tr>
+      <tr><td><strong>周四 晚 19:00-20:00</strong></td><td>小胖墩父亲焦虑</td><td>周四亲子/健康内容表现稳定，父亲视角独特</td></tr>
+      <tr><td><strong>周五 早 8:00-9:00</strong></td><td>四川地震康复者视角</td><td>地震仍有持续热度，"不可控"主题收尾有力</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 筛选逻辑 & 特别提示 -->
+  <div class="special-note">
+    <h3>📌 筛选逻辑 & 特别提示</h3>
+
+    <h4>筛选逻辑</h4>
+    <ul>
+      <li>优先选择与"父亲"身份天然挂钩的热点（高考志愿、儿童健康）</li>
+      <li>优先选择能与"人生重启"叙事产生隐喻关联的热点（国产芯片、AI反思）</li>
+      <li>时效选题优先本周内热度还在上升的（地震、高考志愿）</li>
+      <li>深度内容优先有权威媒体背书的可信热点（澎湃AI报道）</li>
+    </ul>
+
+    <h4>今天独有的时效选题</h4>
+    <ul>
+      <li><strong>高考志愿填报季</strong>：本周正是填报窗口期，时效性最强，本周不做下周就凉了</li>
+      <li><strong>四川地震</strong>：突发事件，热度仍在持续发酵中</li>
+      <li><strong>澎湃AI代价报道</strong>：深度长内容，本周首发有先发优势</li>
+    </ul>
+
+    <h4>🆕 新的内容创新点</h4>
+    <ul>
+      <li><strong>选题2（国产芯片）</strong>：将"国产芯片市占率跃升"映射到"个人重启"——"被卡脖子"从芯片到人，有天然修辞张力。建议在小红书用 <code>#国产芯片 #人生重启</code> 双话题交叉覆盖</li>
+      <li><strong>选题5（地震）</strong>：地震+癌症康复的关联角度此前未做过，"不可控"是共同母题，可沉淀为"灾难事件+康复者视角"的内容模板，未来复用</li>
+    </ul>
+  </div>
+
+  <!-- 页脚 -->
+  <div class="footer">
+    报告由小风风自动生成 | <span class="viva">viva la vida 人生万岁</span> ✨
+  </div>
+</div>
+
+</body>
+</html>
