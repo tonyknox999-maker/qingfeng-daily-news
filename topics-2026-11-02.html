@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周自媒体热点选题报告 - 2026-11-02</title>
+<style>
+
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; line-height: 1.85; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background: #f5f6f8; }
+  h1 { text-align: center; font-size: 25px; color: #2c3e50; border-bottom: 3px solid #4a90d9; padding-bottom: 16px; margin-bottom: 8px; letter-spacing: .5px; }
+  h2 { font-size: 19px; color: #2c3e50; margin-top: 38px; padding-left: 12px; border-left: 5px solid #4a90d9; }
+  .meta-info { text-align: center; color: #666; margin: 18px 0 26px; font-size: 14px; }
+  .meta-info p { margin: 4px 0; }
+  .meta-info strong { color: #444; }
+  .hot-spot-table, .rhythm-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); font-size: 14px; }
+  .hot-spot-table th, .rhythm-table th { background: #4a90d9; color: #fff; padding: 12px 12px; text-align: left; font-weight: 600; }
+  .hot-spot-table td, .rhythm-table td { padding: 10px 12px; border-bottom: 1px solid #eef0f3; vertical-align: top; }
+  .hot-spot-table tr:last-child td, .rhythm-table tr:last-child td { border-bottom: none; }
+  .hot-spot-table tr:hover td, .rhythm-table tr:hover td { background: #f7fafd; }
+  .topic-card { background: #fff; border-radius: 12px; padding: 26px 26px 20px; margin: 26px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.07); border-left: 5px solid; }
+  .topic-card.purple { border-left-color: #9b59b6; }
+  .topic-card.green { border-left-color: #27ae60; }
+  .topic-card.red { border-left-color: #e74c3c; }
+  .topic-card.blue { border-left-color: #3498db; }
+  .topic-card h3 { margin: 0 0 12px; color: #2c3e50; font-size: 18px; }
+  .rank { display: inline-block; width: 30px; height: 30px; line-height: 30px; text-align: center; border-radius: 50%; background: #2c3e50; color: #fff; font-size: 15px; font-weight: bold; margin-right: 10px; vertical-align: middle; }
+  .titles { background: #fafbfc; border-radius: 8px; padding: 12px 16px; margin: 12px 0; font-size: 14px; }
+  .titles div { margin: 5px 0; color: #444; }
+  .titles .lbl { color: #888; margin-right: 6px; }
+  .field { margin: 14px 0; font-size: 14.5px; }
+  .field .k { font-weight: 700; color: #2c3e50; display: block; margin-bottom: 4px; }
+  .opening { background: #fdfbf5; border: 1px dashed #e2d6b0; border-radius: 8px; padding: 14px 18px; margin: 12px 0; font-size: 14.5px; color: #5a4a20; }
+  .opening p { margin: 7px 0; }
+  .structure-steps { counter-reset: step; margin-top: 10px; }
+  .structure-step { position: relative; padding-left: 42px; margin: 16px 0; font-size: 14.5px; }
+  .structure-step::before { content: counter(step); counter-increment: step; position: absolute; left: 0; top: 2px; width: 28px; height: 28px; background: #4a90d9; color: #fff; border-radius: 50%; text-align: center; line-height: 28px; font-size: 14px; font-weight: bold; }
+  .structure-step .st { font-weight: 700; color: #2c3e50; display: block; margin-bottom: 3px; }
+  .golden-quote { border-left: 4px solid #27ae60; padding: 9px 16px; margin: 9px 0; background: #f0f9f4; font-style: italic; color: #2c7a4b; border-radius: 0 6px 6px 0; font-size: 14.5px; }
+  .tag { display: inline-block; padding: 2px 11px; border-radius: 12px; font-size: 12px; margin: 2px 4px 2px 0; color: #fff; }
+  .tag.purple { background: #9b59b6; } .tag.green { background: #27ae60; } .tag.red { background: #e74c3c; } .tag.blue { background: #3498db; } .tag.orange { background: #f39c12; } .tag.gray { background: #95a5a6; }
+  .legend { text-align: center; margin: 18px 0 6px; font-size: 13px; color: #777; }
+  .backup-item { background: #fff; border-radius: 10px; padding: 16px 20px; margin: 14px 0; box-shadow: 0 1px 6px rgba(0,0,0,0.06); font-size: 14.5px; }
+  .backup-item .bt { font-weight: 700; color: #2c3e50; margin-bottom: 6px; }
+  .backup-item .bd { color: #555; font-size: 13.8px; }
+  .backup-item .bs { color: #7f8c8d; font-size: 13.5px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed #e8e8e8; }
+  .special-item { background: #fff; border-radius: 10px; padding: 16px 20px; margin: 14px 0; box-shadow: 0 1px 6px rgba(0,0,0,0.06); font-size: 14.5px; }
+  .special-item .sh { font-weight: 700; color: #2c3e50; margin-bottom: 6px; }
+  .footer { text-align: center; color: #aaa; font-size: 12px; margin: 46px 0 20px; padding-top: 20px; border-top: 1px solid #e4e6e9; }
+  @media (max-width: 640px) {
+    body { padding: 12px; font-size: 15px; }
+    h1 { font-size: 19px; }
+    h2 { font-size: 16px; margin-top: 28px; }
+    .topic-card { padding: 18px 16px 14px; }
+    .topic-card h3 { font-size: 16px; }
+    .hot-spot-table, .rhythm-table { font-size: 12.5px; }
+    .hot-spot-table th, .rhythm-table th { padding: 8px 7px; }
+    .hot-spot-table td, .rhythm-table td { padding: 8px 7px; }
+    .structure-step { padding-left: 36px; }
+    .rank { width: 26px; height: 26px; line-height: 26px; font-size: 13px; }
+  }
+
+</style>
+</head>
+<body>
+<h1>每周自媒体热点选题报告</h1>
+<div class="meta-info">
+<p><strong>日期</strong>：2026年11月2日（周一）</p>
+<p><strong>账号</strong>：清风 77（重启人生）</p>
+<p><strong>热点窗口</strong>：2026-10-26 ~ 2026-11-02（近 7 天）</p>
+<p><strong>本周关键词</strong>：折叠</p>
+</div>
+<div class="legend">支柱配色：<span class="tag purple">人生高效重启术</span><span class="tag green">亲子治愈</span><span class="tag red">生命教育</span><span class="tag blue">77种人生盲盒</span></div>
+<h2>📊 今日热点全景</h2>
+<table class="hot-spot-table">
+<thead><tr><th>#</th><th>热点事件</th><th>来源 / 日期</th><th>热度</th><th>匹配度</th><th>所属支柱</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>云南24岁小伙“小小徐”婚礼，两千网友跨省撑场，岳父退回12.8万彩礼</td><td>极目新闻/九派新闻 11-01</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td><span class="tag blue">77种人生盲盒</span></td></tr>
+<tr><td>2</td><td>河南濮阳大一女生打开家中监控，看见手不便的父亲为她晒被子</td><td>中国青年报等 10-25~29</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td><span class="tag green">亲子治愈</span></td></tr>
+<tr><td>3</td><td>45岁土木老哥重考中医本科，毕业将满50岁；一批中年人“重开机”</td><td>腾讯财经 10-30</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td><span class="tag purple">人生高效重启术</span></td></tr>
+<tr><td>4</td><td>MIT研究“折纸式模块化建造”：米级板材折成轻质承重结构</td><td>科技媒体 10-28</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td><span class="tag blue">77种人生盲盒</span></td></tr>
+<tr><td>5</td><td>海口独居者巫清把唯一住房捐成“一千零一夜”慈善信托，助学8所学校</td><td>解放日报·上观 10-23</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td><span class="tag red">生命教育</span></td></tr>
+<tr><td>6</td><td>山东于文晓夜间为车灯故障油罐车打双闪照路10公里</td><td>新华社 11-01</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag blue">77种人生盲盒</span></td></tr>
+<tr><td>7</td><td>11月7日（本周六）立冬，呼吸道与心脑血管进入高发期</td><td>多家媒体 10月下旬</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag red">生命教育</span></td></tr>
+<tr><td>8</td><td>燕山大学第四届折纸机器人设计大赛落幕，15组作品入围决赛</td><td>燕山大学 10-25</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag blue">77种人生盲盒</span></td></tr>
+<tr><td>9</td><td>北大短片《折叠一座博雅塔》×裴浩正（4项吉尼斯）折纸讲座</td><td>中国社区发展网 10-28</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td><span class="tag blue">77种人生盲盒</span></td></tr>
+<tr><td>10</td><td>中国抗癌协会中英抗癌高峰论坛，11-02 16:00 全球直播</td><td>中国抗癌协会 10-30</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td><span class="tag red">生命教育</span></td></tr>
+</tbody></table>
+<p style="font-size:13px;color:#888;">匹配度基于四大内容支柱：生命教育 / 亲子治愈 / 人生高效重启术 / 77 种人生盲盒。</p>
+<h2>🏆 精选选题 Top 5 + 文案框架</h2>
+<div class="topic-card red">
+<h3><span class="rank">1</span>生命教育 / 深度疗愈</h3>
+<div><span class="tag red">热度 ⭐⭐⭐⭐</span><span class="tag red">匹配度 ⭐⭐⭐⭐⭐</span></div>
+<div class="titles">
+<div><span class="lbl">① 标题备选：</span></div>
+<div>· 《她把唯一的房子捐了，卖了12万2》</div>
+<div>· 《“没时间了，我相信你”》</div>
+<div>· 《一个人走了，房子替她活了三年》</div>
+</div>
+<div class="field"><span class="k">② 热点来源</span>
+<div>解放日报·上观新闻「生命倒计时」系列首篇《当一位独居者决定捐出身后唯一住房》，2026-10-23 发布。海口“70后”独居女性巫清，十几年前家中燃气爆炸致身体多处残疾，后又身患两种癌症；父母、妹妹相继离世，无亲人可托付。她把唯一的自住住房通过“遗嘱+慈善信托”捐出，定向用于家乡广东廉江的助学。她于2026年春节前后在家中的护理床上离世。房产售出后，扣除税费，可用于慈善信托的善款定格在 12.2466 万元；2026年9月2日，“巫氏姐妹·一千零一夜慈善信托”在上海民政局完成备案，未来三年用于廉江 8 所学校的助学计划。</div>
+<div style="margin-top:6px;font-size:13.5px;word-break:break-all;"><a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1197010" target="_blank" rel="noopener" style="color:#4a90d9;">原文链接：https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1197010</a></div>
+</div>
+<div class="field"><span class="k">③ 选题价值</span>
+<div>全网都在写“感动”，没人写“可执行”。清风是极少数真的跟死亡坐下来谈过的人（做过生前葬礼、跟女儿聊过复发），能做全网缺的那一篇：把“身后事”当项目来设计，给一份普通人也能用的“善意落地清单”。</div></div>
+<div class="field"><span class="k">④ 开头（3 秒抓眼球）</span></div>
+<div class="opening">
+<p>她把唯一的房子捐了。卖了 12 万 2 千 4 百 66 块。</p>
+<p>一个从燃气爆炸里活下来、又得了两种癌症、身边一个亲人都没有的女人，用这笔钱给 8 所小学捐了三年。</p>
+<p>但今天我不想讲感动。我想讲：这件事，差一点就没成。</p>
+</div>
+<div class="field"><span class="k">⑤ 正文结构（6 步）</span></div>
+<div class="structure-steps">
+<div class="structure-step">
+<span class="st">先说清她是谁——用档案的语气，不用煽情的语气</span>
+<div>假肢、义眼、可升降护理床；律师第一次上门，她提前十分钟叮嘱“快到了告诉我”，因为从卧室挪到门口，她要走十分钟。把这些事实平铺出来，读者自己会疼。不要加一句“太惨了”——一加，可信度就掉一半。</div>
+</div>
+<div class="structure-step">
+<span class="st">把镜头切到我身上——从旁观者变成同类</span>
+<div>我35岁确诊，33次放疗。我也认真算过：如果我不在了，什么该留、什么该清。我做过一场生前葬礼，跟女儿说的是“你们不用哭，你们就笑就行了”。这句话不是勇敢，是我提前把最难的那件事，摊在桌面上谈过了。</div>
+</div>
+<div class="structure-step">
+<span class="st">情感对比——告别不是抒情，是交接</span>
+<div>妹妹临终前跟她说：以后你有能力了，一定要做公益。她答应了。律师问她要不要飞去海口当面谈，她只回了六个字：“没时间了，我相信你。”我们以为临终是抱头痛哭，其实更多是——把一件事交出去，然后松手。</div>
+</div>
+<div class="structure-step">
+<span class="st">深度升华——善意最容易蒸发的地方，是纸面</span>
+<div>她找了 8 家机构，前 7 家都婉拒，因为房产捐赠手续复杂、税费高；房产证上还是已故母亲的名字；她跟护工签了“附条件赠与”，护工来了两三次就不见了。整件事能落地，靠的不是善意，是有人肯为一句遗愿跑几十趟窗口。善意是这世上最贵的东西，也是最容易蒸发的东西。</div>
+</div>
+<div class="structure-step">
+<span class="st">利他方法论——《身后三件事清单》</span>
+<div>① 意愿：写下来。只说过的话，法律上等于没说过。② 执行人：指定一个“活人”，不是“应该会管我的人”。意定监护、遗产管理人，都可以提前指定。③ 路径：先问对方能不能接。别等人走了，才发现没人接得住。四个工具一句话：生前预嘱=要不要抢救；意定监护=谁替我签字；遗嘱=东西给谁；慈善信托=钱怎么长期按我的心意花。</div>
+</div>
+<div class="structure-step">
+<span class="st">治愈结语——一千零一夜</span>
+<div>她没等到自己的第一千零一夜。但那笔钱会陪着 8 所学校的孩子，数完三年，一千多天。她说过一句话，我一直记着：“没这么快死，会不会让大家失望？”——不失望。你只是换了一种方式，还在场。</div>
+</div>
+</div>
+<div class="field"><span class="k">⑥ 金句储备</span></div>
+<div class="golden-quote">「善意不写下来，就只是一句好听话。」</div>
+<div class="golden-quote">「告别不是抒情，是交接。」</div>
+<div class="golden-quote">「她活不到一千零一夜，但有人替她数。」</div>
+</div>
+<div class="topic-card purple">
+<h3><span class="rank">2</span>人生高效重启术</h3>
+<div><span class="tag purple">热度 ⭐⭐⭐⭐</span><span class="tag purple">匹配度 ⭐⭐⭐⭐⭐</span></div>
+<div class="titles">
+<div><span class="lbl">① 标题备选：</span></div>
+<div>· 《45岁，他重新走进了大学教室》</div>
+<div>· 《17年建筑老兵，去读大一》</div>
+<div>· 《毕业那年他50岁，他说刚好》</div>
+</div>
+<div class="field"><span class="k">② 热点来源</span>
+<div>腾讯财经《45岁重考、50岁入行，一批中年人把人生重开机》，2026-10-30 发布，经工商时报、中时新闻网、星洲日报等多家媒体转载。核心人物：孙忠良，45岁，土木工程出身，在建筑与房地产行业做了 17 年，手握多张执业资格；项目变少后决定重考，入读成都中医药大学本科，从中医基础理论、中医诊断学、人体解剖学学起，毕业时将满 50 岁。同类样本：41岁祁成（陕西中医药大学）、46岁张云峰（山东中医药大学）；30岁易普生，在健康产业做了 8 年、月薪过万，因为“对接海外客户这件事，AI 不用睡觉、不怕时差、也不会喊累”，重新参加高考进入医学院。数据支撑：智联招聘 2026 春季调查，31.6% 受访职场人想转行、42.1% 仍在观望；全国房地产新开工面积从 2020 年的 22.44 亿平方米降至 2024 年的 7.39 亿平方米，四年缩减约三分之二。</div>
+<div style="margin-top:6px;font-size:13.5px;word-break:break-all;"><a href="https://www.chinatimes.com/cn/realtimenews/20261030000028-260409" target="_blank" rel="noopener" style="color:#4a90d9;">原文链接：https://www.chinatimes.com/cn/realtimenews/20261030000028-260409</a></div>
+</div>
+<div class="field"><span class="k">③ 选题价值</span>
+<div>全网在写“中年励志”，清风能写“中年重启的成本表”。清风自己就是那个 17 年后被通知不续签的人——同一道题，别人只有热血，清风有账本。这不是鸡汤，是可复用的算法。</div></div>
+<div class="field"><span class="k">④ 开头（3 秒抓眼球）</span></div>
+<div class="opening">
+<p>他 45 岁，做了 17 年建筑，手里好几张执业资格证。</p>
+<p>然后他发现：不是他不行了，是项目没了。</p>
+<p>他做了一件事——去读大一。毕业那年，他 50 岁。</p>
+</div>
+<div class="field"><span class="k">⑤ 正文结构（6 步）</span></div>
+<div class="structure-steps">
+<div class="structure-step">
+<span class="st">热点切入——先给数字，不给情绪</span>
+<div>22.44 亿平方米，四年变成 7.39 亿。缩掉三分之二。一个 45 岁、17 年经验、证书齐全的人，第一次遇到的问题是“没有项目可做”。这不是能力问题，是行业在换季。</div>
+</div>
+<div class="structure-step">
+<span class="st">个人反转——我也 17 年，我也在那一年被通知</span>
+<div>我在 IT 行业做了 17 年，2022 年那一年，公司合同到期不续签。我第一反应不是愤怒，是算账：房贷还有多少期、女儿几岁、我这 17 年到底攒下了什么能带走的东西。——愤怒解决不了任何问题，算账可以。</div>
+</div>
+<div class="structure-step">
+<span class="st">情感对比——两个人算的不是钱，是“我还剩多少可替代性”</span>
+<div>孙忠良算的是机会成本：假设年收入 15 万，五年不工作，光放弃的工资就是 75 万，还不含学费生活费。易普生算的是另一笔账：AI 不用睡觉、不怕时差、不会喊累。他们算的其实是同一件事——我身上还有多少，是机器和年轻人替不掉的。</div>
+</div>
+<div class="structure-step">
+<span class="st">深度升华——中年重启不是推倒重来，是折叠</span>
+<div>你带不走职位，带得走的是三样东西：结构化拆问题的能力、看人的眼光、把复杂事变简单的肌肉记忆。孙忠良把“看图纸”换成了“看经络”，本质是同一门手艺——在一个复杂系统里找到承重点。所谓重启，不是把 45 岁清零，是把 45 岁折成另一个形状。</div>
+</div>
+<div class="structure-step">
+<span class="st">利他方法论——《中年重启三张表》</span>
+<div>① 可迁移清单：写下 10 件“换个行业也照样用”的能力，别写职位，写动作（比如“能在三小时内把一团乱需求拆成可执行的清单”）。② 折旧表：列出你现在的核心技能，标一个贬值速度（快/中/慢）。快的那几项，必须三个月内补一条新支线。③ 最小验证：不要一次押五年。用三个月、不超过五千块，做一次最小验证——上一门课、接一个小单、跟一个新行业的人吃三顿饭。验证通过了再加注。</div>
+</div>
+<div class="structure-step">
+<span class="st">治愈结语——50 岁毕业，不晚，刚好</span>
+<div>有人问孙忠良，毕业都 50 岁了，还能干几年？我想替他答：够用。人生的宽度从来不是靠换多少份工作撑起来的，是靠你敢在同一个身体里，住过几种人。</div>
+</div>
+</div>
+<div class="field"><span class="k">⑥ 金句储备</span></div>
+<div class="golden-quote">「不是我不行了，是项目没了。」</div>
+<div class="golden-quote">「重启不是推倒，是把旧技能折成新形状。」</div>
+<div class="golden-quote">「50岁毕业不晚，刚好够用。」</div>
+</div>
+<div class="topic-card blue">
+<h3><span class="rank">3</span>77种人生盲盒挑战</h3>
+<div><span class="tag blue">热度 ⭐⭐⭐⭐</span><span class="tag blue">匹配度 ⭐⭐⭐⭐⭐</span></div>
+<div class="titles">
+<div><span class="lbl">① 标题备选：</span></div>
+<div>· 《麻省理工在教人造房子，教材是一张纸》</div>
+<div>· 《折痕，是一张纸的骨头》</div>
+<div>· 《我折了17年纸，第一次见它去盖楼》</div>
+</div>
+<div class="field"><span class="k">② 热点来源</span>
+<div>科技媒体《一张纸折出的房子——工程师为什么开始向折纸学造楼？》，2026-10-28 发布。核心信息：MIT 研究出一种折纸式模块化建造方法，能把板材折成既轻又能承重的建筑结构，应急避难所可在几分钟内搭起，航空航天构件能少用材料、更快制造。原理解释：平放的纸靠“弯曲”承力，刚度极低；折叠后折痕把平面分成小面，面与面互相卡住支撑，受力方式从“弯”变成“面与面之间的拉伸挤压”。技术源头是日本天体物理学家三浦公亮 1970 年代发明的三浦折纸（Miura-ori），最著名应用是卫星太阳能帆板；2015 年 MIT 的“拉链管”实验显示，除展开方向外，其他方向刚度比展开方向高出约两个数量级。旁证素材：燕山大学第四届折纸机器人设计大赛 2026-10-25 落幕，15 组作品入围，出现基于 waterbomb 结构的自动抓手、融合 kresling 结构的柔性机械臂、仿生折纸小狗。</div>
+<div style="margin-top:6px;font-size:13.5px;word-break:break-all;"><a href="https://www.toutiao.com/article/7701543137713406504" target="_blank" rel="noopener" style="color:#4a90d9;">原文链接：https://www.toutiao.com/article/7701543137713406504</a></div>
+</div>
+<div class="field"><span class="k">③ 选题价值</span>
+<div>这条新闻全网都是科技号在讲参数，只有清风能用“折纸师”的身份验货——世界折纸奥林匹克第 14 名、和 Vincent Floderer 交流过、教过小学到大学。而且这是“褶皱=人生伤痕”第一次有了工程学证据，哲学落地成事实。</div></div>
+<div class="field"><span class="k">④ 开头（3 秒抓眼球）</span></div>
+<div class="opening">
+<p>一张 A4 纸，平着放，你一根手指就能按弯它。</p>
+<p>折成波浪形，竖起来，一个成年人踩上去，它不塌。</p>
+<p>麻省理工最近拿这个道理，去造房子了。</p>
+</div>
+<div class="field"><span class="k">⑤ 正文结构（6 步）</span></div>
+<div class="structure-steps">
+<div class="structure-step">
+<span class="st">热点切入——把原理讲成人话</span>
+<div>为什么一折就变硬？因为平着的纸只能靠“弯”来扛力，而纸的弯曲刚度低得可怜。折过之后，折痕把一张平面切成很多小面，每个小面像一块小钢板，面与面互相卡住、互相支撑，力就变成了“拉伸和挤压”。就像一块布拧成绳，布还是布，却能吊起一桶水。三浦折纸做了同一件事：一条折痕模式，平面能一路展开成三维结构，所以卫星的太阳能帆板能塞进火箭、上天再打开。</div>
+</div>
+<div class="structure-step">
+<span class="st">个人反转——我被问过最多的问题是“折纸有什么用”</span>
+<div>我从 2009 年开始折，折了 17 年，参加过世界折纸奥林匹克，拿过第 14 名。这个问题我答不上来很多年。我只能说“好看”“好玩”“能让人安静”。今天我可以补一句了：它还能造房子，能上卫星，能在几分钟里搭出一个避难所。</div>
+</div>
+<div class="structure-step">
+<span class="st">情感对比——纸被折过，就有了骨头；人被折过，别人只看到皱纹</span>
+<div>同一件事，两种读法。工程师看到的是刚度提升了两个数量级；我看到的是——那道折痕，本来是伤，结果成了承重点。这是我这几年最想讲的一句话：被折过的地方，最硬。</div>
+</div>
+<div class="structure-step">
+<span class="st">深度升华——折纸的尊严，在于约束</span>
+<div>折纸最狠的规则是：纸不能拉伸、不能拼接、不能加材料，所有结构都必须从这一张里长出来。这跟人生一模一样。你不能换一张纸重来，不能把过去剪掉再粘，所有的形状都得从这一张里长出来。所以折纸不是“随便折”，是在约束里找最优解。这一点，比任何励志话都硬。</div>
+</div>
+<div class="structure-step">
+<span class="st">利他方法论——《一张纸的三个练习》（零基础可上手）</span>
+<div>① 折一只纸鹤：练的是“按步骤走完”。十五厘米正方形纸就够，网上教程很多，重点是别跳步。② 折一个三浦折：练的是“理解规则”。它只有一种运动方式，折对了会像手风琴一样顺滑打开，折错了会卡死——这就是规则的力量。③ 自己改一处折痕：练的是“在约束里创新”。改一个角度、挪一个点位，看结果怎么变。一只纸青蛙跳出 2.52 米，靠的不是力气大，是“适配的折法 + 精准的发力点”。</div>
+</div>
+<div class="structure-step">
+<span class="st">治愈结语——折过的地方最硬</span>
+<div>下次有人再问我折纸有什么用，我大概会说：它教我一件事——一张纸不能选择自己被怎么折，但它可以选择，在被折过之后，变得更能承重。</div>
+</div>
+</div>
+<div class="field"><span class="k">⑥ 金句储备</span></div>
+<div class="golden-quote">「折痕，是一张纸的骨头。」</div>
+<div class="golden-quote">「纸不能重来，所以每一折都要算。」</div>
+<div class="golden-quote">「被折过的地方，最硬。」</div>
+</div>
+<div class="topic-card green">
+<h3><span class="rank">4</span>亲子治愈 / 温情陪伴</h3>
+<div><span class="tag green">热度 ⭐⭐⭐⭐⭐</span><span class="tag green">匹配度 ⭐⭐⭐⭐⭐</span></div>
+<div class="titles">
+<div><span class="lbl">① 标题备选：</span></div>
+<div>· 《她打开家里监控，看见爸爸在晒被子》</div>
+<div>· 《爸爸晒一床被子，花了很久》</div>
+<div>· 《我女儿也问过我：爸爸你还会复发吗》</div>
+</div>
+<div class="field"><span class="k">② 热点来源</span>
+<div>2026-10-25 河南濮阳。一名刚上大一的女孩子在降温的夜里想家，没敢直接打电话（怕一开口声音就抖），转而打开家里的监控，想隔着屏幕看一眼爸妈。她随口说了一句“我快回家了，没课就回去”，说完就没放在心上。当天下午，父亲把她的被子抱到院子里，一点一点往晾衣绳上搭。女孩后来说：“正常人晒一个被子很快，我爸爸就需要很长时间。”——因为父母都没有手机、手也不太方便，家里装监控就是为了让她能随时看到家、跟爸妈说上话。视频传开后，中国青年报、多彩贵州网等媒体跟进报道，多个话题冲上热搜。</div>
+<div style="margin-top:6px;font-size:13.5px;word-break:break-all;"><a href="https://www.toutiao.com/w/1880303530694664/" target="_blank" rel="noopener" style="color:#4a90d9;">原文链接：https://www.toutiao.com/w/1880303530694664/</a></div>
+</div>
+<div class="field"><span class="k">③ 选题价值</span>
+<div>全网在哭“父爱如山”，清风能写“爱的计量单位是时间”——这个提法此前没人用过。更关键的是：清风能接住那个更重的问题（“爸爸你还会复发吗”），不煽情、不回避，给出可执行的做法。</div></div>
+<div class="field"><span class="k">④ 开头（3 秒抓眼球）</span></div>
+<div class="opening">
+<p>她在宿舍睡不着，打开了家里的监控。</p>
+<p>她只是随口说了一句：我快回家了。</p>
+<p>然后她看见，手不太方便的爸爸，把她的被子抱出去，晒了很久。</p>
+</div>
+<div class="field"><span class="k">⑤ 正文结构（6 步）</span></div>
+<div class="structure-steps">
+<div class="structure-step">
+<span class="st">热点切入——把那句“随口一说”放大</span>
+<div>整件事的重量，全在“随口”和“记住”的落差里。她说完就忘了，该上课上课，该吃饭吃饭。她爸没跟任何人商量，转身就进了她的屋，把被子抱出来，一点一点往绳上搭——手不方便，搭一次要很久。这就是中国父母的表达方式：不说“我想你”，只做“你回来能睡热乎”这件事。</div>
+</div>
+<div class="structure-step">
+<span class="st">个人反转——我女儿 12 岁，问过我“爸爸你还会复发吗”</span>
+<div>她问的时候很平静，我也没有哭。我给她讲了我的复查时间表：几个月查一次、查哪些项、什么指标变化要警惕。我知道那不是她想要的答案，她想要的是“不会”。但我给不了“不会”，我只能给“我一直在准备”。</div>
+</div>
+<div class="structure-step">
+<span class="st">情感对比——他晒被子，我列复查表，都是说不出口的那句话</span>
+<div>那个爸爸的爱是一个动作，我的爱是一张表。形式不同，本质一样：父母表达爱的方式，往往是自己最擅长的那种。他不会讲道理，他就晒被子；我不擅长说软话，我就把风险算清楚。孩子也许很多年后才懂，但那份东西一直在。</div>
+</div>
+<div class="structure-step">
+<span class="st">深度升华——孩子记不住你讲过多少道理，记得住你为她花了多长时间</span>
+<div>晒一床被子，一分钟能做完；他花了十分钟。这十分钟，就是爱的含量。我们总以为陪伴要“高质量”，要策划、要课程、要旅行。其实孩子记得最牢的，往往是那些“没什么用”的时间：你在门口等她、你陪她走一段路、你把她的被子晒得有太阳味。</div>
+</div>
+<div class="structure-step">
+<span class="st">利他方法论——《给孩子的“可见的爱”清单》5条</span>
+<div>① 一年一个固定仪式：只属于你们俩，不用花钱，但每年同一天都做（我们家的是一场只属于父女的电影）。② 把“我可能不在”变成“我已经准备好”：监护人、保单、重要账号、一封写好的信。不是乌鸦嘴，是负责任。③ 少说“为你好”，多说“我在”。④ 让她看见你认真做一件小事——我折纸，她就在旁边看，她会记住“爸爸做事的样子”。⑤ 留下能被翻到的东西：照片、手写、录音。人会走，痕迹不会。</div>
+</div>
+<div class="structure-step">
+<span class="st">治愈结语——被子晒过，有太阳味</span>
+<div>那个女孩回宿舍那天，盖的被子是热的。她可能一辈子都记得那个下午的监控画面。人也是这样，被认真对待过，身上就有光。</div>
+</div>
+</div>
+<div class="field"><span class="k">⑥ 金句储备</span></div>
+<div class="golden-quote">「他说不出口的话，都晒在被子上了。」</div>
+<div class="golden-quote">「一床被子晒十分钟，那就是爱的含量。」</div>
+<div class="golden-quote">「孩子记不住道理，记得住时间。」</div>
+</div>
+<div class="topic-card blue">
+<h3><span class="rank">5</span>77种人生盲盒挑战</h3>
+<div><span class="tag blue">热度 ⭐⭐⭐⭐⭐</span><span class="tag blue">匹配度 ⭐⭐⭐⭐⭐</span></div>
+<div class="titles">
+<div><span class="lbl">① 标题备选：</span></div>
+<div>· 《他发视频求网友来撑场面，来了两千人》</div>
+<div>· 《12万8的彩礼，转一圈又回来了》</div>
+<div>· 《3岁没爸的人，办了一场两千人的婚礼》</div>
+</div>
+<div class="field"><span class="k">② 热点来源</span>
+<div>2026-10-31，云南昭通彝良县洛旺苗族乡云丰村，24岁小伙徐成红（网名“小小徐”）举办婚礼。他 3 岁时父亲因病离世，5 岁母亲改嫁，两年后奶奶也病逝，兄弟二人由亲属照应长大；初中辍学后外出务工，辗转多地打零工、干体力活，攒下 16.75 万元。婚礼前他数了数，亲戚全凑起来只有两三桌，怕太冷清，10月25日发视频邀网友来“撑撑场面”，原本只盼来十几二十人。结果到 29 日已有两千多人从全国各地赶来：有人开好车来、有人送冰箱和烤火炉、有人带了整头猪、有人帮忙请厨师，婚庆大姐开十二个小时车免费布置婚房；原定在邻家院坝设宴，因人太多改到数公里外的广场，当地文旅、消防、交管均到场协调。另一个细节：未婚妻从未要过彩礼，是他自己主动提出给 12.8 万；女方父亲罗先生明确表示“我们不要彩礼，让他把钱拿回去盖房子”。</div>
+<div style="margin-top:6px;font-size:13.5px;word-break:break-all;"><a href="https://www.toutiao.com/article/7703105280812286491/" target="_blank" rel="noopener" style="color:#4a90d9;">原文链接：https://www.toutiao.com/article/7703105280812286491/</a></div>
+</div>
+<div class="field"><span class="k">③ 选题价值</span>
+<div>这是“77种人生体验”的极端样本——不是你去体验世界，是你发出一个请求，世界给了你两千个回应。也是清风“善意盲盒”概念的第二次扩容：从“别人递给你一个盲盒”，到“你开口要，也配得到”。</div></div>
+<div class="field"><span class="k">④ 开头（3 秒抓眼球）</span></div>
+<div class="opening">
+<p>他 3 岁没了爸，5 岁妈妈改嫁，初中没读完就出去打工。</p>
+<p>婚礼前他数了数，亲戚全凑起来，只有两三桌。</p>
+<p>他发了条视频：能不能来几个人，帮我撑撑场面。来了两千多个。</p>
+</div>
+<div class="field"><span class="k">⑤ 正文结构（6 步）</span></div>
+<div class="structure-steps">
+<div class="structure-step">
+<span class="st">热点切入——只给事实，不给形容词</span>
+<div>两千多人、整头猪、冰箱、烤火炉、开十二小时车来免费布置婚房的大姐、从邻家院坝搬到数公里外广场的宴席、到场的文旅局副局长。这一段不要写“太感人了”，把所有具体动作排出来，读者自己会红眼眶。</div>
+</div>
+<div class="structure-step">
+<span class="st">个人反转——我也干过“向陌生人伸手”的事</span>
+<div>我做过“和陌生人吃饭”，也做过“武康路 77 朵花”。那种感觉我记得很清楚：你伸出一只手，完全不确定会不会有人握。发出去的那一刻，其实已经做好了没人理你的准备。</div>
+</div>
+<div class="structure-step">
+<span class="st">情感对比——真正的爆点不是两千人，是那句“拿回去盖房子”</span>
+<div>一个从小被世界欠着的人，主动掏出全部积蓄的 76%（16.75 万里的 12.8 万）；一个本可以大大方方收下的家庭，选择退回。男方主动给，是认情；女方父亲退回去，是认人。这一来一回，比任何甜言蜜语都硬。善意是会传染的，但必须有人先出第一手。</div>
+</div>
+<div class="structure-step">
+<span class="st">深度升华——我们怕“开口”，其实是怕自己显得可怜</span>
+<div>很多人不敢求助，怕被拒绝、怕欠人情、怕丢脸。但小小徐这件事证明了一件事：真诚的请求不是索取，是给别人一个参与的机会。两千人不是去吃饭的，是去参与一件好事的。你以为你在要，其实你在给。</div>
+</div>
+<div class="structure-step">
+<span class="st">利他方法论——《77种盲盒的“开口”练习》4步</span>
+<div>① 把“求助”改写成“邀请”：不说“帮帮我”，说“要不要一起来”。② 具体到时间、地点、人数：别人接得住的具体请求，才会被回应。③ 允许别人用他自己的方式来：有人带猪，有人开车，有人只是转发——别规定善意必须长什么样。④ 事后公开道谢：让善意闭环，下一次别人才敢再伸手。</div>
+</div>
+<div class="structure-step">
+<span class="st">治愈结语——你先伸手，世界才知道往哪递</span>
+<div>人生很多盲盒，是你先伸手才拆得开的。站在原地等，等到的通常只有风。</div>
+</div>
+</div>
+<div class="field"><span class="k">⑥ 金句储备</span></div>
+<div class="golden-quote">「他不是在要饭，他是在发请柬。」</div>
+<div class="golden-quote">「真诚的请求，是给别人一个参与的机会。」</div>
+<div class="golden-quote">「你先伸手，世界才知道往哪递。」</div>
+</div>
+<h2>🟡 备选选题</h2>
+<div class="backup-item">
+<div class="bt">🟡 《他给一辆坏了大灯的油罐车，照了10公里路》</div>
+<div class="bd">新华社 2026-11-01：山东烟台于文晓夜间行车，发现前方油罐车以 40 迈压路缓行，超车后从后视镜看到对方一侧大灯坏了、另一侧极弱。他和妻子商量后放慢车速，打开双闪在油罐车前方照路 10 公里，直到驶入有路灯的集镇。两车以两声鸣笛告别，互不相识。当晚 5 岁的女儿就坐在后排。“善良不是挂在嘴边的道理，而是看见别人需要时，愿意多做一点点。”</div>
+<div class="bs"><strong>建议</strong>：善意盲盒的轻量版，30 秒能讲完，最适合做短视频。亲子切口也好：怎么跟 5 岁的孩子解释“爸爸为什么要慢一点”。</div>
+</div>
+<div class="backup-item">
+<div class="bt">🟢 《立冬了，这是我放疗后的第五个冬天》</div>
+<div class="bd">2026-11-07（本周六）立冬。多家媒体报道冬季健康提示：呼吸道疾病、心脑血管疾病、皮肤干燥瘙痒进入高发期；建议早睡晚起、重点保暖头颈腰背脚、室内湿度 45%~65%、运动微汗为度。</div>
+<div class="bs"><strong>建议</strong>：时效标签强，角度可做成“冬天对我是有刻度的”——唾液腺没了、鼻腔干、皮肤敏感，我的冬天跟别人不太一样。注意：只讲个人体感与生活调整，不做任何医疗建议与疗效判断。</div>
+</div>
+<div class="backup-item">
+<div class="bt">🟢 《折纸进大学了：一场机器人赛和一场北大讲座》</div>
+<div class="bd">燕山大学第四届折纸机器人设计大赛 2026-10-25 落幕，15 组作品入围，出现 waterbomb 结构自动抓手、kresling 结构柔性机械臂、仿生折纸小狗；北大 10-30 举办《折叠一座博雅塔》讲座，主讲人裴浩正为 4 项吉尼斯世界纪录保持者、该片创意总监。</div>
+<div class="bs"><strong>建议</strong>：可与 Top3（MIT 折纸造房）合并成一个“折纸三部曲”系列：工程、教育、艺术。适合做系列化内容，一次素材做三条。</div>
+</div>
+<h2>🗓️ 本周发布节奏建议</h2>
+<table class="rhythm-table">
+<thead><tr><th>日期</th><th>星期</th><th>选题</th><th>时间窗口</th><th>原因</th></tr></thead>
+<tbody>
+<tr><td>11-02</td><td>周一</td><td>小小徐两千人婚礼</td><td>19:00–21:00</td><td>11-01 刚爆，48 小时黄金期内，情绪浓度最高，抢首发</td></tr>
+<tr><td>11-03</td><td>周二</td><td>濮阳爸爸晒被子</td><td>12:00–13:00 / 21:00</td><td>亲子向适合午休与睡前，转发率高峰，评论区易出故事</td></tr>
+<tr><td>11-04</td><td>周三</td><td>45岁重考中医</td><td>07:30–08:30</td><td>职场向，通勤时段打开率高，适合“算账型”长文</td></tr>
+<tr><td>11-05</td><td>周四</td><td>MIT 折纸造房</td><td>20:00–22:00</td><td>专业向，周四晚深度阅读意愿最强，用差异化视角补流量低谷</td></tr>
+<tr><td>11-06</td><td>周五</td><td>巫清捐房·一千零一夜</td><td>21:00–23:00</td><td>生命教育长文，周五夜发布+周末沉淀，评论质量最高</td></tr>
+<tr><td>11-07</td><td>周六</td><td>立冬彩蛋（备选）</td><td>10:00–12:00</td><td>节气当天发布，自带时效标签，可做轻量图文</td></tr>
+</tbody></table>
+<h2>💡 特别说明</h2>
+<div class="special-item">
+<div class="sh">今天独有的时效选题</div>
+<div>① 11-02 16:00–17:30，中国抗癌协会与伦敦全球癌症周、世界整合肿瘤学会共同主办“2026 中英抗癌高峰论坛”全球直播，可做一条“我在家看了一场国际抗癌会”的轻记录，真实、稀缺、无风险。② 小小徐婚礼 10-31 刚办完，11-01 全网铺开，今天是 48 小时黄金窗口的最后一天。</div>
+</div>
+<div class="special-item">
+<div class="sh">今天的筛选逻辑</div>
+<div>本周是“折叠周”。三个完全不同领域的高热事件，恰好都指向同一个动作：巫清把一生折成一份信托；孙忠良把 17 年折成一个新专业；MIT 把一张纸折成一根梁。清风的差异化从来不是“讲热点”，是“用折纸的眼睛看热点”——这是别人抄不走的视角资产，也是本周唯一值得押注的东西。</div>
+</div>
+<div class="special-item">
+<div class="sh">此前未用过的创新角度</div>
+<div>① 第一次把“折叠”做成跨领域总隐喻，用一个词串起三条不相关的社会新闻。② “身后三件事清单”：第一次把生死话题从抒情改成工具，可长期复用、可做成系列。③ “爱的计量单位是时间”：亲子类新提法，比“陪伴”具体，比“高质量陪伴”不油腻。④ 中年重启“三张表”：第一次把重启方法论量化，可做成模板让读者直接填。</div>
+</div>
+<div class="special-item">
+<div class="sh">主动放弃的热点及原因</div>
+<div>① mRNA 个性化癌症疫苗三期进展、iPSC 衍生巨噬细胞疗法：涉及疗效判断，触碰医疗信息铁律，坚决不做解读。② 双 11 预售：调性不符，且无差异化空间。③ 四川见义勇为短视频展播：悲情/愤怒向，与“不卖惨”调性冲突。④ 各类明星婚变、综艺争议：无个人接口，纯流量，不做。</div>
+</div>
+<div class="footer">报告由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+</body>
+</html>

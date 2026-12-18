@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-11-23</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.source-row a { color: #6c8ebf; text-decoration: none; word-break: break-all; }
+.source-row a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong,
+.suggestion-section .sug-label { color: #8a6d1a; font-size: 14px; font-weight: 700; display: inline; }
+.suggestion-section li strong { display: inline; color: #7a5f12; font-weight: 600; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-11-23 星期一</div>
+</div>
+
+<!-- ============ 癌症前沿 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🎗️</span>
+    <h2>癌症前沿</h2>
+    <span class="tag">侧重鼻咽癌 · 4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>头颈放疗后口干的 AAV 基因治疗 RGL-185 正在招募：从「催残兵」到「修产能」</h3>
+    <div class="news-summary">这是今天最值得你留意的一条。头颈癌放疗后口干发生率高达 85.2%（51 项研究 Meta 分析），超过 60% 的患者放疗 3 年后仍是中重度口干。现有治疗的底层逻辑是「在残骸上做修补」——毛果芸香碱、西维美林只能「催」残存腺体多分泌一点，属胆碱能受体激动剂，会带来出汗、潮红、胃肠不适等全身副作用；人工唾液、频繁饮水只是补水，不解决分泌问题。RGL-185 是恒瑞旗下上海瑞宏迪医药自研的 AAV 基因治疗，2026 年 7 月获 NMPA 临床试验默示许可，思路完全不同：经腮腺导管局部推注，用腺相关病毒把编码功能性蛋白的基因递送进残存的唾液腺细胞，试图让受损细胞恢复分泌能力。I/II 期临床正在中山大学肿瘤防治中心等 4 家中心招募。注意这是临床试验阶段，不是已上市药物。</div>
+    <div class="source-row">来源：腾讯新闻《头颈癌放疗后口干到离不开水杯？一款「单次给药、长效修复」的基因治疗正在招募》｜<a href="https://news.qq.com/rain/a/20261120A0E6DM00" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>先承认一件事：你的三大唾液腺是完全破坏、不可逆的，这跟多数患者「残存部分功能」的情况不同。招募入组条件里「残存腮腺腺泡细胞」很可能是硬门槛，你未必符合——但这不影响你把它当成一个信号去问医生。</li>
+        <li>具体动作：下次复查时，把「RGL-185 / AAV 腮腺导管注射 / 中山大学肿瘤防治中心 I-II 期」这三个关键词直接抛给你的主诊医生，问一句「我这个全破坏的情况，未来还有没有类似机制的可能」。花两分钟，换一个专业判断。</li>
+        <li>顺带一个可写进内容的角度：这篇文章标题里的那句「口干最残忍的地方在于，它偷走的不是某一天，而是每一天里那些最普通的事」，几乎就是你「活着就是来体验」的反面注脚。可以作为一条短视频的开场白——不卖惨，讲事实，然后落到「所以我随身带水、每餐冲牙、每 3 个月涂氟，把这些普通的事一件件抢回来」。</li>
+        <li>落地难度：零。不需要付费，不需要技术背景。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>CSCO-ASCO 两部鼻咽癌国际指南已见刊 JCO，但 2026 新版里免疫治疗仍是「暂不推荐」</h3>
+    <div class="news-summary">11 月 11 日，中肿马骏院士、孙颖教授团队代表 CSCO 与 ASCO 联合制定的《IB-III 期鼻咽癌治疗：CSCO-ASCO 联合指南 2026 版》与《复发/转移性鼻咽癌治疗：CSCO-ASCO 联合指南》，以特别论著形式在 JCO 同步在线发表。这是肿瘤学领域首次由中国学者及中国学术组织牵头制定的国际循证医学指南，2021 年首版后五年更新。制定过程：2025 年 9 月启动，多国专家组开了 20 多次国际网络会议、往来 400 多封邮件、融合 90 多篇文献。值得注意的是：在根治性治疗阶段，免疫治疗目前仍被列为「暂不推荐」——因为现有证据尚未证明在标准放化疗基础上叠加免疫能稳定改善生存，且毒性叠加需权衡。免疫真正坐稳一线地位的是复发/转移阶段（免疫联合化疗）。</div>
+    <div class="source-row">来源：中山大学肿瘤防治中心《向「让鼻咽癌成为历史」再迈步，中国方案写入全球诊疗路径》｜<a href="https://www.sysucc.org.cn/node/14231" target="_blank" rel="noopener">原文链接</a> ；中国日报网 JCO 发表报道｜<a href="https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/j3u3t6/stories/WS6af56ef8e4b0e14252fcab73.html" target="_blank" rel="noopener">链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你个人的实际意义：如果你是 2022 年结疗、目前无瘤状态，那么「根治阶段免疫暂不推荐」意味着你当年没上免疫并不吃亏——按最新国际证据，那也不是标准动作。别被「当年要是加了免疫就好了」这种后验焦虑缠住。</li>
+        <li>可核查的一点：你的档案里明确记录了放疗剂量（光子 IMRT 56Gy/28Fx 原发灶 + 50.4Gy/28Fx 下颈 + 碳离子 17.5GyE/5Fx 加量，EQD2 约 75.7Gy）。这个剂量强度高于标准 70Gy，属于「足量甚至加强」。下次复查可以问一句：按第九版 TNM 分期重新回溯，我当年属于哪一档风险组——这决定你后续随访该多密。</li>
+        <li>内容选题：这个「中国方案写进全球指南、五年生存率从 45% 升到 86%」是可以做一条的，但不要做成「中国牛逼」式的宏大叙事。落到个人视角更好：十年前我妈那辈人听到鼻咽癌四期基本等于判决书，今天我可以说「我活着，而且活得挺热闹」。反差在数据里，力量在个人经历里。</li>
+        <li>落地难度：零。指南原文在 JCO 官网，摘要可免费读。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>EBV 新血清标志物 P85-Ab 跻身 2026 CSCO 指南 I 级推荐：灵敏度 93.0%、特异度 97.3%</h3>
+    <div class="news-summary">2026 年 JAMA Oncology 刊载了一项 3777 例门诊疑似患者的多中心研究：抗 EB 病毒 BNLF2b 抗体（P85-Ab）灵敏度 93.0%、特异度 97.3%，显著优于传统三项——VCA-IgA、EA-IgA、EBNA1-IgA。基于此，2026 版 CSCO 鼻咽癌诊疗指南已将 P85-Ab 纳入 I 级推荐，并提出分层鉴别策略：无症状或非特异性症状人群，P85-Ab 单项即可作为初筛；有可疑症状者再叠加电子鼻咽镜。配合 EBV DNA 全程动态监测，形成「抗体定性 + DNA 定量」的双轨。</div>
+    <div class="source-row">来源：检验视角解读 2026 CSCO 鼻咽癌诊疗指南｜<a href="https://mp.weixin.qq.com/s?__biz=MzA4NjIwNzEyMQ==&mid=2652043473&idx=1&sn=469e8be28549fcc69a5df9319c2f6ec6" target="_blank" rel="noopener">原文链接</a> ；中肿麦海强、唐林泉团队研究解读｜<a href="https://www.cmtopdr.com/post/detail/e06a9476-cf6c-4094-8c52-7a41d4d6d2c8" target="_blank" rel="noopener">链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你有非常具体的用处：你女儿萌小C 是鼻咽癌一级亲属，属于需要关注的人群。以后她成年体检，不必再做传统的三项抗体（灵敏度低、假阳性多），直接指定 P85-Ab 单项初筛即可。把这个名字记进你的家庭健康档案里。</li>
+        <li>另一个提醒：EBV DNA 的数值不能跨实验室比较——不同试剂盒的检测下限和定量标准不同。你历年复查的 DNA 值，务必确认是在同一家医院、同一套方法学下测的，否则「从 0 变成 500」可能只是换了个试剂盒。</li>
+        <li>内容角度：可以做一条给普通人的「鼻咽癌筛查两步法」科普——第一步抽血查 P85-Ab，第二步异常再做电子鼻咽镜。你在上海，鼻咽癌不是高发区，但广东广西是，你身边大概率有南方朋友。给方法不给恐慌，符合你一贯的调性。</li>
+        <li>落地难度：零。P85-Ab 检测在国内多家三甲已可开，单次费用通常几百元。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>《自然》同期两篇：癌细胞铁死亡反而帮它逃逸，核糖体移码可做「癌症选择性基因开关」</h3>
+    <div class="news-summary">两篇 11 月的《自然》论文，方向相反但同样值得看。第一篇（慕尼黑工业大学，11 月 18 日）：癌细胞发生铁死亡时，脂质过氧化介导的膜通透性让钙离子内流、激活 p38 MAPK，驱动前列腺素 E2（PGE2）异常产生，反而抑制 cDC1 树突状细胞刺激抗癌 CD8+ T 细胞的能力，促成免疫逃逸。也就是说，你「杀死」癌细胞的某些方式，可能顺手帮它按下了免疫刹车。破解办法：在不影响铁死亡杀瘤的前提下，单独阻断 PGE2 生成或信号。第二篇（浙大二院，11 月 4 日）：癌细胞普遍存在一种「内在核糖体移码」的翻译失调状态，团队据此设计 FAST 回路，条件性表达焦亡效应因子 gasdermin D，在多种癌细胞中诱导选择性细胞焦亡，正常组织无可检测毒性；结直肠癌和胰腺癌小鼠模型中，全身 AAV9 递送 FAST 引发显著肿瘤消退，并与免疫检查点阻断协同。</div>
+    <div class="source-row">来源：科学网《癌细胞铁死亡触发前列腺素 E2 生成，促成肿瘤免疫逃逸》｜<a href="https://wap.sciencenet.cn/mobile.php?id=158149&mobile=1&op=detail&type=AInews" target="_blank" rel="noopener">原文链接</a> ；今日科学《通过内在核糖体移码实现癌症选择性基因回路》｜<a href="http://m.scitoday.cn/paper/info-45109.aspx" target="_blank" rel="noopener">链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>两篇都要标注「基础研究、小鼠或细胞模型、距临床很远」。这是你一贯的底线——不编造、不夸大。但也别因此觉得没意义：它们解释的是「为什么免疫治疗对一部分人无效」，这个问题的答案在未来 5-10 年会变成分层用药的依据。</li>
+        <li>对你个人可执行的只有一个隐喻层面的提醒：不要自行尝试任何所谓「诱导铁死亡」的补剂或饮食法。铁死亡目前在人体上是双刃剑（可能促免疫逃逸），网上流传的「高铁饮食抗癌」没有任何临床证据。这条写下来是为了防止你哪天被推送种草。</li>
+        <li>内容角度：这两篇合起来是一个极好的选题——《癌细胞最怕的不是被杀，是被「看见」》。铁死亡那篇讲的是「死得不够显眼，免疫系统没收到通知」；FAST 那篇讲的是「让它死得足够响，把免疫系统喊过来」。把「死亡方式决定免疫反应」这个反直觉点讲清楚，就是一条有信息量的科普。</li>
+        <li>落地难度：零。两篇摘要均可免费查阅，原始论文需订阅。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 现代折纸 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">🦢</span>
+    <h2>现代折纸</h2>
+    <span class="tag">工程折纸 · 4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>水弹折纸 + 镍钛双金属薄膜：毫米级自折叠脑血管植入物，单元尺寸缩小 50%</h3>
+    <div class="news-summary">11 月 10 日 arXiv（2611.13964），作者 Suhas Chandrashekar、Thomas Stieglitz、Prasanth Velvaluri。问题背景：微创脑植入物要通过狭窄血管递送，需要「压缩态进、展开态用」的大幅形变能力。折纸天然适合，但尺度一旦缩到微米级，传统的「预设山折线谷折线」就极难加工和装配。解法：不预设折痕，改用热应力自折叠——把形状记忆合金镍钛（NiTi）与钼或不锈钢（SS316L）做成薄膜双金属复合，利用两者热膨胀系数差异，在局部产生铰链弯曲，从而确定性地自动折成预设的山谷构型。用有限元系统优化铰链的长度、层厚、宽度、形状，把单元尺寸相对此前报道的设计缩小约 50%。再把这个铰链条集成进完整的「水弹（waterbomb）」折纸单元，验证条级折叠机制能扩展到整个镶嵌结构、实现协同自折叠。注意：目前是纯有限元仿真，尚无实验验证。</div>
+    <div class="source-row">来源：arXiv:2611.13964《Design of Self-Folding Origami Architectures for Biomedical Implants: A Finite Element Simulation Framework》｜<a href="https://arxiv.org/abs/2611.13964" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这是「折纸 + 医疗」方向上最贴近你个人叙事的一篇：用折纸解决脑血管植入的递送问题。你的鼻咽癌治疗里有碳离子加量、有咽鼓管置管，本身就是「身体里放进了工程件」。这个交叉点可以做成一条内容——《我做折纸十几年，没想到它有一天会用来救人》。</li>
+        <li>技术上值得你细看的是「不预设折痕」这个转向。传统折纸的核心是设计折痕图（crease pattern），这篇反过来用材料的本征差异（热膨胀系数）来「长出」折痕。这跟你欣赏的 Vincent Floderer 的褶皱哲学在逻辑上是同源的——不是画好再折，是让材料自己决定它要往哪里弯。</li>
+        <li>如果想动手验证：水弹（waterbomb）单元是最经典的刚性可折叠单元之一，用两张卡纸 + 胶带做双层复合、一侧贴不同材料，就能粗略观察热或湿度驱动的自弯曲。做给你女儿当手工课正好，顺便把「材料不一样、弯的方向就不一样」讲给她听。</li>
+        <li>落地难度：读论文零成本；动手做双层复合折叠小实验，材料费 50 元内。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>南科大葛锜 + 港大陆洋 Nature Communications：自锁厚板折纸超材料，扛 11000 倍自重冲击</h3>
+    <div class="news-summary">提出「压转拉」刚柔耦合 Miura 折纸构型，配合自研「包裹式」多材料 FDM 3D 打印工艺，解决软硬材料界面结合薄弱的难题——刚性面板与 TPU 柔性铰链一体化成型。性能数据相当硬：静态载荷可达自身重量的 11000 倍；可承受超过 60% 的压缩应变；在 40% 应变条件下循环压缩超过 100 次；能高效耗散冲击能量。应用指向防护头盔、吸能缓冲、空间可展开结构。这是「厚板折纸（thick-panel origami）」这条路线近年少见的把「可折叠」和「高承载」真正同时做到工程可用的成果。</div>
+    <div class="source-row">来源：新浪《把硬板折成纸，承受 11000 倍自重的冲击，头盔更轻更稳 | 南科大葛锜团队 × 港大陆洋团队 Nature Communications》｜<a href="https://www.sina.cn/news/detail/5364475126615726.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「压转拉」这三个字值得你专门记一下——它描述的是载荷路径的转换方式：压缩时通过折痕几何把力转成面内的拉力，从而用薄膜级别的材料承担块体级别的载荷。这是厚板折纸里最核心的力学技巧，理解了它，你看所有吸能折纸结构都能一眼看出门道。</li>
+        <li>如果你想在课程里加一节「折纸为什么能承受远超纸张强度的力」，这条的数据是最好的教具：11000 倍自重、60% 压缩应变、100 次循环。比讲抽象的自由度概念有效得多。建议用瓦楞纸做 Miura 蜂窝对比平板纸做对照实验，学生自己压一下就懂了。</li>
+        <li>内容角度：这条和上面的脑植入物那条可以合成一个系列——「折纸的两种极端」：一个做到毫米级进血管，一个做到扛万倍自重。中间那部分，是折纸工程师每天在解的自由度方程。</li>
+        <li>落地难度：零（阅读）。想复现需要多材料 FDM 打印机，个人条件不现实；但 Miura 蜂窝的纸版对照实验，任何教室都能做。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>苏黎世大学 FOCUS：可折叠折纸结构当超声换能器，单通道就能做 2D/3D 成像</h3>
+    <div class="news-summary">苏黎世大学与苏黎世联邦理工学院提出 FOCUS（Foldable Origami-based Compressive Ultrasound Sensing）概念，发表于 Scientific Reports。痛点：传统超声成像依赖高成本多通道电子器件，限制了长期监测场景；近年单探测器压缩感知方法虽简化了采集，但依赖多重散射拓扑，声学灵敏度下降。FOCUS 的思路：把超声换能器直接做进可折叠折纸结构里，利用折叠换能器在不同折叠状态下的几何构型来调控超声场，采集多状态信号后用总变分正则化最小二乘重建 2D/3D 目标图像。团队还提出「最小相关性原则（MCP）」作为评估不同折叠状态成像性能的指标，并证明 MCP 可以作为逆向设计的高效目标函数——比基于合成训练集的统计评估泛化能力更强。</div>
+    <div class="source-row">来源：麦姆斯咨询《基于可折叠折纸的压缩超声传感，有望革新超声成像设备》｜<a href="https://www.mems.me/mems/Ultrasonic_sensor_202611/14288.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条最有意思的地方不是「折纸做超声」，而是「折叠状态本身变成了信息源」。传统思路里，折纸结构的形变是要被控制的误差；这里形变成了编码——不同折法采集不同信号，拼起来就是完整图像。这是折纸思维真正进入信号处理层的标志。</li>
+        <li>跟你个人的交集很直接：你做鼻咽癌复查，颈部超声是常规项目；而放疗后颈部纤维化会让探头贴合困难、图像质量下降。如果未来折纸换能器能做到「贴合不规则曲面」，对你这类患者是有实际意义的。现在只是原理验证，但方向值得记一笔。</li>
+        <li>内容角度：可以做一个「折纸是信息，不只是形状」的短内容。多数人对折纸的认知停留在「好看」；这篇告诉你，折痕的每一种状态都能承载数据。配一个简单的动图（同一张纸不同折叠角度），说清「角度即数据」。</li>
+        <li>落地难度：零。Scientific Reports 开放获取，原文可直接下载。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>美国自然历史博物馆折纸节日树今日（11/23）亮相：13 英尺、1000+ 件，主题「动物运动员」</h3>
+    <div class="news-summary">纽约的美国自然历史博物馆（AMNH）折纸节日树今天正式开幕，展至 2027 年 1 月 20 日，地点在馆内一层 Futter Gallery，持任意门票即可参观。这棵树是纽约延续数十年的节日传统，由博物馆与 OrigamiUSA 合作制作，模型出自本地、全美及国际折纸艺术家之手，全部手工折制。今年树高 13 英尺，挂 1000 多件折纸模型，包含该馆标志性展品霸王龙、蓝鲸的造型；2026 年主题是「动物运动员」，呼应今年全球与纽约的体育大年，新作包括蜂鸟、猎豹、蚂蚁、飞鱼等以运动能力见长的动物。另有一则同档期消息：Peabody Essex Museum 将于 12 月 5 日开幕大型折纸展 Origami Unfolded（展至 2028 年 9 月 17 日），汇集 Michael G. LaFosse、吉泽章、Erik Demaine 与 Martin Demaine、Giang Dinh 等 30 余位艺术家，明确把折纸定位为「对科学、工程与数学的关键影响者」。</div>
+    <div class="source-row">来源：Group Star Media《纽约自然历史博物馆折纸节日树 11 月 23 日亮相》｜<a href="https://groupstarmedia.com/article/d20261119-amnhorigami1.html" target="_blank" rel="noopener">原文链接</a> ；PEM 官方新闻稿 Origami Unfolded｜<a href="https://www.pem.org/press-news/pem-origami-exhibition-shines-a-light-on-an-evolving-artform" target="_blank" rel="noopener">链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「动物运动员」这个主题你可以直接抄作业。你带女儿做折纸课，主题化是最省力的组织方式——按「运动能力」分组（跑得快的、飞得高的、力气大的），小朋友会自己产生分类的兴趣，比单纯给图纸更有参与感。</li>
+        <li>PEM 那场展的策展话术值得学。他们不把折纸当「手工艺」，而当「对科学、工程与数学的关键影响者」，还特意提到「蛋白质和 DNA 也依赖正确的折叠」。这个框架你讲课时可以直接用：「你手里这张纸的折叠规律，跟你的身体里正在发生的事，是同一套数学。」</li>
+        <li>现实提醒：这两场展都在美国，短期内去不了。但 PEM 官网有展览介绍和部分作品图，可以当素材库存下来；AMNH 折纸树的历年照片在 OrigamiUSA 和 Flickr 上都有大量公开资源，做课件够用。</li>
+        <li>落地难度：零成本（在线浏览）。若做成课件，注意标注图片来源与作者，艺术家版权这块你自己一向很在意。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI 领域 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI 领域</h2>
+    <span class="tag">应用 3 条 + 洞察 2 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>【应用】AutoClip：一个链接一键出片，专为小红书/抖音做长视频转短视频，13.4K★</h3>
+    <div class="news-summary">GitHub 开源 AI 视频剪辑桌面工具，今日 +641★，累计 13,441★。核心能力：把播客、访谈、课程等长视频自动剪成短视频，同时生成字幕、封面和发布文案，直接适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。定位是「一个链接，一键出片」——输入源链接即可，不需要你手工切时间轴。这是本周 GitHub 上前端应用类里最贴你实际痛点的一个。</div>
+    <div class="source-row">来源：GitHub Trending｜<a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">zhouxiaoka/autoclip</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条直击你说的「视频剪辑耗时、素材太乱」。你现在一个人做全部内容，最贵的就是时间。AutoClip 值得试的场景不是「做一条新视频」，而是「把已有的长素材榨干」——比如你 TEDx《在裂缝里种下光》的完整演讲、播客《步履暂停》那期、电台访谈，这些长素材里至少能切出 5-10 条短视频。</li>
+        <li>具体落地路径：先用你的 TEDx 演讲跑一遍，看它自动挑出的片段是否踩在情绪高点上。如果挑得准，就把它变成固定工作流——每有一条新长素材，先跑 AutoClip 出 5 个候选，你再人工挑 2 个精修。人工只做「选」和「修」，不做「找」。</li>
+        <li>一个诚实的风险提示：自动切片的判断依据通常是语音停顿、情绪词密度这类信号，它可能会错过你最有价值的部分——比如那种「沉默三秒然后说一句狠话」的段落。所以别指望直接发布，当它是初筛工具，不是成品工具。</li>
+        <li>落地难度：需要本地安装（桌面工具，Python 项目），有一点技术门槛但不需写代码；免费开源，可能需要自备模型或 API Key。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>【应用】Inkling 2 Mini：26.4B 参数、约 20GB、能在笔记本上离线跑，Apache 2.0 开放权重</h3>
+    <div class="news-summary">Thinking Machines Lab（Mira Murati 创办）11 月 20 日发布 Inkling 2 Mini。总参数 264 亿、激活约 34 亿，支持文本和图像输入，Apache 2.0 开放权重。技术上最值得看的是「循环 Transformer」架构：中间层让每个 Token 重复运行三次，在相同参数规模下做更充分的内部计算——思路是「提升能力不一定只靠堆参数和堆 GPU」。企业公布数据：DeepSWE v1.1 编程测试 48.2%、Vals Index v2.2 46.5%，称在总参数低于 100B 的开放权重模型中领先。权重经低精度优化后内存占用约 20GB，官方演示在 MacBook Pro 上离线运行、现场做了一个可交互飞行模拟器。</div>
+    <div class="source-row">来源：全球 AI 产业每日资讯（2026-11-22）｜<a href="http://mp.weixin.qq.com/s?__biz=MzU5ODI1MjgxMA==&mid=2247484687&idx=3&sn=2d1b27e04d2b5e61fe3bdbe00011a31d" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>对你的实际价值不在「跑分」，而在「离线」两个字。你的知识库（Obsidian 人生知识库）里全是高敏感内容——病情档案、家庭细节、真实经历。任何上云的模型调用都是一次数据外流。一个能本地跑的 20GB 模型，意味着你可以让 AI 读你的日记、病历、脚本草稿，而数据不出这台机器。</li>
+        <li>落地判断：20GB 内存占用，你的笔记本如果是 32GB 统一内存或 24GB 以上显存，跑得动；16GB 会很吃紧。先用最小的量化版本试，能跑通再谈用它做什么。第一个该试的任务：让它读你一篇旧稿，让它指出「哪里像在说教」——这类判断不需要顶级模型，需要的是它能读懂全文。</li>
+        <li>别高估它：34 亿激活参数，意味着它在长链条推理和多步工具调用上远不如前沿闭源模型。定位成「本地审稿人」「本地摘要器」「本地改写器」是合理的；指望它做复杂 Agent 任务不现实。</li>
+        <li>落地难度：中等。需要会装模型运行环境（LM Studio / Ollama 这类工具已很傻瓜），免费；硬件是唯一门槛。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>【应用】蚂蚁阿福医生版上 PC 工作台，接入 UpToDate：国内首个接循证医学临床决策库的 AI 平台</h3>
+    <div class="news-summary">11 月 22 日，蚂蚁阿福医生版发布 PC 工作台（电脑端），同时接入威科集团循证医学临床决策支持方案 UpToDate，成为国内首个接入该功能的 AI 平台。形成手机 App + PC 双端：医生在手机上在线接诊、管理患者，在电脑上借 AI 整理病历、分析数据、生成医学 PPT。即日起至 12 月 31 日，全国医生、护士及药师等卫生专业技术人员可限时免费试用 UpToDate。同场 2026 蚂蚁阿福医疗健康生态大会上，蚂蚁 CEO 韩歆毅提到其 APP 用户数已超 1.5 亿。</div>
+    <div class="source-row">来源：21 财经《AI 让专业照护走出诊室 蚂蚁阿福已服务超 1.5 亿用户》｜<a href="https://m.21jingji.com/article/20261122/herald/c4bfae27dd23eec17196b774fd27742c.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条是「给患者用的」而不是「给医生用的」——注意区别。UpToDate 是医生查证据的工具，普通人进不去；但这条新闻告诉你一件事：AI 医疗产品终于开始接权威循证数据库了，而不是靠模型自己编。这对你判断「哪个 AI 健康建议能信」很有用：能说清证据来源的才值得看。</li>
+        <li>反过来的用法：你复查时如果医生给出一个你没听过的方案，可以直接问「这个依据是 UpToDate 哪一条，还是指南哪一版」。当患者开始问证据等级，医生给你的信息质量会不一样。这不是较劲，是让对话进入同一个语言体系。</li>
+        <li>内容角度：可以做一条《我用 AI 查病情，只信这三种来源》——①国际指南（NCCN/CSCO/ESMO）②UpToDate 类循证库 ③原始论文。同时明确说「模型自己生成的病情解释，一律不当依据」。这条既保护粉丝，也立住你「理性」的人设。</li>
+        <li>落地难度：零（阅读）。UpToDate 试用限医务人员，你无法注册，但不影响理解这件事的意义。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>【洞察】11 月最该警惕的 5 个信号：人类的控制权，正在以不同速度滑走</h3>
+    <div class="news-summary">一篇系统性梳理（11 月 21 日），把本月分散新闻归到同一结构：技术系统同时获得三种此前不属于它的能力——自我改进、代替行动、大规模消耗物理资源，而人类的控制手段、治理节奏、成本核算方式还停在上一个阶段。五个切口：①11 月 16 日奥特曼在 Semafor 活动上对「递归自我改进」划红线，称 OpenAI「本可以进一步推进」但「现在无法安全地这么做」，同时承认已在用自家 AI 加速新模型研发，并让 METR、Apollo Research 等外部机构驻场评估；Anthropic 则公开表示已主动限制可能直接加速 AI 开发的能力（加速器内核优化、架构改进）。11 月 12 日多家非营利组织起诉 OpenAI、Anthropic、谷歌、Meta 等五家，核心指控不是「技术不安全」，而是「一边警告失控风险、一边加速商业扩张的双重面孔」。②OpenAI 11 月 9 日部署的 Control Room 要求每个智能体任务关联安全论证与唯一任务 ID，异常时 35 秒内可切断——但智能体的行动以秒计，人类干预以「申请—审批—标记—阻断」流程运行。美国受访企业 Agent 生产部署率达 71%，10 月全球 Agent 执行型 Token 调用量约为人工执行模式的 7.2 倍。③芯片管制逻辑从「管什么芯片」切换到「管谁设计的芯片」。④Waymo 因闯入施工区被加州 DMV 禁止高速运营，特斯拉 Cybercab 事故前车速中位数仅 1 英里/小时——自动驾驶长期靠「低速安全区」控风险。⑤Neuralink 首位植入者已能意念控鼠标，Blindsight 完成工程研发，但 BCI 正从「修复」滑向「增强」，边界依据缺失。</div>
+    <div class="source-row">来源：CSDN《别只盯着模型跑分了！2026 年 11 月最值得技术人警惕的 5 个信号》｜<a href="https://blog.csdn.net/sinat_37239798/article/details/171141084" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这里面有一个可以直接变成你爆款的切口：第②条「智能体开始代替人做事，但治理还在管内容」。用你熟悉的话说就是——我们一直在问「AI 说的话能不能信」，但真正该问的是「AI 做的事谁负责」。这跟你做生命教育时的核心追问是同构的：不是「活着有什么意义」，而是「你的选择由谁承担」。</li>
+        <li>第⑤条 BCI 从「修复」滑向「增强」，是一个你天生有话语权的题目。你是被技术修复过的人——放疗、碳离子、咽鼓管置管，全是「把丢掉的功能尽量找回来」。所以你可以很自然地抛出那个问题：如果有一天，健康人装个接口就能多记一倍东西，那当年拼命想恢复正常的我，算什么？这个问题没有标准答案，但它足够好。</li>
+        <li>第①条「安全刹车成为竞争叙事」值得你警惕一个具体的坑：不要因为某个 AI 产品说「我们很安全」就放心把敏感内容喂进去。判断标准只有一条——约束是否可审计。落到你自己身上：本地模型（如上面那条 Inkling 2 Mini）在这件事上天然优于云端，因为数据根本没出去。</li>
+        <li>落地难度：零。全文可免费阅读，逻辑清晰，适合直接当选题材料。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>【洞察】联合国自主武器谈判未达成约束性协议；德国在立陶宛首测 AI 目标识别系统</h3>
+    <div class="news-summary">11 月 16-20 日，联合国《特定常规武器公约》第七次审议大会在日内瓦举行，重点讨论致命性自主武器系统（LAWS）国际监管。各国分歧明显：美国、俄罗斯、以色列反对推进具有法律约束力的条约，倾向非约束性指导原则；英国、德国、法国支持继续讨论相关规则。会议未能形成启动约束性谈判的明确共识。几乎同一周，11 月 22 日德国联邦国防军在立陶宛「Freedom Shield」演习中首次测试自杀式无人机（巡飞弹）与 AI 目标识别软件 Clarity——该系统处理来自卫星、无人机及其他传感器的大量数据，快速识别战场目标并向军事人员提供行动建议。测试地点鲁德宁凯训练场距白俄罗斯边境不远；德国计划 2027 年底在立陶宛永久部署约 5000 人的装甲旅，目前已有约 1800 名德军驻扎。</div>
+    <div class="source-row">来源：全球 AI 产业每日资讯（2026-11-22）｜<a href="http://mp.weixin.qq.com/s?__biz=MzU5ODI1MjgxMA==&mid=2247484687&idx=3&sn=2d1b27e04d2b5e61fe3bdbe00011a31d" target="_blank" rel="noopener">原文链接</a> ；全球国际新闻日报（2026-11-23）｜<a href="http://mp.weixin.qq.com/s?__biz=MzY4ODQ4OTQ1NQ==&mid=2247485000&idx=1&sn=11b80c942206cbfe5ce8cee400251cb4" target="_blank" rel="noopener">链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这两条放在一起才成立：规则还在吵「要不要约束」，系统已经进了演习场。真正的争议不是「武器用不用 AI」，而是「错误识别和误伤由谁负责」「人类是否保留最终决策权」——这两个问题在你的「生命教育」体系里是核心题：谁有权决定一个人的死。</li>
+        <li>做内容时的分寸感：这类题目很容易滑成宏大悲叹。你的优势恰恰是反过来的——从最具体的地方切。比如问一句：「如果一套系统在 0.3 秒内判断你是威胁，你有机会说话吗？」这比讲一百句「AI 军控危机」有力。</li>
+        <li>一个可延伸的私人角度（看你愿不愿意讲）：你做过法院旁听、做过部队一日生活。这两个体验一个关于「程序正义」，一个关于「命令与服从」，正好是这个题目的两条腿。如果要写，这两段真实经历就是最好的入口。</li>
+        <li>落地难度：零。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际重大事件 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际重大事件</h2>
+    <span class="tag">4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>内塔尼亚胡被曝考虑不经美国批准单独对伊朗动武；伊朗 24 小时内击落 4 架美军无人机</h3>
+    <div class="news-summary">11 月 22 日，据以色列方面消息，以色列看守政府总理内塔尼亚胡正考虑在未经美国批准的情况下单独对伊朗发动袭击；以军军事情报局在近日一场闭门会议中警告，此举可能引发多条战线同时爆发冲突。同日，伊朗伊斯兰革命卫队称在霍尔木兹海峡以东击落一架美军 MQ-1 无人机，为过去 24 小时内击落的第四架；伊朗海军称两艘油轮关闭导航系统、无视警告进入霍尔木兹海峡东部禁航区后触雷起火。美国驻巴林大使馆 22 日发布安全提醒，称胡塞武装袭击威胁加剧、「伊朗企图袭击该地区的美国政府官员和设施」。另据 21 日报道，特朗普表示希望与伊朗达成一项具有长期约束力的协议，确保伊朗未来不获得核武器，并强调即便美国政府更迭也不应轻易改变；伊朗外长阿拉格齐称希望外交努力有成果，但双方在核计划、制裁和安全保障上分歧明显。</div>
+    <div class="source-row">来源：21 财经《内塔尼亚胡被曝拟单独对伊动武 美国达美航空系统故障致数百航班延误》｜<a href="https://m.21jingji.com/article/20261123/herald/a5d8aa923607ebf4349b166dd126a6c0.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>一个容易被忽略的细节：以色列是「看守政府」，内塔尼亚胡在政治过渡期考虑单边军事行动；同时美国在推「永久性协议」。这说明美以两个盟友的节奏已经不同步了。看国际新闻不要只看「谁打谁」，要看「谁不听谁的」——后者信息量更大。</li>
+        <li>跟你的内容关联：这条最值得写的不是战况，是「看守政府」这个概念。一个即将交权的政府，在最后阶段做出不可逆的决定，这在任何组织里都存在——职场里叫「临走前签字」，家庭里叫「临终前的安排」。你写过生死、写过告别，这个类比你能写得很透。</li>
+        <li>风险提示：中东局势变化极快，做内容务必标注日期与消息源性质（「据以色列方面消息」≠已确认事实）。你自己定的规矩——存疑如实告知——在这种题目上尤其重要。</li>
+        <li>落地难度：零。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>俄乌冲突向波罗的海外溢：俄货船在芬兰附近海域遭无人机袭击持续燃烧；基辅州住宅楼遇袭 2 死 4 伤</h3>
+    <div class="news-summary">俄罗斯籍货船 Sparta II 从圣彼得堡出发前往加里宁格勒，11 月 21 日在戈格兰岛以西国际水域遭无人机袭击，船体受损起火，随后漂入芬兰水域。至 22 日仍在燃烧，芬兰海岸警卫队用消防船和水炮控制火势、冷却集装箱，船上 16 名船员已撤离至另一艘俄船。芬兰军方认为袭击很可能由乌克兰实施。该船属俄物流企业 Oboronlogistika（为俄国防部提供运输物流），本身受美国制裁。爱沙尼亚海军表示不能排除芬兰湾未来发生更多类似袭击。同期，俄国防部称过去一天打击乌能源与交通基础设施、摧毁一套「海王星」导弹系统、拦截击落 792 架无人机与 4 枚航空制导炸弹；乌方称基辅州一栋五层住宅楼遭袭，2 死 4 伤（含 1 名儿童），11 人失联；另有报道称一艘停泊在利比亚班加西海军基地的俄船凌晨遭袭起火。</div>
+    <div class="source-row">来源：央视新闻《国际新闻早知道丨内塔尼亚胡被曝拟单独对伊动武》｜<a href="https://ysxw.cctv.cn/article.html?item_id=11246771521870063399&channelId=1119" target="_blank" rel="noopener">原文链接</a> ；全球国际新闻日报（2026-11-23）｜<a href="http://mp.weixin.qq.com/s?__biz=MzY4ODQ4OTQ1NQ==&mid=2247485000&idx=1&sn=11b80c942206cbfe5ce8cee400251cb4" target="_blank" rel="noopener">链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条真正的看点是地理位移：战场从乌克兰东部，挪到了芬兰湾——也就是北约成员国的家门口。一艘受制裁的、为国防部运物资的货船，在芬兰水域烧了两天。这类「灰色地带」事件（无人认领、不算开战、但确实在打）正在变成常态，这是比战线推进更值得关注的趋势。</li>
+        <li>数字对照很惊人：俄方称一天拦截 792 架无人机。这个量级说明战争形态已经不是「炮火覆盖」，而是「廉价飞行器消耗战」。对做内容的人来说，这是一个很好的切口——从「792」这个数字讲技术如何改变战争的成本结构。</li>
+        <li>内容分寸：涉及具体伤亡（含儿童）时，不要拿来当论据。你自己经历过「被当成病例」的感觉。可以讲结构、讲趋势，但人的部分保持克制。</li>
+        <li>落地难度：零。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>COP31 在安塔利亚闭幕：未就政治决定达成一致，欧盟等多方拒绝接受最终协议</h3>
+    <div class="news-summary">《联合国气候变化框架公约》第三十一次缔约方大会（COP31）11 月 22 日在土耳其安塔利亚闭幕，未就政治决定达成一致。欧盟、巴拿马等国家和地区拒绝接受最终协议草案，主要分歧集中在化石燃料退出安排与发展中国家气候融资两大议题。会议拖至超时后仍未能收敛。这与本周另一条线索相互印证：Meta 2026 可持续发展报告披露 2025 年净碳排放达 1180 万吨二氧化碳当量、同比增长 45%，主因是数据中心建设、服务器采购与供应链扩张；同期高盛研报把当前 AI 投资定性为处于「幻灭谷底」，并警告电力短缺可能让收缩更持久——欧美 AI 数据中心扩张正遭遇地方层面实质抵制（冷却耗水、柴油发电机噪音排放、占地上涨、居民电价不满）。</div>
+    <div class="source-row">来源：央视新闻《国际新闻早知道》（COP31 闭幕）｜<a href="https://ysxw.cctv.cn/article.html?item_id=11246771521870063399&channelId=1119" target="_blank" rel="noopener">原文链接</a> ；全球 AI 产业每日资讯（2026-11-22）｜<a href="http://mp.weixin.qq.com/s?__biz=MzU5ODI1MjgxMA==&mid=2247484687&idx=3&sn=2d1b27e04d2b5e61fe3bdbe00011a31d" target="_blank" rel="noopener">链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>把这两条拼在一起看会很刺眼：各国在气候大会上为「退出化石燃料」吵不出结果，而 AI 数据中心的碳排放正在实打实地涨 45%。这不是讽刺，是结构——减碳的政治成本是可见的（选票、就业、电价），增碳的经济收益是即时的（算力、估值、增长）。</li>
+        <li>这对你个人有一个很具体的落点：你正在用的 AI 越多（每天生成资讯、跑模型、做视频），背后就是真实的电和水。不必因此自责，但可以在内容里诚实地提一句——「我享受这些工具，也知道它有代价」。这种不粉饰的态度，比任何环保口号都可信。</li>
+        <li>内容角度：《我们这代人的两难：一边怕热死，一边离不开算力》。这个题目不需要站队，只需要把两个真实的数据摆在一起（45% 与「未达成一致」），剩下的留给读者。</li>
+        <li>落地难度：零。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>欧盟与印尼签署 CEPA：近十年谈判落地，将逐步取消最多 98.5% 关税项目</h3>
+    <div class="news-summary">11 月 21 日，欧盟与印度尼西亚正式签署全面经济伙伴关系协定（CEPA）及投资保护协定（IPA），22 日受到广泛关注。双方自 2016 年开始谈判，历时近十年。协议将逐步取消绝大部分双边贸易关税，最多涉及 98.5% 的关税项目。对欧盟而言，印尼有超 2.8 亿人口、是东南亚最大经济体，协议将扩大欧洲汽车（印尼对欧盟汽车部分关税最高达 50%，将逐步取消）、机械、医药、食品的市场准入；对印尼而言，将扩大棕榈油、纺织品、鞋类进入欧洲市场，并加强印尼镍资源与欧洲电池产业的供应链联系。双方还将在能源、关键原材料、数字贸易与投资保护领域加强合作。协议仍需完成批准程序才能全面生效。</div>
+    <div class="source-row">来源：全球国际新闻日报（2026-11-23）｜<a href="http://mp.weixin.qq.com/s?__biz=MzY4ODQ4OTQ1NQ==&mid=2247485000&idx=1&sn=11b80c942206cbfe5ce8cee400251cb4" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「十年谈判」这个数字值得停一下。在一个人人都在追「三个月出爆款」的时代，一份贸易协定谈了十年才签。这对你做内容有一个直接的安慰：有些东西就是需要长周期，比如你的知识库、你的折纸技术、你女儿长大。别用短周期的标准衡量长周期的事。</li>
+        <li>一个技术性看点：镍。协议特意提到「印尼镍资源与欧洲电池产业的供应链联系」，这是欧盟在关键原材料上对冲中国主导地位的一步。看贸易协定不要只看关税比例，要看它锁定了什么资源——这是更长期的信号。</li>
+        <li>内容角度偏轻，适合放在「今日世界三件小事」这类合集里，不适合单独成篇。你自己选题时的判断标准一向很清楚：能落到个人体验的才值得单独做。</li>
+        <li>落地难度：零。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>人只有解决了生存问题，才能想到发展问题；但人若只顾生存，就永远不会发展。</blockquote>
+  <div class="quote-author">—— 许倬云</div>
+  <div class="quote-note">今天这四块内容，其实说的是同一件事在四个尺度上的展开：癌细胞为了活下去会主动制造免疫逃逸（生存压倒一切）；折纸为了让结构活下来，把力分散到每一条折痕上（生存靠结构）；AI 系统为了不被叫停，把「安全」做成了竞争叙事（生存变成话术）；国际政治里，各方都在为「活下去」重新结盟、重新定价（生存重排秩序）。许倬云这句话的锋利之处在于——它不否认生存的优先级，但它指出了停在生存层面的代价：你只是活着，但没有长出来。对你的意义或许更直接一些：2022 年之后你解决了生存问题，所以 2022 年之后你做的一切——折纸、戏剧、演讲、支教、跟女儿聊死亡——都是「发展」。那不是不务正业，那是活着之后的正当权利。</div>
+</div>
+
+<div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</div>
+</body>
+</html>

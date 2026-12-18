@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风77 每日资讯 · 2026-09-15</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --text-tertiary: #888888;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote-bg: #fffaf0;
+  --quote-border: #f39c12;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+  padding: 20px;
+}
+.container { max-width: 880px; margin: 0 auto; }
+.header {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #e74c3c, #9b59b6, #27ae60);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+.header .subtitle { font-size: 14px; color: var(--text-secondary); }
+.header .date-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #e74c3c, #9b59b6);
+  color: white;
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+.section {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+  border-left: 5px solid var(--border);
+}
+.section.cancer { border-left-color: var(--cancer); background: linear-gradient(to right, var(--cancer-bg), var(--card-bg) 8%); }
+.section.origami { border-left-color: var(--origami); background: linear-gradient(to right, var(--origami-bg), var(--card-bg) 8%); }
+.section.ai { border-left-color: var(--ai); background: linear-gradient(to right, var(--ai-bg), var(--card-bg) 8%); }
+.section.world { border-left-color: var(--world); background: linear-gradient(to right, var(--world-bg), var(--card-bg) 8%); }
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-title .icon { font-size: 24px; }
+.section-title.cancer { color: var(--cancer); }
+.section-title.origami { color: var(--origami); }
+.section-title.ai { color: var(--ai); }
+.section-title.world { color: var(--world); }
+.subsection-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ai);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 18px 0 10px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed var(--ai);
+}
+.news-card {
+  background: rgba(255,255,255,0.7);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border);
+  transition: box-shadow 0.2s;
+}
+.news-card:hover { box-shadow: var(--shadow-hover); }
+.news-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+.news-meta {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.news-meta .tag {
+  background: var(--border);
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+.news-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+.news-summary ul {
+  margin-left: 18px;
+  margin-top: 6px;
+}
+.news-summary li {
+  margin-bottom: 4px;
+  list-style: disc;
+}
+.news-link {
+  font-size: 13px;
+  color: #3498db;
+  text-decoration: none;
+  word-break: break-all;
+}
+.news-link:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #fff8e7;
+  border-left: 4px solid #f39c12;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-top: 18px;
+}
+.suggestion-section strong {
+  color: #d35400;
+  font-size: 15px;
+  display: block;
+  margin-bottom: 8px;
+}
+.suggestion-section ul {
+  margin-left: 18px;
+}
+.suggestion-section li {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  list-style: disc;
+}
+.quote-section {
+  background: var(--quote-bg);
+  border-left: 5px solid var(--quote-border);
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin: 24px 0;
+  text-align: center;
+}
+.quote-section blockquote {
+  font-size: 20px;
+  font-weight: 600;
+  color: #d35400;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+.quote-section cite {
+  font-size: 14px;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 16px;
+}
+.quote-section .interpretation {
+  font-size: 14px;
+  color: var(--text-secondary);
+  text-align: left;
+  background: rgba(255,255,255,0.6);
+  padding: 14px 18px;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  padding: 20px;
+  margin-top: 12px;
+}
+@media (max-width: 600px) {
+  body { padding: 10px; }
+  .header, .section, .quote-section { padding: 18px 16px; }
+  .header h1 { font-size: 22px; }
+  .section-title { font-size: 18px; }
+  .news-card { padding: 14px 14px; }
+  .quote-section blockquote { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <h1>清风77 · 每日资讯</h1>
+  <div class="subtitle">癌症研究 · 现代折纸 · AI 领域 · 国际重大事件</div>
+  <div class="date-badge">2026-09-15 · 星期二</div>
+</div>
+
+<!-- 癌症板块 -->
+<div class="section cancer">
+  <div class="section-title cancer"><span class="icon">🎗️</span> 一、癌症研究（鼻咽癌 / EB 病毒 / 放疗后遗症）</div>
+
+  <div class="news-card">
+    <h3>1. 广医二院揭示 EB 病毒"代谢劫持"新机制：CD73 令 NK 细胞"缴械"</h3>
+    <div class="news-meta">
+      <span class="tag">npj Precision Oncology</span>
+      <span>来源：Nature / 广医二院</span>
+    </div>
+    <div class="news-summary">
+      广州医科大学附属第二医院周强教授团队在《npj Precision Oncology》（IF=9.9）发表研究，首次阐明 EB 病毒通过潜伏蛋白 LMP2A 激活 PI3K/AKT 通路，上调 CD73 分子，催化产生大量免疫抑制物腺苷，在肿瘤微环境中形成"免疫抑制荒漠"，使 NK 细胞丧失杀伤能力。
+      <ul>
+        <li>动物实验中，靶向 CD73（基因敲除/抑制剂 APCP/中和抗体）联合 NK 细胞过继转移可显著恢复抗肿瘤效果</li>
+        <li>该思路有望突破现有 PD-1 抑制剂在 EBV 阳性鼻咽癌中仅 13%-43% 缓解率的瓶颈</li>
+      </ul>
+    </div>
+    <a class="news-link" href="https://www.nature.com/articles/s41698-026-01625-5" target="_blank" rel="noopener">原文：nature.com/articles/s41698-026-01625-5</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>复查关注点：下次复查时可主动询问主诊医生外周血 NK 细胞活性及 CD73 表达水平检测的可及性——这是 EBV 阳性鼻咽癌免疫分层的新兴指标，部分三甲医院肿瘤免疫实验室已可送检</li>
+        <li>生活方式：NK 细胞功能与睡眠、压力高度相关，放疗后唾液腺损伤带来的夜间饮水频次增加本就影响深睡，建议睡前 1 小时控量小口、白天补足</li>
+        <li>内容选题：可做"我的癌细胞是怎么骗过免疫细胞的"——把 LMP2A 拟人成"内鬼"，比纯讲机理更有人味</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>2. CRISPR 工程化 CAR-T 治疗 EBV 相关鼻咽癌：新兴治疗前景综述</h3>
+    <div class="news-meta">
+      <span class="tag">Reviews in Medical Virology</span>
+      <span>来源：PubMed</span>
+    </div>
+    <div class="news-summary">
+      沙特阿拉伯 Prince Sattam bin Abdulaziz 大学团队发表综述，系统评估 CRISPR 工程化 CAR-T 细胞疗法用于 EBV 相关鼻咽癌的前景。EBV 的病毒病因学为免疫治疗提供强生物学基础，但 CAR-T 在实体瘤中面临肿瘤归巢差、抗原异质性、EBV 潜伏抗原表面可及性低、T 细胞耗竭和免疫抑制微环境等多重障碍。
+      <ul>
+        <li>涵盖常规 CRISPR-Cas9、碱基编辑、引物编辑和双链断裂 sparing 靶向整合等策略</li>
+        <li>强调基因组安全、可放大制造和生物标志物驱动的早期试验是未来重点</li>
+      </ul>
+    </div>
+    <a class="news-link" href="https://pubmed.ncbi.nlm.nih.gov/?term=42700448" target="_blank" rel="noopener">原文：pubmed.ncbi.nlm.nih.gov/?term=42700448</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>治疗储备知识：了解"为什么难"比"什么时候上市"更重要——复查时若医生提及"细胞治疗"临床试验，你能听懂"归巢、耗竭、微环境"这几个词</li>
+        <li>理性预期：综述明确"技术可行 ≠ 临床验证有效"，正是你"自洽不等于真实"在医学领域的写照，对"CAR-T 治愈鼻咽癌"标题党保持警惕</li>
+        <li>内容选题：可做"未来可能用到但我先了解"系列——给康复者一份"5 年后可能改变鼻咽癌治疗格局的技术清单"</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>3. 基于 EBV 的生物标志物与靶向治疗在鼻咽癌中的应用综述</h3>
+    <div class="news-meta">
+      <span class="tag">综述</span>
+      <span>来源：生物通 / ebiotrade</span>
+    </div>
+    <div class="news-summary">
+      综述系统梳理靶向 EBV 解决鼻咽癌诊疗难题的最新进展：
+      <ul>
+        <li>CLVA（溶细胞病毒激活疗法）：吉西他滨+丙戊酸重新激活潜伏 EBV 进入裂解期，将前药更昔洛韦转化为活性形式杀死 EBV+ 肿瘤细胞，I/II 期试验已证实疗效与安全性</li>
+        <li>C2@mLMP2 脂质纳米颗粒：递送 LMP2 mRNA 至肿瘤引流淋巴结，逆转 CD8+ T 细胞耗竭，与抗 PD-1 协同</li>
+        <li>MVA-EL 重组痘苗病毒：编码 EBNA1/LMP2 融合蛋白，剂量依赖增强 T 细胞免疫</li>
+      </ul>
+    </div>
+    <a class="news-link" href="https://www.ebiotrade.com/newsf/2026-8/20260819000939863.htm" target="_blank" rel="noopener">原文：ebiotrade.com/newsf/2026-8/20260819000939863.htm</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>复查实操：EBV DNA 是复查核心指标，但不同医院检测方法和截断值差异大。建议固定在同一家医院检测、保留每次方法学备注（PCR/数字 PCR），跨院对比时务必注明</li>
+        <li>生活方式：规律作息、控制慢性炎症（口腔卫生——你放疗后每 3 月涂氟、每餐后冲牙正是在降低口腔慢性炎症负荷）本身就是对"病毒-免疫博弈"的日常干预</li>
+        <li>内容选题：可做"我的癌细胞里住着一个病毒，它已经在那几十年了"——用 EBV 潜伏感染视角讲鼻咽癌，比单纯讲"癌细胞"更有故事张力</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>4. 鼻咽癌免疫微环境综述：PD-L1 诱导、双特异性抗体与液体活检新进展</h3>
+    <div class="news-meta">
+      <span class="tag">Cell Death Discovery</span>
+      <span>来源：PubMed</span>
+    </div>
+    <div class="news-summary">
+      上海交大医学院团队发表综述，系统总结鼻咽癌免疫逃逸机制与免疫治疗进展。EBV 通过 PD-L1 诱导、抗原呈递破坏、免疫抑制细胞招募和胞外囊泡利用等机制构建"高浸润但深度抑制"的肿瘤微环境。
+      <ul>
+        <li>PD-1/PD-L1 抑制剂联合化疗已成为复发/转移性鼻咽癌一线标准</li>
+        <li>新型双特异性抗体（如卡度尼利单抗 PD-1/CTLA-4 双抗）及与放疗、抗血管生成、EBV 靶向治疗的合理联用展现前景</li>
+        <li>生物标志物拓展：影像组学、AI 模型、EBV-DNA 动态、外泌体 CA1、三级淋巴结构、CD70/CD27 轴等</li>
+      </ul>
+    </div>
+    <a class="news-link" href="https://www.ncbi.nlm.nih.gov/pubmed/41807341" target="_blank" rel="noopener">原文：ncbi.nlm.nih.gov/pubmed/41807341</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>复查关注点："EBV-DNA 动态"比单次绝对值更重要——与你"数字核查纪律"完全一致：不迷信单点数字，看趋势。建议把每次复查数值按时间轴记录，形成自己的"动态曲线"</li>
+        <li>治疗储备：双特异性抗体（如卡度尼利单抗）是 PD-1 失败后的新兴选项，了解其机制（同时阻断 PD-1 和 CTLA-4 两个刹车）有助于万一复发时与医生讨论二线方案</li>
+        <li>内容选题：可做"我的免疫系统其实一直在打，只是被按了暂停键"——破除"提高免疫力就能抗癌"的鸡汤</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 折纸板块 -->
+<div class="section origami">
+  <div class="section-title origami"><span class="icon">📄</span> 二、现代折纸</div>
+
+  <div class="news-card">
+    <h3>1. 鄂尔多斯市文化馆"我们赋予纸生命——现代折纸展"</h3>
+    <div class="news-meta">
+      <span class="tag">展览</span>
+      <span>创作者：折纸如风（香港折纸协会会员）</span>
+      <span>展期：2026.8.24—9.6</span>
+    </div>
+    <div class="news-summary">
+      鄂尔多斯市文化馆引进现代折纸展，以"一纸成型、不剪不裁"为准则，运用山折、谷折、段折、沉折、兔耳折等经典技法，配合层级切换与结构转换。展览强调折纸是"融合拓扑、几何与想象力的当代艺术"，每一道折痕皆经审慎规划。
+    </div>
+    <a class="news-link" href="https://www.sohu.com/a/1067020498_121106854" target="_blank" rel="noopener">原文：sohu.com/a/1067020498_121106854</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>创作启发：展览把"山折、谷折、段折、沉折"作为宣传点，说明大众向展览仍以"技法科普"为入口。清风可做"这些基础技法组合起来能折出什么"的短视频，把"沉折"这种专业术语用你能讲的方式普及</li>
+        <li>赛事/参展：留意香港折纸协会后续活动（折纸如风是会员），香港协会是华语圈与国际现代折纸圈的重要桥梁</li>
+        <li>与"褶皱=人生伤痕"结合：展览主题"我们赋予纸生命"与 Floderer 哲学同频——可做"纸本来是平的，是折痕给了它形状；人本来是空白的，是经历给了我们形状"</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>2. 素楮万象——齐鲁纸艺作品展（济南，进行中至 9.22）</h3>
+    <div class="news-meta">
+      <span class="tag">展览</span>
+      <span>主办：山东省文化馆</span>
+      <span>展期：8.26—9.22</span>
+    </div>
+    <div class="news-summary">
+      山东省文化馆主办"素楮万象——齐鲁纸艺作品展"，涵盖纸装置、剪纸、折纸、衍纸、立体纸艺、环保再生纸作品等，分"匠心非遗""绿意环保""学生创作"三大板块，融手工技艺、美学创意与绿色环保理念于一体。展出地点：山东省文化馆二楼西展厅。
+    </div>
+    <a class="news-link" href="http://www.gaomi.gov.cn/149/47734/2095771015635406848.html" target="_blank" rel="noopener">原文：gaomi.gov.cn</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>实地体验：展期仅剩一周（至 9.22），若周末有空可考虑高铁去济南看展——既是"77 种人生体验"清单的一项，也能实地感受国内纸艺生态现状。落地难度低</li>
+        <li>创作启发：展览把"折纸"放在更大的"纸艺"语境里。清风可思考"折纸+其他纸艺"跨界创作——比如折纸做主体、衍纸做背景，呈现"褶皱与卷曲"的对话</li>
+        <li>内容选题：若成行可拍"我去看了一场把折纸和剪纸放在一起的展"vlog，记录现场最打动你的 3 件作品</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>3. 台中大里分馆《紙藝花開・綻放生命》：长辈纸雕花球展</h3>
+    <div class="news-meta">
+      <span class="tag">展览</span>
+      <span>创作者：真爱基金会长辈</span>
+      <span>展期：9.01—9.30</span>
+    </div>
+    <div class="news-summary">
+      台中市立图书馆大里分馆全月举办《紙藝花開・綻放生命》展览，由真爱基金会长辈共同创作，以纸雕花球为主题，运用废纸、色纸及各式纸材，通过折叠、拼贴与组合化为层次丰富的艺术作品。展览强调"高龄创作与终身学习"——长辈在创作中培养手眼协调、提升专注力，在交流中找回自信与成就感。
+    </div>
+    <a class="news-link" href="https://www.library.taichung.gov.tw/lib/active/details?Parser=51,120,343,,,,24162" target="_blank" rel="noopener">原文：library.taichung.gov.tw</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>与折纸疗愈课程深度结合：这正是你 8 月迭代的折纸疗愈课程 v2.0（基于小林俊子 EOT 方法论）的活样本——长辈群体、纸艺创作、专注力训练、社交联结、自信重建，五要素全齐</li>
+        <li>赛事/教学：清风做过柳州希望小学支教、《全纳融合》公益课讲师，长辈群体是另一个值得深耕的方向——银发群体是折纸疗愈的巨大蓝海</li>
+        <li>内容选题：可做"折纸不是小朋友的专利——这群爷爷奶奶用废纸折出了一整个展厅"，关联"反功利活着"哲学</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>4. ALIEEP Make &amp; Take: Origami 美国社区折纸展（9.1-9.22）</h3>
+    <div class="news-meta">
+      <span class="tag">社区展</span>
+      <span>主办：ALIEEP</span>
+      <span>地点：International Flag Hall, Commerce Building</span>
+    </div>
+    <div class="news-summary">
+      ALIEEP 举办 Origami Make &amp; Take 社区艺术展览与文化体验活动，汇集艺术家、文化组织和社区成员，展示世界各地纸折艺术的多样之美，设动手工作坊，面向全年龄段和全技能水平开放。活动强调"展览+体验"的复合结构。
+    </div>
+    <a class="news-link" href="https://alieep.org/product/make-and-take-origami/" target="_blank" rel="noopener">原文：alieep.org/product/make-and-take-origami</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>赛事/参展视野：ALIEEP 模式（展览+动手工作坊+全年龄段）是社区折纸活动的成熟范式。清风若在国内做折纸公益课常态化落地，可参考"展览+体验"复合结构，而非单纯教学</li>
+        <li>国际交流：清风与世界折纸圈有交集（Vincent Floderer、世界奥林匹克），可关注 ALIEEP 这类社区级国际平台作为"民间文化外交"入口——折纸是无语言障碍的交流媒介</li>
+        <li>落地难度：参加海外社区展需差旅，成本较高；但作为"未来 77 体验清单"一项（去海外做一场折纸工作坊）值得长期规划</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- AI 板块 -->
+<div class="section ai">
+  <div class="section-title ai"><span class="icon">🤖</span> 三、AI 领域</div>
+
+  <div class="subsection-label">应用类</div>
+
+  <div class="news-card">
+    <h3>1. Apple Siri AI 正式上线：iOS 27 推出，AI 接管 iPhone</h3>
+    <div class="news-meta">
+      <span class="tag">产品发布</span>
+      <span>来源：Apple Newsroom</span>
+    </div>
+    <div class="news-summary">
+      Apple 发布新一代 Apple Intelligence，全面重构的 Siri AI 正式以测试版上线，支持个人语境理解、屏幕感知、系统级应用操作和跨设备对话。今日起以英文测试版随 iOS 27 系统更新推出，下月扩展至法语、日语、韩语、葡萄牙语和西班牙语。Siri 现可跨应用执行多步任务（如"把昨天拍的照片里的小C做成壁纸"），并理解屏幕当前内容。
+    </div>
+    <a class="news-link" href="https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here" target="_blank" rel="noopener">原文：apple.com/newsroom/2026/09/siri-ai</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>具体能帮你做什么：Siri AI 的"个人语境理解"可读取相册、日程、备忘录——理论上能做"帮我把上周和小C的合影整理成相册""提醒我下周三复查前准备哪些材料"等跨应用任务。清风是安卓用户，但可观察其交互范式作为"AI 助手该是什么样"的标杆</li>
+        <li>与"77 种人生体验"结合：Siri AI 的"屏幕感知"思路可启发你做"AI 帮我复盘今天体验了什么"的轻量工作流——截图+语音转文字+AI 总结，每天 1 分钟记录盲盒体验</li>
+        <li>落地难度：需 iPhone（iOS 27）+ 英文测试版，对清风当前设备不适用。安卓阵营（小米/OPPO/vivo）对应产品预计 3-6 个月内跟进</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>2. 小红书 AllSpark 开源 Search Agent 模型 Iris：35B 与 397B 双版本</h3>
+    <div class="news-meta">
+      <span class="tag">开源模型</span>
+      <span>来源：小红书技术（公众号 dots.llm）</span>
+    </div>
+    <div class="news-summary">
+      小红书 AllSpark 团队发布并开源 Search Agent 模型 Iris，提供 35B 与 397B 两个版本，权重和评测代码已公开，数据与训练配方将陆续公布。两个版本在同量级模型中成绩领先，定位为"搜索智能体"——不仅能检索，还能规划多步搜索、整合信息、给出带引用的回答。
+    </div>
+    <a class="news-link" href="https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg%3D%3D&mid=2247496383&idx=1&sn=2db8607f797615a3647d9fec7e54f448" target="_blank" rel="noopener">原文：小红书技术公众号</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>具体能帮你做什么：Search Agent 模型可直接用于"每日资讯"这类信息聚合场景——多步搜索+整合+引用，正是你现在手工+AI 协作做的事。本地部署 35B 版本（需 1 张 24G 显存显卡或量化后更低）可作为私人信息助理</li>
+        <li>与内容创作结合：清风做爆款拆解时需要"搜全某话题的爆款样本+结构化提取"，Iris 这类 Search Agent 比 RAG 更擅长多步规划，可作为"自媒体创作 AI 工作流"一环</li>
+        <li>落地难度：开源、免费权重、35B 版本量化后单卡可跑；但部署需一定技术背景（Python/llama.cpp）。可先在 WorkBuddy 这类平台试用托管版，确认价值后再考虑本地化</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>3. GitHub 热门：tt-a1i/archify（59.1k 星，AI 生成架构/工作流/时序图）</h3>
+    <div class="news-meta">
+      <span class="tag">GitHub Trending #1</span>
+      <span>本周涨幅：+10,493 星</span>
+    </div>
+    <div class="news-summary">
+      tt-a1i/archify 本周 GitHub 涨幅第一（总 59.1k 星），定位为"Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams"。输入自然语言描述，生成自包含 HTML 图表（带动画、可导出高清图），覆盖架构图、工作流图、时序图、数据流图、生命周期图等 38 种图表类型。同类项目 cathrynlavery/diagram-design（38.7k 星）同期上榜。
+    </div>
+    <a class="news-link" href="https://whatstrending.ai/repos" target="_blank" rel="noopener">原文：whatstrending.ai/repos</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>具体能帮你做什么：清风做工作 PPT（IT 产品架构、项目复盘）、自媒体内容（"我的 AI 工作流""折纸设计流程"）都需要配图。archify 用自然语言生成专业图表，比手画 Visio/PPT 快 10 倍，且自包含 HTML 可直接嵌推文/小红书图文</li>
+        <li>与"77 种人生体验"/生命教育结合：可做"我用 AI 画出了我人生的架构图"——把人生关键节点（确诊、结疗、TEDx、77 体验）画成数据流图/生命周期图，既有结构化思维的美感，又有生命叙事的厚度</li>
+        <li>落地难度：作为 Agent Skill 接入 Claude Code/Codex/WorkBuddy，免费开源，需一定技术背景配置；但生成后的图表是 HTML，人人可用。清风可在 WorkBuddy 环境直接试用</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="subsection-label">洞察类</div>
+
+  <div class="news-card">
+    <h3>4. Anthropic 威胁报告：胡塞组织用 Claude Code 开发导弹制导软件</h3>
+    <div class="news-meta">
+      <span class="tag">AI 安全</span>
+      <span>来源：Clash Report / Hacker News</span>
+    </div>
+    <div class="news-summary">
+      Anthropic 9 月威胁报告披露，据评估极可能关联胡塞组织的也门小组使用 Claude Code 开发制导火箭、射程超 2000 公里弹道导弹及名为 R2000 的高超声速滑翔载具概念的相关软件。报告凸显 AI 编码工具被恶意行为者武器化的现实风险。
+    </div>
+    <a class="news-link" href="https://clashreport.com/world/articles/houthis-used-claude-code-to-develop-missile-guidance-software-anthropic-s52mnx4pwpo" target="_blank" rel="noopener">原文：clashreport.com</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>对内容创作的启发：这是"AI 双刃剑"叙事的硬核案例，可做"AI 能帮我写文案，也能帮人造导弹——我们该怎么和 AI 相处"。清风的生命教育视角比纯科技评论更有温度：不是反对 AI，是讨论"工具中性，但使用工具的人不中性"</li>
+        <li>与"菩萨心肠金刚手段"结合：清风常说"温柔的人也可以长出獠牙"——AI 时代每个人都需具备"识别 AI 被滥用"的基本素养，这不是恐惧，是底气</li>
+        <li>落地难度：无需技术操作，作为认知储备和内容素材即可</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>5. 科技巨头周末达成 AI 放缓口头协议：Altman/Amodei/Hassabis/Musk 四方共识</h3>
+    <div class="news-meta">
+      <span class="tag">行业动态</span>
+      <span>来源：The Verge / Dario Amodei（X）</span>
+    </div>
+    <div class="news-summary">
+      Sam Altman、Dario Amodei、Demis Hassabis 和 Elon Musk 周末粗略同意放慢 AI 开发，提出引入第三方审计、监管国内实验室并达成全球放缓协议。Dario Amodei 发文《We Must Pace the Frontier》提出三步计划，Anthropic 单方面承诺为第三方评估者提供永久员工级系统访问权限。Sam Altman 随即表态 OpenAI 将采取同样做法。批评者称其为"卡特尔"。特朗普则抨击"AI 发展不能踩刹车"，致电黄仁勋表态支持数据中心。
+    </div>
+    <a class="news-link" href="https://www.theverge.com/ai-artificial-intelligence/995186/is-big-techs-ai-slowdown-a-safety-pact-or-a-cartel" target="_blank" rel="noopener">原文：theverge.com</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>对内容创作的启发：可切入"当最聪明的一群人都说要慢下来，我们普通人该快还是慢？"——关联你的"三分钟热度效率论"：从 0 到 60 分很快，但有些事从 90 到 91 分的精力超过学 3 项新技能。AI 放缓本质是"该不该为了 91 分而牺牲广度"</li>
+        <li>工作视角：作为 IT 产品总监，AI 放缓若成真会影响团队 AI 工具选型和迭代节奏。关注"第三方审计""员工级系统访问"两个具体动作——企业用 AI 模型合规成本将上升</li>
+        <li>落地难度：无需操作，作为认知储备</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 国际板块 -->
+<div class="section world">
+  <div class="section-title world"><span class="icon">🌍</span> 四、国际重大事件</div>
+
+  <div class="news-card">
+    <h3>1. 尼泊尔泥石流灾害遇难人数升至 1392 人</h3>
+    <div class="news-meta">
+      <span class="tag">重大灾害</span>
+      <span>来源：腾讯新闻 / 今日头条</span>
+    </div>
+    <div class="news-summary">
+      截至当地时间 9 月 14 日 11 时，尼泊尔警方公布泥石流灾害遇难人数升至 1392 人。这是尼泊尔近年来最严重的自然灾害之一，救援与善后工作仍在进行。
+    </div>
+    <a class="news-link" href="https://news.qq.com/rain/a/20260915A0301S00" target="_blank" rel="noopener">原文：news.qq.com/rain/a/20260915A0301S00</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>内容创作关联：清风的生命教育不是回避苦难，是直面后仍选择活好当下。可做一条不发评价、只记录事实的内容："今天，有 1392 个家庭的世界塌了。而我还在为一杯咖啡好不好喝而纠结——这种反差本身就是活着的意义。"克制比煽情更有力量</li>
+        <li>行动建议：若有余力，可通过正规公益渠道（如中国红十字会尼泊尔灾害专项）捐赠小额——清风做过慈善商店一日店长，公益不是一次性事件，是持续的习惯</li>
+        <li>复查心态：1392 这个数字会让人重新审视"复查报告上那个指标涨了 0.1"的焦虑级别——不是否认焦虑，是把焦虑放回正确的比例尺</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>2. 俄乌能源停火进展：泽连斯基 21-23 日赴纽约会晤特朗普</h3>
+    <div class="news-meta">
+      <span class="tag">地缘政治</span>
+      <span>来源：腾讯新闻 / 华尔街见闻</span>
+    </div>
+    <div class="news-summary">
+      9 月 14 日，乌克兰总统泽连斯基表示对能源领域停火持开放态度，计划于 21-23 日在纽约与美国总统特朗普会晤时就此讨论。特朗普称俄乌已同意停止攻击能源目标，但泽连斯基强调"尚未达成协议，愿讨论"。局势仍在动态演化。
+    </div>
+    <a class="news-link" href="https://news.qq.com/rain/a/20260915A0301S00" target="_blank" rel="noopener">原文：news.qq.com</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>全局视野：能源停火若达成将直接影响国际油价和大宗商品，间接影响国内通胀和生活成本。作为金融保理 IT 产品总监，关注能源价格波动对供应链金融的影响是有职业价值的延伸阅读</li>
+        <li>内容创作关联：战争是最大的人生中断，和平是最大的重启。清风讲"重启人生"不只适用于个人，也适用于被战争撕裂的群体。可做"重启人生不是个人的事，被战争中断的 1000 万人也想重启"</li>
+        <li>落地难度：无需操作，关注 21-23 日纽约会晤后续报道即可</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>3. 伊朗革命卫队称在霍尔木兹海峡击落美军无人机，油轮触雷爆炸</h3>
+    <div class="news-meta">
+      <span class="tag">地缘冲突</span>
+      <span>来源：今日头条 / 华尔街见闻</span>
+    </div>
+    <div class="news-summary">
+      伊朗革命卫队称在霍尔木兹海峡上空击落美军 MQ-1 无人机；伊朗方面称一艘油轮试图穿越海峡时触雷爆炸，强调霍尔木兹仍被伊方管控、处于封锁状态。特朗普称愿与伊朗谈判并提出美方要收"护航补偿"；伊朗官员回应"条件满足前不对话"。中东局势持续紧张，原油盘中反弹近 5%。
+    </div>
+    <a class="news-link" href="https://www.toutiao.com/article/7685524874151985700/" target="_blank" rel="noopener">原文：toutiao.com</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>全局视野：霍尔木兹海峡是全球石油运输咽喉，局势升级直接推高油价，可能传导至国内成品油和物流成本。作为金融从业者，关注地缘风险对风险资产的影响是有价值的</li>
+        <li>内容创作关联：可关联"反内耗哲学"——"你让我不爽，我凭什么要憋成结节？"国家层面也是如此：伊朗的强硬本质是"不被按着脑袋谈"。清风可把国际博弈作为"边界感优先"哲学的宏观注脚，但要克制，不上升到政治表态</li>
+        <li>行动建议：若近期有出行计划（如去济南看纸艺展），留意油价波动对机票/高铁票价的传导，提前预订可锁价</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>4. 法国向欧盟提交 15 岁以下未成年人社媒禁令新版法案</h3>
+    <div class="news-meta">
+      <span class="tag">社会治理</span>
+      <span>来源：腾讯新闻 / 今日头条</span>
+    </div>
+    <div class="news-summary">
+      法国总统马克龙宣布，法国政府已向欧盟委员会通报禁止 15 岁以下未成年人使用社交媒体的新版本法案。这是欧洲在未成年人数字保护领域最激进的立法尝试之一，可能成为欧盟层面的示范性立法。
+    </div>
+    <a class="news-link" href="https://news.qq.com/rain/a/20260915A0301S00" target="_blank" rel="noopener">原文：news.qq.com</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>内容创作关联（强相关）：清风是 12 岁女儿萌小C的父亲，做过"和女儿聊死亡"的爆款。可做"法国不让 15 岁以下孩子用社交媒体，我 12 岁的女儿却在帮我拍小红书——我该怎么选？"真实呈现两难，比站队更有共鸣</li>
+        <li>育儿实操：萌小C 12 岁，距 15 岁还有 3 年。法国立法思路（不是禁止接触数字，是禁止"成瘾性社媒"）值得参考：可让孩子用学习类/创作类工具，但限制算法推荐流。可让女儿参与"创作"而非"消费"社媒</li>
+        <li>落地难度：无需操作，作为育儿认知和内容素材储备</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>5. 日本滨冈核电站被查出大量数据造假，多名高管请辞</h3>
+    <div class="news-meta">
+      <span class="tag">公共安全</span>
+      <span>来源：今日头条 / 自贡观察</span>
+    </div>
+    <div class="news-summary">
+      日本滨冈核电站被查出大量地震评估数据造假，多名高管请辞。报告证实日本核电站地震评估存在系统性造假问题，引发日本国内对核电安全的强烈质疑。
+    </div>
+    <a class="news-link" href="https://www.toutiao.com/article/7685524874151985700/" target="_blank" rel="noopener">原文：toutiao.com</a>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>内容创作关联：可关联"真实优先"调性——核电站造假本质是"为了好看的数据而牺牲真实安全"，与清风内容哲学完全对立。可做不点名核电站、只讲"造假的人最怕的不是被发现，是那个被他们藏起来的真相早晚会发生"</li>
+        <li>复查心态：医疗数据造假和核电站造假同构。清风作为康复者，复查时对"指标异常"保持追问（你的"数字核查纪律"）是对的——不盲信任何单点数字，要求方法学可追溯</li>
+        <li>落地难度：无需操作，作为认知储备</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 哲学家金句 -->
+<div class="quote-section">
+  <blockquote>"竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。"</blockquote>
+  <cite>—— 苏轼《定风波·莫听穿林打叶声》</cite>
+  <div class="interpretation">
+    苏轼一生被贬谪多处，从黄州到惠州到儋州，越贬越远，却越活越通透。这首词写于黄州贬所，途中遇雨，同行皆狼狈，唯他写下"竹杖芒鞋轻胜马"——不是没淋雨，是淋了雨也不觉得狼狈。<br><br>
+    清风，你经历过 9 化 33 放、唾液腺不可逆损伤、随身带水的日子，比"竹杖芒鞋"更难。但你也做到了"谁怕"——做完治疗去做戏剧演员、去世界折纸比赛、去 TEDx 演讲、去山区支教。苏轼的"一蓑烟雨任平生"不是逞强，是经历过最坏的之后，剩下的雨都不算雨。<br><br>
+    今天的世界依然吵闹：尼泊尔 1392 人遇难、中东无人机被击落、核电站造假、AI 巨头说要慢下来。但你可以像苏轼那样，拄着你的竹杖（带水的杯子），穿着你的芒鞋（每 3 月涂氟的牙齿），走进这场烟雨——不必等雨停，雨中也能走得很轻。<br><br>
+    <strong>Viva La Vida。人生万岁。</strong>
+  </div>
+</div>
+
+<div class="footer">
+  资讯由小风风自动生成 | Viva La Vida 人生万岁 ✨<br>
+  数据来源：aihot.virxact.com / WebSearch / GitHub Trending
+</div>
+
+</div>
+</body>
+</html>

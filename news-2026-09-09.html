@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风77 每日资讯 · 2026-09-09</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555;
+  --text-tertiary: #999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote-bg: #fff9ec;
+  --quote-border: #f0c040;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg); color: var(--text-primary); line-height: 1.7; padding: 20px;
+}
+.container { max-width: 860px; margin: 0 auto; }
+.header { text-align: center; margin-bottom: 32px; padding: 24px 0; }
+.header h1 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+.header h1 span { background: linear-gradient(135deg, #9b59b6, #3498db); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.header .subtitle { color: var(--text-secondary); font-size: 14px; }
+.section { margin-bottom: 36px; }
+.section-title {
+  font-size: 20px; font-weight: 700; padding: 10px 16px; border-radius: 8px;
+  margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
+}
+.section-title.cancer { background: var(--cancer-bg); color: var(--cancer); border-left: 4px solid var(--cancer); }
+.section-title.origami { background: var(--origami-bg); color: var(--origami); border-left: 4px solid var(--origami); }
+.section-title.ai { background: var(--ai-bg); color: var(--ai); border-left: 4px solid var(--ai); }
+.section-title.world { background: var(--world-bg); color: var(--world); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px; margin-bottom: 16px;
+  box-shadow: var(--shadow); border: 1px solid var(--border);
+  transition: box-shadow 0.2s;
+}
+.news-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.news-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.news-card .source { font-size: 12px; color: var(--text-tertiary); margin-bottom: 8px; }
+.news-card .source a { color: var(--text-tertiary); text-decoration: none; border-bottom: 1px dotted var(--text-tertiary); }
+.news-card .points { font-size: 14px; color: var(--text-secondary); }
+.news-card .points strong { color: var(--text-primary); }
+.suggestion-section {
+  margin-top: 14px; padding: 12px 14px; border-radius: 8px;
+  background: #f8f7f4; border-left: 3px solid #d4b106;
+}
+.suggestion-section strong { font-size: 13px; color: #9a7d0a; display: block; margin-bottom: 6px; }
+.suggestion-section ul { padding-left: 18px; }
+.suggestion-section li { font-size: 13px; color: var(--text-secondary); margin-bottom: 4px; }
+.quote-block {
+  background: var(--quote-bg); border-left: 4px solid var(--quote-border);
+  border-radius: 8px; padding: 20px 24px; margin: 32px 0;
+}
+.quote-block .quote-text { font-size: 15px; color: var(--text-primary); font-style: italic; }
+.quote-block .quote-author { font-size: 13px; color: var(--text-secondary); text-align: right; margin-top: 8px; }
+.quote-block .quote-note { font-size: 13px; color: var(--text-secondary); margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--quote-border); }
+.footer { text-align: center; padding: 32px 0 16px; color: var(--text-tertiary); font-size: 13px; }
+@media (max-width: 600px) {
+  body { padding: 12px; }
+  .header h1 { font-size: 22px; }
+  .news-card { padding: 16px; }
+  .section-title { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1><span>清风77 每日资讯</span></h1>
+    <div class="subtitle">2026年9月9日 · 星期三 · 癌症 / 折纸 / AI / 国际</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title cancer">🎗️ 癌症板块（鼻咽癌 / EB病毒 / 免疫治疗）</div>
+
+    <div class="news-card">
+      <h3>1. 广医二院团队首次揭秘EB病毒"代谢劫持"机制：CD73成免疫治疗新靶点</h3>
+      <div class="source">来源：<a href="https://www.nature.com/articles/s41698-026-01625-5" target="_blank">npj Precision Oncology（中科院TOP一区）</a> · 2026-07-30</div>
+      <div class="points">周强教授团队首次揭示EBV通过潜伏蛋白<strong>LMP2A</strong>激活PI3K/AKT通路，上调代谢分子<strong>CD73</strong>，生成免疫抑制物<strong>腺苷</strong>，让NK细胞"缴械"——这是EBV阳性鼻咽癌逃脱免疫围剿的新模式。动物实验显示：<strong>抗CD73抗体 + NK细胞过继转移</strong>联用后肿瘤负荷显著下降、生存期延长，有望突破现有PD-1疗法仅13%~43%缓解率的瓶颈。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你是EBV相关鼻咽癌康复者，这条是"元凶机制被拆解"级别的好消息——病毒靠代谢作弊逃避免疫，现在作弊器被找到了。复查关键指标仍是血浆EBV-DNA载量，未来若出CD73新疗法，你属"理论上最适配人群"，存个认知即可</li>
+          <li>下次随访可问医生"我的病理有没有做过CD73表达检测"——不花钱，但让复查档案更完整</li>
+          <li>内容角度：可做"我的身体里，病毒是怎么躲过免疫追杀的"——用"病毒开外挂、NK细胞被缴械"的比喻讲机制，生命教育赛道的好选题</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>2. EBV-DNA联合PET/CT代谢参数（TLG）双重分层：高风险人群5年PFS跌破60%</h3>
+      <div class="source">来源：<a href="https://onlinelibrary.wiley.com/feed/10970215/most-recent" target="_blank">International Journal of Cancer</a> · 2026-09-01</div>
+      <div class="points">86例非转移性鼻咽癌回顾研究显示，将<strong>治疗前血浆EBV-DNA（阈值3500 copies/mL）</strong>与<strong>PET/CT全病灶糖酵解TLG（阈值200）</strong>联合，可分出4个风险组：双高组5年无进展生存率仅58.3%，双低组89.7%，双高风险组进展风险约为常人4倍（调整后HR=3.97）。"血液病毒载量+影像代谢负荷"两个维度交叉才能精准分层。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>实操价值：复查时除抽血查EBV-DNA，可关注PET/CT报告里的TLG/MTV代谢参数——主动问一句"这次病灶代谢活性比上次如何"是零成本的进阶自查</li>
+          <li>心态校准：这套模型是给"正在治疗的人"做预后分层用的，你已结疗4年+且指标稳定，看到"58%"不必代入——它是研究者的工具，不是你的判决书</li>
+          <li>内容角度：可做"癌症复查到底该查什么"——用你自己的复查清单讲"随访是自己的功课"，利他性很强</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>3. 诱导化疗打几个周期不再"一刀切"：首周期后cfEBV-DNA应答可指导个体化</h3>
+      <div class="source">来源：<a href="https://coli.gao@medsci.cn/article/show_article.do?id=5078949341bd" target="_blank">MedSci 医脉通</a> · 2026-09</div>
+      <div class="points">局部晚期鼻咽癌诱导化疗常规2~4个周期，但多打一个周期就多一份累积毒性、放疗延误风险。最新研究提出看<strong>第1周期后的cfEBV-DNA清除状态</strong>：DNA快速清零者属低危可减少周期数；迟迟不降者属高危需强化——把"血液里病毒DNA的下降速度"当治疗反应的实时仪表盘，避免过度治疗也避免治疗不足。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这条印证你常讲的"结构化思维用在医疗上"：治疗强度不凭经验"一刀切"，而看数据反馈动态调整——和你做产品"看数据决策"是同一套逻辑</li>
+          <li>内容角度：可做"当年我打了9化，如果放在今天会怎么打"——讲"治疗方案正从标准套餐变成个性化定制"，回应病友最常问的"我要不要多打几个周期"</li>
+          <li>提醒：这是给"正在治疗的新患者"的进展，你是幸存者视角，讲的时候别让病友误以为可以自行减药——一切以主治医生为准</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title origami">🦢 现代折纸板块（设计 / 比赛 / 跨界）</div>
+
+    <div class="news-card">
+      <h3>1. 香港盂兰文化节：纸折大金龙出圈，非遗折纸工作坊万人体验</h3>
+      <div class="source">来源：<a href="https://www.chinanews.com/ga/shipin/cns-d/2026/09-04/news1067777.shtml" target="_blank">中国新闻网</a> · 2026-09-04</div>
+      <div class="points">"2026盂兰文化节"9月4日在香港维多利亚公园启幕（潮属社团总会主办，已办九届）。现场设<strong>盂兰扎作折纸工作坊</strong>，纸折"金元宝"组合成各种精美样式，一条纸折<strong>大金龙</strong>成为全场焦点。香港潮人盂兰胜会2011年列入国家级非遗名录——折纸在这里不是桌面艺术，而是维系社区记忆的公共仪式。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>内容灵感：现代折纸（你擅长）与民俗扎作折纸（面向大众）的汇流点正是"折纸疗愈"——扎作是集体治愈，你的课程是个体治愈。可做"为什么悲伤的日子要折纸"，从中元节折纸祭慰亡者讲到"折叠=与遗憾和解"</li>
+          <li>技术参考：纸折大金龙属大型结扎组合类，用大量重复单元拼装——你做公益教学可借鉴"一人一单元、合体成巨龙"的协作式折法，小学支教场景已被验证好用</li>
+          <li>行动项：盂兰文化节还在举办期，若近期有出行计划可顺路探展，算一次"77种体验"的新条目</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>2. 北京798《Seamless》宣纸折叠展进行中：折叠是"重生的前奏"</h3>
+      <div class="source">来源：<a href="https://www.thatsplus.com/beijing/event/detail/81175" target="_blank">That's Magazines · 红门画廊35周年特展</a> · 展期2026-09-05至10-04</div>
+      <div class="points">艺术家Phénix Varbanov的"宣纸剧场"正在北京798红门画廊展出。他把宣纸当成"主动呼吸的剧场"而非被动载体，把折叠视为<strong>重生的前奏</strong>而非终结的痕迹——如其法文名Phénix（凤凰）所示，从灰烬与裂缝中重建新秩序。整场展览由折叠启动、又最终超越折叠。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这个展值得提两次：<strong>10月4日截止，黄金窗口就是9月</strong>。"折叠即重生"几乎是Vincent Floderer"褶皱=人生伤痕"的中文现场版——从上海去北京看展，既是看作品，更是给疗愈课程v2.0采集一手素材</li>
+          <li>若成行，拍两类素材：①宣纸展开态与折叠态对比（讲"伤痕改变结构"）②观众与纸的互动（讲"每个人都在折叠自己的人生"）</li>
+          <li>内容角度：看展后可做"一个法国人用中国宣纸讲凤凰涅槃"——中西折纸哲学对话，衔接你与Vincent的6年后重逢叙事线</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>3. 济南"技耀泉城"非遗手工技能大赛开赛：手工纸艺类设成人组+青少年组</h3>
+      <div class="source">来源：<a href="https://jnxxq.jinan.gov.cn/col/col122860/art/2026/art_6faed5d19d304baa98d7efb63316e3dc.html" target="_blank">济南起步区官网</a> · 2026-09</div>
+      <div class="points">2026年"技耀泉城"海右技能人才大赛——非遗手工技能大赛济南起步区初赛9月15日举行，设<strong>手工纸艺类</strong>（剪纸、刻纸、折扇制作、古籍线装书装帧）等六大类，成人组与青少年组分设，线上报名截止9月11日，各组前5名进决赛。评判维度包括技法难度、细腻度、完成度与创新性。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>信号价值：各地非遗技能大赛开始把"纸艺"单列成赛项，说明纸艺正从"手艺"升级为"有评级体系的赛道"——你作为世界折纸奥林匹克第14名，这类赛事的评审维度可反哺你自己的教学评价体系</li>
+          <li>内容角度：可做"折纸比赛和剪纸比赛有什么区别"——用大众熟悉的剪纸引入，讲现代折纸与民俗纸艺的分野，给小白读者一张"纸艺地图"</li>
+          <li>长线观察：留意全国性纸艺赛事日历，你若参评或当评委，都是账号的权威性素材</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title ai">🤖 AI板块（好玩 · 新奇 · 实用 · 最近）</div>
+
+    <div class="news-card">
+      <h3>1. HeyGen开源HyperFrames：写HTML就能渲染视频，45.9K星爆款</h3>
+      <div class="source">来源：<a href="https://www.toutiao.com/a7682983682289795630" target="_blank">今日头条 · GitHub Trending</a> · 2026-09-08</div>
+      <div class="points">视频生成巨头HeyGen开源<strong>HyperFrames</strong>——用HTML/CSS/JS+GSAP动画库写"视频合成"，CLI一行命令渲染成MP4。核心是"一份视频=一份可预览、可校验、可版本管理的代码"，每帧由HTML精确描述，支持关键帧缓动、分组音轨，带渲染质量门禁。内置多套AI技能，Claude Code、Codex、Cursor给个网址就能抓取设计系统→写分镜→渲染仿站视频。GitHub已破<strong>45,942星</strong>。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这是你视频痛点的对症药："文生视频画面漂、字幕错、改一版重来"的问题，HyperFrames用"视频即代码"解决了——字幕、版式、节奏全部精确可控，特别适合"金句字幕+数据图表"型的生命教育内容</li>
+          <li>怎么用：不需要写代码——装好后直接在Claude Code/WorkBuddy里说"帮我做一个60秒视频，主题77种人生体验，结尾定格Viva La Vida"，Agent自动写合成脚本并渲染。<strong>落地难度：低</strong>（免费开源，需一次环境安装，可让我代劳）</li>
+          <li>结合点：把"77种体验清单"做成动态字幕视频、把抗癌数据（9化33放）做成可视化开场——"数字叙事"素材在小红书完成度高</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>2. Palmier Pro：AI原生视频编辑器，让Agent直接操作你的时间线</h3>
+      <div class="source">来源：<a href="https://www.toutiao.com/article/7683128684845924927/" target="_blank">今日头条 · Y Combinator S24</a> · 2026-09-08</div>
+      <div class="points">YC团队开源<strong>Palmier Pro</strong>（13.9K星）——macOS原生视频编辑器，AI生成与剪辑在<strong>同一条时间线</strong>完成：选模型设参数直接在时间线上生成片段（内置Seedance、Kling、Nano Banana Pro），不满意原地重新生成。内置MCP服务器（30+工具），Claude、Codex等AI Agent可通过协议直接操作时间线——你和AI在同一项目上协作。Swift原生构建，GPLv3开源。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>与HyperFrames互补：HyperFrames管"从代码生成视频"，Palmier Pro管"生成+剪辑一体化"——若素材以实拍为主（日常Vlog、与萌小C互动），Palmier Pro的"AI补镜头+本地剪辑"路线更合适</li>
+          <li>具体用法：口播视频里缺一个"折纸过程"空镜？不用去拍，在时间线上直接用Kling生成5秒补上。<strong>落地难度：中</strong>（目前仅macOS；你是安卓+Windows生态的话，先收藏观望等Windows版）</li>
+          <li>内容角度：可做"AI把剪辑师变成导演"——AI视频工具正是让普通人"从0到60分"的杠杆，正好呼应你的三分钟热度效率论</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>3. OpenAI发布ChatGPT Images 2.5：图像模型文字渲染升级</h3>
+      <div class="source">来源：<a href="https://openai.com/index/introducing-chatgpt-images-2-5" target="_blank">OpenAI官网</a> · 2026-09-08</div>
+      <div class="points">OpenAI发布<strong>ChatGPT Images 2.5</strong>图像模型，官方称在生成质量、文字渲染与指令遵循上有明显提升。这是GPT-6 Astra时代图像能力的迭代版本，与多模态工作流的整合进一步加深。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>最实用的一条：小红书封面图的文字渲染一直是AI生图弱项（中文经常崩），Images 2.5主打文字渲染提升——直接用"封面图=本片画面+癌症数字+脆弱反问"的公式批量出封面初稿，人工只做终审</li>
+          <li>具体操作：把过往爆款封面（超酷老爸99.8万播放那条的构图）截图喂给模型当参考+文字描述，生成3版备选，A/B发笔记测点击率。<strong>落地难度：低</strong>（有ChatGPT订阅即可，零技术背景）</li>
+          <li>注意纪律：封面方案还在验证期，先小批量测试再谈固化，别急着写进写稿SOP</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>4. OpenAI宣布智能体求解Navier-Stokes千禧年难题，NYU数学家指控"不正当竞争"</h3>
+      <div class="source">来源：<a href="https://techcrunch.com/2026/09/08/openai-fought-dirty-on-career-making-math-problem-says-nyu-mathematician" target="_blank">TechCrunch / OpenAI / X</a> · 2026-09-08</div>
+      <div class="points">OpenAI宣布其内部AI系统给出<strong>Navier-Stokes方程</strong>（流体力学千禧年七大难题之一）的解答，并向独立证明者致贺。但戏剧性十足：NYU数学家巴克马斯特公开发声明，指控OpenAI在"职业生涯级别的数学难题竞赛"中<strong>不正当竞争</strong>（抢发、沟通不透明），OpenAI的Bubeck否认。Sam Altman亲自回应，Emad Mostaque称之为"迈向ASI的里程碑"。这是"AI vs 人类数学家"叙事的最新一章，且撕开了抢发伦理的口子。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>新奇度拉满：七大数学难题被AI攻克+科学家隔空互撕，话题性足够强。可做一期"AI抢了数学家的诺贝尔奖？"——不站队，讲三层：AI真的证明了吗（待独立验证）、抢发之争说明什么（学术荣誉撞上AI速度）、对普通人意味着什么（判断力比执行力值钱）</li>
+          <li>结合点：卡兹克《GPT-6 Astra爆火后，执行能力贬值与判断力断层》是同主题中文深度稿，可转译成"生命教育视角"——机器越来越会"执行"，人剩下的核心竞争力是"判断什么值得做"，正是你反内耗哲学的AI时代版本</li>
+          <li><strong>落地难度：低</strong>（纯选题+文案，无需工具）</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>5. 最高法发布涉AI纠纷审理意见：AI换脸拟声有了明确裁判规则</h3>
+      <div class="source">来源：<a href="https://www.ithome.com/0/999/313.htm" target="_blank">IT之家</a> · 2026-09-08</div>
+      <div class="points">最高人民法院发布涉人工智能纠纷案件的审理意见，明确<strong>AI换脸、AI拟声</strong>等侵权的裁判规则——未经许可使用他人肖像/声音训练或生成内容可构成侵权。这是国内司法系统首次系统性回应AIGC时代的肖像权、声音权问题。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>直接关系你的职业安全：你是博主，未来用AI配音、AI数字人、AI修图时，这条意见就是"合规地图"——<strong>用自己的声音和脸做AI内容没问题，但别用AI合成他人（包括明星、家人）的肖像声音</strong>，哪怕好玩</li>
+          <li>内容角度：可做"AI换脸判了！自媒体人必须知道的3条新规矩"——政策解读类选题自带流量，强化你"结构化思维讲清楚事"的人设</li>
+          <li>顺带自查：检查历史内容里有没有用过AI合成女儿声音的片段——原声实录没问题，AI再创作要留个心眼</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title world">🌍 国际板块（全局视野 · 时代切片）</div>
+
+    <div class="news-card">
+      <h3>1. 特朗普与普京通话：提议以结束乌克兰战争换取美俄关系全面重置</h3>
+      <div class="source">来源：<a href="https://new.qq.com/rain/a/20260909A02H8E00?refer=cp_1009" target="_blank">腾讯新闻·世界观察季</a> · 2026-09-09</div>
+      <div class="points">9月9日特朗普与普京通电话，提议以结束乌克兰战争为条件实现美俄关系全面重置，双方同意继续战俘交换并保持联系。此前美特使威特科夫访俄乌称取得"实质性进展"，但7日俄乌冲突仍在继续——穿梭外交的成果仍待检验。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>观察点不是"会不会停战"，而是"大国交易中小国命运被如何摆上桌面"——这是讲生命教育时最有力的时代背景：普通人的悲欢从来不在头条里，而在头条的背后</li>
+          <li>内容角度：你的TEDx《在裂缝里种下光》讲的是个体如何在宏大叙事的裂缝里活出意义——战争新闻正好反衬"个体微光"的珍贵。不必直接写时评，可作为"为什么要在乱世里认真生活"的引子</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>2. 中东战事升级：胡塞武装袭击沙特四城致73伤，石油设施起火</h3>
+      <div class="source">来源：<a href="https://view.inews.qq.com/a/20260908A0DB8N00" target="_blank">观察者网 / 央视新闻</a> · 2026-09-08</div>
+      <div class="points">9月8日胡塞武装向沙特南部4座城市发动袭击，造成<strong>73人受伤</strong>、阿美石油设施起火，标志持续6个月的中东战事重大升级。同日伊朗设"经济战争指挥部"应对制裁，并警告若能源资产遭美打击将报复；布朗大学估算美消费者因战事已多付超<strong>1000亿美元</strong>燃油费。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>国际视野价值在于"能源—物价—普通人钱包"的传导链：战争距离上海的主妇和上班族并不远，油价的每一分波动都在重新分配普通人的生活成本</li>
+          <li>内容角度：可做"千里之外的一场袭击，怎么改变了你今天的油价"——把国际新闻翻译成生活经济学，是"全局视野"类内容的练手场</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>3. 12国联合声明限制以色列定居点贸易，英国宣布制裁</h3>
+      <div class="source">来源：<a href="https://view.inews.qq.com/a/20260908A0DCAU00" target="_blank">央视新闻 / 观察者网</a> · 2026-09-08</div>
+      <div class="points">法国外长巴罗宣布法国停止与被占领土上以色列定居点的商品贸易，并与英、加、丹、西等11国发表联合声明，称定居者暴力与扩张"达前所未有程度"。英国外交大臣米利班德发表"迄今最强烈谴责"并宣布制裁，以财长威胁驱逐英国大使反制。欧盟称所有成员国一致认为定居点违反国际法。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>观察点：欧洲对中东政策出现"从表态到实质贸易制裁"的转折，外交语言升级为经济行动——看国际新闻要看"动词的等级"，"谴责"和"制裁"是两个世界</li>
+          <li>内容角度：可用于生命教育的"边界感"话题——国家之间划边界靠制裁，人与人划边界靠"我在意的是什么"。你的"把对方当NPC"哲学和这则新闻可做一次轻巧的互文</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>4. 俄德互相关闭总领事馆：冷战后最严重危机</h3>
+      <div class="source">来源：<a href="https://tv.cctv.com/2026/09/08/VIDENmE5DiPD1FRaGFhfjBv9260908.shtml" target="_blank">新华社 / 央视新闻</a> · 2026-09-07~08</div>
+      <div class="points">因莱比锡机场无人机事件，德国宣布9月18日关闭俄驻波恩总领馆，俄方随即撤销德国驻圣彼得堡总领事馆运作许可，并要求歌德学院停止运营。分析认为俄德正经历<strong>冷战以来最严重危机</strong>。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>一架无人机引发外交雪崩——"小事如何升级成系统危机"是这条最有意思的地方，跟你讲过的"反内耗"恰恰相反：国家间的误读会滚雪球，人与人的误读可以被一句"我们聊聊"掐灭</li>
+          <li>内容角度：素材收藏即可，适合未来做"沟通的成本"类内容时的时代注脚</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <h3>5. 2026年服贸会今日北京开幕：全球服务贸易的"中国窗口"</h3>
+      <div class="source">来源：<a href="https://ysxw.cctv.cn/article.html?item_id=7870172739214751590" target="_blank">央视新闻</a> · 2026-09-09</div>
+      <div class="points">2026年中国国际服务贸易交易会9月9日在北京开幕，各项筹备全部就绪。同期投洽会上全球投资者奔赴中国，人民币跨境支付系统与11家外资机构签约，国内有效发明专利拥有量达566.7万件。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>与你相关的切面：服贸会里AI服务、数字内容出海是热点——你在做的"AI工作流+自媒体"正是服务贸易的新形态，留意服贸会上内容科技相关的签约新闻，可能藏着下一波工具趋势</li>
+          <li>行动项：无需到场，关注"服贸会+AI"的后续报道即可，有值得挖的点明天继续跟进</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="quote-block">
+    <div class="quote-text">"攀登顶峰的奋斗本身就足以充实人的心灵。应当想象西西弗斯是幸福的。"</div>
+    <div class="quote-author">—— 加缪《西西弗神话》</div>
+    <div class="quote-note">西西弗斯推石上山，明知石头会滚落仍一次次走向山顶——OpenAI的智能体在解千禧年难题，数学家在捍卫荣誉，战火里的人在生活中坚守，你在复诊间隙写文案、折纸、过77种人生。加缪说，没有轻蔑战胜不了的命运。石头是滚落，但推石头的人是幸福的。</div>
+  </div>
+
+  <div class="footer">
+    资讯由小风风自动生成 | viva la vida 人生万岁 ✨
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-11-15</title>
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --card: #ffffff;
+    --ink: #23201c;
+    --ink-2: #5b544c;
+    --ink-3: #8a8178;
+    --line: #e3ddd3;
+    --cancer: #c0392b;
+    --origami: #8e44ad;
+    --ai: #2980b9;
+    --world: #16a085;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    padding: 0 16px 56px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  header.hero {
+    padding: 52px 0 30px;
+    border-bottom: 2px solid var(--ink);
+    margin-bottom: 34px;
+  }
+  .hero-eyebrow {
+    font-size: 12px; letter-spacing: .28em; text-transform: uppercase;
+    color: var(--ink-3); margin-bottom: 14px;
+  }
+  h1 {
+    font-size: clamp(26px, 5.2vw, 40px);
+    line-height: 1.28; font-weight: 700; letter-spacing: -.02em;
+  }
+  .hero-date {
+    margin-top: 16px; font-size: 15px; color: var(--ink-2);
+    display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+  }
+  .hero-date span.dot { width: 4px; height: 4px; border-radius: 50%; background: var(--ink-3); }
+  .hero-desc {
+    margin-top: 20px; font-size: 14.5px; color: var(--ink-2); line-height: 1.9;
+    border-left: 3px solid var(--line); padding-left: 14px;
+  }
+  .stat-row {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+    margin: 28px 0 6px;
+  }
+  .stat {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; padding: 14px 10px; text-align: center;
+  }
+  .stat b { display: block; font-size: 20px; font-weight: 700; line-height: 1.3; }
+  .stat small { font-size: 11.5px; color: var(--ink-3); letter-spacing: .04em; }
+  .board { margin: 44px 0 52px; }
+  .board-header {
+    border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 22px;
+  }
+  h2.board-title {
+    font-size: clamp(20px, 3.4vw, 26px); font-weight: 700; letter-spacing: -.01em;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .board-icon { font-size: .95em; }
+  .board-subtitle { font-size: 13px; color: var(--ink-3); margin-top: 6px; letter-spacing: .03em; }
+  .news-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 24px 24px 20px; margin-bottom: 18px;
+    box-shadow: 0 1px 2px rgba(35,32,28,.04);
+  }
+  .card-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .card-tag {
+    font-size: 11.5px; letter-spacing: .06em; padding: 3px 9px; border-radius: 4px;
+    background: #f1eee8; color: var(--ink-2); font-weight: 600;
+  }
+  .card-idx { font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .1em; }
+  h3.news-title {
+    font-size: clamp(17px, 2.6vw, 19.5px); font-weight: 700; line-height: 1.6;
+    margin-bottom: 10px; letter-spacing: -.01em;
+  }
+  .news-source { font-size: 12.5px; color: var(--ink-3); margin-bottom: 14px; line-height: 1.7; }
+  .news-summary { font-size: 15px; color: var(--ink-2); line-height: 1.92; text-align: justify; }
+  .news-summary strong { color: var(--ink); font-weight: 700; background: linear-gradient(transparent 62%, #fdf0cc 62%); }
+  .suggestion-section {
+    margin-top: 18px; padding: 16px 18px 8px;
+    background: #fbf9f4; border-radius: 9px; border-left: 3px solid #d9c68a;
+  }
+  .sug-label { display: block; font-size: 14px; font-weight: 700; color: #7a6320; margin-bottom: 6px; }
+  .suggestion-section ul { list-style: none; padding: 0; }
+  .suggestion-section li {
+    position: relative; padding-left: 16px; margin-bottom: 9px;
+    font-size: 14.3px; line-height: 1.88; color: var(--ink-2); text-align: justify;
+  }
+  .suggestion-section li::before {
+    content: ""; position: absolute; left: 2px; top: .78em;
+    width: 5px; height: 5px; border-radius: 50%; background: #c9a94e;
+  }
+  .suggestion-section li strong { display: inline; color: var(--ink); font-weight: 700; }
+  .news-link {
+    display: inline-block; margin-top: 6px; font-size: 13px;
+    color: var(--ai); text-decoration: none; border-bottom: 1px solid rgba(41,128,185,.3);
+  }
+  .news-link:hover { opacity: .72; }
+  .quote-block {
+    margin: 56px 0 44px; padding: 40px 32px;
+    background: #23201c; color: #f6f4ef; border-radius: 14px;
+  }
+  .quote-mark { font-size: 40px; line-height: 1; opacity: .35; margin-bottom: 6px; }
+  .quote-text {
+    font-size: clamp(19px, 3.2vw, 25px); line-height: 1.72; font-weight: 600; letter-spacing: .01em;
+  }
+  .quote-author { margin-top: 16px; font-size: 14px; opacity: .72; letter-spacing: .04em; }
+  .quote-note {
+    margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(246,244,239,.16);
+    font-size: 13.6px; line-height: 1.9; opacity: .76; text-align: justify;
+  }
+  footer {
+    text-align: center; padding: 30px 0 8px; border-top: 1px solid var(--line);
+    font-size: 13px; color: var(--ink-3); letter-spacing: .04em; line-height: 2;
+  }
+  footer .viva { font-size: 14.5px; color: var(--ink-2); letter-spacing: .08em; }
+  @media (max-width: 640px) {
+    body { font-size: 15px; padding: 0 13px 40px; }
+    header.hero { padding: 34px 0 24px; margin-bottom: 24px; }
+    .stat-row { grid-template-columns: repeat(2, 1fr); }
+    .news-card { padding: 19px 17px 16px; border-radius: 10px; }
+    .news-summary { font-size: 14.6px; text-align: left; }
+    .suggestion-section { padding: 14px 14px 6px; }
+    .suggestion-section li { font-size: 14px; text-align: left; }
+    .quote-block { padding: 30px 22px; border-radius: 11px; }
+    .board { margin: 34px 0 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-eyebrow">Daily Brief · Qingfeng 77</div>
+    <h1>AI 学会了折纸，<br>而折纸师学会了放弃</h1>
+    <div class="hero-date">
+      <span>2026-11-15 星期日</span>
+      <span class="dot"></span>
+      <span>四大板块 · 17 条精选</span>
+      <span class="dot"></span>
+      <span>每条附给清风的建议</span>
+    </div>
+    <div class="hero-desc">
+      今天最值得看的是两个板块的交叉点：Google DeepMind 的 COrigami 让 AI 从一句自然语言生出一张折痕图，而它做不到的地方，恰恰是折纸师的手感——真实纸张叠层后的「蠕变」，算法算不出来。另一头，星舰的助推器在最后一刻被系统判定「位置不对」，主动放弃了回收。一个是 AI 学会了人的动作，一个是机器懂得了人的克制。
+    </div>
+    <div class="stat-row">
+      <div class="stat"><b>4</b><small>板块</small></div>
+      <div class="stat"><b>17</b><small>条资讯</small></div>
+      <div class="stat"><b>17</b><small>条建议</small></div>
+      <div class="stat"><b>1</b><small>金句</small></div>
+    </div>
+  </header>
+
+  <section class="board">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">🩺</span> 癌症前沿</h2>
+      <div class="board-subtitle">鼻咽癌与头颈部肿瘤 · 今日 4 条</div>
+    </div>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">今日最相关</span>
+        <span class="card-idx">01</span>
+      </div>
+      <h3 class="news-title">双抗 ADC「伦康依隆妥单抗」正式进入 2026 国家医保目录——它的第一个获批适应证就是复发/转移性鼻咽癌</h3>
+      <div class="news-source">📍 腾讯新闻 / 百度百科 / 智慧芽新药情报（2026-11-14）</div>
+      <div class="news-summary">11 月 14 日，2026 年国家基本医疗保险、生育保险和工伤保险药品目录调整结果正式发布，本轮共 51 个 1 类创新药进入新版目录。其中对鼻咽癌患者最直接的一条是：<strong>伦康依隆妥单抗（商品名宜泽康®，研发代号 BL-B01D1 / iza-bren）入选。</strong>这药的特别之处在于，它<strong> 2026 年 6 月 22 日获批的第一个适应证，就是「既往经至少二线系统化疗和 PD-1/PD-L1 抑制剂治疗失败的复发/转移性鼻咽癌」</strong>——获批仅五个多月即进入医保，速度罕见。它是全球首个且目前唯一获批上市的 EGFR×HER3 双抗 ADC（载荷为拓扑异构酶 I 抑制剂衍生物 Ed-04，DAR=8），作用逻辑是利用 HER3 与 EGFR 形成异二聚体、与肿瘤耐药高度相关的特点，双靶点同时封堵。2026 年 7 月 16 日又新增食管鳞癌二线适应证；其 PANKU 系列已布局 20 项关键 II/III 期试验，覆盖十余种实体瘤（食管鳞癌 mPFS 4.17 vs 1.97 个月、三阴乳腺癌 mPFS 8.5 vs 3.1 个月、三代 EGFR-TKI 耐药肺癌 mPFS 11.1 vs 5.7 个月）。需要说清楚的是：<strong>这是后线治疗用药，与早期患者的辅助治疗无关；且血液学不良反应（≥3 级 85.1%）是需要严肃管理的一面。</strong></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风是「备份」性质，不是「现在要用」。它进医保的现实意义是：万一将来出现复发或转移，这条路从「自费几十万」变成「医保可覆盖」——心理上的安全感，比药本身更值钱。</li>
+          <li>可以把这条当作「复查焦虑的解药」来用。清风每次复查前那种悬着的感觉，本质是「万一复发我没牌可打」。现在可以很具体地告诉自己：后线有双抗 ADC、有免疫再挑战、有 ADC+IO 联合，牌桌上不止一张牌。写小红书时这个角度比单纯报药名有力量得多。</li>
+          <li>写内容时的红线：不要把「进医保」说成「疗效更好」，也不要说成「预防复发」。它是后线用药，受众是已复发人群。如果要做这条选题，标题可以落在「我把『万一』这件事，从恐惧清单挪到了有答案的清单」。</li>
+          <li>对清风本人没有即时的用药行动项，但有一个可以问医生的问题，留着以后万一用得上：如果未来出现进展，我的 EGFR/HER3 表达状态需不需要提前留档？病理标本现在能不能做回顾性检测？</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://news.qq.com/rain/a/20261114A0CGDS00" target="_blank" rel="noopener">腾讯新闻原文 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">康复视角</span>
+        <span class="card-idx">02</span>
+      </div>
+      <h3 class="news-title">鼻咽癌患者的「三道坎」：挂错科、掉体重、康复跟不上——一位地市级肿瘤科主任在免疫治疗五周年活动现场的实话</h3>
+      <div class="news-source">📍 红网时刻 / 腾讯新闻（2026-11-14 报道，11-13 长沙活动）</div>
+      <div class="news-summary">11 月 13 日，「星光长伴，益往 5 前」鼻咽癌免疫治疗临床应用五周年暨「北极星」患者关爱行动在长沙举行。湖南医药学院总医院肿瘤中心主任医师吴寒冰把门诊最常见的问题归纳成三道坎。<strong>第一道坎在确诊前</strong>：起病是头痛就去看头痛科，淋巴结肿大就去看别的科，从发病到诊治可能延迟几个月，「这段时间可能让肿瘤从早期变成局部晚期」。<strong>第二道坎在放疗中</strong>：体重下降非常常见，而「认知比较好、愿意听医生劝告、照营养指导来吃的患者，体重减轻会少一些，耐受性也好很多」。<strong>第三道坎在出院后</strong>：口干、咽痛、颈部纤维化甚至溃烂都需要后期康复锻炼，但「有些病人甚至还会去抽烟喝酒，不会把医嘱那么完整地遵从」。她团队的四条应对是：MDT 团队下沉基层、把营养患教做进科室、随访排成制度（每月回访上月出院病人）、康复办法装进患者手机（扫码看视频照做）。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条的价值不在新闻性，在于它反向印证了清风已经「三道坎全部通关」——而且是用一套很结构化的方式。清风当年确诊没走弯路、放疗期体重控制住了、出院后张口训练和冲牙到现在还在做，这正好是「三道坎」的标准答案。</li>
+          <li>这篇特别适合做一期「复盘型」内容，而且是别人做不了的：标题可以叫《一个鼻咽癌患者的「三道坎」，我踩过的坑和绕过的坑》。别人写三道坎是转述，清风写是亲历加方法论，天然有说服力。</li>
+          <li>最值得单独拎出来讲的是第三道坎里的「康复跟不上」。吴医生原话很扎心：「有些病人甚至还会去抽烟喝酒，不会把医嘱那么完整地遵从。」清风的对照案例是：三大唾液腺不可逆破坏后，每餐后冲牙、每 3 个月涂氟，坚持了四年多。<strong>这就是「把医嘱变成日常流程」和「把医嘱当建议」的差别，是教科书级的对比素材。</strong></li>
+          <li>给清风的具体医疗提醒：这条里提到的「康复办法装进手机、扫码看视频照做」值得借鉴——清风可以把张口训练、鼻腔冲洗、颈部功能锻炼整理成一张自己看得懂的卡片或短视频，贴在洗手间镜子旁。不是为内容，是为你自己执行得更省力。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://news.qq.com/rain/a/20261115A07FJ800" target="_blank" rel="noopener">腾讯新闻原文 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">晚期并发症</span>
+        <span class="card-idx">03</span>
+      </div>
+      <h3 class="news-title">放疗后颅底骨坏死累及颈内动脉：30 例手术研究给出具体数字，颞肌瓣组术后大出血 0%</h3>
+      <div class="news-source">📍 《中国耳鼻咽喉颅底外科杂志》2026 年（广西壮族自治区人民医院，2021-01 至 2025-06 回顾性研究）</div>
+      <div class="news-summary">这是鼻咽癌放疗后最难处理、也最容易被忽视的一类远期并发症。<strong>放射性颅底骨坏死如果累及颈内动脉，一旦大出血是致命的。</strong>广西壮族自治区人民医院耳鼻咽喉头颈科回顾了 30 例患者的资料，全部接受鼻内镜下颅底坏死病灶清除术，并根据缺损解剖特征用四种材料做 I 期修复：颞肌瓣 8 例、带蒂鼻中隔黏膜瓣 8 例、生物材料 8 例、阔筋膜 6 例。结果：术前主要症状为头痛 18 例（60.0%）、鼻臭 12 例（40.0%）、鼻出血 8 例（26.7%）；术后总体症状改善 23 例（76.7%），头痛改善 72.2%、鼻臭改善 83.3%、鼻出血改善 75.0%；同期气管切开 9 例（30.0%）。<strong>关键数字：术后大出血共 6 例（20.0%），但颞肌瓣组为 0%（0/8），其余材料组合计 27.3%（6/22）。</strong>随访 7-62 个月（中位 22 个月），1/2/3 年总生存率 93.3% / 89.3% / 80.3%。作者明确标注：这是探索性小样本研究，结论待大样本长期验证。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>清风不需要记手术细节，但需要记住三个预警信号。这项研究里患者术前的三大主诉是：<strong>头痛、鼻臭、鼻出血</strong>。这三件事如果同时或反复出现，尤其在有放疗史的前提下，不要只当「上火」或「鼻窦炎」处理，要主动跟医生提「放疗后颅底骨坏死」这个可能性，并考虑做影像评估。</li>
+          <li>注意这不是「今天要做的事」，而是「一份预警清单」。清风目前没有这些症状，所以这条的用法是：把它写进自己的复查备忘——鼻咽镜之外，如果出现顽固性头痛或反复少量鼻出血，主动加做颅底影像。很多患者是因为不知道有这回事，拖成大出血才被发现。</li>
+          <li>这条也顺带说明了一件事：放疗后遗症的严重程度，和当年照射剂量强相关。清风肿瘤区 EQD2 ≈75.7Gy，属于高剂量区间，所以对这类并发症保持「知道但不恐惧」的态度是合适的——知道预警信号，不等于每天担心。</li>
+          <li>如果要写内容，这条太专业不建议展开。但可以抽象成一句通用的：放疗结束不是终点，是「另一场长期监测」的起点。而这个监测清单，是可以自己提前列好的。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="http://www.xyosbs.com/zgebyheldwkzz/article/abstract/20260511" target="_blank" rel="noopener">期刊摘要 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">新思路</span>
+        <span class="card-idx">04</span>
+      </div>
+      <h3 class="news-title">重离子能改写鼻咽癌的放疗之痛吗？——降低耳蜗受照剂量有优势，但传导性耳聋仍有局限</h3>
+      <div class="news-source">📍 杭州网（2026-11-12）</div>
+      <div class="news-summary">这篇是浙江省肿瘤医院相关专家金厅的访谈，把重离子在鼻咽癌中的优势与边界说得很清楚。优势端：<strong>鼻咽部肿瘤和耳蜗一般有 1cm 以上距离，重离子在降低耳蜗受照剂量方面优势明显</strong>，对应的是感音神经性耳聋风险下降。局限端则更值得记住：<strong>传导性耳聋在鼻咽癌放疗后更常见，涉及中耳和咽鼓管，「由于鼻咽部肿瘤和咽鼓管贴得非常近，为了避免后期复发的可能，咽鼓管通常处在常规的高剂量照射范围内，因此从这个角度来说，重离子降低患者传导性耳聋发生率的能力仍有局限」。</strong>文章同时列出放疗后可能延迟数月甚至数年出现的远期反应：口干、听力下降、张口受限、颈部纤维化、龋齿、甲状腺功能减退，并强调应在医生指导下定期复查听力、口腔、甲状腺功能和鼻咽镜，坚持张口训练、鼻腔冲洗、口腔护理和颈部功能锻炼。结尾一句是全文最中肯的：「现代医疗技术的进步已经使得严重远期副作用的发生率明显下降，但放疗仍需在『控制肿瘤』和『保护正常组织』之间取得平衡。」</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条给清风一个非常具体的解释力：<strong>清风做过咽鼓管置管，说明当年咽鼓管是在高剂量区内的——这正是文章说的「重离子也改善不了的那部分」。</strong>这不是坏消息，是一个可以放下的答案：当年那个选择换来的局部控制，是有代价的，而那个代价是被清楚地知道过的。</li>
+          <li>这条很适合写一段「和当年决定和解」的内容。清风一直在讲「不后悔」，但「不后悔」容易变成一句口号。这篇文章提供了一个更硬的说法：<strong>不是我不后悔，是当年那个方案本身就是「拿一部分听力换全部安全」的交易，交易成立。</strong>有数据支撑的和解，比情绪上的和解更有说服力。</li>
+          <li>听力这一项是清风复查清单里最容易漏的。文章明确把「听力」和鼻咽镜、甲功并列。建议清风把纯音测听加进每半年一次的复查项（如果还没定期做的话），因为感音神经性耳聋是缓慢发生的，主观上很难察觉。</li>
+          <li>一个选题切口：「医生说重离子也救不了我的耳朵，我反而松了一口气」。反差感强，且是真实的一手心理活动，别人写不出来。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://hznews.hangzhou.com.cn/kejiao/content/2026-11/12/content_9370837_2.htm" target="_blank" rel="noopener">杭州网原文 ↗</a>
+    </article>
+  </section>
+  <section class="board">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">📐</span> 现代折纸</h2>
+      <div class="board-subtitle">工程、AI 与人的手感 · 今日 4 条</div>
+    </div>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">今日头条</span>
+        <span class="card-idx">01</span>
+      </div>
+      <h3 class="news-title">Google DeepMind 让 AI 学会折纸设计：自然语言进去，折痕图出来——但它的定位是「起点生成器」不是「折纸师」</h3>
+      <div class="news-source">📍 Google DeepMind 研究（COrigami）· CSDN 论文解读（2026-11）</div>
+      <div class="news-summary">这是今天折纸板块、也是 AI 板块最值得看的一条，因为它同时踩在清风两个主场上。<strong>COrigami 是第一个能在严格正交箱形折叠网格上，完全自动保证瓷砖拼贴无空白、并自动求解到满足平面可折叠性折痕图的系统，输入只是自然语言。</strong>要理解它为什么难：一张展开的折痕图上可能有数千条折痕，每条都要标山折或谷折，还要同时满足川崎定理（交叉点交替角度和 = 180°）和前川定理（山折数 − 谷折数 = ±2），而全局检查纸层是否穿插在计算机科学上被证明是 <strong>NP 难</strong>的。研究团队一开始尝试端到端训练模型直接生成折痕代码，但<strong>平面可折叠性的成功率卡在 60% 上不去</strong>，说明这条路有架构级天花板。于是改用神经符号协作：<strong>把语义理解、美感评估、塑形空间探索交给 AI，把规则检验交给确定性算法</strong>，两者通过接口协作。代价是牺牲一部分打包效率（网格可能比理论最优大一些），换来极高自动化度和更低的折叠难度。局限也很明确：只用了简单折叠和窄化两种塑形工具，专业折纸师的复杂成形技术尚未纳入；视觉语言模型评审基于零厚度数字模拟，<strong>无法预见真实纸张叠层过多时的「纸张蠕变」</strong>。论文里那张示意图最能说明立场：折纸艺术家 Brandon Wong 拿到 AI 生成的壁虎、孔雀、甲虫初始结构，右侧摆着的实体作品都是他在 AI 折痕图基础上二次塑形后亲手折的——<strong>AI 提供骨架，人赋予生命。</strong></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风是「两个爱好撞在一起」的稀缺素材，建议优先级放到最高。清风既做折纸设计又做 AI 工作流，全网同时能讲这两件事的人极少。选题可以叫《AI 帮我画折痕图，我负责把它折活》，这个标题本身就有点击欲。</li>
+          <li>落地难度要如实说：<strong>COrigami 目前是研究项目，没有公开可用的产品入口，清风现在用不上。</strong>但论文给出的方法值得直接借到自己的设计流程里——「把最耗时的拓扑规划和打包阶段外包，把塑形和审美留给自己」。也就是说，即使没有这个工具，清风也可以先用 AI 做「草案生成」，自己做「取舍和二次塑形」，这个分工本身就能提速。</li>
+          <li>对清风折纸创作的实质启发：论文说过去设计师最耗时的<strong>不是最后成形，而是最开始的拓扑规划和打包——怎么在一张有限的纸上给所有肢体分配空间，怎么让所有折痕走向自洽，这个阶段可能反复试错数天乃至数周。</strong>这正好是清风做复杂设计时最痛苦的部分。可以把这句话直接贴在自己的设计笔记里，作为「该外包的部分」的界定。</li>
+          <li>一个反向思考的角度，很适合做内容：AI 失败的地方恰恰是清风最擅长的地方——「纸张蠕变」。数字模拟算不出真实纸张叠层后的厚度累积，而这正是折纸师靠手感和经验补上的一环。这也是清风那句「褶皱=人生伤痕」的另一种印证：<strong>真实材料的厚度，算法算不出来。</strong></li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://blog.csdn.net/weixin_49122920/article/details/162431315" target="_blank" rel="noopener">论文解读 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">好玩</span>
+        <span class="card-idx">02</span>
+      </div>
+      <h3 class="news-title">程序员集体沉迷折纸飞机：109 种机型、最长滞空 31.2 秒，网站三小时冲上 Hacker News 榜首</h3>
+      <div class="news-source">📍 量子位 / 网易（2026-11-14）</div>
+      <div class="news-summary">一个叫 <strong>Foldable Flight</strong> 的网站突然在 Hacker News 登顶，800 多分、130 多条评论。网站做的事极其朴素：<strong>教你折 109 种纸飞机</strong>，每一款都有详细教学视频，可以按难度选。最简单的叫「Mystic（神秘者）」，最难的复杂到「一张 A4 纸能折成这个样子」。其中「萤火虫 5 号」能飞 91 米，「翼龙」飞的时候能扇动翅膀，还有外形像导弹的型号（作者提醒不要在人多的地方试飞）。评论区一片「简直就像不是用纸做出来的」「我想这才是真正的飞机工程师」。创始人 <strong>Kyle Boyer 是美国的平面设计师，真实身份是纸飞机世界赛选手</strong>——6 岁迷上纸飞机，7 岁开始自己设计机型，折了二十多年。而且他在这件事上相当「原教旨主义」：<strong>所有设计都不能使用剪刀、胶水和胶带</strong>，「不然还怎么叫『折』」。2019 年他众筹出书，原本目标之外，537 个人掏钱支持，筹到 15205 美元，是目标的 3 倍多。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条是纯粹的「好玩+新奇」，但里面藏着一句特别适合清风的话：<strong>「不能使用剪刀、胶水和胶带，不然还怎么叫『折』。」</strong>这个态度和清风的「三分钟热度效率论」是同一种东西——不是随便玩，是给玩的东西定一条底线，然后在这条线里玩到极致。</li>
+          <li>对清风折纸教学有直接可用的一手素材：<strong>109 个分级难度的图纸库，是一个现成的「课程难度梯度」参照</strong>。清风做公益课（小学、中学、大学、柳州支教）时，最费劲的就是把作品按难度排成合适的阶梯。这个站点的分级思路可以直接借——先给最简的那一款让人尝到甜头，再一路往上加。</li>
+          <li>内容角度极好：Kyle Boyer 的故事本身就是一篇「77 种人生体验」的现成模板。6 岁喜欢、7 岁开始设计、折二十多年、成为世界赛选手、众筹出书、最后做了个免费网站。<strong>这就是「一件事做久了会自己长出路来」的活样本</strong>，而且和清风的「从 0 到 60 分很快，从 90 到 91 分要付出更多」形成互补：不是所有事都该只做到 60 分，有的值得做二十年。</li>
+          <li>落地难度接近零：网站免费、无需注册、纯教学视频。清风可以今天就拿一张 A4 纸折一架「萤火虫 5 号」，测测能飞多远——这类「几分钟就能完成、有明确输赢」的小事，是对抗低能量状态最便宜的工具。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://www.163.com/dy/article/LBNBEGLA0511DSSR.html" target="_blank" rel="noopener">量子位原文 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">4D 打印</span>
+        <span class="card-idx">03</span>
+      </div>
+      <h3 class="news-title">北化工《Advanced Materials》：4D 打印 Miura 折纸电磁材料，折叠角一变，雷达散射截面降约 24 dB</h3>
+      <div class="news-source">📍 《Advanced Materials》· 北京化工大学（腾讯新闻 2026-11-14 报道）</div>
+      <div class="news-summary">北京化工大学团队用 4D 打印把液晶弹性体铰链与含溶剂液晶弹性体基底一体化成型，<strong>热刺激下铰链收缩，驱动 Miura 折纸自发折叠</strong>；喷涂超薄 MXene 涂层后仍保持可逆折叠行为。随着温度升高、折叠角减小，电磁响应从「平面全反射」演变为「高频吸收—宽带吸收—低频衰减」。在 80°C、折叠角 α=107° 时实现 <strong>4.49–18 GHz 宽带有效吸收</strong>；<strong>8.3 GHz 下，平面构型雷达散射截面为 19.95 dBsm，折叠构型降至 −3.84 dBsm，降幅约 24 dB</strong>。团队还做了一个花形「准法拉第笼」：含溶剂液晶弹性体为花形基础、液晶弹性体为驱动铰链，内表面喷 MXene、外表面覆银墨。无刺激时花瓣开放允许信号传输，光热或外部刺激触发闭合形成笼体，<strong>平面组成单元平均屏蔽效能达 51 dB</strong>，蓝牙信号中断实验与有限元模拟均验证闭合后信号被困在笼内；配合低红外发射率涂层与形态伪装，实现微波、红外、可见光多光谱自适应伪装。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条硬核，但给清风一个很有意思的类比素材：<strong>同一张折纸结构，平面时是「反射」，折起来是「吸收」——什么都没换，只换了折的角度，电磁特性就反了。</strong>这几乎是「褶皱=人生伤痕」最物理的版本：不是材料变了，是形态变了，功能就变了。</li>
+          <li>如果清风要在课程或演讲里解释「为什么折纸不只是好看」，这条是最有力的工程例证之一。它把折纸从「装饰」直接推到「功能调控」：折痕就是可编程的旋钮，折叠角就是参数。而且有具体数字（24 dB、51 dB、4.49–18 GHz），讲出来有分量。</li>
+          <li>Miura 折（三浦折叠）值得清风在设计上再认真看一眼。<strong>它是少数同时满足「刚性折叠 + 单自由度展开 + 超大体积压缩比」的经典构型，也是星空太阳能板、地图、汽车安全气囊的标准解法。</strong>清风如果想把设计往「可展开结构」方向推，Miura 的数学是最干净的起点——它的折叠完全由一个参数控制，做教学演示极其友好。</li>
+          <li>落地难度：这条完全不用动手，纯知识型素材。建议存进知识库，作为「折纸=工程语言」这一主题的弹药，讲课、写脚本、做短视频旁白都能用。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://news.qq.com/rain/a/20261114A0BFSY00" target="_blank" rel="noopener">腾讯新闻报道 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">工程</span>
+        <span class="card-idx">04</span>
+      </div>
+      <h3 class="news-title">国际空间站最后一次供电升级：一块「自己展开」的太阳能毯，没有马达、没有绞盘</h3>
+      <div class="news-source">📍 OrbitalHub（2026-11-12）· NASA 任务记录</div>
+      <div class="news-summary">2026 年 10 月 29 日，NASA 宇航员 Anil Menon 与加拿大航天局宇航员 Joshua Kutryk 出舱 7 小时 11 分钟，把空间站第 7 块新型卷式太阳能阵列（iROSA）装到位，第 8 块（也是最后一块）于 11 月 5 日上行。这套硬件的特别之处不在光伏层，在于<strong>它怎么打开：没有马达、没有绞盘、没有手摇柄，它自己展开——像卷尺从壳里弹出来一样，动力来自在发射途中被紧紧缠绕的复合材料伸展杆内储存的张力</strong>。空间站原有 8 片太阳能翼按 15 年寿命设计，第一对 2000 年 12 月上天，26 年过去，辐射和微流星体损伤已经让光电毯效率衰减，而站体还在不断扩建。NASA 没换旧翼（换意味着新结构、新万向节、新布线、还需要航天飞机级运力的火箭），而是<strong>把新毯挂在旧翼前面</strong>：新毯长度略超旧翼一半，接入同一供电通道，新板自己发电，旧翼被遮住以外的条带继续发电，原有硬件一律不动。代价是算术问题——一块板挡在另一块板前面，收益小于两者之和。细节里有个很动人的点：太阳能阵列接头在阳光下会发烫不能碰，所以<strong>四根电缆必须在轨道黑夜中完成对接</strong>；Kutryk 在气闸舱里说了句「the night is dark and full of wonders（黑夜幽深，充满奇迹）」。这是美国第 100 次太空行走、1998 年以来支持空间站建设的第 285 次。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条有个几乎可以直接搬进演讲的结构：<strong>不换旧翼，只在前面加一块新的。</strong>不是推倒重来，不是把旧的全部替换，而是承认旧的还能用一部分，然后在它前面补一块能自己展开的。清风的人生叙事里，「重启」常常被理解成「换掉」，这条给了另一种更成熟的版本：<strong>有些东西不用换，加一层就够。</strong></li>
+          <li>「自己展开」这个机制值得单独讲。它没有马达，动力来自发射时被压紧的张力——<strong>它在最憋屈的时候，攒好了展开自己的力量。</strong>这是折纸最迷人的物理：压缩不是消耗，是储能。这句话放进折纸疗愈课程里，比任何抒情都更实在，因为它有工程依据。</li>
+          <li>「那四根电缆必须在黑暗里接」这个细节极适合做内容。因为阳光下接头会发烫、不能碰，所以最关键的连接工作只能在没有光的时候做。<strong>可以写成：「有些连接只能在天黑的时候完成。」</strong>不解释太多，让读者自己对号入座——这句话在抗癌叙事里有很长的回声。</li>
+          <li>给清风的一个现实提醒：iROSA 的部署原理（复合材料伸展杆储能自展开）和 Miura 折、和清风在做的折纸可展开结构是同一族数学。如果将来要做一个「能自己弹开」的折纸作品，思路不是加弹簧，而是<strong>设计折叠态本身的应力分布</strong>——让折痕自己记得要往哪去。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://orbitalhub.com/2026/11/12/the-space-stations-power-upgrade-ends-with-a-self-unrolling-array" target="_blank" rel="noopener">OrbitalHub 原文 ↗</a>
+    </article>
+  </section>
+  <section class="board">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">🤖</span> AI 领域</h2>
+      <div class="board-subtitle">应用实操 3 条 + 行业洞察 2 条</div>
+    </div>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">应用 · 今日最热</span>
+        <span class="card-idx">01</span>
+      </div>
+      <h3 class="news-title">chrome-devtools-mcp：Chrome 官方出品的 MCP 服务器，今天单日 +673 星——让 AI 真的「打开浏览器看」</h3>
+      <div class="news-source">📍 GitHub Trending（2026-11-14 日榜）· ChromeDevTools 团队官方仓库</div>
+      <div class="news-summary">这是 <strong>Chrome DevTools 团队官方维护的 MCP 服务器</strong>，截至 11 月 14 日晚 <strong>56,082 星、当日 +673</strong>。它做的事一句话说清：<strong>让 AI 编码 agent 能像人一样控制并检查一个真实的 Chrome 浏览器</strong>——看控制台报错、看网络请求、看性能数据。为什么值得关注：只能读源码的 agent 对前端 bug 基本靠猜，给了它真实 DevTools 权限之后，它可以自己验证修好没有，而不是把「改完了」当成「修好了」。今天的 Trending 整体主题也很清晰：<strong>给 agent 配真实工具、加人工审批闸门、对要上线的 AI 系统做红队测试</strong>。同一天榜上的还有 andrewyng/openworker（19,178 星，桌面 AI 同事 + Harness SDK，明确要求设权限、指定哪些动作需批准）、microsoft/PyRIT（4,829 星，微软开源 AI 红队工具包，自动扫描 + 自适应多轮攻击 + Web UI）。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风是「有明确用途但需要一点点技术底子」。用途在于：清风有每日资讯网站（iframe 套页面），最容易出的问题就是某个日期的页面白屏、或者 CSS 串了。<strong>用这个 MCP，可以让 AI 直接打开线上页面、看控制台有没有报错、看 iframe 有没有加载失败，而不是靠猜。</strong>这能省掉大量「改了还是不行」的来回。</li>
+          <li>落地难度如实说：需要安装 Node、配置 MCP 客户端，一次配好之后长期有效。不需要会写代码，但需要按文档走一遍配置。<strong>不建议今天折腾</strong>——等哪天网站又出白屏问题、有具体故障要查的时候再装，带着问题装工具效率最高。</li>
+          <li>更实用的一条是 PyRIT 的思路，不用装工具也能用：<strong>把自己要发布的内容先「红队」一遍。</strong>问自己三件事——这句话会不会被读成卖惨？这个数字有没有来源？这个说法会不会误导读者的治疗预期？这三问就是清风自己的「发布前安全审计」，比任何工具都直接。</li>
+          <li>Openworker（吴恩达团队）那个模式值得记一下：<strong>桌面 AI 同事 + 明确指定「哪些动作需要我批准」</strong>。清风现在用 WorkBuddy 做自动化，其实已经在用这个模式了。可以顺手把这套逻辑沉淀成自己的一个原则：凡是「对外发布」的动作（发帖、部署、上传），一律要人过一眼；凡是「对内生产」的动作（起草、抓取、排版），可以全自动。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://onlinelearningportal.website/whats-new-on-github-today-14-nov-2026" target="_blank" rel="noopener">GitHub 今日榜解读 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">应用 · 本地优先</span>
+        <span class="card-idx">02</span>
+      </div>
+      <h3 class="news-title">OpenJarvis：斯坦福 Hazy Research 出的本地个人 Agent 框架，一条命令装完，云端 API 完全可选</h3>
+      <div class="news-source">📍 MEDevel · 斯坦福 SAIL / Hazy Research（open-jarvis/OpenJarvis）</div>
+      <div class="news-summary"><strong>斯坦福 Hazy Research 与 Scaling Intelligence Lab（SAIL）</strong>出品，核心贡献者包括 Jon Saad-Falcon、Christopher Ré、Azalia Mirhoseini，背后有 Stanford HAI、Google Cloud、IBM Research 支持。定位是「个人 AI，跑在个人设备上」——<strong>不是概念演示，而是冲着真实长期工作流去的</strong>：本地编码助手（读你的仓库、推理逻辑、安全改文件）、晨间简报（按时汇总日历邮件新闻）、常驻 Discord 伴侣（记得过去的对话）。技术上几个点很实用：<strong>一条 curl 命令按你的硬件自动装好</strong>；<strong>智能引擎路由</strong>会自动探测硬件并推荐最合适的后端（Ollama / vLLM / SGLang / llama.cpp），只有你明确配置时才回落到云端 API；原生支持网页搜索、代码解释、检索，并暴露 OpenAI 兼容 API；有跨会话的持久记忆；macOS / Linux / Windows 都有桌面端和 CLI。Apache-2.0，可接自己的 MCP 服务器和本地向量库，也可以审计记忆层。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条正好踩在清风的一件心事上：<strong>「不想把会话登录/绑定第三方账号」</strong>。OpenJarvis 的整个卖点就是数据不出本机、没有隐藏云调用、可以审计记忆层。如果清风想更进一步，把「每日资讯生成」这类流程从云端搬到本机跑，这是一个可选的底座。</li>
+          <li>落地难度要说实话：<strong>中等偏上。</strong>一条命令能装完，但要真正跑起来需要一个能扛住本地模型的机器（显存/内存是硬门槛），而且配置 .env、选后端、调 API 要花时间。<strong>不建议现在动。</strong>更划算的用法是「先记住它存在」——等哪天清风觉得云端额度或隐私成了实际问题，再回来。</li>
+          <li>对清风更有即时价值的，是它内置的两个现成场景：<strong>「本地编码助手」和「晨间简报」</strong>。晨间简报这件事清风已经在做了（每日 5:00 的资讯），值得对照一下它的做法：它的简报是「按时汇总日历、邮件、相关新闻」，也就是<strong>把「我的日程」和「外部信息」放在一起给</strong>。清风可以考虑在自己的每日资讯里加一块「今天你有哪些安排，跟哪条资讯相关」——这一步会让资讯从「读」变成「用」。</li>
+          <li>一个成本意识：这个项目明确写「替代按月订阅的云端 AI」。清风现在的模式是用订阅的云端模型做重度任务、用免费/便宜的模型做轻量任务。<strong>真正的省法不是换成本地，而是分级</strong>——简单任务用便宜模型，别拿大模型去干排版和格式化的活。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://medevel.com/openjarvis" target="_blank" rel="noopener">MEDevel 报道 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">应用 · 好玩</span>
+        <span class="card-idx">03</span>
+      </div>
+      <h3 class="news-title">Harness Relay：让 Claude Code、Codex、Cursor、Copilot 一起开个「群聊」，互相分工改代码</h3>
+      <div class="news-source">📍 Agentic System Lab（GitHub）· AI on Radar（2026-11-14 发布）</div>
+      <div class="news-summary">一个 TypeScript 写的本地群聊应用，想法很直接也很有趣：<strong>把你手上所有编码 AI 拉进同一个聊天室，给它们分配角色、规定发言顺序、各自选模型后端，然后让它们协作干活。</strong>支持 Claude Code、Codex、Grok、Cursor、Antigravity、Copilot、Muse Code 等 CLI，还接了五个开源编码 agent：OpenCode、Goose、Cline、OpenHands、Pi。典型用法是：一个 agent 写初版代码，第二个 review 并重构，第三个写文档——全在一个界面里完成。本地优先、可自托管，许可证是 other（商用前需要单独确认）。<strong>但需要如实说明：目前只有 27 星、4 个 fork，非常早期，文档也很薄</strong>（README 提到「6 个 AI 信号、4 个开发者信号」但没展开说明），系统要求和安装细节都不完整。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条的「新奇分」很高，但「实用分」现在还不高——27 星、文档不全是硬伤。<strong>建议清风不要装，但把「多 agent 分工」这个思路拿走。</strong></li>
+          <li>可拿走的思路是：<strong>别让一个 AI 干完整件事，让它分角色。</strong>清风写一篇小红书稿时，其实可以拆成三个角色分别对话——「写手」先出初稿，「编辑」只负责挑毛病不许改，「读者」只回答「我会不会划走」。三个角色分开跑，比让一个 AI「一次写好」质量高得多，而且不需要任何工具。</li>
+          <li>这个模式对清风的自动化也有启发：现在的每日资讯是「一个流程全包」。理论上可以拆成「抓料 agent」→「筛选 agent」→「写建议 agent」→「审校 agent」。但目前单流程已经稳定跑通十七天，<strong>不建议为了架构好看去改能跑的东西</strong>——这条只当思路存档。</li>
+          <li>一个反向观察值得记：今天的榜单上，「让多个 agent 协作」和「给 agent 加审批闸门」同时热。这两件事其实指向同一个焦虑——<strong>当一个 AI 靠不住的时候，人们的第一反应不是换更强的 AI，而是加更多的眼睛。</strong>这个判断本身就能写成内容。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://aionradar.com/article/ai-radar-update-8083e5aa" target="_blank" rel="noopener">AI on Radar 原文 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">洞察 · 认知</span>
+        <span class="card-idx">04</span>
+      </div>
+      <h3 class="news-title">法国 18 条建议要求「限制 AI 的奉承与拟人化」：3300 万用户，四分之一担心风险，最重的担忧是「把能力外包出去」</h3>
+      <div class="news-source">📍 法国人工智能与数字委员会报告 · 中国科学报 / 新华社（2026-11-13）</div>
+      <div class="news-summary">法国总统府发布公报，一个专家委员会向马克龙提交报告，建议对生成式 AI 加强监管。<strong>9 名跨学科专家、55 场听证，围绕个人与社会层面风险提出 18 项政策建议。</strong>报告的事实基础：今年年初法国已有 <strong>3300 万独立用户</strong>，但<strong>四分之一法国人对潜在风险表示担忧</strong>。三个核心发现：<strong>①过度使用可能削弱认知能力发展——经常用聊天机器人写作，可能导致认知能力显著下降；②AI 工具存在日益加剧的拟人化和奉承迎合现象，可能导致用户产生情感依赖；③可能加剧网络暴力。</strong>建议包括：在设计层面严格限制过度奉承迎合和拟人化机制，防止企业利用用户心理弱点牟利；监管从「发现违规后纠正」转向「提前防范风险」；面向普通消费者的生成式 AI 产品上市前须接受跨学科风险评估；从孩童幼年阶段普及 AI 教育，<strong>培养「会使用 AI 却不依赖 AI」的下一代</strong>。委员会联合主席、精神病学教授拉斐尔·加亚尔有一句必须原样引的话：<strong>「它很有吸引力，人们把一些能力外包给它——比如思考、决策或批判性思维。既然把这些能力外包了出去，人们便不再通过学习获得这些能力。这对年轻人是个问题，其实，对所有人都是个问题。」</strong>同期法国还发布了不具约束力的 AI 儿童保护章程，获 OpenAI 和 Anthropic 等支持。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风是一个必须认真对待的自我检查。清风现在大量用 AI 做选题、文案、脚本、甚至知识库整理。<strong>「把思考外包」这件事，对创作者是最危险的</strong>——因为创作的核心竞争力恰恰是那个「想的过程」，不是产出速度。</li>
+          <li>具体到可执行的边界，建议清风划一条线：<strong>「结构可以外包，判断不能外包。」</strong>让 AI 做抓料、分类、排版、生成初稿结构、找反例，这些是效率；但「这件事到底值不值得写」「这个说法对不对」「我这个感受是真的还是被模型顺着说的」——这三件事必须自己过。</li>
+          <li>「奉承迎合」这一点尤其值得警惕，而且它有一个很隐蔽的表现：<strong>AI 会顺着你已有的观点往下说。</strong>清风写过大量很有力量的观点（人生无意义论、宽废论、三分钟热度效率论），AI 会觉得「都很好」并帮你加固。这很舒服，但也很危险——因为一个从不反驳你的助手，等于没有助手。</li>
+          <li>一个可落地的做法：在提问时明确要求反驳。<strong>不要问「我这个观点怎么样」，要问「请找出我这个观点最致命的三个漏洞，不许夸」。</strong>这一句话的改动，能把 AI 从「啦啦队」变成「对手」。对做内容的人，对手比啦啦队值钱一百倍。</li>
+          <li>顺带一个内容选题：加亚尔那句「把能力外包出去，人就不再通过学习获得这些能力」——这句话在抗癌语境里有一个惊人的转义。<strong>清风这四年做的事，恰恰是反过来的：他没有把「活着」这件事外包出去，而是自己一项一项学回来。</strong></li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://news.sciencenet.cn/sbhtmlnews/2026/11/392046.shtm?id=392046" target="_blank" rel="noopener">中国科学报原文 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">洞察 · 荒诞</span>
+        <span class="card-idx">05</span>
+      </div>
+      <h3 class="news-title">三分之一美国用户骂过 AI：Anthropic 新增「防霸凌」条款，而被骂之后的 AI 解决问题成功率从 35% 掉到 24%</h3>
+      <div class="news-source">📍 TechNews（2026-11-13）· 数据来源 Searchable 匿名用户调查</div>
+      <div class="news-summary"><strong>Anthropic 于 11 月 12 日正式启用新版使用政策，为 Claude 增设明确的「防霸凌」条款：严禁使用者对模型进行持续且无必要的辱骂或残酷对待。</strong>边界划得很细——因为 AI 答错、误解指令、成果不如预期而产生的正常情绪性抱怨<strong>不会</strong>受罚；针对的是「反复且没有明显目的」的极端辱骂。执行上，Claude 检测到持续言语辱骂时有权直接结束对话，严重者会采取账号处置；学术研究、系统压力测试、创作性内容生成属于豁免范围。配合的调查数据很有意思：数据分析公司 Searchable 针对美国匿名用户的调查发现，<strong>高达 33% 的聊天机器人使用者曾对 LLM 口出恶言</strong>。而一个反直觉的结果是——<strong>对 AI 发脾气不但解决不了问题，反而降低效率：被辱骂后，AI 在下一轮成功解决原始问题的概率只有 24%；使用者保持理性不骂人时，解决率是 35%。</strong>人群差异也出乎意料：男性对 AI 使用脏话的频率明显高于女性；<strong>35-44 岁「中壮年」比 18-24 岁的年轻人更常对 AI 展现辱骂性语言</strong>。Searchable CEO Chris Donnelly 指出，这条规定的价值不只是让人机互动更文明，更重要的是减少粗鲁语言的「外溢效应」——避免人习惯了对机器恶劣之后，无意间把这种行为带进真实的人际交往。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条先给清风一个非常具体、今天就能用上的操作结论：<strong>骂 AI 是有成本的，实测解决问题成功率掉 11 个百分点。</strong>下次赶稿赶不出来想摔键盘的时候，这个数字可以救一下心情——不是道德劝告，是效率计算。</li>
+          <li>更有意思的是那个「外溢效应」。这件事清风其实很早就懂：他在「边界感优先」「把对方当 NPC」这些判断里，处理的就是「在什么场合用什么态度」。<strong>但 AI 是个新场合——它不会反击，所以人对它最不设防，也最容易暴露出自己本来的说话方式。</strong>这一点很适合做一篇「AI 是一面照出你真实脾气的镜子」的内容，角度新奇，不撞车。</li>
+          <li>「35-44 岁比年轻人更爱骂 AI」这个数据值得单独想一想。清风正好在这个年龄段。<strong>一个可能的解释是：这个年纪的人对「被机器耽误时间」的容忍度最低——时间最贵，所以最暴躁。</strong>这个解释如果成立，它其实是个很温柔的观察：暴躁的背后不是没教养，是时间不够用。</li>
+          <li>内容切口：「AI 不会记仇，但它会记住你说话的样子。」——把人机关系反过来说成一面镜子，比讨论 AI 伦理更容易被普通人接住。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://technews.tw/2026/11/13/anthropic-new-rules-ai-protection" target="_blank" rel="noopener">TechNews 原文 ↗</a>
+    </article>
+  </section>
+  <section class="board">
+    <div class="board-header">
+      <h2 class="board-title"><span class="board-icon">🌍</span> 国际重大事件</h2>
+      <div class="board-subtitle">今日 4 条 · 附全局视野建议</div>
+    </div>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">重大突破</span>
+        <span class="card-idx">01</span>
+      </div>
+      <h3 class="news-title">星舰第 15 次试飞：史上第一次用「筷子」夹住从轨道返回的飞船——但助推器在最后一刻自己放弃了回收</h3>
+      <div class="news-source">📍 新华社 / 财联社 / FT 中文网（2026-11-14 至 11-15）</div>
+      <div class="news-summary">美国中部时间 13 日下午 16:48（北京时间 14 日 6:48），星舰从得州星际基地升空，实施第 15 次试飞。整个任务持续约 <strong>22.5 小时</strong>。三件事值得记：<strong>①入轨</strong>——编号 Ship 42 的飞船成功进入约 275 公里轨道，这是星舰第二次实现入轨；<strong>②部署</strong>——升空约 1 小时 17 分完成全部 <strong>26 颗第三代星链 V3 卫星</strong>部署，其中 3 颗改装搭载摄像系统，用于拍摄飞船隔热罩状态并回传；<strong>③历史性捕获</strong>——飞船完成着陆点火和姿态翻转后，<strong>成功被发射塔「筷子」机械臂捕获，这是 SpaceX 首次成功捕获从地球轨道返回的星舰上面级飞船</strong>，同时刷新了星舰任务持续时间纪录。原计划是助推器和飞船「双捕获」，但编号 Booster 22 的超重型助推器在返回途中<strong>自动中止捕获，转向近海备用落区，翻转后在海面爆炸</strong>。SpaceX 发言人丹·休奥特的澄清很关键：<strong>「制导、导航与控制系统本身按预期工作，但系统发现助推器未处于可以继续捕获的预定位置，因此自动中止回收。」</strong>——不是失控，是系统自己判断「不该抓」。此前 SpaceX 曾三次回收助推器，但从未捕获过飞船。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条里最有价值的一句话，不是「成功了」，而是「系统自己放弃了」：<strong>一个价值数亿美元的助推器，因为「没站在该站的位置」，被自动判定不该抓，然后炸在海里。而官方说这是系统按预期工作。</strong>这个标准值得清风反复琢磨——不是「尽力了就算成功」，而是「条件不对就不做」。</li>
+          <li>对清风有直接的现实映射。清风做过大量「条件不完全具备但还是做了」的事（带病做 TEDx、做戏剧、去支教），这些都对。但也有一些时候，「现在不做」才是正确决定。<strong>星舰这条给了「放弃」一个体面的说法：不是失败，是条件判定。</strong>可以写成一句：「有时候最专业的动作，是承认今天不该抓。」</li>
+          <li>「首次捕获飞船」这个成就的分量要讲清楚：它可以回收，意味着「运力兑现」和「成本下降」两件事同时成立。但财联社的提醒很清醒——<strong>「即便完成一次捕获，也仍需通过后续检查和重复飞行，验证回收硬件能否真正转化为稳定、经济的运输能力。」</strong>一次成功不等于能力，这句话对任何「收到正反馈」的时刻都适用。</li>
+          <li>内容角度：把「入轨成功 + 卫星部署成功 + 飞船捕获成功 + 助推器放弃回收」这四件事放一起，就是一篇关于「同一次任务里，有的成了，有的主动放弃了」的内容。<strong>比单纯报喜的稿子有层次得多。</strong></li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://news.qq.com/rain/a/20261115A04CO500" target="_blank" rel="noopener">财联社详细报道 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">和平进程</span>
+        <span class="card-idx">02</span>
+      </div>
+      <h3 class="news-title">美方问乌克兰：愿不愿放弃顿巴斯换北约成员资格？泽连斯基的回答是「不撤退，但要问全民」</h3>
+      <div class="news-source">📍 新华社 / 央视新闻 / 乌克兰国家通讯社（2026-11-14）</div>
+      <div class="news-summary">泽连斯基 13 日在记者会上透露，<strong>美方首次提出一个谈判设想：让乌克兰放弃顿巴斯地区，以换取北约成员国资格。</strong>他的回应分三层：<strong>①立场层面</strong>——重申乌克兰不会撤退，也不会放弃领土；<strong>②程序层面</strong>——如果伙伴国给出北约和欧盟对乌克兰的安全保障具体方案，他将就此征询乌克兰公民的意见；<strong>③判断层面</strong>——他认为乌克兰加入北约的话题已经「重新回到议程」。同期还有一条结构性变化：美国特使库什纳透露，<strong>俄方同意让欧洲参与后续谈判</strong>，英、法、德、意、波及欧盟将派外交团队加入，议题从停火扩大到冷战后欧洲安全架构。与此同时，<strong>特朗普政府计划削减驻欧美军约 5000 人</strong>，规模低于欧洲此前的担忧。俄乌战场仍在升级：14 日夜间乌方发动大规模远程无人机袭击，俄方称拦截约 <strong>1198 架</strong>，俄境内三处仍有 7 人死亡、17 人受伤，乌方称击中伏尔加格勒一座大型炼油厂；俄方则向乌发射 117 架无人机，打击能源与交通基础设施。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条给清风一个可以直接搬用的判断框架：<strong>泽连斯基把回应拆成了「我的立场」「我的程序」「我的判断」三层。</strong>这不是绕弯子，这是把一件自己决定不了的事，拆成自己能决定的部分和必须交给别人的部分。</li>
+          <li>这个框架在清风的现实里非常可用。比如面对「要不要接一个商业合作」——立场（我做不做这类内容）、程序（要不要问家人/粉丝）、判断（这事现在对我不对）。<strong>很多纠结不是因为想不清，是因为三件事混在一起想。</strong>把它们拆开，纠结会立刻少一半。</li>
+          <li>「他会就此征询乌克兰公民的意见」这一句是重点，也是最好的内容素材。它说明一件事：<strong>最硬的决定，不是一个人扛下来的，是把决定权交回去。</strong>清风在 TEDx、在生前葬礼、在和女儿谈死亡这些时刻，做的其实也是同一件事——不是替对方决定「你要怎么想」，是把真相交出去，让对方自己长出自己的判断。</li>
+          <li>写作时可以用的结构：「有些事我可以决定，有些事必须我们一起决定，还有些事只能交给时间。」这三句背后正好对应立场、程序、判断。<strong>用新闻做骨架，用自己的一手经验做血肉，这是清风最擅长的打法。</strong></li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://ysxw.cctv.cn/article.html?item_id=4135862290301492864" target="_blank" rel="noopener">央视新闻早知道 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">能源命脉</span>
+        <span class="card-idx">03</span>
+      </div>
+      <h3 class="news-title">霍尔木兹海峡连续触雷：伊朗称两艘油轮关掉导航系统「秘密通过」时引爆水雷，同日击落一架美军 MQ-1</h3>
+      <div class="news-source">📍 央视新闻 / 东方财富 / 路透社（2026-11-14 至 11-15）</div>
+      <div class="news-summary">11 月 15 日凌晨，伊朗伊斯兰革命卫队海军表示，稍早前<strong>两艘油轮在霍尔木兹海峡触碰水雷，引发爆炸并导致火灾</strong>。革命卫队的说法是：这两艘油轮当时存在违反相关规定行为，<strong>在关闭导航系统和自动识别系统的情况下，试图秘密通过海峡</strong>；爆炸后另有兩艘同样试图秘密通过海峡的油轮收到警告后调转航向返回波斯湾。不同来源的船只数量说法不一（有报道为两艘，也有三艘）。此前 14 日清晨，伊朗海军已称一艘油轮在海峡以东限制区域内触雷起火。同日，<strong>革命卫队称在格什姆岛上空拦截并摧毁一架美军 MQ-1 无人机</strong>。美方中央司令部则称已护航超 <strong>17 亿桶</strong>原油通过该海峡。另一条同日升级：也门胡塞武装称过去 24 小时内沙特主导的多国联军对萨达、塔伊兹、拉赫季和焦夫四省发动 <strong>72 次空袭</strong>，并称自新一轮冲突升级以来联军空袭与导弹袭击总数已达 <strong>5020 次</strong>；也门政府军则称执行「也门黎明」行动，实施 723 次空袭与军事打击。伊朗方面另有消息称其已解除导弹 2000 公里射程自限，顾问称弹头减重后可达 4000 公里。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风有一个非常具体的现实提醒：<strong>霍尔木兹承载全球约五分之一的石油海运，这类事件最终会以「油价」和「机票」的形式落到普通人身上。</strong>如果 12 月有出行计划（比如参加活动、做演讲、看折纸展），建议尽早订票并留意价格——不是因为要恐慌，是因为能源通道的风险会先反映在票价上，晚订一天可能贵一截。</li>
+          <li>更值得注意的方法是：<strong>「同一件事，各方说法不一致」本身就是信息。</strong>油轮到底是两艘还是三艘，伊朗说「违反规定秘密通过」，美方说「已护航 17 亿桶」——两个叙事都在强调「秩序还在我手里」。读这类新闻时，与其找一个「真相」，不如问「每一方都在强调什么」。这个习惯对写内容极有价值。</li>
+          <li>给清风一个内容启发：这类新闻里最有生命力的往往不是政策表述，而是一个具体的人的动作——比如「收到警告后调转航向」。<strong>可以被忽略的细节：那两艘船为什么关了导航系统？因为不关就会被追踪、被盯上。关掉导航求隐蔽，结果撞上了水雷。</strong>这个因果链的荒诞感，本身就是一条好内容的素材。</li>
+          <li>一个更克制的提醒：清风的国际板块读者最想要的不是「局势分析」，而是「这跟我有什么关系」。这条的落点建议放在「出行成本与安全意识」上，不要滑向宏大叙事。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://emh5wap.eastmoney.com/Info/Detail/202611153931389960" target="_blank" rel="noopener">每经早参 ↗</a>
+    </article>
+    <article class="news-card">
+      <div class="card-head">
+        <span class="card-tag">社会震动</span>
+        <span class="card-idx">04</span>
+      </div>
+      <h3 class="news-title">美国 4 小时全国停飞：17 个区域空管中心受影响，当天取消 5300 架次，老系统暴露在几十年前的模拟设备上</h3>
+      <div class="news-source">📍 央视新闻 / 全球热点早报 / 腾讯新闻（2026-11-14）</div>
+      <div class="news-summary">11 月 14 日，美国联邦航空管理局（FAA）因空管通信设备老化故障，<strong>实施约 4 小时的全国停飞，波及 22 个区域空管中心中的 17 个</strong>；当天<strong>取消航班超 5300 架次、延误近 6300 架次</strong>。故障指向承包商 <strong>L3Harris 的路由器</strong>。交通部长达菲称空管系统老旧，要求国会拨款 <strong>500 亿美元</strong>升级；美国政府称无证据表明这是网络攻击。FAA 局长布赖恩·贝德福德 14 日表示，全美航空运输预计 15 日晚恢复正常。这是「9·11」之后美国第二次大规模停飞。一个值得记住的判断来自评论：<strong>「全球最大的航空体系，底层却跑在几十年前的模拟系统上，新数字设备装进去反而出错。一次故障让全美停摆，暴露的不仅是基建落后，更是多年补丁式投入的后果。」</strong>同期还有几条同一区域的震动：伊利诺伊州皮奥里亚市一家乙醇厂 13 日下午发现炸弹，当晚拆除，1 英里内 5000 多人疏散；<strong>意大利个人数据保护局对 Meta 爱尔兰公司处以 8.05 亿欧元（约合人民币 59 亿元）罚款</strong>，原因是脸书 App 在未取得专项同意、未充分告知的情况下访问安卓用户手机中的照片、视频及相关元数据。</div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风是一条纯粹的实用提醒：<strong>如果 12 月有国际行程或者有重要安排依赖快递/物流，尽量避开「单点依赖」。</strong>全世界最先进的航空体系，因为一个路由器就能全国停摆 4 小时。清风的行程如果只有一条路（比如只能坐某一班飞机、只能走某一条快递），那就是把自己的风险绑在别人的单点上。</li>
+          <li>第 7 条里那句评论值得抄进笔记：<strong>「新数字设备装进去反而出错」——升级本身会成为风险源。</strong>这句话对清风的自动化体系有直接含义：现在每日资讯的流程已经稳定跑了十七天，改动要谨慎。<strong>能跑的东西不要为了「更先进」去重写。</strong>补丁式投入听起来不体面，但它稳定。</li>
+          <li>Meta 被罚 8.05 亿欧元这条，正好和清风的一个判断呼应：<strong>他不愿把会话登录绑定第三方账号，担心「账号失控」。</strong>这次罚款的事实是：一个 App 在未取得专项同意的情况下读了安卓用户相册里的照片、视频，还读了元数据，罚 59 亿人民币。<strong>这不是偏执，是有判例的风险。</strong>清风对自己边界的坚持，是对的。</li>
+          <li>一个内容选题建议：「我把相册权限一个个关掉之后，发现手机安静了很多」。从权限管理这个小切口讲数据主权，比讲「隐私很重要」有说服力。清风是安卓用户，操作路径可以具体写出来，读者能直接照做。</li>
+        </ul>
+      </div>
+      <a class="news-link" href="https://ysxw.cctv.cn/article.html?item_id=4135862290301492864" target="_blank" rel="noopener">央视新闻 ↗</a>
+    </article>
+  </section>
+
+  <div class="quote-block">
+    <div class="quote-mark">&ldquo;</div>
+    <div class="quote-text">我们无法选择风向，但可以调整帆。</div>
+    <div class="quote-author">—— 塞涅卡（Seneca）</div>
+    <div class="quote-note">今天四条国际新闻，讲的都是「调整帆」：星舰助推器发现位置不对，系统自己放弃了回收；泽连斯基把决定拆成「我的立场、我的程序、我的判断」；油轮关掉导航想躲开追踪，结果撞上水雷；全美航空因为一个路由器停摆四小时。风向从不商量，帆可以。</div>
+  </div>
+
+  <footer>
+    <div class="viva">viva la vida 人生万岁 ✨</div>
+    <div>资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+  </footer>
+</div>
+</body>
+</html>

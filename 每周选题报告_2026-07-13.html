@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周自媒体热点选题报告 - 2026-07-13</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; line-height: 1.8; color: #333; max-width: 920px; margin: 0 auto; padding: 24px 20px; background: #f5f3f0; }
+  h1 { text-align: center; font-size: 26px; color: #1a1a1a; border-bottom: 3px solid #4a90d9; padding-bottom: 16px; margin-bottom: 8px; }
+  .meta-info { text-align: center; color: #666; margin: 16px 0 24px; font-size: 14px; line-height: 2; }
+  .meta-info strong { color: #333; }
+  .hot-window { background: #fff; border-radius: 10px; padding: 14px 18px; margin: 12px 0 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); font-size: 14px; color: #555; }
+  .hot-window strong { color: #4a90d9; }
+  h2 { font-size: 20px; color: #1a1a1a; margin: 32px 0 16px; padding-left: 12px; border-left: 4px solid #4a90d9; }
+
+  /* 表格 */
+  .hot-spot-table { width: 100%; border-collapse: collapse; margin: 16px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); font-size: 14px; }
+  .hot-spot-table th { background: #4a90d9; color: #fff; padding: 12px 14px; text-align: left; font-weight: 600; }
+  .hot-spot-table td { padding: 10px 14px; border-bottom: 1px solid #eee; vertical-align: top; }
+  .hot-spot-table tr:hover { background: #f9f9f9; }
+  .hot-spot-table tr:last-child td { border-bottom: none; }
+
+  /* 选题卡片 */
+  .topic-card { background: #fff; border-radius: 12px; padding: 24px; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.07); border-left: 5px solid; }
+  .topic-card.purple { border-left-color: #9b59b6; }
+  .topic-card.green { border-left-color: #27ae60; }
+  .topic-card.red { border-left-color: #e74c3c; }
+  .topic-card.blue { border-left-color: #3498db; }
+  .topic-card h3 { margin: 0 0 14px; color: #1a1a1a; font-size: 18px; }
+  .topic-meta { font-size: 14px; color: #555; margin: 6px 0; line-height: 1.9; }
+  .topic-meta strong { color: #333; }
+  .topic-value { background: #f8f6f3; border-radius: 8px; padding: 12px 14px; margin: 12px 0; font-size: 14px; color: #555; }
+
+  /* 标签 */
+  .tag { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; margin: 2px 4px 2px 0; color: #fff; font-weight: 500; }
+  .tag.purple { background: #9b59b6; }
+  .tag.green { background: #27ae60; }
+  .tag.red { background: #e74c3c; }
+  .tag.blue { background: #3498db; }
+  .tag.orange { background: #f39c12; }
+
+  /* 文案框架小标题 */
+  .framework-label { font-size: 14px; font-weight: 600; color: #4a90d9; margin: 18px 0 8px; }
+  .title-options { font-size: 15px; color: #333; margin: 8px 0; padding-left: 8px; }
+  .title-options .num { color: #4a90d9; font-weight: 700; margin-right: 6px; }
+
+  /* 开头钩子 */
+  .hook { background: #f0f5ff; border-left: 4px solid #4a90d9; padding: 12px 16px; margin: 10px 0; font-size: 14px; color: #2c3e50; border-radius: 0 8px 8px 0; }
+
+  /* 正文结构步骤 */
+  .structure-steps { counter-reset: step; margin: 12px 0; }
+  .structure-step { position: relative; padding-left: 42px; margin: 14px 0; font-size: 14px; line-height: 1.9; color: #444; }
+  .structure-step::before { content: counter(step); counter-increment: step; position: absolute; left: 0; top: 2px; width: 28px; height: 28px; background: #4a90d9; color: #fff; border-radius: 50%; text-align: center; line-height: 28px; font-size: 13px; font-weight: bold; }
+  .structure-step strong { color: #1a1a1a; }
+
+  /* 金句 */
+  .golden-quotes { margin: 16px 0 8px; }
+  .golden-quote { border-left: 4px solid #27ae60; padding: 10px 16px; margin: 8px 0; background: #f0f9f4; font-style: italic; color: #2c7a4b; border-radius: 0 8px 8px 0; font-size: 14px; }
+  .golden-quote .qn { color: #27ae60; font-weight: 700; margin-right: 6px; font-style: normal; }
+
+  /* 备选表格 */
+  .alt-table td { font-size: 13px; }
+
+  /* 节奏表格 */
+  .schedule-table td { font-size: 14px; }
+  .schedule-table td:first-child { white-space: nowrap; font-weight: 600; color: #4a90d9; }
+
+  /* 特别提示 */
+  .special-section { background: #fff; border-radius: 10px; padding: 18px 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .special-section h3 { font-size: 16px; color: #1a1a1a; margin: 0 0 10px; }
+  .special-section p, .special-section li { font-size: 14px; color: #555; line-height: 1.9; }
+  .special-section ul { padding-left: 20px; margin: 8px 0; }
+  .special-section li { margin: 6px 0; }
+
+  .footer { text-align: center; color: #999; font-size: 13px; margin: 40px 0 20px; padding-top: 20px; border-top: 1px solid #e0ddd8; }
+
+  @media (max-width: 640px) {
+    body { padding: 16px 12px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    .topic-card { padding: 18px 16px; }
+    .hot-spot-table { font-size: 12px; }
+    .hot-spot-table th, .hot-spot-table td { padding: 8px 8px; }
+  }
+</style>
+</head>
+<body>
+
+<h1>📋 每周自媒体热点选题报告</h1>
+
+<div class="meta-info">
+  <p><strong>日期</strong>：2026年7月13日（周一）</p>
+  <p><strong>账号</strong>：清风 77（重启人生）</p>
+  <p><strong>筛选标准</strong>：基于四大内容支柱</p>
+</div>
+
+<div class="hot-window">
+  <strong>🔥 当前热点窗口：</strong>广西抗洪"无人机吊人"生命救援 · 付辛博陪女儿下棋口碑反转 · 濮院折纸计划全球32位大师齐聚 · CACA"扶生"理念肿瘤治疗新范式 · 35岁中年重启焦虑热议
+</div>
+
+<h2>📊 今日热点全景</h2>
+<table class="hot-spot-table">
+  <thead>
+    <tr><th>#</th><th>热点事件</th><th>热度</th><th>匹配度</th><th>内容支柱</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>广西洪灾无人机转移群众，"原则上不许吊人，但人民大于原则"</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td>生命教育</td></tr>
+    <tr><td>2</td><td>冲锋舟上5岁女孩唱《歌唱祖国》致敬救援官兵</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td>亲子治愈</td></tr>
+    <tr><td>3</td><td>嘉兴濮院折纸计划：32位全球折纸大拿齐聚，26天三大教学时区</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td>77种人生盲盒</td></tr>
+    <tr><td>4</td><td>付辛博陪女儿下棋口碑10年反转，全网赞"高质量陪伴"</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td>亲子治愈</td></tr>
+    <tr><td>5</td><td>CACA提出"抗癌→控瘤→扶生"新理念，从消灭肿瘤到恢复患者</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td>生命教育</td></tr>
+    <tr><td>6</td><td>治愈10年的骨肉瘤病友回院："不要怕，我们会好的"</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td>生命教育</td></tr>
+    <tr><td>7</td><td>35岁中年重启话题刷屏：经验平移、轻交付刚需、碎片复利</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td>人生高效重启术</td></tr>
+    <tr><td>8</td><td>北京街头河南护士跪地8分钟心肺复苏救人："救命最重要"</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td>生命教育</td></tr>
+    <tr><td>9</td><td>青春期父女边界感热议：父亲与十几岁女儿肢体打闹引争议</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐</td><td>亲子治愈</td></tr>
+    <tr><td>10</td><td>OrigamiUSA Convention 2026 (TAROS) 7月24-27日纽约举办</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td>77种人生盲盒</td></tr>
+  </tbody>
+</table>
+
+<h2>🏆 精选选题 Top 5 + 文案框架</h2>
+
+<!-- 选题1 -->
+<div class="topic-card blue">
+  <h3>选题1：濮院折纸计划 — 32位全球大师，就在我住的城市隔壁折叠梦想</h3>
+  <div class="topic-meta"><strong>热点来源</strong>：嘉兴濮院折纸计划，7月10日起全面开启，32位享誉全球的折纸大拿空降濮院，26天三大硬核教学时区。<br><a href="https://www.sohu.com/a/1048095312_121106994" target="_blank" style="color:#3498db;">原文链接 →</a></div>
+  <div class="topic-meta"><strong>内容支柱</strong>：<span class="tag blue">77种人生盲盒挑战</span></div>
+  <div class="topic-value"><strong>选题价值</strong>：清风是参加过世界折纸比赛的重度折纸爱好者，全球折纸圈顶级盛事就在江浙沪，距上海咫尺。别人讲折纸只能讲"好看"，清风讲的是"我离世界级折纸最近的一次"——线下打卡+深度访谈+个人作品展示三合一。</div>
+
+  <div class="framework-label">📝 文案框架</div>
+  <div class="title-options"><strong>标题（3选1）</strong>：</div>
+  <div class="title-options"><span class="num">1.</span>全球32位折纸大师，离我只有一小时高铁</div>
+  <div class="title-options"><span class="num">2.</span>我参加世界折纸比赛那年，做梦都想见的人全来了</div>
+  <div class="title-options"><span class="num">3.</span>折纸不是手工，是32个国家的人用一张纸对话</div>
+
+  <div class="hook"><strong>开头（3秒抓眼球）</strong>：<br>"我参加过世界折纸比赛，但那次最遗憾的是——没见到几个真正的大师。现在他们全来了，就在嘉兴濮院，离我上海的家一小时高铁。32位全球折纸大拿，26天，三大教学时区。这不是一个展览，这是一张被展开的、全世界折纸人的名片。"</div>
+
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：介绍濮院折纸计划基本信息——32位全球大师、三大教学时区、两大年度大展。用数据说话，营造史诗级体量感，让不关注折纸的读者也能感受到分量。</div>
+    <div class="structure-step"><strong>个人反转</strong>：切入清风参加世界折纸比赛的经历。当年一个人背着作品去赛场，看着大师的作品像看星星——远，但亮。现在星星掉到了隔壁城市。</div>
+    <div class="structure-step"><strong>情感对比</strong>：折纸圈在大众认知里是"小众爱好""小孩手工"，但在濮院它是被一座古镇郑重接住的艺术。一纸折叠，南湖烟雨、七层古塔、千年城门都能在指尖新生。</div>
+    <div class="structure-step"><strong>深度升华</strong>：结合"77种人生体验挑战"——有些体验不是你去找它，是它来找你。命运把全球32位大师放在一小时高铁外，这就是重启人生给你的彩蛋。引用《臣服实验》：当你真正热爱一件事，整个宇宙会合谋来帮你。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给出"普通人如何参与濮院折纸计划"实操指南——三大教学时区分别适合什么水平、是否需提前报名、带女儿去适合哪个时段、新手第一次参加折纸大会的注意事项。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：折纸最动人的地方，是一张平面的纸，经过反复折叠，突然立了起来。人也一样。你以为自己被生活压平了，其实你只是在等待下一次折叠。</div>
+  </div>
+
+  <div class="golden-quotes">
+    <strong style="color:#27ae60;font-size:14px;">💎 金句储备</strong>
+    <div class="golden-quote"><span class="qn">1.</span>一张纸折了千万次，还是纸；一个人被生活折了千万次，就成了光。</div>
+    <div class="golden-quote"><span class="qn">2.</span>世界级大师离我一小时高铁，梦想离我从来不远，只是我以前不敢走过去。</div>
+    <div class="golden-quote"><span class="qn">3.</span>折纸不是把纸变成立体，是把平面的自己，重新折出棱角。</div>
+  </div>
+</div>
+
+<!-- 选题2 -->
+<div class="topic-card green">
+  <h3>选题2：付辛博陪女儿下棋 — 父亲的最高评价，是孩子愿意跟你安静待着</h3>
+  <div class="topic-meta"><strong>热点来源</strong>：2026年7月4日，颖儿晒付辛博陪女儿小月亮下棋日常，登上微博热搜，话题阅读量破亿，近90%网友点赞。<br><a href="https://k.sina.com.cn/article_7879776328_1d5abd84806801wntm.html" target="_blank" style="color:#27ae60;">原文链接 →</a></div>
+  <div class="topic-meta"><strong>内容支柱</strong>：<span class="tag green">亲子治愈·温情陪伴</span></div>
+  <div class="topic-value"><strong>选题价值</strong>：同样是父亲，同样有女儿。付辛博的陪伴是"十年口碑反转"，清风的陪伴是"癌症康复后的每一分钟都是赚的"。别人讲陪伴讲"好爸爸模板"，清风讲"我可能没有十年，所以我每一局棋都当下最后一局"。</div>
+
+  <div class="framework-label">📝 文案框架</div>
+  <div class="title-options"><strong>标题（3选1）</strong>：</div>
+  <div class="title-options"><span class="num">1.</span>付辛博用十年等来女儿的一句"爸爸最好"</div>
+  <div class="title-options"><span class="num">2.</span>我和女儿下棋，下的从来不是棋</div>
+  <div class="title-options"><span class="num">3.</span>父亲最好的口碑，是女儿愿意跟你坐着不动</div>
+
+  <div class="hook"><strong>开头（3秒抓眼球）</strong>：<br>"付辛博陪女儿下棋上了热搜，网友说他是'温柔爹系天花板'。我看到那条视频第一反应不是羡慕，是心酸——因为他有十年可以慢慢翻盘，而我当年确诊的时候，第一反应是：我还能陪女儿下几年棋？"</div>
+
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：简述付辛博陪女儿下棋上热搜事件，以及10年前AA制争议到如今"神仙养娃模板"的口碑反转。点出网友点赞核心——"真实不刻意的高质量陪伴"。</div>
+    <div class="structure-step"><strong>个人反转</strong>：2021年底确诊鼻咽癌4期，最怕的不是死，是女儿以后想起爸爸只有一张光头照片。化疗期间最想做的事不是环游世界，是回家陪女儿下一盘棋。结束治疗第一个周末真的下了，女儿赢了，她笑得像没事发生过。</div>
+    <div class="structure-step"><strong>情感对比</strong>：付辛博的陪伴是"十年慢慢来"，清风的陪伴是"我不知道还有没有十年，所以每一局棋都当最后一局"。但本质一样——孩子在身边安静待着的那一刻，就是"父亲"最好的定义。</div>
+    <div class="structure-step"><strong>深度升华</strong>：引用弗兰克尔《活出生命的意义》——意义不是你找到了什么，是你在某个具体时刻选择成为谁。下棋本身没有意义，意义是"一个可能随时离开的父亲，选择在这一刻留下来"。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给出"高质量陪伴3个心法"——①放下手机，全程不看时间；②让孩子赢，但不要故意输得太明显，让她赢得有成就感；③下完棋不要追问"今天学了什么"，就问一句"开心吗"。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：付辛博用了十年翻盘。我可能没有十年，但我有今天。今天我和女儿下了一盘棋，她赢了，她笑了。这就够了。父亲这个词不需要口碑反转，只需要孩子在想起你的时候，嘴角先往上扬。</div>
+  </div>
+
+  <div class="golden-quotes">
+    <strong style="color:#27ae60;font-size:14px;">💎 金句储备</strong>
+    <div class="golden-quote"><span class="qn">1.</span>父亲最好的勋章，不是朋友圈的夸奖，是女儿想起你时的那个笑。</div>
+    <div class="golden-quote"><span class="qn">2.</span>我下的不是棋，是我怕来不及给她的那些下午。</div>
+    <div class="golden-quote"><span class="qn">3.</span>孩子的偏爱从不凭空而来，都是你耐心坐过的那些下午攒下的。</div>
+  </div>
+</div>
+
+<!-- 选题3 -->
+<div class="topic-card red">
+  <h3>选题3：从"抗癌"到"扶生" — 肿瘤治疗终于开始讲"活着的人"了</h3>
+  <div class="topic-meta"><strong>热点来源</strong>：中国抗癌协会CACA前沿播第57期，樊代明院士提出"抗癌、控瘤、扶生"理念——"扶生"不是放弃抗癌，而是主动维护和恢复人体自身的生存能力。<br><a href="http://www.caca.org.cn/system/2026/07/08/030313717.shtml" target="_blank" style="color:#e74c3c;">原文链接 →</a></div>
+  <div class="topic-meta"><strong>内容支柱</strong>：<span class="tag red">生命教育·深度疗愈</span></div>
+  <div class="topic-value"><strong>选题价值</strong>：清风是鼻咽癌放疗康复者，唾液腺受损——这正是"扶生"理念最直接的受益者和见证者。别人讲这个学术热点只能讲"医学进步"，清风讲的是"我身上那些被放疗打坏的零件，终于有人开始在乎了"。</div>
+
+  <div class="framework-label">📝 文案框架</div>
+  <div class="title-options"><strong>标题（3选1）</strong>：</div>
+  <div class="title-options"><span class="num">1.</span>治了三年癌，没人问过我"活得怎么样"</div>
+  <div class="title-options"><span class="num">2.</span>终于有医生说：肿瘤缩小不是唯一的目的</div>
+  <div class="title-options"><span class="num">3.</span>我的唾液腺死了，但"扶生"让我知道我还活着</div>
+
+  <div class="hook"><strong>开头（3秒抓眼球）</strong>：<br>"我做了33次放疗，9次化疗。肿瘤是没了，但我的唾液腺也死了。三年了，我吃东西要随身带水。直到上周，我看到中国抗癌协会提了一个词——'扶生'。我差点哭出来：终于有人开始问，活着的人，过得怎么样了。"</div>
+
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：介绍CACA前沿播第57期和"抗癌→控瘤→扶生"理念。大白话翻译：以前治癌症像打仗，目标是"消灭敌人"；现在加了一个目标——"救自己人"。肿瘤要控，但人也要扶起来。</div>
+    <div class="structure-step"><strong>个人反转</strong>：切入放疗后遗症——唾液腺受损、口干、吞咽困难。治疗结束那年，医生说"肿瘤没了，回去吧"，但没人告诉清风"你的唾液腺可能一辈子不会恢复了"。那一刻的失落不亚于确诊那天。打赢了仗，但战场一片废墟。</div>
+    <div class="structure-step"><strong>情感对比</strong>：抗癌视角下，清风是"成功案例"；扶生视角下，清风是"一个口干到要随身带水的中年人，每天在适应新的正常"。两种都是真的，但后者从来没人讲。</div>
+    <div class="structure-step"><strong>深度升华</strong>：引用樊代明院士原话+史铁生"死是一件不必急于求成的事"+弗兰克尔"意义在于活着时有没有被当作完整的人"。扶生讲的是——活着这件事本身，就值得被认真对待。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给出"康复期患者如何自我扶生"3建议——①建立"后遗症清单"，定期查甲状腺功能、唾液腺功能、听力等远期影响；②营养治疗是一线治疗（引用石汉平教授观点），找临床营养科做个性化方案；③心理扶生比身体扶生更难，找一个能听懂"我活得不好"的人，比找一个说"你要加油"的人重要一百倍。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：抗癌是医生的事，扶生是我们自己的事。我的唾液腺可能永远不会好了，但我学会了带着它生活。扶生不是恢复到从前，是学会在废墟上重新种花。</div>
+  </div>
+
+  <div class="golden-quotes">
+    <strong style="color:#27ae60;font-size:14px;">💎 金句储备</strong>
+    <div class="golden-quote"><span class="qn">1.</span>肿瘤没了，但战场一片废墟——没人告诉我们，战后重建也是治疗。</div>
+    <div class="golden-quote"><span class="qn">2.</span>扶生不是恢复到从前，是学会在废墟上重新种花。</div>
+    <div class="golden-quote"><span class="qn">3.</span>活着这件事本身，就值得被认真对待，不只是被庆祝。</div>
+  </div>
+</div>
+
+<!-- 选题4 -->
+<div class="topic-card red">
+  <h3>选题4：广西洪灾无人机吊人 — "原则上不许，但人民大于原则"</h3>
+  <div class="topic-meta"><strong>热点来源</strong>：2026年7月，广西多地洪涝灾害，救援人员用无人机转移群众。飞手说"原则上无人机不许吊人，但人民大于原则"，话题微博"爆"了。<br><a href="https://c.m.163.com/news/a/L1GANQ4B05149N8T.html" target="_blank" style="color:#e74c3c;">原文链接 →</a></div>
+  <div class="topic-meta"><strong>内容支柱</strong>：<span class="tag red">生命教育·深度疗愈</span></div>
+  <div class="topic-value"><strong>选题价值</strong>：从抗癌亲历者视角切入——"原则"在疾病面前也一样会被打破。清风当年确诊4期鼻咽癌，是医生在"原则"之外为他多想了一步。别人讲"科技救援真厉害"，清风讲"什么时候，原则可以为生命让路"。</div>
+
+  <div class="framework-label">📝 文案框架</div>
+  <div class="title-options"><strong>标题（3选1）</strong>：</div>
+  <div class="title-options"><span class="num">1.</span>"原则上不许，但人民大于原则"——这句话我哭了</div>
+  <div class="title-options"><span class="num">2.</span>救援无人机打破了原则，我的医生也做过同样的事</div>
+  <div class="title-options"><span class="num">3.</span>原则救人，还是人救原则</div>
+
+  <div class="hook"><strong>开头（3秒抓眼球）</strong>：<br>"广西洪灾，无人机吊人转移，飞手说了一句'原则上无人机不许吊人，但人民大于原则'。这句话在微博爆了。我听到这句话的时候，想起三年前，我的主治医生也做过类似的事——他在标准方案之外，为我加了一步。那一步不在'原则'里，但那一步可能是我现在还能写这篇文章的原因。"</div>
+
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：还原广西洪灾无人机救援现场——满天无人机像星星点灯，一支由飞手、企业、志愿者组成的"空中运输队"，在断水断电断路的灾区架起空中生命线。"原则上不许吊人，但人民大于原则"为什么爆——它说出了人人心里有但说不出的道理。</div>
+    <div class="structure-step"><strong>个人反转</strong>：切入抗癌经历。确诊4期鼻咽癌，标准方案是同步放化疗。但主治医生在方案之外多做了一件事——具体可结合实际模糊处理，这件事不在指南的"原则"里，但医生说"你的情况特殊，我想为你多试一步"。</div>
+    <div class="structure-step"><strong>情感对比</strong>：原则是冷的，它保证大多数人的安全；但人是热的，有时候为了一个具体的人，原则可以被温柔地打破。无人机飞手打破的是操作规范，医生打破的是诊疗指南，本质上都是——面前有一条命，我不能只按手册来。</div>
+    <div class="structure-step"><strong>深度升华</strong>：引用加缪《鼠疫》——在灾难面前，唯一的英雄主义是做好本职工作。但更高级的英雄主义，是在本职工作之外多走一步。飞手可以不吊人，医生可以只按指南，但他们都选择了多走。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给出"如何在原则面前为自己或家人争取"3建议——①了解原则但不要被吓住，指南是底线不是天花板，主动问医生"还有没有别的办法"；②寻找第二意见，尤其是罕见病或晚期肿瘤；③你自己也是救援的一部分，主动记录治疗反应、主动提问、主动参与决策。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：原则是大多数人的安全网，但有时候它是为某一个人被撑破的。我活下来，不是因为我遵守了所有原则，是因为有人在我面前选择打破了一条。viva la vida——万岁的不只是活着，还有那些为活着让路的原则。</div>
+  </div>
+
+  <div class="golden-quotes">
+    <strong style="color:#27ae60;font-size:14px;">💎 金句储备</strong>
+    <div class="golden-quote"><span class="qn">1.</span>原则是冷的安全网，但有时候，它是为一条命被撑破的。</div>
+    <div class="golden-quote"><span class="qn">2.</span>满天无人机像星星点灯，那是科技最动人的模样，也是人最动人的模样。</div>
+    <div class="golden-quote"><span class="qn">3.</span>viva la vida——万岁的不只是活着，还有那些为活着让路的原则。</div>
+  </div>
+</div>
+
+<!-- 选题5 -->
+<div class="topic-card red">
+  <h3>选题5：治愈10年的病友说"不要怕" — 我就是那个10年后回来的人</h3>
+  <div class="topic-meta"><strong>热点来源</strong>：2026年7月4日国际肉瘤宣传日，南医三院骨肿瘤科举办病友会，邀请治愈10年的患者重回医院与正在治疗的病友交流。陈航10年前确诊腰椎尤文氏肉瘤，历经化疗手术放疗，实现临床治愈。<br><a href="https://www.foshanplus.com/news/300399105.html" target="_blank" style="color:#e74c3c;">原文链接 →</a></div>
+  <div class="topic-meta"><strong>内容支柱</strong>：<span class="tag red">生命教育·深度疗愈</span></div>
+  <div class="topic-value"><strong>选题价值</strong>：清风2022年5月结束治疗，到2026年7月正好4年。这个选题是"未来的清风"——再过6年，清风就是那个可以回去说"不要怕"的人。别人讲是"正能量新闻"，清风讲的是"我就是这条路上的人，我正在走向那个10年"。</div>
+
+  <div class="framework-label">📝 文案框架</div>
+  <div class="title-options"><strong>标题（3选1）</strong>：</div>
+  <div class="title-options"><span class="num">1.</span>10年前确诊的人回来了，他说"不要怕"</div>
+  <div class="title-options"><span class="num">2.</span>我离那个能说"不要怕"的人，还有6年</div>
+  <div class="title-options"><span class="num">3.</span>治愈10年后回病房，他眼里有我想要的光</div>
+
+  <div class="hook"><strong>开头（3秒抓眼球）</strong>：<br>"南医三院办了一场病友会，请治愈10年的患者回来，跟正在治疗的病友说一句话——'不要怕，我们会好的'。我看到这条新闻的时候，算了一下自己的时间：2022年5月结束治疗，到今天4年零2个月。我离那个能回去说'不要怕'的人，还有6年。但我想提前说。"</div>
+
+  <div class="structure-steps">
+    <div class="structure-step"><strong>热点切入</strong>：简述国际肉瘤宣传日病友会事件。重点放在陈航——10年前即将中考时确诊，被迫中止学业，历经化疗手术放疗，如今临床治愈，自学考取成人大学。他活成了10年前自己不敢想的样子。</div>
+    <div class="structure-step"><strong>个人反转</strong>：清风的时间线：2021年底确诊，2022年5月结束治疗，现在4年零2个月。这4年里做了戏剧演员、参加世界折纸比赛、讲脱口秀、TEDx演讲、山区支教、77种人生体验。如果有人办病友会请清风回去，清风会说什么？</div>
+    <div class="structure-step"><strong>情感对比</strong>：治疗中的小兰说"看到他，觉得希望更大"——希望不是道理给的，是一个活生生站在你面前的人给的。清风当年化疗时，也有一个大哥来病房说"我10年前也在这儿"。那个人说的所有话清风都忘了，但那个人站在那里的样子，记了一辈子。</div>
+    <div class="structure-step"><strong>深度升华</strong>：引用弗兰克尔——"那些有'为什么'活着的人，几乎能承受任何'怎么做'。"10年不是一个时间刻度，是一个意义刻度。意义不在10年这个数字，在于——你愿意为活着，付出多少耐心。</div>
+    <div class="structure-step"><strong>利他方法论</strong>：给出"如何成为那个能说'不要怕'的人"3心法——①不要急着证明自己"好了"，康复不是考试，没有交卷时间；②找一个比你早几年康复的病友，定期聊聊，他的现在就是你的未来；③记录你的康复过程，未来某一天你会需要它，不是为了回忆，是为了告诉另一个正在害怕的人。</div>
+    <div class="structure-step"><strong>治愈结语</strong>：6年后，我也许会站在一个病房里说"不要怕"。但我不想等6年。今天，我就在这里说——不要怕。我们会好的。不是因为我们比别人幸运，是因为我们比从前的自己，更愿意为活着走一步。</div>
+  </div>
+
+  <div class="golden-quotes">
+    <strong style="color:#27ae60;font-size:14px;">💎 金句储备</strong>
+    <div class="golden-quote"><span class="qn">1.</span>希望不是道理给的，是一个活生生站在你面前的人给的。</div>
+    <div class="golden-quote"><span class="qn">2.</span>10年不是时间刻度，是意义刻度——你愿意为活着，付出多少耐心。</div>
+    <div class="golden-quote"><span class="qn">3.</span>不要怕，我们会好的——这句话我等6年后说，但我今天就想说。</div>
+  </div>
+</div>
+
+<h2>🔖 其他值得关注的选题（备选）</h2>
+<table class="hot-spot-table alt-table">
+  <thead>
+    <tr><th>#</th><th>选题方向</th><th>优先级</th><th>内容支柱</th><th>简述</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>35岁中年重启：经验平移、轻交付刚需、碎片复利</td><td>🟡</td><td>重启术</td><td>35岁焦虑本周刷屏，清风35岁确诊癌症、39岁重启人生，是最有资格讲"重启"的人。可与"人生重启SOP"系列联动。</td></tr>
+    <tr><td>2</td><td>冲锋舟上5岁女孩唱《歌唱祖国》</td><td>🟢</td><td>亲子治愈</td><td>童声穿透风雨的画面感极强。可从"孩子在灾难里依然唱歌"切入，关联清风女儿在爸爸确诊时的反应。</td></tr>
+    <tr><td>3</td><td>青春期父女边界感热议</td><td>🟡</td><td>亲子治愈</td><td>父亲与青春期女儿的相处边界引发全网讨论。清风有12岁女儿，正好在青春期门口，可从"我如何学着跟长大的女儿保持距离"切入。</td></tr>
+    <tr><td>4</td><td>北京街头护士跪地8分钟心肺复苏</td><td>🟢</td><td>生命教育</td><td>"救命最重要"——可与清风在医院所见所闻联动，讲那些"本职之外多走一步"的医护。</td></tr>
+    <tr><td>5</td><td>OrigamiUSA Convention 2026 (TAROS) 纽约7/24-27</td><td>🟢</td><td>77种人生盲盒</td><td>与濮院折纸计划形成"中外折纸盛会同月"对照，可做"为什么7月是全球折纸人的狂欢月"科普向内容。</td></tr>
+  </tbody>
+</table>
+
+<h2>📈 发布节奏建议</h2>
+<table class="hot-spot-table schedule-table">
+  <thead>
+    <tr><th>时间</th><th>选题</th><th>原因</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>周一 7/13 晚20:00</td><td>选题3：从"抗癌"到"扶生"</td><td>周一晚是知识/深度内容黄金窗口，CACA理念是本周最新学术热点，时效性强，清风患者视角独一无二</td></tr>
+    <tr><td>周二 7/14 晚21:00</td><td>选题2：付辛博陪女儿下棋</td><td>周二晚亲子内容流量稳定，热搜话题仍在发酵期，抢占"父亲视角"差异化解读</td></tr>
+    <tr><td>周三 7/15 晚20:00</td><td>选题4：无人机吊人"人民大于原则"</td><td>周中适合社会热点深度解读，清风从"医生打破原则"切入，角度新颖，有传播力</td></tr>
+    <tr><td>周五 7/17 晚21:00</td><td>选题1：濮院折纸计划</td><td>周五晚适合"周末去哪儿"类内容，7/10-7/16正是折纸折学教学时区，时效完美，可带女儿周末出行</td></tr>
+    <tr><td>周日 7/19 晚21:00</td><td>选题5：治愈10年病友"不要怕"</td><td>周日晚是治愈/情感内容流量高峰，"4年康复者的提前告白"有强烈的情感张力和利他价值</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 筛选逻辑 & 特别提示</h2>
+
+<div class="special-section">
+  <h3>🔍 筛选逻辑</h3>
+  <ul>
+    <li><strong>时效优先</strong>：本周（7/4-7/13）真实热点，且至少3个仍在发酵期或持续关注期</li>
+    <li><strong>匹配度优先</strong>：每个选题必须能直接绑定清风的四大IP标签之一，且清风有独一无二的切入角度</li>
+    <li><strong>差异化优先</strong>：同样一个热点，别人能讲的清风不讲；清风能讲的，别人讲不了——比如"扶生"理念从唾液腺受损患者视角讲，全网只有清风能讲</li>
+    <li><strong>利他优先</strong>：每个选题必须给出可落地的方法论，不只是"感动"，是"感动之后你能做什么"</li>
+    <li><strong>情绪曲线</strong>：5个选题的情绪分布——深度震撼→温情治愈→社会思考→行动指南→情感升华，覆盖一周不同情绪需求</li>
+  </ul>
+</div>
+
+<div class="special-section">
+  <h3>⏰ 今天独有的时效选题</h3>
+  <ul>
+    <li><strong>选题1（濮院折纸计划）</strong>：7/10-7/16是"折纸折学"教学时区第一周，本周发布时效性最强，下周发布就错过了最佳打卡窗口</li>
+    <li><strong>选题3（CACA扶生理念）</strong>：7月8日刚发布，本周是解读窗口期，再晚就变成"旧闻"</li>
+  </ul>
+</div>
+
+<div class="special-section">
+  <h3>✨ 新的内容创新点</h3>
+  <ul>
+    <li><strong>"中外折纸盛会同月"视角</strong>：7月同时有嘉兴濮院折纸计划（7/10-8/4）和纽约OrigamiUSA Convention（7/24-27），可做一篇"7月是全球折纸人的狂欢月"——此前从未用过的"全球视野下的折纸"角度</li>
+    <li><strong>"4年康复者的提前告白"</strong>：选题5的创新在于——不是等10年才说"不要怕"，而是4年就提前说。打破"只有10年幸存者才有资格鼓励别人"的隐形规则，这本身就是一种"扶生"</li>
+    <li><strong>"原则为生命让路"哲学线</strong>：选题4把社会热点（无人机救援）和个人经历（医生打破诊疗指南）用"原则vs生命"这一哲学命题串联，这是清风内容此前未做过的"存在主义+社会评论"混合体裁，可探索为新系列</li>
+  </ul>
+</div>
+
+<div class="footer">报告由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</body>
+</html>

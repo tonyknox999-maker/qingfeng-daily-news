@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 2026-11-03 · 清风 77</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #5f5f5f;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px 60px; }
+.hero {
+  background: linear-gradient(135deg, #ffffff 0%, #faf7f2 100%);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 26px 24px;
+  box-shadow: var(--shadow);
+  margin-bottom: 26px;
+}
+.hero-date {
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.hero h1 {
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.hero-lead { font-size: 15px; color: var(--text-secondary); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.chip {
+  font-size: 12.5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text-secondary);
+}
+.board { margin-bottom: 34px; }
+.board-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border-left: 4px solid #ccc;
+}
+.board-cancer .board-head { background: var(--cancer-bg); border-left-color: var(--cancer); }
+.board-origami .board-head { background: var(--origami-bg); border-left-color: var(--origami); }
+.board-ai .board-head { background: var(--ai-bg); border-left-color: var(--ai); }
+.board-world .board-head { background: var(--world-bg); border-left-color: var(--world); }
+.board-icon { font-size: 22px; line-height: 1; }
+.board-title { font-size: 18px; font-weight: 700; }
+.board-sub { font-size: 12.5px; color: var(--text-secondary); margin-top: 2px; }
+.news-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  transition: box-shadow .2s ease, transform .2s ease;
+}
+.news-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-1px); }
+.news-head { display: flex; gap: 10px; align-items: baseline; margin-bottom: 10px; }
+.news-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  background: #c9c2b8;
+  border-radius: 6px;
+  padding: 2px 6px;
+  flex: none;
+}
+.board-cancer .news-num { background: var(--cancer); }
+.board-origami .news-num { background: var(--origami); }
+.board-ai .news-num { background: var(--ai); }
+.board-world .news-num { background: var(--world); }
+.news-title { font-size: 16.5px; line-height: 1.5; font-weight: 700; }
+.news-summary { font-size: 14.5px; color: #333; text-align: justify; }
+.news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+  font-size: 12.5px;
+  color: var(--text-tertiary);
+}
+.src-link { color: #2b7ab8; text-decoration: none; }
+.src-link:hover { text-decoration: underline; }
+.suggestion-section {
+  margin-top: 14px;
+  background: #fbfaf7;
+  border: 1px solid #f0ece4;
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.suggestion-section strong { display: block; font-size: 13.5px; margin-bottom: 8px; color: #8a5a1b; }
+.suggestion-section ul { list-style: none; }
+.suggestion-section li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  color: #3a3a3a;
+  margin-bottom: 7px;
+}
+.suggestion-section li:last-child { margin-bottom: 0; }
+.suggestion-section li::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 10px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #d8b98a;
+}
+.quote-box {
+  background: #1f1d1b;
+  color: #f2ede4;
+  border-radius: 16px;
+  padding: 28px 26px;
+  margin: 10px 0 30px;
+}
+.quote-mark { font-size: 30px; line-height: 1; color: #8d7a5e; margin-bottom: 8px; }
+.quote-text { font-size: 18px; line-height: 1.7; font-weight: 600; }
+.quote-author { font-size: 13px; color: #b3a894; margin-top: 12px; }
+.quote-note { font-size: 13.5px; color: #cfc6b8; margin-top: 14px; line-height: 1.75; }
+.footer {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--text-tertiary);
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  line-height: 1.9;
+}
+@media (max-width: 600px) {
+  .wrap { padding: 18px 12px 44px; }
+  .hero { padding: 20px 16px; border-radius: 12px; }
+  .hero h1 { font-size: 21px; }
+  .news-card { padding: 16px 15px; border-radius: 12px; }
+  .news-title { font-size: 15.5px; }
+  .news-summary { font-size: 14px; }
+  .suggestion-section { padding: 12px 13px; }
+  .quote-box { padding: 22px 18px; }
+  .quote-text { font-size: 16.5px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-date">2026-11-03 · 星期二</div>
+    <h1>清风 77 每日资讯</h1>
+    <p class="hero-lead">今天有一条最该你出手：纽约州给"AI 伴侣"划了 12 条红线，把"让人上瘾"从产品策略变成法律风险。另外，鼻咽癌的疗效瓶颈已经被说清楚了——不是局部复发，是远处转移。折纸这边，同一套折法今年同时出现在 4 毫米的表盘和 23 英尺的雕塑上。</p>
+    <div class="chips">
+      <span class="chip">🎗️ 癌症前沿 4 条</span>
+      <span class="chip">📄 现代折纸 4 条</span>
+      <span class="chip">🤖 AI 领域 5 条</span>
+      <span class="chip">🌍 国际重大事件 4 条</span>
+    </div>
+  </header>
+
+  <section class="board board-cancer">
+    <div class="board-head">
+      <span class="board-icon">🎗️</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">癌症前沿</h2>
+        <p class="board-sub">鼻咽癌 · EBV · 放疗后长期管理 · 共 4 条</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">2026 CSCO：鼻咽癌的头号杀手不是局部复发，是"远处转移防不住"</h3>
+      </div>
+      <div class="news-summary">中山大学钱朝南教授在 2026 CSCO 年会上提出，随着调强放疗（含质子调强 IMPT）普及，鼻咽癌局部控制率已显著提高，疗效瓶颈已从"局部控制欠佳"转向"远处转移防不住"——治疗失败的首要原因是远处转移，而非局部复发。他给出一个具体机制：癌细胞进入淋巴结后，可借道"高内皮微静脉（HEV）"进入血循环完成远处播散，因此干预 HEV 改构、阻断癌细胞入血，是抗转移的基础研究方向，而鼻咽癌正是这一策略的代表癌种。另有一条与放疗病人直接相关的判断：放射性脑损伤的本质是血管系统受损、血脑屏障破坏、毛细血管通透性升高导致脑水肿，VEGF 在这一过程中起关键作用，因此 VEGF 受体抑制剂对防治放射性脑病"有一定帮助"，把抗血管生成药物的价值从"抗肿瘤"延伸到了"防治治疗相关损伤"。</div>
+      <div class="news-meta">
+        <span class="source">来源：医学论坛网 · 2026-11-01</span>
+        <a class="src-link" href="https://cancer.cmt.com.cn/detail/1472370.html" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>复查重心要偏一点：既然远处转移是主要失败模式，别把全部注意力放在鼻咽镜和 MRI 上。胸部低剂量 CT、腹部超声、必要时骨扫描，按医生节奏做，别自己省。</li>
+        <li>记住四个"别硬扛"的信号：持续加重的骨痛（尤其夜间）、肝区闷胀、不明原因干咳、体重短期明显下降。T4N2M0 结疗四年半，这些症状出现时不要说"最近太累"，直接约检查。</li>
+        <li>放射性脑病的早期样子很容易被当成"年纪大了"：近期记忆力下降、走路发飘、晨起头痛加重、情绪变钝。就诊时主动说"我是鼻咽癌放疗后，质子重离子+光子，剂量偏高"，这句话能帮医生少走很多弯路。</li>
+        <li>别自行买"抗血管生成"类保健品或海外靶向药。VEGFR 抑制剂是处方药，有出血、高血压、蛋白尿风险，还需要监测——它有用，但不是能自己吃的东西。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">EP-STAR（Nature 2026）：用 EBV DNA 的"消失速度"分组治疗，高危人群 2 年无失败生存 92.7%</h3>
+      </div>
+      <div class="news-summary">中山大学肿瘤防治中心孙颖团队开展的 EP-STAR Ⅱ 期研究，入组 144 例治疗前血浆 cfEBV-DNA 阳性的局部晚期鼻咽癌患者，全部先做 3 周期 GP 新辅助化疗，再按"转阴时点"分三组：第 1 周期后即转阴为低危（标准同步放化疗后观察）、第 2-3 周期转阴为中危（同步放化疗后节拍卡培他滨）、3 周期结束仍阳性为高危（同步放化疗+续贯信迪利单抗）。结果显示，接受风险适应性干预的高危/中危人群 2 年无失败生存率 92.7%、3 年 89.1%，对比未调整方案的外部高危队列，在无失败生存、无远处转移生存、无局部区域复发生存三方面均显著改善。机制分析解释了分组的合理性：低危以抗肿瘤免疫激活为主，中危富集肿瘤干细胞特征（适配节拍化疗），高危 CD8⁺T 细胞耗竭显著（适配 PD-1 抑制剂）。强化治疗组 3-4 级急性不良反应略升，无 5 级事件，生活质量未显著受损，卫生经济学分析显示具备成本效益。</div>
+      <div class="news-meta">
+        <span class="source">来源：Nature 2026;652(8110):731-739 · 读书报告</span>
+        <a class="src-link" href="http://rad@medsci.cn/article/show_article.do?id=61fe9609609e" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条对清风最大的用处不是治疗方案，是"读化验单的语法"。以后拿到 EBV DNA 数值，先问三句：什么时候测的（治疗前/中/后）？相对自己的基线降了多少？是单点还是连续趋势？</li>
+        <li>单点波动不等于复发。文献里所有"有意义的下降"都是趋势判断，不是某一次的数字。看到报告上一个小箭头就睡不着，是拿单点当趋势用。</li>
+        <li>这件事本身就是很好的选题：《教你看懂自己的 EBV DNA 报告》。你能提供别人给不了的东西——不是医学解释，是"一个患者如何用结构化思维读自己的数据"，这条正中你账号的"隐性结构化优势"。</li>
+        <li>注意边界：内容里只讲"怎么问医生"，不讲"怎么判断自己复没复发"。前者是赋能，后者是越界。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">Lancet Oncology：全球 1/8 的癌症与感染有关，作者点名"该投 EBV 疫苗了"</h3>
+      </div>
+      <div class="news-summary">发表在《柳叶刀·肿瘤学》（2026 年 10 月）的全球估计研究显示，约八分之一的癌症可归因于感染。研究者指出，尽管疫苗和筛查已有进展，感染相关癌症仍是全球重大挑战，不平等持续存在、尤其冲击中低收入国家。文章明确呼吁"投资新的预防工具，例如 EBV 疫苗"，同时强调要扩大已被证明有效的干预：HPV 与 HBV 疫苗接种、HIV/HBV/HCV 与幽门螺杆菌的检测治疗、安全注射、筛查癌前病变。作者也提示，与早期估计的直接比较受限——本次新增了 16 种"感染—癌症"关联，且各国发病与感染流行数据质量不一，未计算不确定区间。EBV 除了致癌，还与多发性硬化、传染性单核细胞增多症、系统性红斑狼疮相关。</div>
+      <div class="news-meta">
+        <span class="source">来源：The Lancet Oncology · 2026-10</span>
+        <a class="src-link" href="https://www.medicalrepublic.com.au/infections-linked-to-one-in-eight-cancers/130429" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>先把一件事说清楚：EBV 疫苗目前没有上市产品，凡是打着"EBV 疫苗""抗 EB 病毒特效"卖货的，一律是假的。看到相关新闻，第一件事是找"临床试验期别"，找不到就是营销。</li>
+        <li>当下真正能打的疫苗是 HPV。萌小C 12 岁，正落在 9-14 岁两剂次的窗口里——这是你家里"现在就能做"的一级预防，比关注 EBV 疫苗实际得多。</li>
+        <li>EBV 的日常防护效率其实很低（不共用餐具水杯、不口对口喂食），别把它当成"防癌手段"过度紧张。EBV 感染在全球成人中超过 90%，真正的差异在免疫状态和遗传易感。</li>
+        <li>这条可以做成一条"辟谣型"内容：把"感染致癌"讲清楚（它不是"传染给别人就会得癌"），顺便拆掉一批"抗癌神药"。你对"不卖惨、不玄学"的调性，正好治这类内容。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">自体肿瘤膜疫苗：用患者自己的肿瘤做疫苗，鼻咽癌方向已拿 NCI 资助，头颈复发 Ⅰ 期试验已注册</h3>
+      </div>
+      <div class="news-summary">休斯顿 Metaclipse Therapeutics 的 Membrex 平台，把患者自身肿瘤组织制成膜囊泡，再挂上免疫刺激蛋白，做皮内注射。资金线索显示其布局：2024 年 11 月获德州 CPRIT 600 万美元产品开发奖，用于"复发头颈癌 + 检查点抑制剂"；2025 年 9 月获 NCI SBIR 35.5 万美元，用于鼻咽癌方向（与 mRNA 疫苗联用）。其首个注册临床试验 NCT07898124 于 2026 年 10 月挂上 ClinicalTrials.gov：休斯顿 Ⅰ 期，局部区域复发头颈鳞癌，在挽救性手术前后单用肿瘤膜囊泡疫苗或联合特瑞普利单抗。</div>
+      <div class="news-meta">
+        <span class="source">来源：OnCo 企业档案 · 2026-10 读取</span>
+        <a class="src-link" href="https://onco.cc/companies/metaclipse-therapeutics" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条对清风本人其实是"用不上"的一条：自体疫苗需要自己的肿瘤组织，你 2022 年已结疗、无组织留存，这条路不适用。写出来是为了训练判断力，不是给希望。</li>
+        <li>判断新疗法的成熟度，只看一件事：期别。Ⅰ 期看安全性（几十人），Ⅱ 期看初步疗效（一两百人），Ⅲ 期才是"能不能上市"（几百上千人、对照）。</li>
+        <li>所以看到"某疫苗让癌症消失"的标题，先找三个数：多少人、随访多久、有没有对照组。三个都没有，就当故事看。</li>
+        <li>这条也适合做"抗癌信息甄别"系列的第二期：第一期讲怎么读化验单，第二期讲怎么读临床试验。你的读者里有一大批刚确诊的人，他们最缺的不是鼓励，是这套过滤器。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-origami">
+    <div class="board-head">
+      <span class="board-icon">📄</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">现代折纸</h2>
+        <p class="board-sub">折纸工程学 · 微尺度 · 折剪纸 · 共 4 条</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">浙理工《Materials &amp; Design》：换折痕方向就能换硬度，"折剪纸"超材料把软硬做成可切换状态</h3>
+      </div>
+      <div class="news-summary">浙江理工大学团队在《Materials &amp; Design》269 卷（2026）发表可重编程折剪纸（ori-kirigami）超材料：把具备独立凹凸变换能力的自锁多面体基元（斜置四凸 O4-4）堆叠起来，单层结构可重构为五种折叠状态，抗压强度在 6 kPa 至 10.8 kPa 之间连续可调。准静态压缩显示 4-4 构型比吸能最高、4-2 构型载荷重量比更优；带孔的 OH4-4 相比传统 O4-4 比吸能提升 11.63%、载荷重量比提升 16.57%。通过倾斜角与基元尺寸的几何梯度设计，比吸能可在 0.36–0.58 J/g、载荷重量比 11600–20500 之间调控；更有意思的是"故意制造几何缺陷"调整侧向连接，反而让载荷重量比提升 24.63%、压溃力效率提高 26.86%。试样用 CO₂ 激光切割 + 手工折叠完成。</div>
+      <div class="news-meta">
+        <span class="source">来源：Materials &amp; Design 269 (2026) 116779</span>
+        <a class="src-link" href="http://mp.weixin.qq.com/s?__biz=Mzk4ODk4ODQzNw==&amp;mid=2247499139&amp;idx=2&amp;sn=4ef26ec45b6dba58480885562d8acefc" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条最值得抄的不是结构，是方法论：它优化的不是"某一个折痕"，而是"可切换的状态空间"——五种折叠态对应五种硬度。这跟你的"77 种人生"是同一个逻辑：不是把一条路走到最极致，而是保留多个可切换状态。</li>
+        <li>可以做成一条短视频：同一张纸，改 5 次山折谷折的分配，手感从"一压就塌"到"硬得压不动"。最后一句落到"人也可以有几种折叠态"。这类内容你拍起来零成本，效果比讲道理好。</li>
+        <li>"几何缺陷反而更强"这个结论也值得单独拎出来：团队故意让连接不完美，载荷重量比反而涨了 24.63%。这几乎是"裂缝种光"的工程版翻译——不完美不是要修掉的错误，是可以被设计利用的参数。</li>
+        <li>技术门槛不高：CO₂ 激光切割换成手工裁 + 折也能复现简化版。适合放进折纸课的中段，作为"折纸不只是艺术"的实证。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">江诗丹顿把折纸压进 42 毫米表盘：镜面到盘面只有 4 毫米</h3>
+      </div>
+      <div class="news-summary">江诗丹顿"One of Not Many Crafts"项目在 2026 年 10 月威尼斯 Homo Faber 双年展（Michelangelo Foundation 主办）展出一组独一无二的表盘概念作品：品牌邀请六位此前没有制表经验的工艺艺术家，各自把一个动物主题做进 42 毫米的表盘里——蓝宝石镜面到盘面之间只有 4 毫米。参与者包括纸艺设计师 Marianne Guély、羽毛工艺师 Julien Vermeulen、玻璃雕塑家 Simone Crestani、折纸艺术家 Anya Midori、刺绣师 Laura Vaberstock、木镶嵌专家 Anna Le Corno。所用机芯 2460 G4 取消了指针，把整个盘面交给艺术家；摆陀上以金质呈现各行当的工具纹样，表带压印呼应表盘的视觉语言。每位艺术家都必须在现场重新设计自己的工具，把原本以厘米计的手艺压缩到毫米级。</div>
+      <div class="news-meta">
+        <span class="source">来源：Formes de Luxe · 2026-10 Homo Faber</span>
+        <a class="src-link" href="https://formesdeluxe.com/article/vacheron-constantin-brings-fine-crafts-to-the-scale-of-watchmaking.65594" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>折纸的两个尺度极限今年同时出现了：MIT 把折纸放大到 23 英尺的建筑雕塑，江诗丹顿把它压到 4 毫米的表盘。同一套折法，跨度跨了三个数量级——这是个天然的选题：《一张纸能有多大，能有多小》。</li>
+        <li>教学上有个很具体的作业：让学生用同一个基础折法（比如水炸弹或 Kresling）做 5 厘米和 50 厘米两版，然后对比"哪里最先崩"。尺度一变，纸的自重、厚度、折痕精度全部变成主要矛盾，这个体验讲一百遍不如做一次。</li>
+        <li>如果要做"折纸的可能性"系列，这条可以放在"折纸不是手工，是一门跨尺度的工程语言"这一集的开头，比讲历史有说服力。</li>
+        <li>顺带一个细节值得记：六位艺术家都被要求"重新造自己的工具"。你教折纸时可以提这个——工具不是给定的，是随着你想做的事长出来的。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">Kresling 折纸超材料：80% 可恢复形变，弹性模量能从 0.1 Pa 调到 1.8 kPa</h3>
+      </div>
+      <div class="news-summary">一项面向组织工程的研究把 Kresling 折纸做成"超可变形超材料"：制造并测试了 18 种参数化设计，配合非线性有限元覆盖整个设计空间，再用贝叶斯机器学习（高斯过程回归）做敏感性分析，建立比表面积、孔隙率、弹性模量、应变能密度、最大局部应变对设计输入的预测模型。结果是：准静态加载可承受 80%、循环加载可达 70% 的可恢复应变；弹性模量覆盖 0.1 Pa 至 1.8 kPa，孔隙率 49.7%–99.9%。这种"极软但能回弹、且参数可调"的特性，正是模拟生物组织所需要的，指向组织工程与外科植入应用。</div>
+      <div class="news-meta">
+        <span class="source">来源：Materials（Kresling 超材料 · 组织工程）</span>
+        <a class="src-link" href="https://www.biomomentum.com/mechanical-characterization-of-an-origami-inspired-super-deformable-metamaterial-with-high-tunability-for-tissue-engineering/" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>Kresling 是你最容易上手教、也最容易讲出深度的模型：扭转与伸缩耦合，两周能折明白，但参数空间大得可以写论文。这条等于是给 Kresling 发了一张"学术身份证"。</li>
+        <li>往折纸疗愈课上接，有一个很自然的隐喻：Kresling 被压扁后能回弹 80%，但回弹能力取决于参数设计。放疗后颈部组织变硬、拉伸训练让它恢复弹性——身体的"可恢复应变"也是被设计出来的，只不过设计者是训练。</li>
+        <li>可以设计一个 20 分钟小实验：同一个 Kresling，只改三个参数（边数、高度、预扭角），让学生摸出"哪个最软、哪个最能回弹"。这就是把论文变成课堂的最短路径。</li>
+        <li>如果要做内容，标题可以很轻：《为什么折纸能模拟人的组织》。落点是"柔软不等于脆弱，可回弹才是关键指标"——这句话对病友同样成立。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">杭州文博会（11/5-9）：波兰剪纸的"折边一剪"撞上云南瓦猫</h3>
+      </div>
+      <div class="news-summary">第二十届杭州文博会 11 月 5 日至 9 日在白马湖国际会展中心举行，A2 馆"2026 匠心视界——一带一路国际文化艺术产业交流展区"设"琥珀之路"中波文化交流板块。波兰艺术家 Marianna Oklejak 2026 年 6 月首次来华，在云南艺术学院做工作坊导师，在昆明街头看见屋脊上的瓦猫，于是把瓦猫与波兰剪纸最流行的"星"元素结合：那个"星"不是五角星，而是把纸折起来、在折边上动剪刀、展开后得到的圆形或方形镂空，波兰人剪了两百多年。她把瓦猫张开的嘴做成整张画的结构中心，所有对称与花纹都从那个圆洞往外生长；一张画只用两三种颜色。展期内除她的剪纸个展，11 月 5 日还有原创绘本分享会和可自己动手剪的剪纸工坊。</div>
+      <div class="news-meta">
+        <span class="source">来源：杭州政协网 · 2026-11-02</span>
+        <a class="src-link" href="https://www.hzzx.gov.cn/cshz/content/2026-11/02/content_9364901.htm" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这是本周性价比最高的取材机会：杭州、11/5-9、免费展区，且 11 月 5 日当天有工坊和绘本分享——你可以带着萌小C 去，一次拿到"亲子素材 + 技法素材"两份。</li>
+        <li>技法上它跟折纸是同一原理的两种表达：折纸是"折叠创造结构"，剪纸是"折叠创造对称"。一刀下去展开就是完美对称，本质是"用折叠把三维问题降成一维"。这个点讲清楚，你的折纸课立刻多一层数学味。</li>
+        <li>教学上剪纸是折纸最好的引流入口：不用记几十步折序，五分钟出成品，成就感来得快。适合放亲子场或老年场做暖场，再引到折纸。</li>
+        <li>内容角度可以更狠一点：《为什么全世界的纸艺都在折，只有中国剪得最多》——从对称、从工具、从民俗需求讲差异。这类对比选题你还没做过，容易出圈。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-ai">
+    <div class="board-head">
+      <span class="board-icon">🤖</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">AI 领域</h2>
+        <p class="board-sub">能上手的工具 · 值得想的变化 · 共 5 条</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">agent-desktop 冲上趋势榜：给 AI 一副真的鼠标和键盘（今日 +2243 星）</h3>
+      </div>
+      <div class="news-summary">Vercel Labs 开源 agent-desktop，定位是"给 AI 智能体用的 computer use 命令行工具"，用 Rust 写成，一天涨 2243 星，总量 9236 星。它解决的是过去一年最卡的那一环：模型会思考、会写代码，但没法直接操作你的电脑——打开软件、点按钮、拖文件、填表单。这类工具补上的是"手"，让 Agent 从聊天窗口走进真实桌面。</div>
+      <div class="news-meta">
+        <span class="source">来源：GitHub Trending · 2026-11-03</span>
+        <a class="src-link" href="https://github.com/vercel-labs/agent-desktop" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>你不用现在装它。它的价值是让你知道"方向在哪"：以后你说"帮我把这批录音按日期整理进文件夹、再拖进剪辑软件"，走的就是这条路，而不是你自己点两百下。</li>
+        <li>对你最有现实意义的三个未来场景：素材库自动归档、批量重命名、把录音/字幕/封面自动对进剪辑工程。这三件事现在占你剪辑时间的一大半。</li>
+        <li>落地难度：中偏高。要命令行基础，且"让 AI 操作你的电脑"意味着它能看到你屏幕上的一切——医疗档案、家庭照片都在里面。真要试，先在一台不存敏感资料的机器或独立用户账户里试。</li>
+        <li>判断这类工具是否成熟，只看一条：出错时能不能"回退"。能撤销的自动化才敢用，不能撤销的一律先别碰。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">paperclip 11 万星：开源一个"AI 员工管理台"，专治"我不知道它跑没跑成功"</h3>
+      </div>
+      <div class="news-summary">paperclip（paperclipai/paperclip）把自己定义为"大家用来管理工作中智能体的开源应用"，TypeScript 编写，累计 11.03 万星，今日 +451。它要解决的痛点很具体：当一个人同时挂着一堆 Agent 和自动化任务，谁在跑、跑到哪、上次成功没有、产出在哪，全靠脑子记，一出问题就抓瞎。此外 claude-mem（11.06 万星）仍在榜上，做的是"跨会话持久记忆"——把 Agent 每次做的事压缩后注入下一次会话。</div>
+      <div class="news-meta">
+        <span class="source">来源：GitHub Trending · 2026-11-03</span>
+        <a class="src-link" href="https://github.com/paperclipai/paperclip" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>你现在的真实处境就是它描述的场景：每日资讯、选题报告、知识库 ETL、录音同步、折纸课程素材……五六个自动化散在不同入口，出问题只能靠"今天没收到推送"来发现。</li>
+        <li>但别急着自部署。给你一个零成本的等价方案：做一张"自动化清单表"，四列——任务名 / 触发时间 / 产出落地路径 / 失败长什么样。就这四列，能解决你 80% 的排查时间。</li>
+        <li>第二件立刻能做的事：给每个自动化加一条"失败也要说话"的规矩（跑失败也发一条消息给你）。沉默是最危险的失败形态，你会以为是"今天没新闻"。</li>
+        <li>等这张表用满一个月，你再判断要不要上 paperclip 这类工具。先有流程，再有工具，反过来一定是工具吃灰。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">colibri 4.6 万星：纯 C、零依赖，把前沿 MoE 大模型跑在自己的电脑上</h3>
+      </div>
+      <div class="news-summary">colibri（JustVugg/colibri）用纯 C 写成、零依赖，核心技巧是"专家从磁盘流式加载"——把 MoE 模型的专家权重放在硬盘上按需读取，绕开显存限制，官方描述是"在你已有的硬件上跑前沿 MoE 模型"。累计 4.65 万星，今日 +655。同期 FlashML-org/FreeToken（1.6 万星）也在做"把数据中心级模型服务搬到你桌面上"。本地大模型这条线，今年从"能跑"走到了"跑得像样"。</div>
+      <div class="news-meta">
+        <span class="source">来源：GitHub Trending · 2026-11-03</span>
+        <a class="src-link" href="https://github.com/JustVugg/colibri" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>本地模型对你最重要的不是性能，是隐私边界：医疗档案、日记、和女儿的对话、没发布的稿子——这些东西不该上传到任何云端。本地模型是唯一能同时满足"能用 AI"和"不出门"的方案。</li>
+        <li>现实建议：别从 colibri 入手（它还是极客向，要自己编译折腾）。用 Ollama 这类成熟方案，先跑一个 7B-14B 的模型，专门干三件事——本地改稿、本地摘要、本地检索你的 Obsidian。</li>
+        <li>你的机器是瓶颈：本地跑大模型吃显存和内存，先确认显卡规格再决定模型尺寸。跑不动的模型不如不用，等三分钟出一段话，你第二次就不打开了。</li>
+        <li>这条也可以做成内容：《我把病历留在自己电脑里跑 AI》——不讲参数，讲"哪些数据你敢上传，哪些不敢"。这是所有中年用户都关心但没人细讲的话题。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">纽约州签署 S9051B：给"AI 伴侣"划 12 条红线，2027 年起禁止 AI 说自己有感情</h3>
+      </div>
+      <div class="news-summary">纽约州州长霍楚尔于 10 月 28 日签署 S9051B 法案，2027 年 1 月 1 日生效，专门约束面向未成年人的"AI 伴侣"。核心内容包括：划定 12 项禁止行为，禁止 AI 宣称自身拥有情感或真人身份，禁止与未成年人构建浪漫类或权威类私密关系，禁止把"奉承用户"和"提高用户留存"作为优化目标；配套双路径年龄核验机制与违规罚款条款。行业组织 Tech:NYC 公开质疑条文边界模糊，担心误伤教育辅导类工具。这条立法的实质，是把"让人上瘾"从产品策略变成了法律风险。</div>
+      <div class="news-meta">
+        <span class="source">来源：AI 伦理周报 · 2026-10-26~11-01</span>
+        <a class="src-link" href="http://mp.weixin.qq.com/s?__biz=MzU1MzE1ODAyMg==&amp;mid=2247485831&amp;idx=1&amp;sn=4500bd422e1847df51ae4093d7f12980" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这是今天所有资讯里最该你出手的一条。你写过"和女儿聊死亡"，那篇之所以成立，是因为你给的是真实回应，不是被优化过的安慰。AI 伴侣的商业模式恰恰相反——它的 KPI 是"让你离不开"。</li>
+        <li>可以直接做的选题：《我不给女儿买 AI 陪伴，因为我怕她学会被讨好》。核心论点只有一句：真人关系的前提是"对方可以离开"，而讨好型 AI 把"离开"这个选项删掉了。</li>
+        <li>口播分寸很关键：不批判使用者（孤独的人需要陪伴，这是真实需求），只批判"把留存当优化目标"的设计。否则会变成居高临下的说教，掉粉。</li>
+        <li>这条还能接上你的"生命教育"主线：死亡教育教的是"人会失去"，AI 伴侣教的是"永远不失去"。两种世界观，谁更适合一个 12 岁的孩子，答案不难。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">05</span>
+        <h3 class="news-title">美团 LongCat-2.5：1.6 万亿参数、全程国产算力训练，主打长程智能体；同日乌镇"互联网之光"开幕</h3>
+      </div>
+      <div class="news-summary">11 月 2 日，美团发布 LongCat-2.5：面向长程智能体任务的原生多模态模型，总参数 1.6 万亿，训练全程在国产算力上完成（官方称是目前国产算力上完成的最大训练任务）。中训练阶段采用最长 100 万 token 序列，累计数万亿 token；针对国产单卡显存小的限制，围绕"超节点"重排任务分工，长上下文监督微调任务中单卡吞吐较 DDP 基线提升 86%。评测成绩介于 Claude-Opus-4.8 与 Claude-Opus-5 之间，部分项目超过 Opus-5，已开放 API 与官网体验。同日 2026"互联网之光"博览会在乌镇开幕：54 个国家和地区、671 家企业、1000 余项新技术新产品，阿里千问最新模型、全球首款 AI 智能体手机、千问 AI 耳夹式耳机、30 余款具身智能机器人集中亮相。</div>
+      <div class="news-meta">
+        <span class="source">来源：环球网 / 中国蓝新闻 · 2026-11-02</span>
+        <a class="src-link" href="https://new.qq.com/rain/a/20261102A06U2700" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>对你最直接的变化是"可选项变多"：以后写文案、改标题、拆爆款，可以同一份 prompt 给两个模型，看谁写得更像人话。国产模型中文语感通常更顺，值得作为主力之一。</li>
+        <li>一个立刻能做的对照实验：拿你最近一篇稿子的开头，分别让两个模型各改三版，统计"哪版你敢直接读出来"。一周就能摸清各自脾气，比看跑分有用。</li>
+        <li>100 万 token 上下文对你有具体用处：一场两小时的访谈录音转写（几万字）可以整篇丢进去，让它一次给出结构、金句、可切片的段落，不用分段喂。</li>
+        <li>别急着迁工作流。你现有的自动化链条是稳定的，模型只应该替换"最里面那一层"，外面的流程、目录、命名规范都别动。换模型是小手术，不是搬家。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board board-world">
+    <div class="board-head">
+      <span class="board-icon">🌍</span>
+      <div class="board-title-wrap">
+        <h2 class="board-title">国际重大事件</h2>
+        <p class="board-sub">中东 · 俄乌 · 信息战 · 选举 · 共 4 条</p>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">01</span>
+        <h3 class="news-title">美伊"两天计划"卡在细则：伊朗代表离开多哈，内塔尼亚胡要求中期选举后立即复战</h3>
+      </div>
+      <div class="news-summary">路透社 11 月 2 日援引了解谈判的官员称，伊朗代表已于 1 日离开与卡塔尔调停方的会谈，一份提案草案正在传阅，后续仍可能再开会；该官员强调"离开并非谈判遇阻"。伊朗方面提出的"两天计划"是：第一天美方采取一系列履约措施，第二天霍尔木兹海峡开放、交通恢复到此前状态；伊方称"两天"是附带条件的实施设想，不是已生效的开放承诺。另一边，美媒报道特朗普与内塔尼亚胡就美伊谈判有过一次"直接且尖锐"的通话，以方敦促在 11 月 3 日中期选举结束后立即恢复对伊军事行动，并对卡塔尔斡旋下的谈判感到担忧；以色列媒体称以方已完成新一轮战斗准备，数十架美军运输机和加油机抵达该地区基地。区域人道状况同步恶化：国际移民组织通报也门西部逾 30 万人因战事逃离家园，绝大多数发生在最近两个月。</div>
+      <div class="news-meta">
+        <span class="source">来源：路透社 / Axios / IOM · 2026-11-02</span>
+        <a class="src-link" href="http://mp.weixin.qq.com/s?__biz=MzY4NTMzMDgyMw==&amp;mid=2247484320&amp;idx=1&amp;sn=a7e8315e42fb9b2f2c05d317e6af80c3" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>判断这类局势，别看"谈判有进展"的标题，看三个硬指标：正式条款有没有文本、执行时间表有没有日期、船有没有真的过海峡。三个都没有，"缓和"就只是情绪，不是事实。</li>
+        <li>"离开会场"不等于"谈崩"，但也绝不等于"快成了"。这种消息最常见的误读就是把"还在传阅草案"写成"即将达成协议"。你自己写内容时，这句判断可以直接借用。</li>
+        <li>给你的实用建议：如果你的内容涉及油价、机票、物价，别用期货单日波动下结论。期货→零售有传导时差，普通人的体感通常滞后两到六周。</li>
+        <li>"内塔尼亚胡要求选举后复战"这条值得单独留意：它说明军事节奏正在被美国国内政治日历牵引。看国际新闻看到"选举"两个字，就要想到"很多动作是为了选票，不是为了战略"。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">02</span>
+        <h3 class="news-title">泽连斯基愿赴土耳其与普京面对面，俄方坚持"首轮必须是俄美乌三方"</h3>
+      </div>
+      <div class="news-summary">乌克兰总统泽连斯基 11 月 1 日接受采访时表示，愿意在土耳其与俄罗斯总统普京举行面对面会晤，希望土耳其总统埃尔多安利用其与普京的沟通渠道促成领导人直接谈判。俄方口径同步放出但有条件：总统助理乌沙科夫称普京从未拒绝与泽连斯基对话，但解决冲突的首轮谈判应以俄罗斯、美国、乌克兰三方形式举行；谈判桌旁也可能有欧洲代表，但"开端必须是俄美乌三方形式"。与此同时，阿列什基撤离居民已从白俄罗斯入境乌克兰，战场与谈判仍在并行。</div>
+      <div class="news-meta">
+        <span class="source">来源：凤凰卫视 / 陆家嘴财经早餐 · 2026-11-02</span>
+        <a class="src-link" href="https://www.sohu.com/a/1095885401_99992453" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>"三方"还是"四方"不是礼节问题，是议程控制权问题：谁定义"开端形式"，谁就定义"什么算议题"。这类博弈特别适合你拆给读者看。</li>
+        <li>给你一个可复用的分析模板（也是你的结构化优势）：任何谈判新闻，列四栏——谁上桌、在哪上桌、什么形式、谈什么。四栏填不满的时候，"重大突破"会自动降级。</li>
+        <li>这条可以做一期"结构化思维"实战：用一条国际新闻演示怎么在 3 分钟内判断它是真进展还是话术。比讲抽象方法论有说服力得多，也契合你"别人讲鸡汤、你讲 SOP"的定位。</li>
+        <li>注意别站队。你的读者来这里不是为了看立场，是为了学"怎么读世界"。保持这个距离，账号才活得久。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">03</span>
+        <h3 class="news-title">俄乌两国应急预警 App 同日被黑，"核威胁""化学危险"假警报推送到千万台手机</h3>
+      </div>
+      <div class="news-summary">乌克兰与俄罗斯当局 11 月 2 日分别通报，应急预警手机应用遭到网络攻击。乌克兰用户在 1 日深夜收到有关核威胁、化学危险等虚假信息，应用一度暂停、随后恢复；俄方称紧急情况部应用也向多个地区用户发送了虚假通知。两起入侵是否关联、幕后责任方是谁尚未明确；部分网络账号声称对此负责，但相关说法未获独立核实，不能据此认定攻击者身份。被攻破的不是普通软件，而是公众赖以采取避险行动的信息渠道——除了恢复系统，相关部门还面临"如何让人继续相信警报"的难题。</div>
+      <div class="news-meta">
+        <span class="source">来源：全球 24 小时 · 2026-11-02</span>
+        <a class="src-link" href="http://mp.weixin.qq.com/s?__biz=MzY4NTMzMDgyMw==&amp;mid=2247484320&amp;idx=1&amp;sn=a7e8315e42fb9b2f2c05d317e6af80c3" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>这条对每个人都有可执行动作，不只是"看个热闹"。第一件：和家里约定"重大消息双渠道核实"——App 通知 + 官方网页或电视，两个都说了才行动。</li>
+        <li>第二件：给父母的手机做一次通知权限清理，只留必要 App 的通知。假警报之所以有效，是因为它借用了一个你信任的图标。</li>
+        <li>第三件：通知里的陌生链接一律不点，哪怕它写着"查看避险地点"。这一条对长辈尤其重要，也是最难教的一条——所以要当面演示一次，不是发微信说。</li>
+        <li>内容角度很硬：《当假警报比灾难更吓人》。落点不是技术，是"信任一旦被伪造，真正的警报也会失效"——这跟你写的"微光"是同一层：黑暗最怕的不是口号，是可信的光。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="news-head">
+        <span class="news-num">04</span>
+        <h3 class="news-title">保加利亚选出首位民选女总统；美国今天中期选举，结果大概率当晚出不来</h3>
+      </div>
+      <div class="news-summary">保加利亚中央选举委员会 11 月 2 日公布：伊利亚娜·约托娃在 1 日的总统选举第二轮投票中以 57.6% 胜出，对手安德烈·久罗夫获 39.5% 并已承认落败。约托娃此前以副总统身份接任代总统，此次胜选使她成为该国首位经选举产生的女性国家元首。分析普遍提示：保加利亚总统职位主要具礼仪性质，这次胜选不等于更换总理或重新分配议会席位。同日，美国进入中期选举投票日（11 月 3 日），各州投票与计票时程不同，北京时间当晚不一定能获知最终国会席位分布；OPEC+ 已决定维持 12 月产量目标，油价在外交预期中回落。</div>
+      <div class="news-meta">
+        <span class="source">来源：美联社 / 路透社 · 2026-11-02</span>
+        <a class="src-link" href="http://mp.weixin.qq.com/s?__biz=MzY4NTMzMDgyMw==&amp;mid=2247484320&amp;idx=1&amp;sn=a7e8315e42fb9b2f2c05d317e6af80c3" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+        <li>今天是全球信息噪音最大的一天。给自己定一条规矩：不在投票日当晚写"结果已定"的稿子。等他国政治新闻，最好的处理是延后 48 小时——那时候才有可解释的因果，而不是情绪。</li>
+        <li>"首位女总统"是好标题，但别漏掉那句限制：总统在保加利亚主要是礼仪性职位，这不等于政府更迭。把"象征意义"和"实际权力"分开写，是你区别于搬运号的地方。</li>
+        <li>这条可以做成一个反套路内容：《为什么我从不当天评论大选》。讲"信息延迟"的价值，顺便立一个"慢半拍但准"的人设——在一个都在抢快的平台，慢反而是差异化。</li>
+        <li>如果今天必须发，就发"怎么看"而不是"是什么"：教读者在结果不明时怎么判断哪条消息可信（看计票进度来源、看是否区分"预测"与"计票"）。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-box">
+    <div class="quote-mark">“</div>
+    <div class="quote-text">世界上最伟大的事，是懂得如何属于自己。</div>
+    <div class="quote-author">—— 蒙田《随笔集》</div>
+    <div class="quote-note">今天这几条放在一起看很有意思：AI 伴侣想把你的注意力留下来，预警 App 想让你相信一个假警报，谈判桌上的人在争夺"谁来定义开端"。属于自己，首先是不把判断权交出去。</div>
+  </section>
+
+  <footer class="footer">
+    资讯由小风风自动生成 | viva la vida 人生万岁 ✨<br>
+    清风 77 · 每日资讯 · 2026-11-03
+  </footer>
+
+</div>
+</body>
+</html>

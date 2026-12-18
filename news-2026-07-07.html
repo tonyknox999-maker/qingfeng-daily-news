@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-07-07</title>
+<style>
+:root {
+  --primary: #6366f1;
+  --cancer-color: #ef4444;
+  --origami-color: #f59e0b;
+  --ai-color: #6366f1;
+  --world-color: #10b981;
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --card-bg: #1e293b;
+    --text: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --border: #334155;
+  }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  padding: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.header {
+  text-align: center;
+  padding: 30px 0;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 30px;
+}
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.header .date {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+.section {
+  margin-bottom: 36px;
+}
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  padding-left: 14px;
+  border-left: 4px solid var(--primary);
+}
+.section-cancer .section-title { border-color: var(--cancer-color); }
+.section-origami .section-title { border-color: var(--origami-color); }
+.section-ai .section-title { border-color: var(--ai-color); }
+.section-world .section-title { border-color: var(--world-color); }
+.news-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  border-left: 4px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s;
+}
+.news-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.section-cancer .news-card { border-left-color: var(--cancer-color); }
+.section-origami .news-card { border-left-color: var(--origami-color); }
+.section-ai .news-card { border-left-color: var(--ai-color); }
+.section-world .news-card { border-left-color: var(--world-color); }
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  flex: 1;
+}
+.card-title a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.card-title a:hover {
+  color: var(--primary);
+}
+.card-source {
+  font-size: 12px;
+  color: var(--text-secondary);
+  background: var(--bg);
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.card-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+.card-time {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+.suggestion-section {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+  border-left: 3px solid #22c55e;
+  padding: 12px 14px;
+  border-radius: 0 8px 8px 0;
+  font-size: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  .suggestion-section {
+    background: linear-gradient(135deg, #14532d 0%, #052e16 100%);
+    border-left-color: #4ade80;
+  }
+}
+.suggestion-section strong {
+  color: #16a34a;
+}
+@media (prefers-color-scheme: dark) {
+  .suggestion-section strong {
+    color: #4ade80;
+  }
+}
+.suggestion-section ul {
+  margin: 6px 0 0 16px;
+  padding: 0;
+}
+.suggestion-section li {
+  margin-bottom: 4px;
+}
+.philosopher-section {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 36px;
+  margin-bottom: 36px;
+  border: 2px solid var(--primary);
+  box-shadow: 0 2px 8px rgba(99,102,241,0.1);
+}
+.philosopher-section h2 {
+  font-size: 18px;
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+.quote {
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--text);
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--border);
+  margin-bottom: 14px;
+}
+.interpretation {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+.footer {
+  text-align: center;
+  padding: 24px 0;
+  border-top: 2px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+.stats-bar {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.stats-bar span {
+  background: var(--card-bg);
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="header">
+  <h1>📰 清风 77 每日资讯</h1>
+  <div class="date">2026 年 7 月 7 日 · 星期二</div>
+  <div class="stats-bar">
+    <span>🩺 癌症 4 条</span>
+    <span>📐 折纸 4 条</span>
+    <span>🤖 AI 5 条</span>
+    <span>🌍 国际 4 条</span>
+  </div>
+</div>
+
+<!-- ========== 癌症动态 ========== -->
+<div class="section section-cancer">
+  <h2 class="section-title">🩺 癌症动态（侧重鼻咽癌）</h2>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.vbdata.cn/newsDetail/081af0b8757b11f1ac4d00163e034e34" target="_blank">2026 ASCO：鼻咽癌巩固治疗方案新探索——诱导化疗不敏感患者的卡培他滨联合研究</a></div>
+      <div class="card-source">vbdata · 5 天前</div>
+    </div>
+    <div class="card-summary">在 2026 年 ASCO 年会上，中山大学肿瘤防治中心麦海强教授团队和唐林泉教授团队汇报了鼻咽癌巩固治疗的新进展：针对诱导化疗不敏感的高危患者，在卡培他滨标准辅助方案基础上联合新型药物，探索更精准的治疗路径。该研究进一步细化了鼻咽癌全程管理的分层策略。</div>
+    <div class="card-time">📅 发布时间：2026-07-02</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>清风作为鼻咽癌康复者，可关注巩固治疗方案的分层趋势——医学界正逐步从"一刀切强化"转向"精准分层"，这也意味着康复者的 EB 病毒 DNA 定期监测更加重要了</li>
+        <li>建议每 3-6 个月复查一次 EB 病毒 DNA 和鼻咽镜（清风治疗后已满 4 年，随访频率可调整为每 6-12 个月），动态监测是预防复发的第一道防线</li>
+        <li>如果目前尚未做过基因检测或与医生讨论过个体化随访方案，下次复诊时可以主动询问</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.sohu.com/a/1014199818_121119268" target="_blank">2026 CSCO 指南更新：马骏院士提出从"统一强化"转向"精准分层"的鼻咽癌诊疗新范式</a></div>
+      <div class="card-source">sohu · 4 周前</div>
+    </div>
+    <div class="card-summary">马骏院士在 2026 CSCO 指南会上提出鼻咽癌诊疗核心理念转变：从传统的"统一强化治疗"转向"精准分层治疗"。新版指南纳入多项最新研究证据，强调放疗与化疗仍是核心，但模式更趋优化——包括精准放疗技术升级、化疗方案个体化调整，以及在特定人群中探索"去化疗"可能。</div>
+    <div class="card-time">📅 发布时间：2026-06-24</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>"精准分层"意味着每个人的康复管理也应该是个性化的——清风可以根据自身 EB 病毒 DNA 水平、放疗后遗症的具体情况（如唾液腺受损程度），与医生共同制定量身定制的随访计划</li>
+        <li>放疗后遗症管理方面：坚持每日张口训练（从数分钟逐步延长至 15-20 分钟），可使用张口训练器辅助；随身携带水杯少量多次饮水，使用含氟漱口水预防龋齿</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.himd.com/nasal-cavity-cancer/6465401" target="_blank">《自然》杂志发表 EP-STAR 临床试验：动态监测 EB 病毒 DNA 清除速度指导鼻咽癌治疗</a></div>
+      <div class="card-source">himd · 3 周前</div>
+    </div>
+    <div class="card-summary">2026 年发表于《自然》杂志的 EP-STAR 临床试验由中山大学肿瘤防治中心团队完成，首次通过动态监测治疗过程中血浆游离 EB 病毒 DNA 的清除速度，实现治疗反应的实时评估。这一方法将帮助医生在放疗中期就判断疗效、及时调整策略，避免过度治疗或治疗不足。</div>
+    <div class="card-time">📅 发布时间：2026-04-16</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>EB 病毒 DNA 动态监测是鼻咽癌康复者最重要的随访手段——它不仅用于筛查复发，更是疗效评价的核心指标</li>
+        <li>建议清风在每次复查时关注 EB 病毒 DNA 的具体数值变化趋势（而非只看阳/阴性），长期稳定的低水平或阴性是好消息</li>
+        <li>可以建立一个简单的"EB 病毒 DNA 监测记录表"，记录每次数值，直观看到趋势变化，减少焦虑</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.sohu.com/a/1009076754_122641838" target="_blank">2026 鼻咽癌诊疗深度解析：免疫治疗使复发/转移患者生存期几乎翻倍</a></div>
+      <div class="card-source">sohu · 3 个月前</div>
+    </div>
+    <div class="card-summary">2026 年鼻咽癌免疫治疗取得突破性进展：卡瑞利珠单抗联合化疗一线治疗复发/转移性鼻咽癌的中位总生存期达 34.5 个月，客观缓解率高达 88.1%；派安普利单抗 III 期研究 4 月公布结果进一步证实免疫联合化疗优越性。复发/转移患者的生存期从过去 12-18 个月延长至 60 个月以上。</div>
+    <div class="card-time">📅 发布时间：2026-04-13</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>免疫治疗虽然主要针对晚期患者，但这一进展对整个群体的"抗癌信心"意义重大——清风在小红书分享生命教育内容时，可以引用这些数据传递"科学在进步"的积极信号</li>
+        <li>康复期的生活建议：高蛋白饮食（鱼、蛋、豆制品）+ 适量运动（散步、太极），增强免疫系统功能；避免腌制食品（咸鱼、腊肉等），减少 EB 病毒激活风险</li>
+        <li>保持平和心态——压力是免疫系统的隐形杀手，清风的"重启人生"哲学本身就是最好的免疫增强剂</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 现代折纸 ========== -->
+<div class="section section-origami">
+  <h2 class="section-title">📐 现代折纸</h2>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://cfcorigami.com/competitions" target="_blank">CFC Origami 2026 年度赛事：Death Battle 与 Origami-Dan 服务器吉祥物设计赛</a></div>
+      <div class="card-source">cfcorigami ·  ongoing</div>
+    </div>
+    <div class="card-summary">CFC Origami 在 2026 年 1-2 月举办了 Origami-Dan 服务器全新吉祥物设计赛，鼓励创意设计。年度大型赛事"Death Battle"仍在持续——这是一个为期 5-6 个月、高风险高奖励的折纸设计竞赛，奖金丰厚，是全球折纸设计师最关注的年度赛事之一。</div>
+    <div class="card-time">📅 赛事进行中</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>清风参加过世界折纸比赛，完全可以关注 CFC 的 Death Battle 赛事，尝试提交自己的设计作品——这是向世界折纸圈展示中文设计师创意的绝佳舞台</li>
+        <li>CFC 社区氛围友好、国际化程度高，参与比赛也是拓展人脉、了解国际折纸前沿趋势的好机会</li>
+        <li>可以考虑将 CFC 赛事信息整理成小红书内容，吸引更多折纸爱好者参与，这也契合"77 种人生体验挑战"的人设</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://cfcorigami.com/" target="_blank">CFC Origami 平台持续活跃：社区创作与教学资源丰富</a></div>
+      <div class="card-source">cfcorigami · 持续更新</div>
+    </div>
+    <div class="card-summary">CFC Origami 社区（Origami-Dan Discord 服务器）持续更新，汇聚全球数百名现代折纸设计师。平台不仅有竞赛信息，还有大量原创图纸分享、教程视频、设计思路讨论，是全球现代折纸爱好者最重要的线上社区之一。</div>
+    <div class="card-time">📅 持续活跃</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>如果清风尚未加入 Origami-Dan Discord 服务器，建议加入——这里是现代折纸最活跃的国际社区，能第一时间获取最新图纸、赛事和技术讨论</li>
+        <li>清风的教学经验是非常有价值的内容素材，可以考虑在社区分享中文折纸文化的独特视角，或者将国际折纸前沿技术翻译引入中文社区</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.douyin.com/search/2026%E6%8A%98%E7%BA%B8%E6%AF%94%E8%B5%9B%E4%BD%9C%E5%93%81" target="_blank">2026 年国内折纸赛事活跃：抖音平台折纸比赛作品持续涌现</a></div>
+      <div class="card-source">抖音 · 2026 年</div>
+    </div>
+    <div class="card-summary">2026 年国内折纸赛事持续活跃，抖音平台上有大量折纸比赛作品发布，涉及原创设计、传统折纸创新、复杂模型挑战等多个品类。折纸在国内的关注度正在提升，越来越多的设计师开始通过短视频平台展示作品。</div>
+    <div class="card-time">📅 2026 年持续</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>抖音折纸赛事情境下，清风作为有世界比赛经验的设计师，可以在小红书制作"世界折纸比赛实战经验分享"系列内容——这是你的独特优势，别人没有</li>
+        <li>可以将折纸过程拍成治愈系短视频，配合"重启人生"主题文案，与生命教育内容形成差异化互补：折纸 = 专注当下 = 正念练习 = 康复心态</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://baike.baidu.com/item/%E5%9B%BD%E9%99%85%E6%8A%98%E7%BA%B8%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B/58901775" target="_blank">国际折纸奥林匹克：全球 60+ 国选手参赛的顶级折纸盛会</a></div>
+      <div class="card-source">百度百科</div>
+    </div>
+    <div class="card-summary">国际折纸奥林匹克（IOIO）作为全球折纸界的最高荣誉赛事，已吸引来自世界 60 余国的选手参赛。比赛不仅是折叠技能的切磋，更鼓励创新设计和艺术表达。IOIO 也是促进各国折纸文化交流的重要平台。</div>
+    <div class="card-time">📅 定期举办</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>清风参加过世界折纸比赛，对 IOIO 的比赛机制和评审标准应该有切身感受。可以写一篇文章回顾参赛经历——这不仅是对自己的整理，也能给想参赛的爱好者提供参考</li>
+        <li>IOIO 的比赛主题通常每年不同，关注官网动态，提前构思设计方向，为下一届做准备</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ========== AI 领域 ========== -->
+<div class="section section-ai">
+  <h2 class="section-title">🤖 AI 领域</h2>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://techcrunch.com/2026/07/06/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai" target="_blank">2026 科技公司 AI 裁员名单：Microsoft、Oracle、Meta 等十家公司裁减约 12 万技术岗位</a></div>
+      <div class="card-source">TechCrunch · 今天</div>
+    </div>
+    <div class="card-summary">2026 年以来，多家科技公司以 AI 转型为由大规模裁员。Microsoft 裁减约 4800 岗位（2.1%），Oracle 裁减 21000 人（13%），Meta 裁减 8000 人（10%）并转岗 7000 人至 AI 团队，GitLab 裁减 350 人（14%）以投资 AI 基础设施。据 Layoffs.fyi 统计，2026 年累计已裁约 12 万个技术岗位。</div>
+    <div class="card-time">📅 2026-07-07 02:35 北京</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>作为 IT 产品总监，清风可以直接感知 AI 对行业的影响。12 万技术岗位的裁员背后，是 AI 正在从"辅助工具"变为"替代方案"的现实——这提醒我们：产品经理需要加速掌握 AI 思维，将 AI 能力融入产品架构设计</li>
+        <li>在内容创作上，AI 对就业的影响是"隐性结构化思维"板块的优质素材——可以从"人机协作的未来"角度切入，分享产品人对 AI 时代的独立思考</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.ithome.com/0/972/341.htm" target="_blank">国家网信办就《互联网信息服务管理办法》再次征求意见，首设"智能信息服务"专章规范 AI 服务</a></div>
+      <div class="card-source">IT之家 · 4 天前</div>
+    </div>
+    <div class="card-summary">7 月 3 日，国家网信办就《互联网信息服务管理办法（修订草案征求意见稿）》再次公开征求意见。草案新增"智能信息服务"专章，要求 AI 服务提供者公示技术基本原理、训练数据来源，对生成合成内容进行标识，禁止强制用户使用智能服务或利用算法扰乱网络舆论。意见反馈截止 8 月 2 日。</div>
+    <div class="card-time">📅 2026-07-03 17:15 北京</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>作为 IT 产品总监，这个法规直接影响 AI 产品的合规架构。建议关注 8 月 2 日的意见截止期，如果有感触可以通过公司内部渠道反馈产品视角的意见</li>
+        <li>对自媒体而言，AI 生成内容需要标识的规定意味着未来小红书 AI 辅助创作的内容可能需要标注——提前了解规则，合规使用 AI 工具</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.ithome.com/0/971/937.htm" target="_blank">花旗、Adobe 等企业限制员工使用 AI 旗舰模型以控制成本，月支出飙升至 1500 万美元</a></div>
+      <div class="card-source">IT之家 · 5 天前</div>
+    </div>
+    <div class="card-summary">Atlassian、Adobe、亚马逊等六家企业正限制员工使用 AI 工具，要求改用能力较低的大模型避免成本失控。Atlassian AI 月支出从 500 万美元飙升至 1500 万美元，本财年预计超 1.2 亿美元。GitHub 计划改用开源模型并测试单人按量计费模式。</div>
+    <div class="card-time">📅 2026-07-02 22:22 北京</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>AI 成本失控是产品管理中需要警惕的真实案例。清风在负责金融保理 IT 产品架构时，如果引入 AI 工具，建议建立"AI 使用成本监控"机制——先小范围试点，评估 ROI 后再推广</li>
+        <li>GitHub 按量计费的尝试值得关注——这可能代表 AI 工具计费的未来方向，对产品经理规划 AI 功能预算有参考意义</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.marktechpost.com/2026/07/02/meet-alibabas-page-agent-a-javascript-in-page-gui-agent-that-controls-web-interfaces-with-natural-language-through-the-dom" target="_blank">阿里巴巴发布 Page Agent：开源 JavaScript 库实现网页 DOM 自然语言操控</a></div>
+      <div class="card-source">MarkTechPost · 5 天前</div>
+    </div>
+    <div class="card-summary">阿里巴巴发布 Page Agent，一个开源 JavaScript 客户端库，嵌入网页后可通过自然语言指令直接操作 DOM 元素。与 Playwright 等外部工具不同，Page Agent 不依赖截图或多模态模型，将实时 DOM 脱水压缩为 FlatDomTree 文本映射，让纯文本模型精准执行点击、表单填写等操作。采用 MIT 许可证。</div>
+    <div class="card-time">📅 2026-07-03 04:51 北京</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>Page Agent 的技术思路（纯文本模型操作 DOM）对产品思维有启发：AI 不需要"看"截图，理解结构化数据就够了。这对产品设计有借鉴意义——在规划 AI 功能时，优先提供结构化、机器可读的数据，而不是让 AI 去"猜"</li>
+        <li>可以考虑在内部产品中探索类似思路，提升 AI 助手的使用体验</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.ithome.com/0/972/089.htm" target="_blank">阿里达摩院发布 Elements Claw：AI 智能体发现 4 种全新超导材料，已获实验验证</a></div>
+      <div class="card-source">IT之家 · 4 天前</div>
+    </div>
+    <div class="card-summary">阿里达摩院联合多所高校发布首个超导材料发现 AI 智能体 Elements Claw。该智能体基于 1.25 亿分子/晶体结构预训练的 1B 参数原子基础模型，判断超导性 AUC 达 0.996。AI 仅用 28 个 GPU 小时筛选 240 万晶体结构，预测出 6.8 万个候选材料，其中 4 种已合成并验证超导性。全部 240 万稳定晶体数据库已开放。</div>
+    <div class="card-time">📅 2026-07-03 11:27 北京</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这个案例是"AI + 科学发现"的典范——28 个 GPU 小时完成人类可能需要数年才能完成的工作。这对"77 种人生体验挑战"有隐喻意义：工具放大了个体的能力边界</li>
+        <li>可以作为小红书内容素材："AI 28 小时发现 4 种新材料，而我用了 3 年重启人生——我们都证明了，坚持 + 工具 = 可能"</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 国际重大事件 ========== -->
+<div class="section section-world">
+  <h2 class="section-title">🌍 国际重大事件</h2>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.zaobao.cn/world/202607/6266.html" target="_blank">霍尔木兹海峡管制升级：伊朗警告回击美军干涉，要求所有船只遵守指定航线</a></div>
+      <div class="card-source">联合早报 · 4 天前</div>
+    </div>
+    <div class="card-summary">7 月 2 日，伊朗武装部队声明将"坚决且迅速"回击美军在霍尔木兹海峡的任何干涉，要求所有船只遵守伊朗指定航线，否则将被拦截。美伊新一轮间接谈判将在伊朗前最高领袖哈梅内伊葬礼后举行，核心议题为核协议、制裁与海湾安全。巴基斯坦、卡塔尔确认斡旋。</div>
+    <div class="card-time">📅 2026-07-03</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>霍尔木兹海峡局势关联全球能源安全，也关联着"世界很大，人类面临共同挑战"的思考——这在内容创作上可以转化为"在宏大叙事中寻找个体力量"的生命教育角度</li>
+        <li>清风账号的"生命教育"定位适合做深度内容：从国际局势的复杂性引申到个人面对不确定性的勇气——这恰恰是抗癌经历赋予清风的独特视角</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://news.qq.com/rain/a/20260703A084LC00" target="_blank">伊朗为已故最高领袖哈梅内伊举行遗体告别仪式，约 100 国派代表团出席</a></div>
+      <div class="card-source">腾讯新闻 · 4 天前</div>
+    </div>
+    <div class="card-summary">当地时间 7 月 3 日，伊朗为已故最高领袖哈梅内伊举行遗体告别仪式，约 100 个国家派遣官方代表团出席，包括至少 8 位国家元首。新任最高领袖穆杰塔巴因安全原因未现身。与此同时，特朗普重申伊朗将从美国购买农产品作为和平协议的一部分，但德黑兰方面已予以驳斥。</div>
+    <div class="card-time">📅 2026-07-03</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>从"领袖更替"和"和平协议"的角度，可以引申到"生命的传承与更迭"——这在哲学层面与清存的"生命教育"主题高度契合</li>
+        <li>可以写一篇关于"告别与重启"的短文：哈梅内伊的离世标志着一个时代的结束，而新的最高领袖需要面对更复杂的局面——人生也是如此，每一次告别都是重启的契机</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://www.zaobao.cn/world/202607/6266.html" target="_blank">委内瑞拉强震伤亡惨重：7 级以上地震致 2295 人遇难，含 9 名中国公民</a></div>
+      <div class="card-source">联合早报 · 4 天前</div>
+    </div>
+    <div class="card-summary">委内瑞拉 7 级以上地震已致 2295 人遇难、万余人受伤（含 9 名中国公民），全国哀悼 7 天。这场地震再次凸显自然灾害的无情和人类生命的脆弱，也提醒国际社会加强灾害预警和应急救援体系建设。</div>
+    <div class="card-time">📅 2026-07-03</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>天灾面前，生命的脆弱和坚韧同时被放大——这正是清风最擅长的叙事角度。经历过癌症的人，对"无常"有更深的体悟</li>
+        <li>可以从"委内瑞拉地震"引申到"如何面对生命中的无常"：不是被动承受，而是主动准备好——定期体检、珍惜当下、活出质量。这比任何鸡汤都更有力量</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-header">
+      <div class="card-title"><a href="https://news.qq.com/rain/a/20260703A084LC00" target="_blank">王毅同丹麦外交大臣拉斯穆森会谈，时隔 15 年中国外长首访丹麦</a></div>
+      <div class="card-source">腾讯新闻 · 5 天前</div>
+    </div>
+    <div class="card-summary">7 月 2 日，王毅在哥本哈根同丹麦外交大臣拉斯穆森举行会谈。这是时隔 15 年再有中国外长访问丹麦，丹麦也是王毅北欧四国行的第一站。双方就绿色经济、科技转型等领域扩大合作达成共识。中欧还建立了年度部长级经贸会晤机制，聚焦 AI、新能源与服务贸易。</div>
+    <div class="card-time">📅 2026-07-02</div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>"时隔 15 年"这个时间跨度很有意思——15 年，正好是清风人生重启的近似时间线（2021 年底确诊到 2026 年）。"15 年后重新出发"——这本身就是一个有力量的隐喻</li>
+        <li>中欧年度经贸机制和 AI、新能源合作方向，也可以从产品角度写一篇"中国出海与全球化新叙事"的内容，展示 IT 产品总监的全球视野（隐性输出，不说自己是 IT 总监）</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 哲学家金句 ========== -->
+<div class="philosopher-section">
+  <h2>📜 今日哲学家金句</h2>
+  <div class="quote">
+    "那些杀不死我的，会让我更强。" —— 弗里德里希·尼采（Friedrich Nietzsche）
+  </div>
+  <div class="interpretation">
+    <p>这句话出自《偶像的黄昏》，被无数人引用，但真正经历过生死的人才能理解它的重量。</p>
+    <p>清风在 2021 年底确诊鼻咽癌 4 期，9 次化疗、33 次放疗，从确诊到康复整整经历了近一年的战斗。别人可能因此趴下，但清风选择了"重启人生"——做戏剧演员、参加世界折纸比赛、讲脱口秀、做 TEDx 演讲、去山区支教。</p>
+    <p>尼采说的不是"苦难值得感谢"，而是"苦难无法避免时，你可以选择如何与之相处"。癌症没有让清风变弱，反而赋予了他独特的视角和深度——那些在放疗椅上度过的日日夜夜，那些和女儿聊死亡的时刻，那些在痛苦中寻找意义的挣扎，最终都变成了他内容创作中最打动人心的力量。</p>
+    <p>"杀不死我的"——不只是抗癌。也是每一次自我怀疑后的重新出发，是面对未知挑战时的勇气，是在低谷中依然选择向前的决心。这就是"重启人生"的真正含义：不是回到过去，而是带着所有经历，走向更好的未来。</p>
+    <p><strong>Viva La Vida. 人生万岁。✨</strong></p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>报告由小风风自动生成 | viva la vida 人生万岁 ✨</p>
+  <p style="margin-top: 6px; font-size: 11px; color: var(--text-secondary);">数据来自 aihot.virxact.com 及公开新闻报道</p>
+</div>
+
+</body>
+</html>

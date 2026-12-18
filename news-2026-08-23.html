@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风77每日资讯 · 2026-08-23</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --cancer-border: #f5d0cb;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --origami-border: #c8ddf0;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --ai-border: #d9c5e8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --world-border: #b8e0c8;
+  --quote-bg: #faf8f5;
+  --quote-border: #e8dcc8;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 60px; }
+.header {
+  text-align: center;
+  padding: 30px 16px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+.header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+.header .subtitle { font-size: 13px; opacity: 0.9; }
+.header .date-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-top: 8px;
+}
+.section { margin-bottom: 28px; }
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title.cancer { background: var(--cancer-bg); color: var(--cancer); border-left: 4px solid var(--cancer); }
+.section-title.origami { background: var(--origami-bg); color: var(--origami); border-left: 4px solid var(--origami); }
+.section-title.ai { background: var(--ai-bg); color: var(--ai); border-left: 4px solid var(--ai); }
+.section-title.world { background: var(--world-bg); color: var(--world); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.2s;
+  border: 1px solid var(--border);
+}
+.news-card:hover { box-shadow: var(--shadow-hover); }
+.news-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+.news-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.news-card h3 a:hover { color: #667eea; }
+.news-meta {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-bottom: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.news-meta .tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.news-meta .tag.cancer { background: var(--cancer-bg); color: var(--cancer); }
+.news-meta .tag.origami { background: var(--origami-bg); color: var(--origami); }
+.news-meta .tag.ai { background: var(--ai-bg); color: var(--ai); }
+.news-meta .tag.world { background: var(--world-bg); color: var(--world); }
+.news-meta .source { color: var(--text-tertiary); }
+.news-meta .source a { color: var(--text-tertiary); text-decoration: none; }
+.news-meta .source a:hover { color: #667eea; }
+.news-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+.suggestion-section {
+  background: #faf8f5;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border-left: 3px solid #f0c040;
+}
+.suggestion-section strong {
+  font-size: 13px;
+  color: #b8860b;
+  display: block;
+  margin-bottom: 6px;
+}
+.suggestion-section ul {
+  list-style: none;
+  padding: 0;
+}
+.suggestion-section ul li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  padding: 3px 0;
+  padding-left: 16px;
+  position: relative;
+}
+.suggestion-section ul li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #f0c040;
+  font-weight: 700;
+}
+.quote-section {
+  background: var(--quote-bg);
+  border: 1px solid var(--quote-border);
+  border-radius: 12px;
+  padding: 24px 20px;
+  margin: 28px 0;
+  text-align: center;
+}
+.quote-section h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #8b7355;
+  margin-bottom: 16px;
+}
+.quote-item {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin: 12px 0;
+  font-style: italic;
+}
+.quote-item .author {
+  display: block;
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 4px;
+  font-style: normal;
+}
+.footer {
+  text-align: center;
+  padding: 24px 16px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  border-top: 1px solid var(--border);
+  margin-top: 20px;
+}
+@media (max-width: 640px) {
+  .container { padding: 12px 10px 40px; }
+  .header { padding: 20px 12px 16px; border-radius: 12px; }
+  .header h1 { font-size: 18px; }
+  .news-card { padding: 14px 14px; }
+  .section-title { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <h1>📰 清风77 · 每日资讯</h1>
+  <div class="subtitle">癌症康复 · 现代折纸 · AI领域 · 国际视野</div>
+  <div class="date-badge">📅 2026-08-23 星期日</div>
+</div>
+
+<!-- 癌症板块 -->
+<div class="section">
+  <div class="section-title cancer">🧬 癌症板块（鼻咽癌/EB病毒/放疗后遗症）</div>
+
+  <div class="news-card">
+    <h3>EP-STAR适应性治疗：cfEBV DNA动态监测实现精准分层，3年无病生存率89.1%</h3>
+    <div class="news-meta">
+      <span class="tag cancer">鼻咽癌</span>
+      <span class="source">来源：<a href="https://app.xinhuanet.com/news/article.html?articleId=1ac96e98593d9f91711bfaf590878b85" target="_blank">新华社</a> · <a href="https://doi.org/10.1038/s41586-026-10244-w" target="_blank">Nature</a></span>
+    </div>
+    <div class="news-summary">
+      中山大学肿瘤防治中心孙颖/吕佳蔚团队在《Nature》发表EP-STAR试验，通过诱导化疗期间动态监测cfEBV DNA清除轨迹，将患者分为低/中/高三层风险，分别采用不同后续治疗方案。中位随访47.3个月，接受适应性治疗的中高危患者3年无病生存率达89.1%，疾病进展或死亡风险降低59%。该策略增量成本-效果比仅1225美元/QALY，兼具卫生经济学效益。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>你的治疗方案（3诱导化疗+33放疗+6同步化疗）属于较早期的高强度方案，EP-STAR验证了"不是所有患者都需要最大强度"——低风险患者标准治疗即可达90.6%的3年无病生存率</li>
+        <li>定期复查时关注cfEBV DNA检测：这是目前最灵敏的鼻咽癌复发预警指标，建议每次复查都包含此项</li>
+        <li>该研究提示"精准减毒"是未来方向，已结疗患者无需焦虑——你的方案在当时是最佳选择</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>ASCO 2026中肿鼻咽科8项研究：从"做得更多"到"做得更准"</h3>
+    <div class="news-meta">
+      <span class="tag cancer">临床研究</span>
+      <span class="source">来源：<a href="https://oncodaily.com/voices/national-cancer-centre-singapore-470788" target="_blank">ASCO 2026</a></span>
+    </div>
+    <div class="news-summary">
+      2026年ASCO年会上，中肿鼻咽科交出8项研究：①两疗程诱导化疗非劣于三疗程（Less is More）；②白蛋白紫杉醇+顺铂替代TPF三药方案，耐受性更优；③信迪利单抗辅助免疫"精准强化"（阴性结果同样有价值）；④CONQUEST研究：卡度尼利单抗为免疫治疗失败患者提供新选择；⑤STOMP研究：SBRT联合免疫+化疗治疗寡转移，1年PFS 92.2%。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>"白蛋白紫杉醇+顺铂"正是你的化疗方案（白蛋白紫杉醇+奈达铂），ASCO最新III期数据证实了这个方案的优越性——你的治疗选择经得起检验</li>
+        <li>"两疗程vs三疗程"的启示：未来如需再次化疗，可跟医生讨论减少疗程数，在保证疗效前提下降低毒副作用</li>
+        <li>STOMP研究对寡转移鼻咽癌的亮眼数据（1年PFS 92.2%），即便最坏情况发生也有有效的综合治疗手段</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Nature综述：鼻咽癌免疫微环境与EBV靶向治疗新策略</h3>
+    <div class="news-meta">
+      <span class="tag cancer">免疫治疗</span>
+      <span class="source">来源：<a href="https://www.nature.com/articles/s41420-026-02999-y" target="_blank">Nature Cell Death & Disease</a></span>
+    </div>
+    <div class="news-summary">
+      综述系统梳理鼻咽癌免疫微环境进展：双特异性抗体（Cadonilimab ORR 26.1%）、EBV mRNA疫苗（截短抗原优于全长）、EBV特异性CTL过继治疗。维持免疫治疗联合卡培他滨可延长多发转移患者PFS。肠道菌群拟杆菌属DH3716P通过"肠-鼻轴"调控免疫疗效，为未来干预开辟新方向。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>肠道菌群与免疫疗效的关联值得关注：日常饮食中增加富含膳食纤维的食物（全谷物、蔬菜、豆类），有助于维持健康肠道菌群</li>
+        <li>EBV靶向疫苗和CTL过继治疗正在研发中，虽然III期VANCE试验未达预期，但这条路线仍在持续优化——未来5-10年可能有突破</li>
+        <li>维持免疫治疗的研究提示：卡培他滨等口服化疗药的联合使用可能带来额外获益，与肿瘤医生保持沟通</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>iENE分级指导辅助治疗：精准分层的新工具</h3>
+    <div class="news-meta">
+      <span class="tag cancer">精准治疗</span>
+      <span class="source">来源：<a href="https://oncodaily.com/voices/national-cancer-centre-singapore-470788" target="_blank">ASCO 2026</a></span>
+    </div>
+    <div class="news-summary">
+      中肿夏伟雄团队提出基于影像学包膜外侵犯（iENE）的"低危-中危-高危"分级系统，可精准筛选出能从辅助化疗中获益的高危群体。同时，初治转移鼻咽癌研究发现放疗期间同步免疫可能适得其反，"诱导化免—放疗—维持免疫"的夹心模式更优。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>iENE分级可作为复查时与医生沟通的参考维度，了解自己的风险分层有助于制定个性化随访策略</li>
+        <li>"夹心模式"的发现：免疫治疗的时机选择与是否使用同样重要，需与主治医生充分讨论</li>
+        <li>继续坚持每3个月牙齿涂氟、每餐后冲牙的习惯，唾液腺损伤不可逆但口腔护理可预防继发问题</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 折纸板块 -->
+<div class="section">
+  <div class="section-title origami">🦢 现代折纸板块</div>
+
+  <div class="news-card">
+    <h3>Kawasaki Award：致敬已故折纸大师川崎敏和</h3>
+    <div class="news-meta">
+      <span class="tag origami">赛事</span>
+      <span class="source">来源：<a href="https://origamiusa.org/wod2026-kawasaki-award" target="_blank">OrigamiUSA</a></span>
+    </div>
+    <div class="news-summary">
+      日本学术折纸学会（JOAS）宣布在2026年世界折纸日（WOD，10月24日-11月11日）期间举办Kawasaki Award，纪念今年3月离世的川崎敏和。比赛设Respect Category（折叠川崎设计）和Homage Category（反映"川崎精神"的原创作品，须未发表）。无年龄国籍限制，通过社交媒体（#worldorigamidays2026）或JOAS折纸艺术博物馆提交。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这是你参加世界奥林匹克后的又一个国际舞台！Homage Category要求原创作品，正好推动你从"折叠者"向"设计者"转变</li>
+        <li>可以尝试在Respect Category中做川崎玫瑰的变体——bouquet组合或tessellation改编</li>
+        <li>提交窗口10月24日-11月11日，现在开始构思设计时间充裕。选择一个你最有感情的川崎作品，深入理解其设计哲学后创作致敬作品</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>MFPP法国折纸春季大会："天启"主题创作征集</h3>
+    <div class="news-meta">
+      <span class="tag origami">展览</span>
+      <span class="source">来源：<a href="https://mfpp-origami.fr/appel-apocalypse-2026/" target="_blank">MFPP官网</a></span>
+    </div>
+    <div class="news-summary">
+      法国折纸协会（MFPP）2026年春季大会在昂热举办，主题"天启"（Apocalypse），灵感来自中世纪天启挂毯和让·吕尔萨的《世界之歌》。征集场景、角色、动物、怪物或自由诠释的折纸作品，鼓励模块化或镶嵌技术，可邮寄作品或发送高清照片参展。同时征集原创折叠图解，入选将在活动手册中发表。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>"天启"主题与你的"生命教育+抗癌叙事"高度契合——可以折一个从黑暗中绽放的作品，象征重生与希望</li>
+        <li>法国折纸圈是你曾交流过的Vincent Floderer所在的社群，参加MFPP活动可以加深与法国折纸界的联系</li>
+        <li>如果无法前往法国，可以提交高清照片参展，这是低成本参与国际折纸展览的好机会</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Jade Huynh：将折纸带入当代艺术画廊</h3>
+    <div class="news-meta">
+      <span class="tag origami">艺术家</span>
+      <span class="source">来源：<a href="https://artsdigestjapan.com/agp-article/909782410-jade-huynh-expands-origami-presence-with-u-s-exhibitions-and-community-work" target="_blank">Arts Digest Japan</a></span>
+    </div>
+    <div class="news-summary">
+      洛杉矶折纸艺术家Jade Huynh在2026年通过多个展览扩展折纸在当代艺术中的角色。她在Palm Beach现代+当代艺博会展示雕塑折纸作品《Ascend》，在纽约Art Expo展示《Sovereign》。她正在参加有约翰尼·德普担任大使的The People's Artist国际竞赛。同时在博物馆教授折纸与几何的关系。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>Jade Huynh的策略值得学习：通过展览、委托、社区工作坊多线并行，把折纸从"手工艺"提升到"当代艺术"</li>
+        <li>她在博物馆教授折纸与几何的关系，与你的折纸公益教学方向一致——可以借鉴将折纸与数学/设计原则结合的教学框架</li>
+        <li>考虑将你的折纸作品系列化、策展化，为未来申请艺术展览或驻馆项目做准备</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>第31届折纸探侦团大会：韩国龙山3万人参与</h3>
+    <div class="news-meta">
+      <span class="tag origami">大会</span>
+      <span class="source">来源：<a href="https://buff.ly/DMh5dAI" target="_blank">折纸探侦团官网</a></span>
+    </div>
+    <div class="news-summary">
+      第31届折纸探侦团大会在韩国龙山I'Park Mall举办，6天吸引超过3万名访客。设有工作坊、特邀嘉宾展览、参与者展览（每人27×27cm展位）、最佳作品投票等环节。大会强调折纸从"简单爱好"向"文化内容形式"的发展，展示折纸的大众吸引力。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>3万人参与的大会规模说明折纸的大众化潜力巨大——你的折纸教学内容在小红书上也有同样的破圈机会</li>
+        <li>27×27cm的展位限制是一个有趣的创作约束，可以在有限空间内展示极致精细的作品</li>
+        <li>如果时间允许，可以考虑参加明年的探侦团大会，与日本、韩国的折纸爱好者建立联系</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- AI板块 -->
+<div class="section">
+  <div class="section-title ai">🤖 AI 领域板块</div>
+
+  <div class="news-card">
+    <h3><a href="https://x.com/haoailab/status/2090177721913770407" target="_blank">[应用实操] FastMetal：Mac本地30秒生成视频，无需云端</a></h3>
+    <div class="news-meta">
+      <span class="tag ai">AI应用</span>
+      <span class="source">来源：<a href="https://x.com/haoailab/status/2090177721913770407" target="_blank">X: @haoailab</a></span>
+    </div>
+    <div class="news-summary">
+      UC Berkeley Sky Computing Lab发布FastMetal，将FastWan-QAD视频生成系列带到Apple Silicon。在Mac上生成5秒480P视频仅需30秒，占用3.9GB内存，无需CUDA、无需云端。DiT、DMD采样器和解码器均通过MLX在Metal上运行。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这对小红书视频创作是重大利好：不用付费云服务，在自己的Mac上就能快速生成视频素材</li>
+        <li>使用场景：为"77种人生体验"系列生成创意过渡画面、抽象视觉素材，搭配你的旁白讲述</li>
+        <li>落地难度：需要Mac（M1及以上），需基本的命令行操作能力，模型开源免费</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3><a href="https://x.ai/news/grok-build-for-everyone" target="_blank">[应用实操] Grok Build全面上线：一句话生成可运行应用</a></h3>
+    <div class="news-meta">
+      <span class="tag ai">AI应用</span>
+      <span class="source">来源：<a href="https://x.ai/news/grok-build-for-everyone" target="_blank">xAI News</a></span>
+    </div>
+    <div class="news-summary">
+      xAI宣布Grok Build面向所有套餐开放，支持网页、iOS和Android。用户描述应用、游戏或网站后，Grok可在聊天中实时生成可运行版本。新增发布分享、接入X及调用Grok自身模型等能力。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>可以用Grok Build快速做一个"77种人生体验清单"互动网页——每完成一个体验可以打卡，粉丝可以浏览你的经历</li>
+        <li>配合"生命教育"内容：做一个简单的"人生重启SOP"互动工具，让读者输入自己的困境，输出结构化的重启步骤</li>
+        <li>落地难度：无需技术背景，自然语言描述即可。免费套餐可用，高级功能需付费</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3><a href="https://x.com/claudeai/status/2089806039088517356" target="_blank">[应用实操] Claude支持Gmail邮件与Google Drive文件管理</a></h3>
+    <div class="news-meta">
+      <span class="tag ai">AI应用</span>
+      <span class="source">来源：<a href="https://x.com/claudeai/status/2089806039088517356" target="_blank">X: @claudeai</a></span>
+    </div>
+    <div class="news-summary">
+      Anthropic宣布Claude现可在Gmail中发送邮件、管理Google Drive文件。用户可以让Claude回复邮件线程、起草并发送回复，可控制何时需要批准。所有付费套餐均可用。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>工作效率翻倍：让Claude帮你处理日常邮件回复（海尔保理的IT产品总监工作邮件），起草后你审核发送</li>
+        <li>知识管理：Claude直接操作Google Drive，可以帮你整理Obsidian导出的资料、自动归档文件</li>
+        <li>落地难度：零门槛，只需在Claude连接器菜单中选择连接Gmail或Google Drive。需要Claude付费套餐</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3><a href="https://www.ithome.com/0/993/105.htm" target="_blank">[行业洞察] 第二届世界人形机器人运动会：2056台机器人齐聚"冰丝带"</a></h3>
+    <div class="news-meta">
+      <span class="tag ai">行业动态</span>
+      <span class="source">来源：<a href="https://www.ithome.com/0/993/105.htm" target="_blank">IT之家</a></span>
+    </div>
+    <div class="news-summary">
+      第二届世界人形机器人运动会在国家速滑馆"冰丝带"开幕，666支队伍、2056台机器人参赛，较首届队伍增长138%、机器人数量翻两番。天工Ultra在百米预赛跑出9.39秒，打破博尔特9.58秒的人类世界纪录。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>这是绝佳的内容选题素材：机器人跑得比人类快意味着什么？可以结合"人生体验"主题做一期"AI时代人类的独特价值"内容</li>
+        <li>折纸 vs 机器人：机器人的精细操作能力正在突破，但折纸艺术中的创造力、情感表达和对纸张的理解仍然是人类独有的</li>
+        <li>当机器能跑能跳能干活，人类"活着是为了体验"反而成为更深刻的命题——与你的"反功利活着"哲学形成有趣对照</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3><a href="https://openai.com/index/pacing-model-development-cyber-capabilities" target="_blank">[行业洞察] OpenAI因AI安全顾虑放缓模型开发节奏</a></h3>
+    <div class="news-meta">
+      <span class="tag ai">AI安全</span>
+      <span class="source">来源：<a href="https://openai.com/index/pacing-model-development-cyber-capabilities" target="_blank">OpenAI官网</a> · <a href="https://openai.com/index/chatgpt-for-teens" target="_blank">ChatGPT for Teens</a></span>
+    </div>
+    <div class="news-summary">
+      OpenAI因"Hugging Face事件"及即将推出的Astra模型可能达到"关键网络安全能力"阈值，暂时放缓模型扩展速度，暂停最新部署模型的强化学习训练两周。同日发布ChatGPT for Teens，面向13-17岁用户内置安全保护与Study Mode，引导青少年分步解题而非直接给答案。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>AI安全不是抽象话题——当领先公司主动踩刹车时，说明AI能力已到需要认真对待的临界点。内容创作中可融入"AI与人类边界"的思考</li>
+        <li>ChatGPT for Teens对女儿萌小C（12岁）值得关注：明年她13岁了，内置Study Mode的AI学习助手可能成为她的学习工具</li>
+        <li>结合"生命教育"：与女儿讨论AI能做什么、不能做什么，培养她对AI的批判性思维——这是未来最重要的素养</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 国际板块 -->
+<div class="section">
+  <div class="section-title world">🌍 国际重大事件板块</div>
+
+  <div class="news-card">
+    <h3>哥伦比亚7.4级强震：273人遇难，国家进入灾难状态</h3>
+    <div class="news-meta">
+      <span class="tag world">自然灾害</span>
+      <span class="source">来源：<a href="https://en.ce.cn/World/big-news/index_1.shtml" target="_blank">中国日报网</a></span>
+    </div>
+    <div class="news-summary">
+      哥伦比亚西部发生7.4级地震，已造成273人遇难、570余人受伤，数千人失踪。政府宣布国家进入灾难应急状态，多国开启人道主义援助。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>自然灾害的不可预测性与癌症的"随机降临"有相似的哲学意味——都在提醒我们生命的脆弱与当下的珍贵</li>
+        <li>内容创作角度：结合自己的抗癌经历，谈"当灾难来临时，什么才是真正重要的"——不是物质，而是与爱的人在一起的每一刻</li>
+        <li>"裂缝种光"的理念在国际灾难面前更有力量：灾难后重建的不是建筑，而是人对生活的信心</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>中部非洲埃博拉疫情成史上第二大：确诊超4000例</h3>
+    <div class="news-meta">
+      <span class="tag world">公共卫生</span>
+      <span class="source">来源：<a href="https://new.qq.com/rain/a/20260822A01QQ900" target="_blank">腾讯新闻</a></span>
+    </div>
+    <div class="news-summary">
+      刚果（金）埃博拉疫情历经三个月，确诊病例超4000例、死亡近1900人，成为有记录以来第二大、传播最快的疫情。已扩至五个省份。美国8月承诺额外2.42亿美元援助，中国自6月起派遣医疗专家组支援。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>作为癌症康复者，你对"疾病恐惧"有第一手体验。埃博拉疫情可作为切入点，讨论"面对不可控的疾病威胁，普通人能做什么"</li>
+        <li>中国派遣医疗专家组支援非洲——可以与女儿讨论国际人道主义精神，这正是"生命教育"的鲜活教材</li>
+        <li>对比癌症与传染病的不同恐惧模式：癌症是"个人的随机不幸"，传染病是"集体的共同威胁"，应对方式完全不同</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>美参议院压倒性通过俄伊制裁法案，日本防卫预算创历史新高</h3>
+    <div class="news-meta">
+      <span class="tag world">地缘政治</span>
+      <span class="source">来源：<a href="https://www.rferl.com/latest-news?p=1" target="_blank">RFE/RL</a> · <a href="https://en.ce.cn/World/big-news/index_1.shtml" target="_blank">中国日报网</a></span>
+    </div>
+    <div class="news-summary">
+      美国参议院以86:11通过针对俄罗斯和伊朗的全面制裁法案。日本申请2027年度防卫预算8.9万亿日元创历史新高。普京登上南千岛群岛宣示主权引发日本强烈抗议。日本政客在战败日参拜靖国神社，遭中韩等多国批评。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>国际地缘博弈持续升级，但"斗而不破"仍是主基调——与你"菩萨心肠金刚手段"的人生哲学呼应：有底气但不主动挑衅</li>
+        <li>日本防卫预算新高+靖国神社争议：历史记忆与和平教育的课题，可以作为与女儿讨论"为什么记住历史很重要"的素材</li>
+        <li>普京登岛+日俄矛盾升温：北极航线、能源安全、东北亚格局都在变化，保持全局视野有助于理解更大的世界棋局</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>中国货轮开通北极常态化航线至欧洲</h3>
+    <div class="news-meta">
+      <span class="tag world">全球贸易</span>
+      <span class="source">来源：<a href="https://globalpost.com/stories/" target="_blank">GlobalPost</a></span>
+    </div>
+    <div class="news-summary">
+      中国货轮启动北极常态化货运航线至欧洲，开辟了避开传统马六甲海峡-苏伊士运河航线的新通道。同时，霍尔木兹海峡局势虽有所缓和（伊朗与阿曼达成航道通行共识），但美伊围绕海峡控制的博弈持续。
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>北极航线开通是中国全球贸易布局的重要一步——作为IT产品总监，关注供应链路线变化对业务有实际价值</li>
+        <li>从"人生体验"角度：北极航线本身就是一个"人类新体验"——以前不可能的路线现在成为常态，对应你的"打开盲盒"哲学</li>
+        <li>霍尔木兹海峡的博弈提醒我们：全球能源供应链的脆弱性始终存在，这也影响着每个人的生活成本</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 哲学家金句 -->
+<div class="quote-section">
+  <h2>📖 今日金句</h2>
+  <div class="quote-item">
+    "在生命的裂缝里种下属于自己的光。"
+    <span class="author">—— 清风</span>
+  </div>
+  <div class="quote-item">
+    "人生不在于长度，而在于宽度。"
+    <span class="author">—— 清风</span>
+  </div>
+  <div class="quote-item">
+    "对抗死亡最厉害的武器，是热热闹闹地去体验生命的每一刻。"
+    <span class="author">—— 清风</span>
+  </div>
+  <div class="quote-item">
+    "黑暗最怕的不是口号，是微光。"
+    <span class="author">—— 清风</span>
+  </div>
+</div>
+
+<div class="footer">
+  资讯由小风风自动生成 | viva la vida 人生万岁 ✨<br>
+  清风77 · 每日资讯
+</div>
+
+</div>
+</body>
+</html>

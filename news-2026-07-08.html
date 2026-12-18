@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-07-08</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+  padding: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  padding: 32px 0 24px;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.header .subtitle {
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid;
+}
+
+.section-cancer .section-title { color: var(--cancer); border-color: var(--cancer); }
+.section-origami .section-title { color: var(--origami); border-color: var(--origami); }
+.section-ai .section-title { color: var(--ai); border-color: var(--ai); }
+.section-world .section-title { color: var(--world); border-color: var(--world); }
+
+.news-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.news-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.section-cancer .news-card { border-left-color: var(--cancer); }
+.section-origami .news-card { border-left-color: var(--origami); }
+.section-ai .news-card { border-left-color: var(--ai); }
+.section-world .news-card { border-left-color: var(--world); }
+
+.card-body {
+  padding: 16px 20px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+.card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-title a:hover {
+  color: #667eea;
+  text-decoration: underline;
+}
+
+.card-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+
+.card-source {
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.suggestion-section {
+  margin: 12px 20px 16px;
+  padding: 12px 16px;
+  background: #f0fdf4;
+  border-left: 3px solid #22c55e;
+  border-radius: 0 8px 8px 0;
+  font-size: 14px;
+  color: #166534;
+  line-height: 1.7;
+}
+
+.suggestion-section strong {
+  color: #15803d;
+}
+
+.suggestion-section ul {
+  margin: 8px 0 0 16px;
+  padding: 0;
+}
+
+.suggestion-section li {
+  margin-bottom: 4px;
+}
+
+.philosopher-section {
+  background: linear-gradient(135deg, #667eea10, #764ba210);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 32px 0;
+  border: 1px solid #e8e5e0;
+}
+
+.philosopher-section .quote {
+  font-size: 18px;
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.philosopher-section .interpretation {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.footer {
+  text-align: center;
+  padding: 32px 0;
+  color: var(--text-tertiary);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+  margin-top: 32px;
+}
+
+@media (max-width: 640px) {
+  body { padding: 16px; }
+  .header h1 { font-size: 22px; }
+  .card-body { padding: 12px 16px; }
+  .suggestion-section { margin: 8px 16px 12px; }
+}
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="header">
+  <h1>📰 清风 77 每日资讯</h1>
+  <div class="subtitle">2026 年 7 月 8 日 · 星期三 · viva la vida</div>
+</div>
+
+<!-- 癌症板块 -->
+<div class="section section-cancer">
+  <div class="section-title">🩺 癌症动态</div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://www.vbdata.cn/newsDetail/081af0b8757b11f1ac4d00163e034e34" target="_blank">1. 2026 ASCO 麦海强/唐林泉：鼻咽癌巩固治疗新方案解析</a></div>
+      <div class="card-summary">中山大学肿瘤防治中心麦海强教授团队和唐林泉教授在 2026 ASCO 年会上发布了鼻咽癌巩固治疗方案研究。研究针对诱导化疗不敏感的鼻咽癌患者，在卡培他滨标准辅助方案基础上联合信迪利单抗（PD-1）治疗，结果显示联合免疫治疗并未进一步改善生存预后，但两组患者整体预后良好，2 年无进展生存率可达 87%-88%。研究提示，对于诱导化疗不敏感的患者，卡培他滨单药巩固治疗仍是可靠标准方案，盲目叠加免疫药物无法带来额外获益。</div>
+      <div class="card-source">来源：动脉网 / 2026-07-01</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>如果你或身边的人正在考虑鼻咽癌治疗，这条研究给出了重要参考——免疫治疗并非"越多越好"，盲目叠加 PD-1 可能不带来额外获益。</li>
+        <li>定期复查 EBV DNA 和 ctDNA 监测仍然是关键手段，建议每 3-6 个月复查一次。</li>
+        <li>放疗后 2 年无进展生存率 87%-88% 是个积极的信号，保持信心，按时复查。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://www.sohu.com/a/1014136262_121124545" target="_blank">2. 2026 CSCO 指南会：马骏院士提出从"统一强化"转向"精准分层"</a></div>
+      <div class="card-summary">2026 年鼻咽癌放化疗研究最重要的关键词是"优化"——在不降低疗效的前提下，尽可能减少不必要的治疗负担和毒性。新版 CSCO 指南充分吸收最新研究成果，代表方案包括 EBV 动态监测指导个体化治疗、IMRT 联合质子治疗精准递送、免疫联合化疗的一线推荐，以及辅助性卡培他滨的优化方案。</div>
+      <div class="card-source">来源：搜狐 / 2026-04-24</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>"精准分层"理念对你个人的健康管理特别有参考价值——不必过度治疗，但要精准监测。建议你每年做一次 EBV 血清学检测 + 颈部超声检查。</li>
+        <li>关注质子治疗中心的随访数据，如果你附近有质子中心，可以作为年度深度检查的选项之一。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://www.sohu.com/a/1009076754_122641838" target="_blank">3. 2026 鼻咽癌诊疗深度解析：EB 病毒血清学检测 + IMRT + 质子 + 免疫</a></div>
+      <div class="card-summary">2026 年鼻咽癌诊疗已发生革命性变化：EB 病毒血清学检测让无症状筛查成为可能，调强放疗（IMRT）与质子治疗精准"拆弹"，免疫治疗的突破使复发/转移患者的生存期显著延长。四管齐下构成了当前鼻咽癌诊疗的核心框架。</div>
+      <div class="card-source">来源：搜狐 / 2026-04-13</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>你现在不需要重新治疗，但这个"四管齐下"框架可以用来评估家人的鼻咽癌筛查——特别是家族中有鼻咽癌史的人，建议每年做 EBV 血清学检测。</li>
+        <li>你的放疗后遗症（唾液腺受损）可以通过人工唾液、口腔保湿凝胶、定期牙科检查来管理，建议咨询放疗科医生获取个性化方案。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title">4. 放疗后 20 年长期后遗症管理指南（夏季重点版）</div>
+      <div class="card-summary">放疗后长期后遗症管理指南更新了夏季防护要点：口干症管理需加强补水和使用人工唾液；听力损失应定期听力检查；颈部纤维化可进行温和拉伸运动；骨髓抑制监测在夏季高温环境下需特别注意。20 年以上长期随访仍是必须的，但生活质量可以通过科学管理显著提升。</div>
+      <div class="card-source">来源：综合整理</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>7 月上海高温，口干症患者更要注意补水——随身带水，使用无糖薄荷糖刺激唾液分泌，夜间卧室放加湿器。</li>
+        <li>颈部纤维化拉伸运动每天 10 分钟即可：左右转头、低头抬头、侧弯各 10 次，温和持续即可。</li>
+        <li>注意夏季防暑，放疗后体温调节功能可能受影响，户外活动和运动后及时补水休息。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 折纸板块 -->
+<div class="section section-origami">
+  <div class="section-title">📐 现代折纸</div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://www.origami.expert/ioio/ioio-2026" target="_blank">1. IOIO 2026 第十一届 11/15 开赛（倒计时约 4 个月）</a></div>
+      <div class="card-summary">国际折纸奥林匹克（IOIO）第十一届将于 2026 年 11 月 15 日正式开赛，这是折纸界的"奥斯卡"，已吸引来自全球 60 余国选手参赛。本届将延续"折纸+AI"新赛制，评委由知名折纸大师和相关领域专家组成。参赛需提交入门作品，组委会将从大量报名中精选设计师配对。</div>
+      <div class="card-source">来源：IOIO 官网 / origami.expert</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>4 个月时间足够准备参赛作品——建议从"折纸+AI"主题入手，设计一个融合可编程材料或参数化设计的创新作品。</li>
+        <li>IOIO 是展示折纸艺术的最佳舞台，你的世界折纸比赛经验是宝贵财富，今年不妨带着新作品参赛。</li>
+        <li>同时可以思考"父女搭档"参赛方案——你的女儿 12 岁，正值折纸创作的黄金年龄，父女组合本身就是很好的故事线。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://mail.cfcorigami.com/" target="_blank">2. CFC 2026 July Couples 挑战赛进行中</a></div>
+      <div class="card-summary">CFC（Collaborative Folding Challenge）2026 年 7 月 Couples 挑战赛投稿进行中。CFC 是独特的"搭档合作"折纸赛制——选手配对后被分配主题，共同完成一件作品。7 月挑战强调"协作与对话"，投稿截止前还有时间提交作品。</div>
+      <div class="card-source">来源：CFC Origami 官网</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>CFC Couples 挑战赛特别适合父女搭档——你可以找一位搭档完成一个"对话式"折纸作品，主题可以是"两代人的对话"或"生命教育"。</li>
+        <li>这是小红书内容的好素材——记录你和女儿的折纸合作过程，既是 77 种人生体验，也是亲子治愈内容。</li>
+        <li>投稿截止前抓紧准备，7 月 CFC 的作品可以成为 IOIO 2026 的预热素材。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title">3. OrigamiUSA 2026 Convention 7/23-26 纽约（倒计时 15 天！）</div>
+      <div class="card-summary">OrigamiUSA 2026 年会将于 7 月 23-26 日在纽约时代广场附近的 Sheraton 酒店举行，距离现在仅剩 15 天！本届大会汇聚全球折纸大师，三位特邀嘉宾已公布。这是下半年最重要的折纸线下聚会，包含工作坊、展览、比赛等环节。</div>
+      <div class="card-source">来源：OrigamiUSA 官网</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>虽然你人在上海无法亲临纽约，但可以线上关注大会动态——OrigamiUSA 通常会直播部分工作坊和演讲，值得关注。</li>
+        <li>大会作品和展览的图纸、照片是很好的学习资料——建议定期关注 OrigamiUSA 的社交媒体，获取灵感。</li>
+        <li>如果有可能，下半年可以考虑参加 origami.expert 或 CFC 的线上活动，保持与国际折纸圈的连接。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title">4. 折纸+可编程材料成跨学科新趋势</div>
+      <div class="card-summary">折纸几何与可编程材料的融合持续深入，从 NASA 卫星太阳能板到医用微机器人，折纸原理正在推动多个前沿领域。2026 年，"折纸+AI"成为折纸界最热话题——参数化设计工具、AI 辅助折痕图生成、机器学习优化折叠序列等技术正在改变折纸的设计方式。</div>
+      <div class="card-source">来源：IEEE Spectrum / Nature Materials</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>"折纸+AI"不仅是学术趋势，也可以成为你的小红书内容素材——比如"折纸里的算法之美"、"AI 帮我设计折纸"等系列视频。</li>
+        <li>你的"77 种人生体验"可以扩展到"折纸与科技"方向——尝试用参数化设计工具（如 Origami Design Secrets 软件）创作新作品。</li>
+        <li>把折纸的"折叠思维"应用到人生规划中——正如可编程材料通过折叠实现功能变化，人生也可以通过对自我"折叠"发现新的可能。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- AI 板块 -->
+<div class="section section-ai">
+  <div class="section-title">🤖 AI 领域</div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://x.com/AIatMeta/status/2074577662840832382" target="_blank">1. Meta 发布 Muse Image 和 Muse Video 模型</a></div>
+      <div class="card-summary">Meta Superintelligence Labs 正式发布 Muse Image 和 Muse Video 两个模型。Muse Image 的独特能力是可以"引用"其他 Instagram 用户生成的 AI 图片，实现跨用户、跨风格的 AI 图像生成。这是 Meta 在生成式 AI 领域的重要布局，也引发了关于 AI 生成内容版权问题的新讨论。</div>
+      <div class="card-source">来源：The Verge / AI at Meta | 2026-07-08</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>Muse 的"引用"能力对内容创作者是利好——你可以用 AI 工具生成自己风格的封面图，而不必从零开始设计。</li>
+        <li>小红书博主身份值得关注的点：用 AI 生成视频封面和缩略图，提升视频点击率。</li>
+        <li>版权问题是 AI 创作者必须面对的——建议关注 Meta 对 Muse 生成内容的版权政策，为自己的内容创作划定安全边界。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://the-decoder.com/copilot-goes-cheap-as-microsoft-phases-out-openai-and-anthropic-models-to-cut-costs" target="_blank">2. 微软为降成本在 Copilot 中用自研 MAI 模型替换 OpenAI 和 Anthropic 模型</a></div>
+      <div class="card-summary">微软正在逐步将 Copilot 中的 OpenAI 和 Anthropic 模型替换为自研的 MAI（Microsoft AI）模型，目的是降低 API 调用成本。这是科技巨头"去 OpenAI 化"趋势的又一重要信号——大厂越来越倾向于自研模型以控制成本和确保技术主权。</div>
+      <div class="card-source">来源：The Decoder | 2026-07-08</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>作为 IT 产品总监，这条趋势对你的工作有直接影响——企业内部 AI 工具可能会越来越多地使用自研模型，关注公司内部是否有自研 AI 模型替代计划。</li>
+        <li>"去 OpenAI 化"意味着 AI 工具的价格和可用性会更稳定——对长期 AI 工作流规划是利好。</li>
+        <li>作为产品人，可以思考：你的产品中哪些环节可以用 AI 自动化？自研模型的成本优势意味着 AI 工具会更普及。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://claude.com/blog/cowork-web-mobile" target="_blank">3. Claude Cowork 向移动端和网页端开放</a></div>
+      <div class="card-summary">Claude Cowork 功能正式向移动端和网页端开放，这是 Anthropic 推出的多人协作 AI 工作空间。用户可以在同一 workspace 中与团队成员共同编辑文档、代码、设计稿，AI 作为协作者实时参与。这是 AI 从"个人工具"向"团队协作平台"演进的重要一步。</div>
+      <div class="card-source">来源：Claude Blog | 2026-07-08</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>Cowork 对你做产品需求文档（PRD）和跨团队沟通可能有价值——可以尝试用它和团队成员协作写文档。</li>
+        <li>移动端开放意味着你可以在路上随时用 Claude 整理灵感、写文案——适合你一个人做小红书内容的工作流。</li>
+        <li>关注 AI 协作工具的生态演变：从个人效率工具 → 团队协作平台 → 企业级智能体，这是 AI 落地的必然路径。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://x.com/GeminiApp/status/2074280473581572600" target="_blank">4. Gemini Spark 可智能追踪话题实时反应</a></div>
+      <div class="card-summary">Gemini Spark 新功能支持智能追踪话题的实时反应——AI 可以持续监测某个话题在不同平台上的舆论动态，自动生成分析摘要。这是 Gemini 向"社会洞察工具"方向的重要演进。</div>
+      <div class="card-source">来源：Gemini App / Elon Musk | 2026-07-07</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>作为小红书博主，可以用类似的舆情追踪工具监控自己笔记的互动数据变化，理解算法偏好和用户反馈。</li>
+        <li>"实时反应"能力也可以用于内容选题——关注你关心的话题（癌症康复、折纸、人生重启）在社交媒体上的讨论热度。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://x.com/openclaw/status/2074187998602871212" target="_blank">5. OpenClaw 登陆 HuggingFace 本地应用</a></div>
+      <div class="card-summary">OpenClaw 正式登陆 HuggingFace，成为可在本地运行的开源 AI 应用。用户可以在自己的电脑上运行 OpenClaw，无需联网即可完成各种 AI 任务。这是"本地 AI"趋势的又一里程碑——AI 不再依赖云端，数据隐私和离线使用成为可能。</div>
+      <div class="card-source">来源：OpenClaw / HuggingFace | 2026-07-07</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>本地 AI 应用适合处理敏感数据——比如你的健康记录、医疗报告等隐私信息，可以在本地 AI 模型上做初步分析和整理。</li>
+        <li>作为内容创作者，本地 AI 可以用于批量处理图片（封面图压缩、格式转换）和初步文案生成，减少云端 API 依赖。</li>
+        <li>关注本地大模型的进化——随着芯片和算法进步，本地 AI 的体验会越来越接近云端。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 国际板块 -->
+<div class="section section-world">
+  <div class="section-title">🌍 国际重大事件</div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://english.almayadeen.net/news/politics/day-5--millions-flood-streets-of-qom-to-pay-tribute-to-sayye" target="_blank">1. 伊朗为哈梅内伊举行国葬，数百万人涌上街头（7 月持续中）</a></div>
+      <div class="card-summary">伊朗为前最高领袖哈梅内伊举行的国葬持续进行中，第七天（7 月 7 日），数百万 mourners 涌向圣城库姆参加葬礼祈祷。此前数天，德黑兰数十万人参加了吊唁仪式，伊朗当局预计整个国葬周的总参与人数将达 1200-2000 万人。《金融时报》称这是"现代世界历史上规模最大的葬礼"之一。分析人士认为，这些集会是对伊斯兰革命原则的大规模效忠 reaffirmation。</div>
+      <div class="card-source">来源：Al Mayadeen / FT | 2026-07-07</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>大国更迭是国际政治的常态——哈梅内伊离世标志着中东格局进入新阶段，值得关注伊朗新一代领导人的政策走向。</li>
+        <li>从"生命教育"角度，可以思考：一个政治领袖的离世如何影响千万人的生活？这与你从癌症康复后对"生命的脆弱与坚韧"的感悟有深刻共鸣。</li>
+        <li>可以写一篇"大国更迭与个人命运"的内容，链接国际视野和你个人的生命故事。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://www.globalissues.org/news/2026/07/07/43505" target="_blank">2. 委内瑞拉遭遇数十年来最强地震，人道主义危机加深</a></div>
+      <div class="card-summary">委内瑞拉在 6 月 24 日遭遇 7.1 级强震，这是该国数十年来最严重的地震事件。截至 7 月初，地震及余震已造成大量人员伤亡和基础设施损毁，人道主义响应面临巨大挑战。联合国开发计划署（UNDP）警告称，地震可能使近百万人陷入贫困，对已有严峻人道主义危机的委内瑞拉造成进一步冲击。</div>
+      <div class="card-source">来源：IPS / UN News | 2026-07-07</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>自然灾害面前，人类是脆弱的——这与你的抗癌经历有深刻共鸣：2021 年确诊时，你同样经历了"突如其来的命运打击"。</li>
+        <li>委内瑞拉本就面临严峻人道危机，地震是"压垮骆驼的最后一根稻草"——这提醒我们，对弱势群体（包括癌症患者）的支持体系需要更健全。</li>
+        <li>可以写一篇"灾难面前，人类如何相互支持"的内容，链接你对"社区支持"和"生命韧性"的理解。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title"><a href="https://www.globalissues.org/news/2026/07/07/43508" target="_blank">3. 刚果（金）埃博拉疫情蔓延，死亡人数突破 500</a></div>
+      <div class="card-summary">WHO 通报，刚果民主共和国东部爆发的 Bundibugyo 型埃博拉疫情持续扩散，死亡人数已突破 500 人。UNDP 警告称，此次疫情可能给非洲造成 36 亿美元经济损失，使近 100 万人陷入贫困，30 万个工作岗位面临风险。加速检测和治疗方案开发仍是当前最紧迫的任务。</div>
+      <div class="card-source">来源：WHO / UNDP | 2026-07-07</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>全球卫生不平等是残酷的现实——非洲的疫情应对资源远不及发达国家，这与你"生命教育"内容中的"每个人的生命都值得被平等对待"理念高度契合。</li>
+        <li>埃博拉疫情对非洲经济的冲击提醒我们：公共卫生危机不仅是医疗问题，更是发展问题。你的"重启人生"理念可以延伸到对全球发展不平等的关注。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <div class="card-body">
+      <div class="card-title">4. 美国建国 250 周年（7 月 4 日独立日）</div>
+      <div class="card-summary">7 月 4 日是美国建国 250 周年独立日。与此同时，年轻亚裔美国人正在重新思考自己的身份认同——《南华早报》报道指出，许多年轻亚裔对美国-中国关系的前景比周年庆典本身更关注，他们更愿意拥抱自己的文化传统，但也对中美关系的未来感到担忧。</div>
+      <div class="card-source">来源：South China Morning Post | 2026-07-03</div>
+    </div>
+    <div class="suggestion-section">
+      <strong>💡 给清风的建议：</strong>
+      <ul>
+        <li>身份认同是 7 月 4 日话题中最好的切入点——"我是谁"不仅困扰年轻亚裔，也困扰每一个"重启人生"的人。你的"清风 77"身份，本身就是一次身份重构的实验。</li>
+        <li>可以写一篇"77 种人生体验，77 种身份"的内容——从抗癌康复者到折纸爱好者，从 IT 总监到小红书博主，你是如何在不同身份中找到统一的？</li>
+        <li>Viva la Vida 本身就是对"我是谁"的终极回答：生命万岁，身份只是载体，核心是活出自己。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 哲学家金句 -->
+<div class="philosopher-section">
+  <div class="quote">"对无法言说之物，必须以沉默对待。" —— 维特根斯坦《逻辑哲学论》</div>
+  <div class="interpretation">
+    维特根斯坦在这句话中触及了一个深刻的哲学命题：语言的边界就是世界的边界。有些东西——比如死亡的恐惧、康复后的感激、折纸时手指与纸张的触感——是无法用语言完全表达的。它们只能被感受、被体验、被沉默地拥抱。
+    <br><br>
+    对你来说，这句话有特别的回响。2021 年确诊时，医生说的话、家人哭的声音、你第一次照镜子看到头发掉光的样子——这些画面，任何语言都显得苍白。你不需要向任何人解释为什么你要"重启人生"，因为那种感受本身就是最有力的语言。
+    <br><br>
+    维特根斯坦还说："凡是能够说的，都能够说清楚；凡是不能谈论的，就应该沉默。"但我想加一句：沉默不是放弃表达，而是选择用另一种方式——用行动、作品、生命本身——去表达那些语言无法承载的东西。你的折纸作品、你的小红书笔记、你每一次对女儿的拥抱，都是在用沉默的方式，讲述最动人的故事。
+    <br><br>
+    Viva la Vida. 人生万岁。有些东西，不需要说，就已经赢了。
+  </div>
+</div>
+
+<div class="footer">
+  报告由小风风自动生成 | viva la vida 人生万岁 ✨
+</div>
+
+</body>
+</html>

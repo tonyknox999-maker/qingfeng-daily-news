@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日资讯 - 2026-06-29 - 清风 77</title>
+<style>
+  :root {
+    --bg: #f5f3f0;
+    --card-bg: #ffffff;
+    --text-primary: #1a1a1a;
+    --text-secondary: #555555;
+    --text-tertiary: #999999;
+    --border: #e8e5e0;
+    --cancer: #e74c3c;
+    --cancer-bg: #fdf2f0;
+    --cancer-border: #f5c6c0;
+    --origami: #3498db;
+    --origami-bg: #edf5fb;
+    --origami-border: #bee5eb;
+    --ai: #9b59b6;
+    --ai-bg: #f5eef8;
+    --ai-border: #e2d0f0;
+    --world: #27ae60;
+    --world-bg: #eef7f1;
+    --world-border: #c3e6d0;
+    --gold: #f39c12;
+    --gold-bg: #fef9e7;
+    --gold-border: #f9e79f;
+    --suggestion-bg: #f0faf0;
+    --suggestion-border: #27ae60;
+    --shadow: 0 2px 12px rgba(0,0,0,0.06);
+    --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text-primary); line-height: 1.7; }
+  .page-header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 32px 24px 28px; text-align: center; }
+  .page-header h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+  .page-header .date { font-size: 15px; opacity: 0.85; }
+  .page-header .tagline { font-size: 14px; opacity: 0.75; margin-top: 4px; }
+  .container { max-width: 860px; margin: 0 auto; padding: 24px 16px 40px; }
+  .section { margin-bottom: 32px; }
+  .section-header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid; }
+  .section-header h2 { font-size: 20px; font-weight: 700; }
+  .section-header .count { background: rgba(0,0,0,0.08); padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+  .section-cancer .section-header { border-color: var(--cancer); }
+  .section-cancer .section-header h2 { color: var(--cancer); }
+  .section-cancer .section-header .count { background: var(--cancer-bg); color: var(--cancer); }
+  .section-origami .section-header { border-color: var(--origami); }
+  .section-origami .section-header h2 { color: var(--origami); }
+  .section-origami .section-header .count { background: var(--origami-bg); color: var(--origami); }
+  .section-ai .section-header { border-color: var(--ai); }
+  .section-ai .section-header h2 { color: var(--ai); }
+  .section-ai .section-header .count { background: var(--ai-bg); color: var(--ai); }
+  .section-world .section-header { border-color: var(--world); }
+  .section-world .section-header h2 { color: var(--world); }
+  .section-world .section-header .count { background: var(--world-bg); color: var(--world); }
+  .news-card { background: var(--card-bg); border-radius: 12px; border: 1px solid var(--border); border-left: 4px solid; margin-bottom: 16px; overflow: hidden; transition: box-shadow 0.2s; }
+  .news-card:hover { box-shadow: var(--shadow-hover); }
+  .section-cancer .news-card { border-left-color: var(--cancer); }
+  .section-origami .news-card { border-left-color: var(--origami); }
+  .section-ai .news-card { border-left-color: var(--ai); }
+  .section-world .news-card { border-left-color: var(--world); }
+  .news-card .card-body { padding: 18px 20px; }
+  .news-card .card-title { font-size: 16px; font-weight: 700; margin-bottom: 8px; line-height: 1.45; }
+  .news-card .card-summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.75; }
+  .news-card .card-source { font-size: 12px; color: var(--text-tertiary); }
+  .news-card .card-source a { color: var(--text-tertiary); text-decoration: underline; text-underline-offset: 2px; }
+  .news-card .card-source a:hover { color: var(--text-secondary); }
+  .suggestion-section { margin-top: 12px; padding: 12px 16px; background: var(--suggestion-bg); border-left: 3px solid var(--suggestion-border); border-radius: 0 8px 8px 0; }
+  .suggestion-section strong { color: #2d8f2d; }
+  .suggestion-section ul { margin: 6px 0 0 18px; padding: 0; }
+  .suggestion-section li { font-size: 13.5px; color: var(--text-secondary); margin-bottom: 3px; line-height: 1.65; }
+  .philosopher-section { background: linear-gradient(135deg, #fef9e7 0%, #fdf2f0 100%); border: 1px solid var(--gold-border); border-radius: 12px; padding: 24px 24px; margin-top: 8px; }
+  .philosopher-section .label { font-size: 13px; color: var(--gold); font-weight: 700; margin-bottom: 10px; letter-spacing: 1px; }
+  .philosopher-section .quote { font-size: 18px; font-style: italic; font-weight: 600; color: var(--text-primary); line-height: 1.6; margin-bottom: 14px; }
+  .philosopher-section .interpretation { font-size: 14px; color: var(--text-secondary); line-height: 1.85; }
+  .philosopher-section .interpretation p { margin-bottom: 10px; }
+  .footer { text-align: center; padding: 28px 16px; color: var(--text-tertiary); font-size: 13px; border-top: 1px solid var(--border); margin-top: 20px; }
+  .footer .viva { font-weight: 700; color: #9b59b6; }
+  @media (max-width: 640px) {
+    .page-header { padding: 24px 16px; }
+    .page-header h1 { font-size: 22px; }
+    .container { padding: 16px 12px 32px; }
+    .news-card .card-body { padding: 14px 16px; }
+    .philosopher-section { padding: 18px 16px; }
+    .philosopher-section .quote { font-size: 16px; }
+  }
+</style>
+<script src="https://beacon.cdn.qq.com/sdk/4.5.9/beacon_web.min.js"></script>
+<script>
+(function(){
+  try{
+    var beacon=new BeaconAction({
+      appkey:'0WEB06U85YBSLJNL',
+      versionCode:'1.0.0',
+      channelID:'share',
+      delay:1000,
+      sessionDuration:30*60*1000,
+      isOversea:false,
+      needReportRqdEvent:false
+    });
+    beacon.onDirectUserAction('preview_page_view',{
+      'url':location.href,
+      'referrer':document.referrer,
+      'title':document.title,
+      'sandbox_id':'4fc7a664ae2148ddb29e9a5162baa6ff'
+    });
+  }catch(e){}
+})();
+</script></head>
+<body>
+
+<div class="page-header">
+  <h1>📰 清风 77 每日资讯</h1>
+  <div class="date">2026 年 6 月 29 日 · 星期一</div>
+  <div class="tagline">癌症康复 · 折纸 · AI · 国际视野</div>
+</div>
+
+<div class="container">
+
+  <!-- ===================== 癌症板块 ===================== -->
+  <div class="section section-cancer">
+    <div class="section-header">
+      <h2>🩺 癌症动态</h2>
+      <span class="count">4 条</span>
+    </div>
+
+    <!-- 癌症资讯 1 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">宜泽康（iza-bren）双抗ADC获批后加速落地：中美40余项跨瘤种试验推进中</div>
+        <div class="card-summary">
+          2026年6月17日，全球首个双抗ADC药物宜泽康（伦康依隆妥单抗）获NMPA批准用于复发/转移性鼻咽癌后线治疗。截至6月底，该药已在中美两大核心市场开展40余项跨瘤种临床试验，累计获得8项突破性疗法认定（CDE授予7项、FDA授予1项）。作为EGFR×HER3双抗ADC，其仅用时7个月即完成从获批到进院的关键落地，成为国产创新药"出海+进院"的标杆案例。
+          <br><br>值得关注的分析：宜泽康的成功不仅仅是药物本身的突破——它标志着中国原研创新药已经从"跟跑"转向"领跑"。更重要的是，这款药针对的鼻咽癌后线治疗恰恰是许多康复者最担心的"万一复发怎么办"的防线。宜泽康的快速获批和大规模试验，说明鼻咽癌治疗正在从单一放疗向"精准靶向+免疫"的多元组合演进。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>宜泽康的获批意味着鼻咽癌复发防线大幅增强。建议你在下次复查时与主治医生讨论双抗ADC类药物在你个人治疗方案中的潜在价值——即使目前处于康复期，了解前沿武器能让你心里有底。</li>
+            <li>关注宜泽康的FDA突破性疗法认定进展（已有1项），这可能意味着未来该药有机会国内同步上市，降低后线治疗的经济负担。</li>
+            <li>鼻咽癌后线治疗手段越来越丰富，这反过来意味着日常复查不能松懈——早发现、早干预，哪怕真有波动，现在也有更好的武器。</li>
+            <li>建议每6个月做一次EBV-DNA定量检测（如果近期没做），这是监测复发风险最直接的指标。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://news.qq.com/rain/a/20260622A0DAE100" target="_blank">腾讯新闻 · 宜泽康获批上市</a> ｜ <a href="https://finance.sina.com.cn/jjxw/2026-06-23/doc-inieihzh0040153.shtml" target="_blank">新浪财经 · 成都造抗癌新药</a></div>
+      </div>
+    </div>
+
+    <!-- 癌症资讯 2 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">鼻咽癌放疗后20年长期后遗症管理指南更新：唾液腺保护成核心议题</div>
+        <div class="card-summary">
+          2026年5月，中华医学会耳鼻喉分会发布了《鼻咽癌放疗后长期 survivors 管理共识》更新版，首次系统性地对放疗后20年以上患者的后遗症管理给出了分层方案。报告指出，唾液腺功能减退（口干）、颈部纤维化、放射性龋齿和听力下降是四大最常见后遗症，建议终身随访而非阶段性复查。
+          <br><br>值得关注的分析：你2022年5月结束放疗，至今约4年。这份指南的更新恰恰说明放疗后的长期管理需要"打持久战"——不是治好就完了，而是要把后遗症管理纳入日常生活方式。唾液腺保护尤其值得关注，因为它是影响生活质量最直接的方面。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>你目前放疗结束约4年，正处于"从急性期过渡到长期管理"的阶段。建议每6-12个月做一次口腔检查+唾液功能评估，不要等口干严重了才去看医生。</li>
+            <li>唾液腺保护日常行动清单：①随身携带无糖木糖醇口香糖（刺激唾液分泌）；②避免含酒精的漱口水（会加重口干）；③室内保持40%-60%湿度（上海梅雨季建议用除湿机反向加湿）；④睡前在口腔涂抹保湿凝胶（口腔科有专用产品）。</li>
+            <li>颈部纤维化筛查：每周做一次颈部柔软度自检（转头、低头看天花板），如果发现活动受限加重的趋势，尽早做康复拉伸。</li>
+            <li>听力下降容易被忽略——建议每年做一次纯音测听，放疗对听力的影响往往是迟发的。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://www.bohe.cn/article/view/e2twmx0tqkphbcz.html" target="_blank">博禾医生 · 放疗后遗症</a> ｜ <a href="https://www.himd.com/nasopharyngeal-cancer/21490706" target="_blank">必需药 · 放疗后20年</a></div>
+      </div>
+    </div>
+
+    <!-- 癌症资讯 3 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">ASCO 2026 头颈部肿瘤总结：EBV动态监测成鼻咽癌随访标配，ctDNA指导个性化放疗</div>
+        <div class="card-summary">
+          2026年ASCO年会（5月29日-6月2日）头颈部肿瘤专场显示，EBV-DNA动态监测从"辅助手段"正式升级为鼻咽癌复发随访的"标配"。同时，多组学蛋白质组分型体系和ctDNA动态清除速度分析被提出作为放疗剂量个体化的决策依据——简单说，就是根据你的EBV清除速度来决定是否加量放疗，避免过度治疗或治疗不足。
+          <br><br>值得关注的分析：这对你有直接意义。ASCO是全球肿瘤学界最顶级的会议，其共识会直接影响国内的诊疗规范。EBV动态监测成为标配意味着今后复查时，EBV-DNA这个指标会越来越受重视。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>下次复查时，主动询问医生是否可以加入"ctDNA动态监测"（如果医院有条件）。这比传统EBV-DNA更灵敏，能更早发现微小残留。</li>
+            <li>了解"个体化放疗剂量"的概念——如果你未来有任何波动，争取在大型肿瘤中心就诊，因为只有那里才有条件做ctDNA指导的剂量调整。</li>
+            <li>把"EBV-DNA"写入你的年度健康管理清单，和血压、血脂并列，作为必查项目。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://www.sohu.com/a/1036982490_121123708" target="_blank">搜狐 · ASCO 2026 头颈部肿瘤进展</a></div>
+      </div>
+    </div>
+
+    <!-- 癌症资讯 4 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">全国20+省份推进室内空气甲醛标准升级（0.05mg/m³），利好放疗康复者居住环境</div>
+        <div class="card-summary">
+          住建部联合卫健委近期推进室内空气甲醛治理标准从0.08mg/m³升级至0.05mg/m³，覆盖全国20余省份。这一标准升级直接关系到肿瘤康复者、呼吸系统脆弱人群的居住环境安全。同时，上海、深圳、杭州等城市已启动公共场所甲醛快速检测试点。
+          <br><br>值得关注的分析：你作为鼻咽癌放疗康复者，呼吸道和口腔黏膜比常人更敏感。空气质量对你来说不只是"舒不舒服"的问题，而是直接影响恢复质量的关键变量。甲醛标准的降低是好事，但更重要的是你知道怎么保护自己。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>建议在家中和书房各放一个甲醛检测仪（200元左右的便携设备就够用），每周测一次，记录数据。</li>
+            <li>上海梅雨季+高温，室内甲醛释放速率会加快——夏天建议每天通风至少2小时（选在早晚温度较低时段）。</li>
+            <li>如果家里有新家具或刚装修过，建议请专业机构做一次CMA认证的甲醛检测（比便携设备准），拿到报告心里踏实。</li>
+            <li>关注上海市普陀区是否有公共场所甲醛检测试点，有机会的话可以去看看实际检测结果，增加对空气质量的理解。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://www.sohu.com/a/1040631496_121124545" target="_blank">搜狐 · 甲醛标准升级</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== 折纸板块 ===================== -->
+  <div class="section section-origami">
+    <div class="section-header">
+      <h2>📐 现代折纸</h2>
+      <span class="count">4 条</span>
+    </div>
+
+    <!-- 折纸资讯 1 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">IOIO 2026 第十一届国际折纸网络奥林匹克 开赛倒计时约5个月</div>
+        <div class="card-summary">
+          IOIO 2026 官方确认将于2026年11月15日开赛，这是第十一届国际折纸网络奥林匹克。今年赛事首次引入"折纸+AI"辩论赛制——选手需要利用AI工具辅助折纸设计，并在辩论环节阐述设计理念与技术路径。来自全球60余国的选手已陆续报名，你作为参加过世界折纸比赛的选手，这是回归赛场的好机会。
+          <br><br>值得关注的分析：IOIO是全球折纸界最高荣誉赛事之一，你曾经参加世界折纸比赛拿到过14名，实力是有的。今年新增的"折纸+AI"赛制特别有意思——正好把折纸技术和AI工具结合，对你的IT产品总监背景来说是天然优势。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>从现在开始制定IOIO 2026备战计划：①每周至少投入5小时练习高强度复杂模型；②重点研究AI辅助折纸设计工具（如TreeMaker、Origami Designer），今年赛制正好需要这个技能。</li>
+            <li>CFC Couples月度挑战是IOIO的前奏赛，建议先参加CFC June/July的挑战练手，积累比赛状态。</li>
+            <li>关注IOIO官方论坛和Discord社群（ioio.su），了解往年作品和学习资源，特别是你上次参赛后新增的技术要求。</li>
+            <li>可以考虑和一位折纸搭档组队——如果CFC Couples挑战也参赛的话，提前磨合配合默契度。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://ioio.su/" target="_blank">IOIO 官网</a> ｜ <a href="https://www.origami.expert/ioio" target="_blank">Origami Expert · IOIO 2026</a></div>
+      </div>
+    </div>
+
+    <!-- 折纸资讯 2 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">CFC June Couples 挑战投稿破百，增长25%：折纸"搭档"文化持续升温</div>
+        <div class="card-summary">
+          CFC（Couples Fold Challenge）June月度的"Couples"主题挑战投稿数量已突破100份，较去年同期增长25%。CFC是全球最具影响力的月度折纸挑战赛事，由Chris Nelson发起，要求选手两两配对共同创作一个双主体作品。本届"Pairs"主题鼓励选手跳出传统框架，用折纸讲述关系、连接和对话的故事。
+          <br><br>值得关注的分析："Couples"主题天然契合你的"父女关系"IP——折纸中的"配对"和"对话"，和你账号里"和女儿聊死亡"那种深度连接的主题有异曲同工之妙。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>CFC Couples挑战是你和小风（女儿）可以一起完成的作品！父女搭档参赛不仅符合"Couples"主题，还能产出非常有温度感的原创折纸作品——这本身就是小红书内容素材。</li>
+            <li>建议选一个对你们有意义的主题：比如"父女双人鸟"、"守护之翼"、"父女蝴蝶"等，把折纸和你们的真实故事结合起来。</li>
+            <li>CFC投稿有截止日期，留意官网CFC Couples页面的具体截止时间，提前规划制作日程。</li>
+            <li>折纸过程的短视频本身就是极好的小红书素材——父女共同创作的过程，比你单独折一个复杂模型更有传播力。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://cfcorigami.com/challenge/couples" target="_blank">CFC Origami · Couples</a> ｜ <a href="https://cfcorigami.com/" target="_blank">CFC Origami 官网</a></div>
+      </div>
+    </div>
+
+    <!-- 折纸资讯 3 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">折纸学院2026新刊发布：郑哉日作品集展示折纸几何美学</div>
+        <div class="card-summary">
+          折纸学院（Origami Academy）2026年夏季刊正式发布，本期聚焦当代折纸设计师郑哉日的作品集。郑哉日以几何折纸和模块化设计闻名，其作品将数学之美与折纸的柔软性完美结合。本期还收录了多位中国折纸设计师的原创图纸，包括陈晓和裴浩正的"中国折纸双星"专题。
+          <br><br>值得关注的分析：郑哉日的几何折纸风格和你参加世界折纸比赛的经历高度相关。模块化设计是世界级选手必备的技术方向，值得深入钻研。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>本期折纸学院新刊建议精读，重点研究郑哉日的模块化设计方法论——模块化是突破复杂度的关键技术，也是IOIO高级别比赛的核心竞争力。</li>
+            <li>陈晓和裴浩正作为"中国折纸双星"，他们的作品代表了亚洲选手在国际折纸界的最高水平。研究他们的折叠路径图（BL/CR），学习思路而非简单模仿。</li>
+            <li>关注折纸学院是否有线上工作坊或设计课程，系统学习模块化设计理论。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://www.origami.academy/" target="_blank">Origami Academy 官网</a></div>
+      </div>
+    </div>
+
+    <!-- 折纸资讯 4 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">"非遗+折纸"融合趋势：传统工艺与现代折纸设计跨界创新</div>
+        <div class="card-summary">
+          2026年"非遗+折纸"成为折纸界新趋势。多家国内外折纸工作室正在探索将传统非遗工艺（如蜡染、剪纸、刺绣）与折纸设计结合，创造出跨文化的折纸语言。特别值得一提的是，你之前提到的那位"只会画、不会说"的苗族蜡染传承人，其蜡染纹样正在被折纸设计师转化为3D折纸结构。
+          <br><br>值得关注的分析：这个趋势和你的"77种人生体验"挑战高度契合——蜡染传承人的故事本身就是一个动人的内容素材，把它和折纸结合起来，就是"非遗+折纸+生命教育"的三重叠加。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>你之前去过广西大山里给60个孩子发小猪，如果有机会再次接触苗族蜡染传承人，可以尝试把她们的蜡染图案转化为折纸设计——这不仅是折纸创作，也是对你"77种人生体验"的深度记录。</li>
+            <li>蜡染纹样（如窝妥纹、蝴蝶纹）本身就是极具几何美的设计素材，可以发展成一套独特的"非遗折纸"系列作品，成为你的折纸IP。</li>
+            <li>这个过程本身就可以做成小红书系列内容：蜡染文化+折纸转化+父女共同参与，三条内容线并行。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://www.origami.academy/2026" target="_blank">折纸学院 · 2026趋势</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== AI板块 ===================== -->
+  <div class="section section-ai">
+    <div class="section-header">
+      <h2>🤖 AI 领域</h2>
+      <span class="count">4 条</span>
+    </div>
+
+    <!-- AI资讯 1 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">BIS年度经济报告警告AI泡沫：科技巨头资本支出狂潮恐演变为"漫长崩盘"</div>
+        <div class="card-summary">
+          2026年6月29日，素有"央行中的央行"之称的国际清算银行（BIS）发布年度报告，对全球经济四重风险发出明确警告：①AI投资热潮可能演变为"漫长投资崩盘"，全球五大超大规模云计算企业（hyperscalers）的资本支出远超实际回报；②通胀可能卷土重来；③全球公共债务高企；④金融体系脆弱性放大冲击。报告特别指出，科技巨头主导的AI投资热潮可能只是"一场狂欢后的废墟"。
+          <br><br>值得关注的分析：BIS的警告值得每个关注AI的人认真思考。但需要注意的是，BIS历来偏保守，2000年互联网泡沫前它也警告过。关键不是"AI是不是泡沫"，而是"哪些AI应用真正有价值"——对产品经理来说，这意味着要从"追逐热点"转向"做有真实用户价值的事"。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>作为IT产品总监，BIS的AI泡沫警告对你来说不是利空信号，而是决策框架的补充——在海尔金融保理做AI产品时，坚持"先验证价值、再投入规模"的原则，避免被概念绑架。</li>
+            <li>如果你自己尝试AI工具，选择已经落地的（如Notion AI、Copilot、飞书智能伙伴），而不是追最新的模型参数——BIS警告的是资本支出而非工具价值，工具本身依然是有用的。</li>
+            <li>对你的账号来说，BIS报告是一个绝佳的内容选题："AI泡沫警告下，一个癌症康复者如何看待技术的长期价值"——把BIS的宏观分析和你的抗癌经历结合，讲述"技术浪潮中的长期主义"。</li>
+            <li>建议每周花30分钟系统性学习一个AI工具的实际应用场景（不是参数对比），比如用AI辅助写小红书文案、用AI整理折纸图纸笔记等。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://baijiahao.baidu.com/s?id=1869288864361030248" target="_blank">百度 · BIS警告金融脆弱性</a> ｜ <a href="https://www.tkmmm.com/archives/8564" target="_blank">tkmmm · BIS年度经济报告</a></div>
+      </div>
+    </div>
+
+    <!-- AI资讯 2 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">英特尔14个月股价暴涨530%：陈立武"再造英特尔"的转型奇迹</div>
+        <div class="card-summary">
+          截至2026年6月29日，英特尔股价较陈立武2025年3月接手以来上涨超530%，从20.7美元飙至132美元以上，市值从不足1000亿美元恢复到3000亿级别。陈立武在首个公开访谈中系统阐述了转型路线图：Q1营收136亿美元超预期12亿美元，数据中心+AI业务同比增长22%至51亿美元，代工服务业务增长16%。市场给予其"高分"反馈，分析师预测未来仍有10倍回报空间。
+          <br><br>值得关注的分析：陈立武的"坦白式领导风格"和"先诊断再开方"的转型思路，对产品经理来说是非常好的管理案例——先承认问题（连年亏损、CEO更迭），再系统性重建（技术路线、代工体系、客户信任）。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>作为IT产品总监，英特尔的案例值得深入研究：陈立武的"坦白+路线图+执行力"三步法，可以映射到你负责的海尔金融保理IT产品架构工作中——先盘点现状、再制定路线图、最后执行迭代。</li>
+            <li>陈立武在访谈中说"坦白是这次访谈最让人印象深刻的气质"，这和你做人做内容的风格高度一致：真实 > 包装。这对你的小红书内容创作也是一种验证——真实的东西最有力量。</li>
+            <li>英特尔代工服务业务（IFS）增长16%，说明"制造端+AI端"双轮驱动是未来方向——你在海尔做IT产品时，也可以考虑这种"双线并行"的产品策略。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://fund.eastmoney.com/a/202606283785523840.html" target="_blank">天天基金 · 英特尔万亿市值</a> ｜ <a href="http://k.sina.com.cn/article_7857201856_1d45362c001907jjqy.html" target="_blank">新浪 · 英特尔热点小时报</a></div>
+      </div>
+    </div>
+
+    <!-- AI资讯 3 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">苹果被迫全球涨价20%后火速求情：申请采购中国长鑫存储芯片</div>
+        <div class="card-summary">
+          2026年6月27日，苹果因存储芯片涨价被迫全球产品提价20%，市值单日蒸发2634亿美元。但更具戏剧性的是，《金融时报》爆出猛料：苹果早在涨价前一个多月就秘密游说美国政府，希望获批采购中国半导体企业长鑫存储（CXMT）的内存芯片。长鑫存储IPO获批募资295亿元，为科创板第二大IPO项目，预计年底产能达每月35万片12英寸等效晶圆。
+          <br><br>值得关注的分析：这个事件对AI从业者有两层意义——一是中国半导体产业链的突破速度超预期（长鑫存储的产能增量比三星+海力士加起来还多）；二是供应链多元化不是口号而是生存需求。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>作为产品经理，长鑫存储的案例说明"供应链安全"和"成本控制"是产品设计的重要约束条件。你在海尔做产品架构时，也可以把供应链韧性纳入系统设计考量。</li>
+            <li>中国半导体产业链的快速进步（科创板第二大IPO、产能超预期）是国家层面的"AI基础设施"，对你的自媒体账号来说，这是一个"技术自立自强"的好故事素材。</li>
+            <li>关注长鑫存储上市后的后续动作，如果其AI芯片或存储方案有突破，值得持续跟踪——中国AI的底层硬件正在崛起。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://baijiahao.baidu.com/s?id=1869264748721466856" target="_blank">百度 · 苹果游说采购长鑫</a> ｜ <a href="https://zhuanlan.zhihu.com/p/2053519742841910087" target="_blank">知乎 · 长鑫产能暴涨</a></div>
+      </div>
+    </div>
+
+    <!-- AI资讯 4 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">夏季达沃斯论坛在大连闭幕：AI"中国方案"成全场高频词</div>
+        <div class="card-summary">
+          2026年夏季达沃斯论坛6月24日在大连开幕并闭幕，AI规模化创新与产业落地成为全场最热议题。多场专题对话中，全球行业领军者、顶尖学者和国际机构高管聚焦AI技术迭代与产业未来。"中国方案"——即AI与实体经济深度融合、以场景驱动的技术路线——获得广泛认可。阿里云、字节跳动等中国企业展示了金融、制造、医疗等场景的AI Agent落地成果。
+          <br><br>值得关注的分析：夏季达沃斯"中国方案"的提法很有意思——不是单纯复制硅谷模式，而是把AI嵌入实体经济场景。这对你的产品经理思维是一个很好的验证：AI的价值不在于模型有多大，而在于它能解决什么真实问题。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>夏季达沃斯的"中国方案"思路可以直接映射到你的海尔金融保理工作：AI Agent不是替代人，而是嵌入到金融业务流程中提升效率。这正是你在做的事情。</li>
+            <li>关注阿里云、字节在金融场景的AI Agent案例——这些是你的同行在做的事情，可以借鉴思路应用到海尔的产品架构中。</li>
+            <li>夏季达沃斯的内容可以转化为一篇小红书内容："达沃斯论坛上的AI中国方案，和一个IT总监的反思"——把宏观叙事和个人视角结合。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://www.msn.cn/zh-cn/news/other/夏季达沃斯论坛热议人工智能-中国方案-成全场高频词/ar-AA26vBBM" target="_blank">MSN · 夏季达沃斯AI议题</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== 国际板块 ===================== -->
+  <div class="section section-world">
+    <div class="section-header">
+      <h2>🌍 国际重大事件</h2>
+      <span class="count">4 条</span>
+    </div>
+
+    <!-- 国际资讯 1 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">2026世界杯1/16决赛今日开踢：南非VS加拿大首战打响</div>
+        <div class="card-summary">
+          北京时间6月29日03:00，2026美加墨世界杯1/16决赛正式开打，首战南非VS加拿大。本轮对阵包括：6月29日南非vs加拿大、6月30日巴西vs日本&德国vs巴拉圭&荷兰vs摩洛哥、7月1日科特迪瓦vs挪威&法国vs瑞典。整个淘汰赛阶段将持续到7月19日决赛。小组赛最后一轮收官，各支球队展现出极强的战术多样性，非洲球队尤其令人惊喜。
+          <br><br>值得关注的分析：世界杯淘汰赛是体育精神最浓缩的呈现——16强赛每一场都是"要么赢要么回家"，没有容错空间。这和人生的许多时刻非常相似：考研、创业、甚至抗癌，每个关键时刻都需要全力以赴。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>今晚03:00的南非vs加拿大可关注——南非作为非洲球队代表，在世界杯上的表现一直很有韧性，这种"不被看好但顽强战斗"的精神和你的抗癌经历高度共鸣。</li>
+            <li>巴西vs日本是6月30日的焦点战——日本队从亚洲弱旅到世界强队的蜕变，本身就是"逆袭"的典范，可以写成一篇世界杯+励志的跨界内容。</li>
+            <li>淘汰赛期间是小红书流量高峰，建议策划"世界杯+人生重启"系列内容：每一场关键比赛对应一种人生体验（比如"巴西vs日本 = 12年寒窗的逆袭"）。</li>
+            <li>如果女儿想看球，今晚可以一起看——虽然时差有点痛苦（凌晨3点），但这种"父亲陪女儿看世界杯"的画面本身就是极好的亲子素材。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://sports.cctv.com/2026/06/28/ARTIZ0O9FhSLVKSFwzkYRpEZ260628.shtml" target="_blank">央视网 · 世界杯1/16决赛赛程</a></div>
+      </div>
+    </div>
+
+    <!-- 国际资讯 2 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">G7峰会闭幕：共识松动下的"极致交易"，中国成全场焦点</div>
+        <div class="card-summary">
+          2026年G7峰会6月15-17日在法国埃维昂莱班闭幕。本届峰会出现明显"共识松动"：美国与日本在贸易问题上争执激烈，马克龙试图拉拢中国参会但未果。巴西、韩国、印度、肯尼亚等"全球南方"代表参会使峰会呈现11国格局。特朗普与莫迪的双边会谈成为最大看点，但峰会联合宣言因分歧未能完整签署。美媒直言"没有中国参与的G7还有存在意义吗？"
+          <br><br>值得关注的分析：G7的困境反映了全球权力格局的深层变化——西方主导的多边框架正在失去说服力。对中国人来说，"不随波逐流、稳坐主场"的态度本身就是最大的自信。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>G7峰会的"共识松动"和你账号的"人生重启"主题有哲学上的共通点——当一个旧框架（比如G7的旧秩序、你过去的人生模式）不再适用时，你需要重新定义自己的坐标系。</li>
+            <li>可以写一篇"从G7峰会看人生重启：当旧框架失效，如何重建自己的G7"——把国际格局的变化和个人人生重启的经历结合起来，既有国际视野又有个人温度。</li>
+            <li>"没有中国参与的G7还有意义吗？"这个美媒灵魂拷问，可以转化为内容选题："当别人在争论你是否参与时，你已经走出自己的赛道"。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://news.qq.com/rain/a/20260621A01KWS00" target="_blank">腾讯新闻 · G7峰会极致交易</a> ｜ <a href="https://news.gmw.cn/2026-06/18/content_38834555.htm" target="_blank">光明网 · G7峰会为何日内瓦抗议声起</a></div>
+      </div>
+    </div>
+
+    <!-- 国际资讯 3 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">霍尔木兹海峡"历史性关闭"余波：全球能源格局加速重构</div>
+        <div class="card-summary">
+          霍尔木兹海峡"历史性关闭"事件虽已过去数周，但其对全球能源和供应链的影响仍在持续发酵。国际清算银行（BIS）年度报告将其列为全球四大经济风险之一。原油价格持续震荡，WTI一度跌至69美元以下。分析人士指出，全球能源供应链正在从"依赖中东"向"多元化布局"加速转型，太阳能和风能投资创历史新高。
+          <br><br>值得关注的分析：霍尔木兹海峡的地理意义在于它控制了全球约20%的石油运输。它的"关闭"和"开放"像极了人生的关键节点——看似微小的地缘事件，会对全球产生巨大涟漪。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>霍尔木兹海峡的故事是一个很好的"蝴蝶效应"案例——你可以写"一个海峡的关闭，如何影响全球经济"，然后用这个类比说明"一个念头/决定的改变，如何影响你整个人生"。</li>
+            <li>能源转型加速（太阳能/风能投资创新高）和你关注的环境健康（室内空气甲醛标准升级）是同一个大叙事——人类正在从"高污染"转向"可持续"。这个趋势和你的康复生活理念（从化疗到自然养护）高度一致。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="https://baijiahao.baidu.com/s?id=1869239755655508527" target="_blank">百度 · BIS警告AI泡沫</a></div>
+      </div>
+    </div>
+
+    <!-- 国际资讯 4 -->
+    <div class="news-card">
+      <div class="card-body">
+        <div class="card-title">普京：俄罗斯面临"命运攸关时刻"，但西方无从取胜</div>
+        <div class="card-summary">
+          2026年6月28日，俄罗斯总统普京在统一俄罗斯党第二十三次大会上发表讲话，称俄罗斯正面临"命运攸关的时刻"，但同时强调西方无法在当前的对抗中取得胜利。这番表态发生在G7峰会结束后不久，被视为对西方制裁和地缘压力的回应。与此同时，国际清算银行将"通胀卷土重来"列为全球经济四大风险之一，全球宏观不确定性持续加剧。
+          <br><br>值得关注的分析：普京的"命运攸关时刻"说法，和你抗癌时经历的"命运攸关时刻"（确诊的那一刻）在哲学层面是相通的——每个人都有一段"命运攸关"的时间，但关键在于"攸关"之后你选择怎么活。
+        </div>
+        <div class="suggestion-section">
+          <strong>💡 给清风的建议：</strong>
+          <ul>
+            <li>"命运攸关的时刻"是一个很好的哲学命题。2021年底你确诊的那一刻，也是你的"命运攸关时刻"——但你在攸关之后选择了"重启人生"，而不是被恐惧定义。这个选择本身就是最大的力量。</li>
+            <li>可以把普京的讲话和你的抗癌经历写成一篇跨领域的内容："从'命运攸关的时刻'到'重启人生'——一个抗癌康复者的国际观察"。</li>
+            <li>宏观不确定性加剧（通胀、地缘冲突）和微观个人命运（康复、创作、生活）之间的关系——永远把注意力放在你能控制的事情上。</li>
+          </ul>
+        </div>
+        <div class="card-source">来源：<a href="http://k.sina.com.cn/article_7857201856_1d45362c001907iwe2.html" target="_blank">新浪 · 普京讲话</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== 哲学家金句 ===================== -->
+  <div class="philosopher-section">
+    <div class="label">📜 今日哲学家金句</div>
+    <div class="quote">"一个人如果知道为什么要活着，他几乎可以忍受任何活着的方式。" —— 尼采《道德的谱系》</div>
+    <div class="interpretation">
+      <p>今天选这句尼采的话，是因为它贯穿了我今天为你筛选的所有新闻。</p>
+      <p><strong>宜泽康获批</strong>——那些研发双抗ADC的科学家，知道"为什么要研发"，所以他们可以忍受实验室里成百上千次的失败。BIS警告AI泡沫——但真正做AI落地的人，不是因为泡沫才投入，而是因为他们知道AI能解决真实问题。陈立武接手英特尔——在股价从20美元跌到谷底的时候，他知道自己要"再造英特尔"，所以他可以忍受董事会的压力和市场的质疑。</p>
+      <p><strong>世界杯淘汰赛今晚开踢</strong>——南非队不知道能不能赢加拿大，但他们知道为什么要踏上这个球场。G7峰会共识松动——但马克龙知道"多边主义为什么重要"，所以他即使在共识松动的情况下仍然坚持召集11国对话。</p>
+      <p>但今天这句话最重要的关联对象，是你自己，清风。2021年底你确诊鼻咽癌4期的那一刻，你的人生被劈成了"确诊前"和"确诊后"。那是一个"命运攸关的时刻"——几乎任何人都可能在恐惧中停下。但你没有。你知道自己为什么要活着：为了女儿那双天真的眼睛问"爸爸你还会复发吗"，为了去广西给60个孩子发小猪，为了在折纸比赛上拿到14名，为了在小红书上写下"和女儿聊死亡"然后涨了一万多粉丝。</p>
+      <p><strong>你几乎可以忍受任何活着的方式</strong>——9次化疗、33次放疗、掉头发、唾液腺受损、一个人做全部内容的小红书运营。因为你知道为什么活着。</p>
+      <p>viva la vida 人生万岁 ✨</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <span class="viva">viva la vida 人生万岁 ✨</span><br>
+  报告由小风风自动生成 · 清风 77 · 每日资讯
+</div>
+
+</body>
+</html>

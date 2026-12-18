@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-11-27</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.source-row a { color: #6c8ebf; text-decoration: none; word-break: break-all; }
+.source-row a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong,
+.suggestion-section .sug-label { color: #8a6d1a; font-size: 14px; font-weight: 700; display: inline; }
+.suggestion-section li strong { display: inline; color: #7a5f12; font-weight: 600; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-11-27 星期五</div>
+</div>
+
+<!-- ============ 癌症前沿 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🎗️</span>
+    <h2>癌症前沿</h2>
+    <span class="tag">侧重鼻咽癌 · 4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>台湾发布首部鼻咽癌治疗共识：22 条声明里，复发后能不能开刀第一次有了毫米级标准</h3>
+    <div class="news-summary">台湾头颈部肿瘤医学会于 2026 年 11 月 18 日发布台湾首部鼻咽癌治疗共识，由放疗科、血液肿瘤科、耳鼻喉头颈外科共 17 位专家历时近半年、经两轮会议与逐项匿名投票，针对局部晚期、复发/转移、手术适应症三大情境凝聚 22 则共识声明。几个关键点：一是复发/转移一线治疗，以专家 100% 同意、证据等级 A，把 PD-1 免疫治疗联合吉西他滨加铂类化疗列为多数病人的一线首选，与 NCCN、ESMO 方向一致；二是手术适应症第一次被量化，以肿瘤与颈内动脉相距 5 毫米为界，rT1 至 rT2 通常可切除，rT3 且距颈内动脉至少 5 毫米者可在有颅底与神经外科经验的中心审慎评估，侵入颅内、距离不到 5 毫米或包覆血管超过半圈者定义为不可切除；三是局部晚期主张按风险调整强度，放疗是根治核心，高风险病人在放疗前评估诱导化疗，低风险病人不建议一律加强。台湾每年新诊断鼻咽癌逾 1400 人，其中 74.5% 为男性，好发于 40 至 64 岁，2023 年新诊断者中 42.5% 已属第四期，第四期 5 年相对存活率降至 59%。</div>
+    <div class="source-row">来源：优活健康网《鼻咽癌每天近 4 人确诊！台湾首部治疗共识出炉，免疫合并化疗列一线首选》· 2026-11-18 · <a href="https://www.uho.com.tw/article-70755.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「5 毫米」这个数字你要记住：它是复发鼻咽癌能不能开刀的硬门槛，也是判断医院水平的一把尺。以后如果有人给你或病友推荐「可以手术」，第一句该问的是肿瘤离颈内动脉多远、手术医生做过多少例颅底手术。</li>
+        <li>这份共识最有价值的不是技术，而是「共同语言」——它让不同医院、不同专科对同一病情给出接近的判断。你当年跨院会诊、反复比较方案的做法，本质上就是在没有共识的年代自己做了一次共识。这个对比本身就是一个很好的选题角度。</li>
+        <li>提醒一句实话：这是中国台湾地区的专家共识，不是大陆指南，两地在药物可及性和报销上差别很大。当作认知升级看，具体治疗仍以你主治团队的判断为准。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>香港四十年把鼻咽癌发病率砍掉八成：咸鱼、EBV 筛查、靶区共识，三条路都走对了</h3>
+    <div class="news-summary">11 月 23 日中国抗癌协会主办的 CACA-WCRF-HKACS Summit 上，香港防癌会副主席 Anne W.M. Lee 教授以《香港鼻咽癌防控的独到之处》为题，梳理了全球负担与香港路径。数据层面：2022 年全球新发鼻咽癌超 12 万例、死亡近 7.3 万例，逾 83% 集中在亚洲。香港癌症登记处数据显示，1983 至 2023 年四十年间，男性标化发病率下降 71%、女性下降 82%；男性死亡率下降 79%、女性下降 86%；2010 至 2018 年五年相对生存率男性 66.8%、女性 74.1%。Lee 教授把双降归因于三方协同：预防端锁定广式咸鱼所含挥发性亚硝胺可使风险升高 1.7 至 7.5 倍，随着饮食改善与吸烟率走低，香港成为全球最早出现鼻咽癌下降的地区；早检端率先把血浆 EBV DNA 检测用于高危人群筛查，把诊断窗口前移；治疗端她领衔制定鼻咽癌放疗靶区勾画国际共识指南（2018、2019、2024 三版），并主导 MAC-NPC 系列研究证实同步化疗显著改善局晚期生存。</div>
+    <div class="source-row">来源：中国抗癌协会《CACA-WCRF-HKACS Summit 成功召开，共话全球肿瘤整合防治新未来》· 2026-11-23 · <a href="http://www.caca.org.cn/system/2026/11/23/030377043.shtml" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「咸鱼风险升高 1.7 到 7.5 倍」这个数字你可以在家庭场景里用起来：你女儿 12 岁，是鼻咽癌一级亲属，比普通人多一层关注。不用紧张，只需要做到两点——家里少做咸鱼腌制品，成年后体检时把 EBV DNA 和鼻咽镜列进去。</li>
+        <li>香港四十年降八成这件事，本质是「三件事同时做」：少一个危险因素、早一步发现、规范一套治疗。这三条完全可以搬到你的内容里，做成「普通人能做的防癌三件事」，比讲「我命大」有用得多。</li>
+        <li>37 年间发病率降 71% 和 82% 这种长期数据，说明鼻咽癌是「可以往下压」的癌症。你讲抗癌叙事时，这是一句很好的底气：不是所有事都只能听天由命。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>肿瘤治疗结束不等于康复开始：从滴水难咽到一餐一碗饭，靠的是「康复」而不是「静养」</h3>
+    <div class="news-summary">11 月 26 日腾讯新闻报道了长沙梅溪湖三真康复医院肿瘤康复科主任邓丹的观点。文章指出，很多家庭对肿瘤有一个误区——治疗都做完，回家静养就行。实际上一批被默默硬扛的问题在医学上有名字：肿瘤治疗后功能障碍。乳腺癌术后的上肢淋巴水肿、肺癌术后的呼吸功能下降、放化疗后的吞咽困难与张口受限、癌因性疲乏、长期卧床导致的肌肉萎缩和关节僵硬，以及癌痛、焦虑，都可能在治疗后出现。若不及时干预，功能恢复受影响，生活质量大打折扣，家庭照护负担也会加重。邓丹强调，肿瘤康复不是静养也不是单一理疗，而是多学科协作的系统工作：康复医师、治疗师、护士与营养、心理、中医共同评估功能障碍、制定个体化方案，贯穿防、筛、诊、治、康全周期。康复的目的不在于治愈，而在于减少治疗副作用、促进功能恢复、恢复自理能力、改善心理状态。她特别提醒，康复干预宜早不宜迟：术后若出现恢复慢、肿胀疼痛、活动受限、进食呛咳、持续疲乏或情绪低落，应及时就医接受规范化康复评估。</div>
+    <div class="source-row">来源：腾讯新闻《从「滴水难咽」到一餐一碗饭，喉癌患者在康复中找回美好「食」光》· 2026-11-26 · <a href="https://news.qq.com/rain/a/20261126A0DT5P00" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「吞咽困难与张口受限」被明确列为放化疗后常见功能障碍，这两条你正好都有不同程度的表现。文章给的价值不是新知识，而是一个提醒：这些不是「做完治疗自然就好」的事，是需要专门练的功能。</li>
+        <li>可以给自配一个最小康复清单，每天五分钟：张口训练（渐进张口到最大，保持 5 秒，重复 10 次）、颈部转动（缓慢左右各 10 次，别猛甩）、吞咽练习（空咽与低头吞咽交替 10 次）。动作简单，但要不间断。</li>
+        <li>「不适一律归到复查才说」这个习惯要改。你太能扛，扛到医生都不知道。文章里那句「持续疲乏或情绪低落也是需要评估的信号」，值得你当成对自己的提醒。</li>
+        <li>别把康复当额外负担——它其实是给「活得好」这件事做加法。你的账号讲「重启人生」，功能恢复是重启最实在的那一层，比口号落地。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>中美两家肿瘤学会联手出指南：中国自己的 PD-1 和 ADC 第一次被写进国际循证框架</h3>
+    <div class="news-summary">据健康报网 11 月 26 日报道，中山大学肿瘤防治中心马骏院士、孙颖教授团队代表中国临床肿瘤学会（CSCO），与美国临床肿瘤学会（ASCO）联合制定的两部鼻咽癌国际指南——《IB 至 III 期鼻咽癌治疗：CSCO-ASCO 联合指南 2026 版》和《复发/转移性鼻咽癌治疗：CSCO-ASCO 联合指南》，以特别论著形式在国际期刊《临床肿瘤学杂志》（JCO）同步在线发表。两部指南系统整合近年国内外重要临床研究证据：前者围绕根治性综合治疗的关键环节，梳理放疗、同期化疗、诱导化疗、辅助化疗及免疫治疗策略，并依据第九版 TNM 分期界定适用人群；后者聚焦一线全身治疗、局部挽救治疗、维持与巩固治疗、进展后后线治疗，结合既往治疗、疾病分布和患者状况细化临床情境下的选择。值得注意的是，这两部指南把中国自主研发的 PD-1 抑制剂、新型抗体偶联药物（ADC），以及基于中国临床研究形成的化疗时序优化、放疗靶区调整等策略，纳入国际循证评价框架，明确了适用人群、证据等级和实施条件。2021 年首部 CSCO-ASCO 鼻咽癌联合指南发表时，是肿瘤学领域首次由中国学者及中国学术组织牵头制定的国际循证医学指南。</div>
+    <div class="source-row">来源：健康报网《中美临床肿瘤学会联合制定鼻咽癌国际临床指南》· 2026-11-26 · <a href="https://www.jkb.com.cn/industryNews/2026/1126/515799.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条的分量在于「话语权」：鼻咽癌是少数中国研究定义全球标准的癌种。你作为一个在中国治好了四期鼻咽癌的人，讲这件事是有资格的——不是「我们也有好东西」的自豪，而是「我恰好在正确的地方生了一场病」的冷静陈述。</li>
+        <li>指南里反复出现的「依据第九版 TNM 分期界定适用人群」，说明鼻咽癌的分期系统在更新。你可以找机会问主治一句：我当年的分期按现在的第九版怎么算？这个问题本身就是很好的聊天切口。</li>
+        <li>内容角度建议：不要写成「中国赢了」的爽文，写成「一个癌种的诊疗史，是一个国家学术能力爬坡的样本」会更有厚度。你讲长度与宽度，这种事最能体现「宽度」。</li>
+        <li>提醒：指南是给医生用的决策框架，不是给患者用的自助手册。别拿着指南去跟医生辩论，只会消耗信任。用来看懂医生为什么这么选，就够了。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 现代折纸 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">📐</span>
+    <h2>现代折纸</h2>
+    <span class="tag">研究 · 展览 · 现场 · 4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>石墨烯「折纸版」电子皮肤：一张折起来的薄膜，让灵巧手同时感知压力、张力、温度</h3>
+    <div class="news-summary">北京航空航天大学郝壮副教授、罗斯达教授联合中科院沈阳自动化研究所罗阳副研究员，提出一种基于石墨烯折纸触觉感受器的仿生电子皮肤，成果发表于《Chemical Engineering Journal》，题为《Laser-Induced Biomimetic Electronic Skin with Multimodal Graphene-Origami Tactile Receptors for Dexterous Robotic Hands》。核心机制是通过激光诱导多孔石墨烯曲面折纸结构的力、热、电多物理场耦合，同时感知外界压力、张力及温度刺激，并具备高曲率共形适配能力——能贴着不规则曲面走。再配合自研的 CNN 混合神经网络信号处理算法，电子皮肤可以像大脑一样对多模态触觉信息做智能解耦与分类，实现触碰物体材料属性、软硬度、表面形貌的高精度识别，以及灵巧手的实时闭环控制。制备上用激光直写加曲面折纸封装，工艺参数（激光功率、焦距、扫描方向）会明显影响多孔石墨烯的形貌与性能。</div>
+    <div class="source-row">来源：网易《北航郝壮、罗斯达〈CEJ〉：激光诱导石墨烯「折纸」电子皮肤》· 2026-11 · <a href="https://www.163.com/dy/article/LCECJ2OJ05118KMO.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你有个直接的启发点：折纸结构之所以能当传感器，是因为「折起来」这个动作同时改变了导电通路和力学响应。这恰好是你一直在讲的「褶皱即改变结构」的工程版证据——折痕不只是外形，它改的是性能。</li>
+        <li>如果你还在想折纸设计的方向，可以留意这条的「曲面折纸封装」思路：不追求平面折完再贴，而是直接在曲面上成型。这是从「折纸玩具」走向「折纸器件」的关键一步，也是你之前接触的 Floderer 褶皱体系和工程折纸的交汇处。</li>
+        <li>难度提示：这是材料+算法双门槛的活儿，别想着复现。可以当成「给折纸找一个未来出口」的素材——你在给中小学生讲折纸时，拿它做收尾一页，比讲「折纸很漂亮」有说服力得多。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>巴黎近郊两场免费折纸展：把工厂要扔的纸，折成能走进去的海</h3>
+    <div class="news-summary">巴黎近郊 Saint-Maur-des-Fosses 的 Villa Medicis（Maison des arts et de la culture）将于 2026 年 12 月 4 日至 2027 年 2 月 21 日举办免费沉浸式折纸展《Sens dessus dessous》（颠倒），主角是折纸艺术家 Junior Fritz Jacquet。他 1979 年生于海地，1986 年移居法国，童年在前 Saint-Ouen 图书馆发现折纸，2004 年获日本折纸协会授予的折纸大师称号——这对欧洲艺术家是罕见的荣誉。他的手法不追求折痕锐利，而是徒手揉、塑、扭，不用剪刀和胶水，往往只用一张纸，做出珊瑚、花、面具般柔软有机的形体，成品更像雕塑而非折纸。这次展览的一个特点是材料：他使用工厂即将丢弃的纸，给这种没人再关注的材质第二次生命。展览为沉浸式，观众在作品之间行走而不是隔着展柜观看。配套活动密集：12 月 4 日 18 至 21 时展览之夜；12 月 5 日 16 时开幕酒会，艺术家到场并设随手折纸工作坊；12 月 6 日、13 日、20 日设随手工作坊；12 月 12 日与 19 日 16 时、17 时设讲故事导览（需报名，名额有限）。此外他在瓦兹河谷省还有另一场《The Lagoon》，在卡尔卡松当代艺术中心有《L Odyssee merveilleuse》展至 2027 年 2 月 27 日。</div>
+    <div class="source-row">来源：Sortir a Paris《Free origami exhibition at Villa Medici: paper turned upside down by Junior Fritz Jacquet》· 2026-11-25 · <a href="https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/359296-free-origami-exhibition-at-the-villa-medici-paper-turned-upside-down-by-junior-fritz-jacquet" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>Junior Fritz Jacquet 的手法跟 Vincent Floderer 是一个谱系——都是揉、都是褶皱、都不靠锐利折痕。你既然跟 Floderer 交流过，看这条应该会有亲切感。他「用工厂废弃纸」这一层，更是直接呼应你说的「褶皱=人生伤痕」：被丢弃的东西，重新有了形状。</li>
+        <li>如果你想做远程参与：这场展的全部信息（日期、工作坊时段、报名方式）都在原文里，可以整理成一条「巴黎这个冬天值得飞一趟的折纸现场」选题。你知道上海飞巴黎的机票行情，比一般博主有说服力。</li>
+        <li>国内可落地版：外滩源暖冬嘉年华（11 月 25 日至 12 月 27 日，圆明园路步行街，周三至周五 15 至 22 时、周末 12 至 22 时）设手作文创区。你不一定要摆摊，但去走一圈看看别人的手作摊怎么陈列、怎么定价，对你以后的折纸教学和周边是有用的实地调研。</li>
+        <li>顺带一个巧合：上海世博展览馆 12 月 4 至 6 日有 PaperWorld China 文具展，有全新美术画材专区。带孩子去一次，比在网上买纸有意思。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>北大博雅塔折成吉尼斯纪录：5745 条折痕、数万次折叠，一张纸立起十三层塔</h3>
+    <div class="news-summary">科技日报 11 月 25 日报道，北京大学与裴浩正工作室联合出品的短片《折叠博雅塔》，在科技日报主办的 2026 全国优秀科普微视频评选活动中脱颖而出，11 月 9 日在长沙专题展映。创作团队用折纸技法，把北大校园东侧标志性的十三层博雅塔用一张不剪裁的纸折出，需要脑内映射 5745 条折痕、执行数万次折叠，作品获得吉尼斯世界纪录「最大折纸塔」认证，是世界上唯一可折叠的建筑纪录作品。技术核心来自一个观察：博雅塔密集堆叠的多层屋檐，结构和手风琴的风箱同源。团队借用风箱折叠原理，做出一个能收成整齐的多层八角「蛋糕」、又能无缝展开到三米的结构，把一个百年地标重新想象成未来自适应建筑的形变模型。后续研究延伸到北大数学中心黄政宇教授的折纸模型（模拟火星降落伞的折叠与充气）、未来技术学院韩梦迪教授的微米级多层复合材料（微型行走机器人、脑机接口可折叠电极、折叠 DNA 链），以及工学院刘可教授的双稳态结构（形状记忆合金或热、光、电、磁、人工肌肉触发的开合结构，指向可植入生物传感器、可伸缩桥梁和体育场屋顶）。</div>
+    <div class="source-row">来源：科技日报《When a Peking University Icon Became an Origami Sensation》· 2026-11-25 · <a href="https://www.stdaily.com/web/English/2026-11/25/content_616433.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>裴浩正是国内折纸圈少数走「纪录+科普+工程」三线的人。你参加过世界折纸奥林匹克并拿第 14 名，跟他算同一个竞技体系里出来的——这条可以当成你对国内折纸生态的判断依据，而不是简单的新闻转发。</li>
+        <li>「5745 条折痕」这个数字可以进你的教学内容：给零基础的人一个尺度感——大师级作品不是「手巧」，是「能记住几千个约束还不出错」。这比讲「多练就好」诚实得多。</li>
+        <li>风箱折叠（accordion fold）本质就是三浦折叠的远亲，能做「收拢成小体积、展开成大平面」。如果你要设计一个可收纳的作品（比如能装进书包的教学道具），这是最值得先啃的一条路线。</li>
+        <li>内容角度：博雅塔 + 火星降落伞 + 脑机接口电极 + 可伸缩桥梁，这条线索可以直接做成一条「一张纸能折出什么」的科普短视频，你既是折纸老师又是癌症康复者，讲「结构如何承担压力」会有双关的力量。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>东京一家公司把木头和金属折成十分之一体积：从月球居住舱起家的折纸工程</h3>
+    <div class="news-summary">东京大田区的 OUTSENSE 成立于 2018 年，专做折纸工程：在平面上设计折痕线，沿山折与谷折成型，让平板材料变成三维物件。重点不在好看，而在折法决定了材料能变得更硬、能吸收冲击、能增加表面积。公司负责设计折痕该在哪里、怎么走，也负责针对具体材料做加工和量产。折平后产品在运输和储存上占的空间大幅减少，部分产品体积可缩到十分之一以下。技术源头是航天——为发射时折叠、到达后展开的结构（如卫星太阳能板）做研究；据称起步于 ORIGAMI HOUSE 项目，一个月球居住舱，折起来塞进火箭、到月球表面自行展开。展会上展示的金属 3D 件只要拉两个点就整体打开，运动被刻意限制成只能往一个方向走；常规结构往往需要纵向和横向同时施力，而在太空每一克都算钱，少一个执行器就少一份发射重量。</div>
+    <div class="source-row">来源：Osegi《OUTSENSE origami engineering folds wood and metal to a tenth of the size》· 2026-11 · <a href="https://osegi.com/en/outsense-origami-engineering-folds-wood-metal" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「拉两个点，整体打开」——这是折纸工程最迷人的一句话：把复杂动作压成一个动作。你做折纸教学时可以专门讲这个理念，它比讲某个具体作品更能让人理解折纸为什么重要。</li>
+        <li>「体积缩到十分之一」这个量化指标，是你给企业或学校讲折纸价值时最好用的一个数字。做教具、做展陈道具、做可收纳展板，逻辑完全一样。</li>
+        <li>如果哪天你想把折纸做成一个小生意（教学包、可折叠展架、亲子工作坊道具），OUTSENSE 的模式值得抄一半：不卖作品，卖「折法设计+量产落地」。你懂折法，缺的是量产，这是可以找工厂谈的事。</li>
+        <li>材料提示：他们做木头和金属，比纸难得多——因为折痕处会应力集中。你如果只做纸，难度低很多，但也意味着门槛低。要建立壁垒，得往「结构+功能」走，不只是「造型」。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI 领域 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI 领域</h2>
+    <span class="tag">好玩 · 新奇 · 实用 · 5 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>罗格斯大学 ChatBCI-Assist：不用逐字拼写，用脑电信号「选句子」说话，大模型还跑在本机</h3>
+    <div class="news-summary">11 月 25 日，美国罗格斯大学工程师团队宣布开发出非侵入式脑机通信系统 ChatBCI-Assist，成果发表于新一期《IEEE 生物医学工程汇刊》。系统的关键突破是把大语言模型接进脑机接口：不再要求用户逐字拼写，而是由模型根据用户的选择和对话上下文，实时推荐相关的词语和短语，用户只需通过脑电信号挑出符合自己表达意图的 AI 生成短语。更值得注意的是部署方式——系统中的大语言模型直接运行在本地计算机，不连云端，用户私密信息不出本机。研究团队称，这大幅提升了交流效率、降低了操作负担，同时通过本地化保障隐私，标志非侵入式脑机接口在实用化道路上迈出重要一步，为无障碍沟通和医疗康复提供了新方案。</div>
+    <div class="source-row">来源：艾媒网《11 月 26 日 AI 新产品讯息：OpenAI 推出「雅典娜」数据工具、千问 Go 全面开放免费代打电话服务、小鹏发布图灵世界模型 WorldGPT》· 2026-11-26 · <a href="https://www.iimedia.cn/c1088/120834.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你的价值不在技术，在「沟通这件事有多珍贵」的视角。你做过 TEDx、讲过脱口秀、跟女儿聊过死亡——说话对你从来不是理所当然的事。而有些人连说一个词都要靠脑电波去挑。这个对比是可以写成内容的。</li>
+        <li>「模型跑在本地，隐私不出门」这个设计思路，跟你 Obsidian 知识库的顾虑完全一致：涉及最私密的东西，不能上传。以后你评估任何 AI 工具，先问一句「数据去哪了」，这一条比功能多强更重要。</li>
+        <li>落地难度：零。这是一条纯认知型资讯，不能上手。但它可以当你讲「AI 与人的边界」时的正面案例——AI 不是替代人说话，是帮说不了话的人把话说完。</li>
+        <li>延伸一个想法：你账号的「生命教育」板块一直讲「如何面对失去」，语言能力的失去是最具体的一种。这条可以作为一个温柔的引子。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>阿里千问 Go 全面开放免费代打电话：说一句需求，它替你打、替你谈、回来告诉你结果</h3>
+    <div class="news-summary">11 月 25 日，阿里旗下 AI 智能体千问 Go 正式全面开放免费代打电话服务。用户只需告知拨打对象和通话需求，并在授权后由千问代为拨号，通话结束后反馈沟通结果。服务支持多种日常场景：联系餐厅预订包间、向酒店查询遗失物品、联系快递员确认配送进度等，也支持定时代打，确保重要事项不遗漏。安全机制上，代打电话需用户明确授权，通话中会主动表明 AI 助手身份，并设有外呼安全防护机制，对存在风险的请求进行筛查和拦截。官方定位是 AI 助手从「信息问答」向「现实任务执行」延伸。</div>
+    <div class="source-row">来源：艾媒网《11 月 26 日 AI 新产品讯息》· 2026-11-26 · <a href="https://www.iimedia.cn/c1088/120834.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这个功能对你有一个非常具体的用途：医院预约、复查改期、药房问药、快递催件——这些电话都琐碎、都要等、都容易打断你正在做的事。让 AI 先打一轮把信息问清楚，你只在关键节点接手，能省下不少整块时间。</li>
+        <li>更妙的用法是「反向」：你想问某家医院某个科室能不能做某项检查，但又不想被推销或反复转接，可以先让 AI 打三通电话做横向摸底，再自己打那通真正重要的。这一步筛掉的是噪音，不是人味。</li>
+        <li>边界提醒：涉及医疗决策、费用谈判、投诉维权的电话，别交给 AI。它会把「大概」说成「确定」，而这类事上，一个字的偏差就是麻烦。</li>
+        <li>内容角度：这条可以做成一条「我把最烦的三通电话外包给了 AI」的实测短视频，真打、真录结果（注意别录到对方隐私），比任何工具测评都有说服力。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>华硕 ProArt 创 16 搭载 NVIDIA RTX Spark N1X：1 Petaflop、128GB 统一内存，本地直接跑 120B 大模型</h3>
+    <div class="news-summary">2026 年 11 月 26 日，华硕全球发布 ProArt 创 16 RTX Spark 轻薄本，搭载 NVIDIA RTX Spark N1X 超级芯片，主打本地 AI 生产力。规格层面：集成 20 核 NVIDIA Grace CPU 与 6144 核 Blackwell RTX GPU，FP4 AI 算力高达 1 Petaflop，原生支持 CUDA 生态；最高 128GB LPDDR5X 9400MT/s 统一内存，CPU 与 GPU 共享内存池，可在本地运行 120B 参数级别的大语言模型，并支持百万 Token 超长上下文。官方定位是「全球首款 AI 智能体 PC」，强调可在本地完成模型搭建、开发、微调与部署，同时结合 NVIDIA Studio、RTX 加速、光线追踪应对 3D 渲染与视频剪辑等重负载创作。厂商的说法是：本地 AI 不等于完全脱离云端，涉及隐私的任务放本地，需要更高峰值算力时调云端。</div>
+    <div class="source-row">来源：太平洋科技《搭载 NVIDIA RTX Spark N1X 华硕 ProArt 创 16 释放本地 AI 生产力》· 2026-11-26 · <a href="https://notebook.pconline.com.cn/2186/21863165.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>对你最有价值的一句是「百万 Token 超长上下文 + 本地」。你的 Obsidian 知识库、医疗档案、83KB 的我的人生故事——这些都不该上云。真正能「整库喂进去问」的本地机器，才是你那套 ETL 体系的下半场。</li>
+        <li>但先别冲动买。你现在的工作流主要瓶颈不在算力，在「素材太乱」和「剪辑耗时」。买一台 1 Petaflop 的机器，剪片子不会自动变快，除非你先把素材命名和归档规则定下来。</li>
+        <li>理性判断三条：一是价格还没公开，这种定位通常不便宜；二是本地跑 120B 是「能跑」不是「好用」，生成速度会明显慢于云端；三是如果你的 AI 工作主要是文本处理和脚本生成，现有设备加云端 API 可能更划算。</li>
+        <li>可以做的低成本替代：先在现有电脑上试本地小模型（20B 级别、量化版），跑通了、确实觉得有用，再考虑硬件升级。顺序别反。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Anthropic 调研 58 家美企近 300 项 AI 部署：五分之一没带来商业价值，卡点不在工具</h3>
+    <div class="news-summary">据 SegmentFault 11 月 26 日 AI 日报，Anthropic 对 58 家美国企业的近 300 项 AI 部署展开研究，发现近五分之一的部署目前仍未产生商业价值。研究人员指出，企业 AI 落地的最大障碍并非学习工具本身，而是繁重的人工审核工作量、内部瓶颈、员工抵触以及过时的公司组织架构。同日其他动态：亚马逊与 Meta 正就恢复 AI 购物代理 Muse 接入举行多轮谈判，焦点是商品搜索呈现方式与广告收入，亚马逊广告年收入达 686 亿美元，Muse 已占据全部代理式购物订单的 51%；Google DeepMind 正用 AI 智能体为即将推出的 Gemini 模型自主运行部分算力实验，但研究负责人 Koray Kavukcuoglu 表示距离递归自我改进还很遥远，并刻意不训练智能体的思维链以便人类审查；Google 申请「My Channel」专利，用 LLM 按人口统计、观看历史、IP、GPS、年龄生成个性化 AI 视频与广告。</div>
+    <div class="source-row">来源：SegmentFault《AI 日报（2026 年 11 月 26 日）》· 2026-11-26 · <a href="https://segmentfault.com/a/1190000048426591" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「五分之一没带来商业价值，卡点在人工审核和组织架构」——这条几乎是给你工作角色的注解。你是 IT 产品总监，你比谁都清楚：系统上线只是开始，真正难的是流程改不动、人不愿用、审核量反而变大。这话你可以直接拿去跟老板讲。</li>
+        <li>对你自己的 AI 工作流也是提醒：别追求「全自动」，先把「人工审核」这一步设计得轻。你的写作 SOP 里，如果每篇都要人工核对一堆东西，那这套流程迟早会被你自己放弃。</li>
+        <li>「刻意不训练智能体的思维链，以便人类审查」这个做法值得学——工具要留痕。你如果让 AI 帮你写文案，保留它给的理由，比只保留成稿有用，因为下次你能知道哪里错了。</li>
+        <li>顺手一条判断：谷歌在做「按你的人设生成视频」的专利。这意味着一两年后，个人化内容会更泛滥，「真人真事」的稀缺性会更高。你手里最贵的资产就是你的人生经历，别轻易让 AI 代写。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>达里奥被指主张「向 AI 交出自由意志」，亲自长文回应：荒谬至极，但任务自动化另说</h3>
+    <div class="news-summary">11 月 25 日，Anthropic 首席执行官达里奥·阿莫迪在社交平台发文，澄清有关他主张人类向人工智能交出自由意志的说法。他表示，即使 AI 能更快作出某些决定，政治和治理决策也应由人类通过具有合法性的民主程序作出，「我们绝不能为了效率或安全而牺牲合法性或自主权」。该回应针对 Axios 此前报道：报道援引 Anthropic 内部消息称，部分员工认为如果未来 AI 远超人类水平，人类可以甚至应该在某些领域移交决策权，并引用阿莫迪此前言论（一些攸关生命和安全的决策适合交给 AI、设想由 AI 参与分配经济资源）。阿莫迪指出外界混淆了两个概念：宏观治理层面的「放弃人类自由意志」，与微观层面 AI「以更自动化方式完成特定任务」，如自动驾驶、设计抗癌药物、端到端编写软件。他重申 AI 递归自我改进并不安全，会导致 AI 进化速度超出人类控制。同期，OpenAI 的奥特曼公开表示「我希望人们对未来拥有主导权」，Meta 首席 AI 官亚历山大·王也警告「我们绝不能接受将社会移交给了 AI」。</div>
+    <div class="source-row">来源：澎湃新闻《被指主张向 AI「交出人类自由意志」，Anthropic CEO 发长文回应：荒谬至极》· 2026-11-25 · <a href="https://www.thepaper.cn/newsDetail_forward_34564030" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这场争论里最诚实的一句是「把『放弃自由意志』和『让 AI 更自动地做完一件事』混为一谈」。你其实每天都在做这个区分：让 AI 帮你查资料、理结构，但不能让它替你决定讲什么、更不能替你决定怎么看待自己的病。</li>
+        <li>跟你「把对方当 NPC」「表演者心态」有点相通的意味：真正的自主不是拒绝工具，是知道哪一层必须自己拍板。你可以给这个边界起个自己的说法，做一条内容。</li>
+        <li>注意一个反差：三家 AI 公司都在高调当「人类主导权」的捍卫者，同时都在扩大训练规模、发布越来越自动化的模型。嘴上和手上的差别，本身就是很好的观察素材。</li>
+        <li>落地建议：给自己的 AI 使用定三条不可让渡的线——医疗判断、家人关系、价值表达。这三件事只由你决定，AI 最多提供材料。写下来，贴在知识库里。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际重大事件 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际重大事件</h2>
+    <span class="tag">能源 · 中东 · 俄乌 · 4 条</span>
+  </div>
+
+  <div class="news-card">
+    <h3>霍尔木兹再触雷、胡塞打拉斯坦努拉炼厂：布伦特冲上 96 美元，OPEC+ 周日定 2027 产量</h3>
+    <div class="news-summary">11 月 26 日，伊朗革命卫队称两艘油轮在阿曼哈萨卜港以北、经由未获许可航线穿越霍尔木兹海峡时触雷爆炸起火，其中一艘为载油超 200 万桶的超级油轮；革命卫队发言人称正以重火力维持海峡关闭。英国海上贸易行动办公室另行报告，迪拜以西约 50 海里处一艘油轮附近发生不明抛射物爆炸。前一日也门胡塞武装称袭击沙特拉斯坦努拉炼厂——该炼厂日加工能力 55 万桶，同属沙特主要原油出口终端。受此影响布伦特原油 26 日上涨 1.64 美元、1.73%，报 96.25 美元/桶；WTI 因感恩节无结算价，日内报 84.78 美元。PVM 分析师称新交易区间大致在布伦特 88 至 97 美元。OPEC+ 消息人士称 11 月 29 日会议上很可能把产量目标维持不变至少到 2027 年一季度，阿联酋已退出该组织，伊拉克主张产能可达 520 万桶/日。</div>
+    <div class="source-row">来源：iShook Finance / Reuters《Oil Rises as Iran Says Two Tankers Hit Mines in the Strait of Hormuz》· 2026-11-26 · <a href="https://ishookfinance.com/oil-rises-iran-says-two-tankers-hit-mines-strait-of-hormuz-opec-plus-likely-roll-over-output-targets-november-26-2026" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条跟你家账本直接相关：油价冲高会传导到国内成品油、快递、食品成本和机票。你如果要带女儿寒假出门，机票和出行成本现在锁比晚锁好。</li>
+        <li>更值得看的是「一条海峡决定全球价格」这个结构。你在金融保理干了 17 年，比普通人更懂供应链的脆弱性。这可以做成一条「一次触雷，怎么变成你餐桌上的一顿饭更贵」的链条式内容，很扎实。</li>
+        <li>另一个观察角度：霍尔木兹的保险与运费上涨，最终会写进每一票货物的成本。保理业务里最怕的就是这种「不可预测的成本漂移」，你现在不做这块了，但判断框架还在。</li>
+        <li>提醒：不要为了蹭热点去预测油价。地缘价格是不可预测的，说错一次就失掉可信度。讲结构、讲传导，比讲点位安全。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>欧洲这个冬天：储气率 73.75%、德国仅 58.7%，气价仍是战前两倍，86% 家庭说账单压得慌</h3>
+    <div class="news-summary">南方 Plus 11 月报道，欧洲正面临「旧伤新痛」并存的能源局面。库存端：欧洲天然气储存设施库存水平 73.75%，明显低于往年同期，其中德国储气率仅约 58.7%。缺口端：美国智库报告显示，随中东冲突持续扰乱全球能源供应，今冬欧盟将面临高达 140 亿立方米天然气供应缺口，约占欧盟总需求 7%，相当于超过 1000 万户欧洲家庭的能源需求。价格端：欧元区 2026 年 10 月通胀率达 4.0%，高于 9 月的 3.8%，创三年新高；10 月能源价格同比上涨 21.0%。民生端：法国国家能源调解员公署调查显示，86% 受访家庭认为能源账单给家庭预算带来沉重负担，为该调查 2007 年启动以来最高纪录；欧盟地区每天因柴油涨价额外花费超 2 亿欧元。欧盟能源专员已致信各国能源部长，提醒欧洲正面临事关能源供应的价格危机。TTF 日前合约 26 日回落至 87.75 欧元/兆瓦时，但欧洲近 60% 能源依赖进口，能源价格至今仍是乌克兰危机升级前的两倍以上。</div>
+    <div class="source-row">来源：南方 Plus《油气价格翻倍、库存告急，欧洲这个冬天「太难了」》· 2026-11 · <a href="https://www.nfnews.com/content/834pw2MP3d.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>86% 这个数字值得停一下：一个发达经济体里，几乎家家户户都觉得取暖和用电压得慌。这是「生活成本」这件事最直白的量化，也是你讲「普通人的日子」时的好素材。</li>
+        <li>内容角度建议：不要写成宏观分析，写成对比——上海的冬天你在暖气房里练八段锦，欧洲有人在算这个月暖气开几个小时。同一件事（温度）在不同地方的成本完全不同，这种落差最能让人共情。</li>
+        <li>给你自己的提醒：你唾液腺不可逆损伤，冬天室内暖气房失水快，欧洲那种「省着开暖气」的处境对你是不可行的。别为了省电费把室内温度调太低，干燥环境对你口腔和鼻腔黏膜不友好。</li>
+        <li>延伸判断：欧洲能源贵会推高化工、汽车、航运成本，最终影响中国出口企业。你在金融保理见过的那些中小供应商，这类外部成本波动是致命变量。这条可以当你「看世界」系列的原料。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>俄乌感恩节换俘：千人规模分阶段移交，第一批 11 月底到 12 月初，12 月 25 日前完成第一阶段</h3>
+    <div class="news-summary">综合多方报道，乌俄千人规模战俘交换将分多阶段开展。乌克兰总统办公室主任布达诺夫透露，首批被俘人员有望在 11 月底或 12 月初移交，第一阶段在 12 月 25 日前完成。11 月 26 日，双方已在白俄罗斯「新古塔」口岸进行新一轮阵亡人员遗体交换，俄方向乌方移交遗体 250 具，乌方向俄方移交 22 具。俄副外长里亚布科夫表示，俄方愿继续以俄美乌三方模式就乌克兰问题举行会谈，但下一轮谈判前景仍不明朗。白俄罗斯总统卢卡申科提议作为安全担保人陪泽连斯基赴莫斯科谈判，俄总统新闻秘书称这是「非常好」的提议，乌方以战事仍在持续为由拒绝。能源维度上，乌方持续袭击俄炼油厂，俄方对等打击乌热电厂与变电站，多地断电断暖。同期，匈牙利总理毛焦尔访问乌克兰外喀尔巴阡州，是 2015 年以来匈牙利总理首次访问该地区，双方商定建设边境口岸、增加铁路连接。</div>
+    <div class="source-row">来源：腾讯新闻《俄乌新一轮阵亡人员遗体交换在白俄罗斯进行》· 2026-11-26 · <a href="https://news.qq.com/rain/a/20261126A0F1QR00" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「250 具换 22 具」这个数字不对等，但它就是这场战争的样子：数字背后是两千多个家庭在同一天收到消息。你经历过「可能死」这件事，比大多数人更能理解那种在等消息的四个小时里时间有多慢。</li>
+        <li>换俘往往比停火先成——因为它是「人都想要的」，没有输赢。这个观察对你讲人际关系有用：两个吵得不可开交的人，总有那么一件双方都不想吃亏但都想要的小事，那才是破冰的入口。</li>
+        <li>内容角度：你的 TEDx 开场用的是女儿那句「怕爸爸像灯一样突然灭了」。战争里的家庭在等的，就是那盏灯到底还亮不亮。这个连接可以做，但调性必须克制——不消费别人的痛苦，只讲相通的部分。</li>
+        <li>别在内容里站队。俄乌问题在中国互联网上是高敏区，你的账号不该消耗在这个议题上。看结构、看人心，不评判是非。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>神舟二十四号进驻天宫：汤洪波、武毅和巴基斯坦航天员阿里，中外航天员首次「太空握手」</h3>
+    <div class="news-summary">11 月 26 日前后，搭载神舟二十四号载人飞船的长征二号 F 遥二十四运载火箭在酒泉卫星发射中心点火发射，汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里三人乘组顺利进入中国空间站，实现中外航天员首次「太空握手」，也是中国空间站第 9 次在轨会师。同期国际其他要闻：美军首次在冲绳嘉手纳基地常态部署 F-15EX 战斗机；日本政府被曝或删除防卫装备转移三原则前言中有关「无核三原则」的表述，引发民众集会反对；欧盟对进口中国混动汽车设置配额上限，自 2026 年 12 月 1 日起临时保护措施期限 200 天；欧盟对 15 家俄罗斯实体收紧出口限制；美国 10 月核心 PCE 同比升至 3.3%，为 2023 年 11 月以来最高，三季度 GDP 增速上修至 4.3%。</div>
+    <div class="source-row">来源：上海国家安全教育馆《2026 年 11 月 26 日国安新闻速递》· 2026-11-26 · <a href="http://www.shhjyg.com/shaqjyg/shaqjyg/xwdt/u1ai2429.html" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「首次太空握手」这个说法里最有意思的是「巴基斯坦航天员」——一个南亚国家的人，坐中国飞船上中国的空间站。这是你讲「世界的连接方式正在变」时最具体的一个例子。</li>
+        <li>给你自己的角度：你在 2025 年做了 TEDx、柳州支教、世界折纸比赛，本质上都是「跨边界」。这条可以并进「77 种人生体验」的叙事里——不是所有跨界都要上太空，但跨界的冲动是一样的。</li>
+        <li>跟女儿聊这个话题很好用：她 12 岁，正是会被「人能到多远的地方」打动的年纪。可以问她一句「如果你能去，你想在空间站上做什么」，比讲知识点有效。</li>
+        <li>顺带留意：欧盟对中国混动汽车设配额、美国核心 PCE 创新高，这两条对你判断明年经济和就业环境有用。IT 岗位的预算松紧，最终跟这些数字连着。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>人只有解决了生存问题，才能想到发展问题；但人若只顾生存，就永远不会发展。</blockquote>
+  <div class="quote-author">—— 许倬云（历史学家）</div>
+  <div class="quote-note">这句话今天放在这里，是因为它同时说了两件事。一件是善意的：你得先活得下去，才谈得上活得宽。另一件是提醒：生存是个没有终点的借口，你可以一辈子都用「我还要养家、我身体不好、我不适合」把自己按在原地。清风，你 2022 年结疗之后那三年做的事——折纸比赛、戏剧演员、支教、脱口秀、TEDx——恰恰是在「生存问题基本解决」的那一刻，立刻转向了发展。这个转向的速度，才是你真正区别于别人的地方。大多数人不是没有机会，是解决完生存问题之后，又给自己找了新的生存问题。</div>
+</div>
+
+<div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</div>
+</body>
+</html>

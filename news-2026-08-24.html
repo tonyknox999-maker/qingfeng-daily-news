@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-08-24</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --cancer-border: #f5d0cb;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --origami-border: #c5def0;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --ai-border: #d6bce6;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --world-border: #b8e0c5;
+  --quote-bg: #faf8f5;
+  --quote-border: #e8d5b5;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 20px rgba(0,0,0,0.1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.header {
+  text-align: center;
+  padding: 30px 20px 20px;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+.header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #9b59b6, #3498db, #27ae60);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+.header .subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+.header .date-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.section {
+  margin-bottom: 32px;
+}
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title.cancer { background: var(--cancer-bg); color: var(--cancer); border: 1px solid var(--cancer-border); border-bottom: none; }
+.section-title.origami { background: var(--origami-bg); color: var(--origami); border: 1px solid var(--origami-border); border-bottom: none; }
+.section-title.ai { background: var(--ai-bg); color: var(--ai); border: 1px solid var(--ai-border); border-bottom: none; }
+.section-title.world { background: var(--world-bg); color: var(--world); border: 1px solid var(--world-border); border-bottom: none; }
+.section-content {
+  background: var(--card-bg);
+  border-radius: 0 0 12px 12px;
+  border: 1px solid var(--border);
+  border-top: none;
+  padding: 16px;
+}
+.news-card {
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  transition: box-shadow 0.2s;
+}
+.news-card:hover { box-shadow: var(--shadow-hover); }
+.news-card:last-child { margin-bottom: 0; }
+.news-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+.news-title a {
+  color: inherit;
+  text-decoration: none;
+}
+.news-title a:hover {
+  color: #6366f1;
+}
+.news-meta {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-bottom: 8px;
+}
+.news-summary {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+.suggestion-section {
+  background: #f0f7ff;
+  border-left: 3px solid #6366f1;
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  margin-top: 8px;
+}
+.suggestion-section strong {
+  color: #6366f1;
+  font-size: 14px;
+}
+.suggestion-section ul {
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+}
+.suggestion-section ul li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 4px;
+}
+.quote-section {
+  background: var(--quote-bg);
+  border: 1px solid var(--quote-border);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 32px 0;
+  text-align: center;
+}
+.quote-section blockquote {
+  font-size: 16px;
+  color: var(--text-primary);
+  font-style: italic;
+  margin-bottom: 8px;
+  line-height: 1.8;
+}
+.quote-section .author {
+  font-size: 13px;
+  color: var(--text-tertiary);
+}
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+}
+@media (max-width: 600px) {
+  body { padding: 12px; }
+  .header h1 { font-size: 20px; }
+  .section-title { font-size: 17px; }
+  .news-title { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">Viva La Vida · 人生万岁 ✨</div>
+  <div class="date-badge">2026-08-24 · 周一</div>
+</div>
+
+<!-- 癌症板块 -->
+<div class="section">
+  <div class="section-title cancer">🏥 癌症·鼻咽癌前沿</div>
+  <div class="section-content">
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77204" target="_blank">EBV-ODC1-多胺调控轴：鼻咽癌顺铂耐药新机制与逆转策略</a></div>
+      <div class="news-meta">来源：Advanced Science（IF=14.1） | 2026-08-15</div>
+      <div class="news-summary">中南大学湘雅医院石峰教授团队首次揭示EB病毒通过BZLF1蛋白激活ODC1基因，驱动多胺代谢重编程——促进病毒复制和癌细胞增殖的同时，诱导Z-DNA形成屏蔽cGAS-STING免疫通路，导致顺铂耐药。使用ODC1抑制剂DFMO联合顺铂，在体内外模型中成功逆转耐药。ODC1高表达是鼻咽癌患者预后不良的独立标志物。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>这项研究直接关联你的治疗方案（白蛋白紫杉醇+奈达铂），DFMO+顺铂的联合策略如果进入临床，可能为复发或耐药患者提供新选择</li>
+          <li>建议下次复查时跟主治医生提一下ODC1这个靶点，询问是否有相关临床试验值得关注</li>
+          <li>DFMO本身安全性良好，已用于其他适应症，临床转化速度可能较快——保持关注</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://www.cancerbiomed.org/content/early/2026/08/07/j.issn.2095-3941.2026.0316" target="_blank">鼻咽癌"三明治"免疫治疗策略：低毒高效新范式</a></div>
+      <div class="news-meta">来源：Cancer Biology & Medicine | 2026-08-07</div>
+      <div class="news-summary">系统总结局晚期鼻咽癌免疫治疗最新进展。"三明治"策略——PD-1抑制剂仅在诱导期和辅助期使用，不在放疗期间使用，显著降低毒性同时保持疗效。一项II期试验显示2年PFS提升18%（92% vs 74%），疾病进展风险降低60%。DIAMOND试验证实去顺铂方案可平衡疗效与安全性。动态EBV DNA监测是实现精准分层的关键。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>"三明治"策略的核心思路是"该用的时候用，不该用的时候不用"——这跟你的治疗理念一致</li>
+          <li>你的EBV DNA水平一直是监测重点，动态监测指导治疗降级/升级是未来趋势</li>
+          <li>放疗后遗症（唾液腺损伤、咽鼓管问题）的严重程度与治疗强度直接相关，低毒方案对生活质量意义重大</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://curemydisease.com/studies/nivolumab-relatlimab-for-nasopharyngeal-cancer-nct06029270-26852" target="_blank">双免疫联合（Nivolumab + Relatlimab）治疗复发/转移性鼻咽癌试验推进中</a></div>
+      <div class="news-meta">来源：ClinicalTrials.gov NCT06029270 | 2026-08-11 更新</div>
+      <div class="news-summary">美国国家癌症研究所（NCI）主导的II期试验正在招募156名患者，测试在标准化疗+Nivolumab后，加入Relatlimab（LAG-3抑制剂）作为维持治疗，能否延长无进展生存期。8月11日更新显示试验仍在积极招募中。这是首次探索LAG-3通路在EBV相关鼻咽癌中的潜力。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>双免疫联合是当前肿瘤治疗的前沿方向，LAG-3是继PD-1之后最受关注的新靶点</li>
+          <li>虽然你目前处于康复期，但了解前沿治疗选项本身就是"理性"的体现——不焦虑，但有准备</li>
+          <li>如果有病友群里讨论复发后治疗选择，可以分享这个试验信息</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://rhinologyjournal.com/Abstract.php?id=3367" target="_blank">基于EBV基因组学的鼻咽癌分子分型：三种亚型指导个体化治疗</a></div>
+      <div class="news-meta">来源：Rhinology International Journal | 2026年</div>
+      <div class="news-summary">对193例初治鼻咽癌标本进行RNA测序，结合EBV相关基因重新注释，鉴定出三种分子亚型：CoriLyt、Cneg、CEB1。其中CEB1亚型代谢活跃且免疫抑制性强，预后最差。基于核心基因的风险模型预测1/3/5年生存率的AUC分别达0.79/0.86/0.88。M2型巨噬细胞在高危评分中发挥关键作用。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>分子分型是精准医疗的基础——未来鼻咽癌治疗可能不再是"一刀切"，而是根据亚型定制方案</li>
+          <li>你的治疗已经完成3年多，但这类研究对于理解"为什么同样分期的人预后不同"很有价值</li>
+          <li>可以作为内容创作素材——"为什么癌症治疗越来越像定制化服务"这个角度，既有深度又能给病友希望</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 折纸板块 -->
+<div class="section">
+  <div class="section-title origami">📐 现代折纸·艺术前沿</div>
+  <div class="section-content">
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://item.btime.com/42upe9327u58m2a51surrranvve" target="_blank">2026濮院折纸计划收官：Robert J. Lang坐镇，26天国际艺术盛宴</a></div>
+      <div class="news-meta">来源：北京时间 | 2026年7-8月</div>
+      <div class="news-summary">浙江桐乡濮院时尚古镇的2026折纸计划已进入第三期，由现代折纸泰斗罗伯特·朗（Robert J. Lang）亲自坐镇，专为骨灰级玩家设计巅峰挑战。本届集结来自12个国家的30余位折纸巨匠。两大展览"折叠入梦·纸上折学"和"纸上织锦·书中濮院"将持续至8月30日。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>你与Robert J. Lang有过交流经历，这个活动规模和阵容都是世界级的——如果还没关注，建议看看他们的展览照片和课程回顾，找灵感</li>
+          <li>濮院折纸计划的"三段式"研学体系（折纸折学→折纸大会→折纸大师）值得借鉴到你自己的折纸教学中</li>
+          <li>你可以考虑明年作为讲师申请参加——你的世界奥林匹克第14名背景+公益教学经验完全够格</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://paper.gatech.edu/craft-of-paper" target="_blank">The Craft of Paper：当代纸艺传统革新展（亚特兰大）</a></div>
+      <div class="news-meta">来源：Robert C. Williams Museum of Papermaking | 2026-08-07 开幕</div>
+      <div class="news-summary">佐治亚理工学院造纸博物馆推出当代纸艺展，由纸艺家Michael Velliquette策展，探索剪切、折叠、卷曲、编织、层压等技法的当代创新。参展艺术家包括Goran Konjevod（知名折纸数学家）等13位国际纸艺家。配套有多场工作坊和艺术家线上对谈（8/26, 9/16, 10/14等）。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>Goran Konjevod是折纸数学领域的标杆人物，他的褶皱艺术跟你的技术方向高度契合</li>
+          <li>展览强调"传统技法的当代创新"——这跟你的内容创作方向一致：折纸不只是手工艺，更是跨学科的艺术表达</li>
+          <li>线上艺术家对谈可以免费参加，建议注册听一听国际纸艺圈的最新思路</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://www.accupass.com/event/2608181409261756031479" target="_blank">吴秉仁立体折纸创作展：纸上几何·静态跃动（台湾新北）</a></div>
+      <div class="news-meta">来源：ACCUPASS | 2026-08-17 至 08-31</div>
+      <div class="news-summary">台湾立体折纸艺术家吴秉仁老师个展，呈现从微观结构之美到重复几何雕塑的立体折纸造型艺术。8月23日举办"与艺术家有约"茶会，技术秘诀完全公开分享。作品涵盖几何造型与动物昆虫造型，强调一张纸折出千变万化的视觉冲击。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>"技术秘诀完全公开分享"这个理念跟你做公益折纸讲师的精神完全一致——知识应该流动</li>
+          <li>立体折纸（geometric origami）是折纸设计中门槛较高但视觉效果极强的方向，可以作为你下一个技术突破点</li>
+          <li>如果有台湾折纸圈的朋友，可以请他们分享茶会现场照片和技法笔记</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=158929" target="_blank">林妈妈折纸艺术展：节日主题创意折叠（台中）</a></div>
+      <div class="news-meta">来源：台中市政府文化局 | 2026-08-01 至 08-30</div>
+      <div class="news-summary">台中市雾峰以文分馆8月举办林妈妈折纸艺术展，以父亲节、七夕情人节为主题，用各种纸类折出节日意象。虽然规模不大，但展现了折纸艺术在日常生活中的创意应用。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>节日主题折纸是很好的内容创作切入点——"77种人生体验"可以结合节日做折纸系列（如中秋折月饼、春节折生肖）</li>
+          <li>小型社区展览的价值在于"接地气"——图书馆、社区中心都是很好的展示空间</li>
+          <li>可以借鉴这种思路，在上海天安千树附近做一场小型折纸体验活动，结合你的"生命教育"主题</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- AI 板块 -->
+<div class="section">
+  <div class="section-title ai">🤖 AI·好玩新奇实用</div>
+  <div class="section-content">
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://pixwith.ai/updates" target="_blank">Flux 3：一个模型搞定图+视频+音频+语言（Black Forest Labs）</a></div>
+      <div class="news-meta">来源：Pixwith.AI Updates | 2026-08-09</div>
+      <div class="news-summary">Black Forest Labs发布Flux 3，将图像、视频、音频、语言和动作预测统一到一个共享多模态架构中。通过大幅扩展图像/视频/音频联合训练的计算量和数据量，Flux 3能学习场景结构、物体运动、物理事件声音生成，以及动作如何改变世界。一个工具完成从文字到完整多媒体内容的生成。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>直接可用于你的内容创作：折纸教程配图→生成教学视频→自动配音→一个工具搞定</li>
+          <li>跟"77种人生体验"结合：每次体验拍几张照片，用Flux 3生成回顾视频+配乐+旁白，大幅降低视频制作门槛</li>
+          <li>落地难度：通过pixwith.ai等平台可直接使用，无需技术背景，按次付费</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://crew.you/signals/ai-art-generative/20cfaf49-861e-415c-8572-604f12e5845c" target="_blank">Google Vids AI Avatar：用数字分身做视频，不用出镜</a></div>
+      <div class="news-meta">来源：Crew AI Signals | 2026年8月</div>
+      <div class="news-summary">Google Vids集成了个性化AI头像功能，用户可以创建自己的数字分身，用自然语言提示词生成视频。结合Gemini Omni的文本转视频和图片转视频能力，不需要视频编辑技能就能制作专业外观的视频。已在Google Workspace中逐步推出。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>对于不想每次出镜拍摄的小红书博主来说，这是革命性的——用AI数字人做口播视频，降低拍摄成本</li>
+          <li>跟抗癌叙事结合：有些敏感话题（如死亡恐惧、复发焦虑）用数字分身讲述可能比真人出镜更自在</li>
+          <li>跟折纸教学结合：数字分身+手部特写镜头，可以做系列折纸教程</li>
+          <li>落地难度：需要Google Workspace账号，国内使用需要科学上网</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://github.com/addyosmani/agent-skills" target="_blank">GitHub 热门：agent-skills — 83K Stars 的 AI Agent 生产级技能库</a></div>
+      <div class="news-meta">来源：GitHub Trending | 2026年8月</div>
+      <div class="news-summary">Google Chrome工程主管Addy Osmani发布的agent-skills项目在GitHub上爆发式增长，单日暴涨82K+ Stars。将资深工程师的最佳实践编码为20个可复用工作流指令，覆盖规范→计划→构建→测试→审查→发布全生命周期。MIT协议，适配Claude Code/Cursor/Gemini CLI等主流平台。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>虽然这是编程工具，但其核心理念——"把最佳实践编码成可复用的技能"——跟你的"人生重启SOP"完全一致</li>
+          <li>你可以借鉴这个思路，把自己的内容创作流程（选题→脚本→拍摄→剪辑→发布）也编码成一套"技能包"</li>
+          <li>跟你的Obsidian知识库结合：把折纸教学经验、抗癌复查流程、小红书运营方法都做成结构化的"技能文件"</li>
+          <li>落地难度：免费开源，但需要基本的命令行操作能力</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://crew.you/signals/ai-art-generative/20cfaf49-861e-415c-8572-604f12e5845c" target="_blank">Suno 德国版权败诉：AI 音乐版权第一案确立行业标杆</a></div>
+      <div class="news-meta">来源：Crew AI Signals | 2026年8月</div>
+      <div class="news-summary">慕尼黑地方法院裁定AI音乐生成器Suno侵犯了GEMA（德国音乐版权协会）的版权，因为其在训练过程中永久编码了受版权保护的音乐。这是欧洲首例重大AI音乐版权裁决，确立了"未经授权的训练数据使用违反作曲者权利"的法律先例。创作者开始转向Udio、ElevenLabs Music、Soundraw/AIVA等版权安全的替代方案。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>如果你用过Suno做视频BGM，建议转向Soundraw或AIVA——这些是版权安全的，不会在你涨粉后被版权方追诉</li>
+          <li>这个案例对内容创作者的启示：AI工具的"好用"不等于"安全用"，选工具时要看版权条款</li>
+          <li>可以做一期内容："AI帮我做音乐，但版权谁来管？"——这个话题有深度、有热度，跟你的"理性"人设契合</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://skycrumbs.com/blog/ai-tools-august-2026" target="_blank">Cursor 2.5：AI 编程 IDE 新增"项目长期记忆"与自主调试</a></div>
+      <div class="news-meta">来源：SkyCrumbs | 2026年8月</div>
+      <div class="news-summary">Cursor 2.5是本月AI IDE领域最大更新，新增持久化项目记忆系统，能记住架构决策、未解决问题等上下文，不用每次重新解释。自主调试功能可以追踪报错→定位问题→生成补丁→运行验证，全程无需人工引导。其"记忆+自主修复"的范式代表了AI工具的未来方向。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>"项目长期记忆"这个概念值得借鉴到你的知识管理——你的Obsidian就是你的人生"项目记忆"</li>
+          <li>可以思考：如何让AI助手记住你的内容风格、折纸教学体系、抗癌经历，而不是每次对话都从零开始</li>
+          <li>这个工具本身对你直接用处不大（除非你想学编程），但其"AI有记忆"的设计理念是所有AI工具的发展方向</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 国际板块 -->
+<div class="section">
+  <div class="section-title world">🌍 国际·全局视野</div>
+  <div class="section-content">
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://new.qq.com/rain/a/20260823A0601Y00" target="_blank">加拿大9月8日起对美征报复性关税，北美贸易战全面升级</a></div>
+      <div class="news-meta">来源：央视新闻 | 2026-08-23</div>
+      <div class="news-summary">加拿大总理卡尼8月22日宣布，因美国对价值200亿美元加拿大商品征收50%关税，加方等额报复性关税将于9月8日正式生效。加美贸易谈判破裂，双方贸易摩擦全面升级。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>全球贸易格局正在重塑，"不确定性"成为新常态——这跟你的"人生无意义论"不谋而合：与其焦虑宏观不可控的事，不如专注当下的体验</li>
+          <li>内容角度：可以聊"在不确定的世界里，如何确定地活好每一天"——从国际局势切入，落点到个人生活哲学</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://new.qq.com/rain/a/20260823A0601Y00" target="_blank">日本本州岛5.8级地震，东京震感明显</a></div>
+      <div class="news-meta">来源：央视新闻 | 2026-08-23</div>
+      <div class="news-summary">8月23日凌晨1时，日本本州岛发生5.8级地震，震源深度70公里，东京震感明显。截至当地时间5时，埼玉、神奈川等地已致12人受伤，福岛等核电站暂未发现异常。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>自然灾害的不可预测性提醒我们"活在当下"的重要性——你的"宽废论"在地震面前格外有说服力</li>
+          <li>福岛核电站安全是持续关注点，对经历过放疗的你来说，辐射话题有特殊敏感度</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://new.qq.com/rain/a/20260823A0601Y00" target="_blank">土耳其推动通缉内塔尼亚胡，土以外交危机加剧</a></div>
+      <div class="news-meta">来源：新华社 | 2026-08-22</div>
+      <div class="news-summary">土耳其司法部长8月21日宣布正推动国际刑警组织对以色列总理内塔尼亚胡发布红色通缉令，导火索为18日以军空袭叙利亚空军基地。以方强硬回击，美方斡旋建立冲突规避机制。中东地缘格局持续动荡。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>中东局势与你的"生命教育"内容高度关联——战争、冲突、生命脆弱性都是永恒的话题</li>
+          <li>不建议直接评论政治立场，但可以从"每一个冲突背后都是普通人的故事"角度切入生命教育</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://new.qq.com/rain/a/20260823A0601Y00" target="_blank">国际金价突破4600美元/盎司，连续三周上涨</a></div>
+      <div class="news-meta">来源：证券时报 | 2026-08-23</div>
+      <div class="news-summary">国际金价上周大涨5%，伦敦现货金连续突破4400、4500、4600美元关口。美国债务首破40万亿美元、美元走弱及央行购金推动反弹，瑞银看至5400美元/盎司。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>黄金暴涨的背后是全球对"安全资产"的渴求——这映射出人们在不确定时代的心理需求</li>
+          <li>内容角度：从"为什么大家都买黄金"聊到"什么是你人生的'黄金'？"——那些在危机中不会贬值的东西（健康、关系、体验）</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-title"><a href="https://m.idai.ly/se/1c8pC0" target="_blank">中印尼外长战略对话：启动五年行动计划</a></div>
+      <div class="news-meta">来源：iDaily | 2026-08-21</div>
+      <div class="news-summary">中国外长王毅与印尼外长Sugiono于8月21日在雅加达共同主持中印尼全面战略对话机制首次会议，宣布启动制定五年行动计划（2027-2031），涵盖政治、经济、人文、海上、安全"五大支柱"合作。双方坚定支持彼此核心利益，致力于全面有效落实《南海各方行为宣言》。</div>
+      <div class="suggestion-section">
+        <strong>💡 给清风的建议：</strong>
+        <ul>
+          <li>中国-东南亚关系持续深化，"人文交流"是五大支柱之一——折纸作为东亚共同文化语言，可以成为民间外交的桥梁</li>
+          <li>你之前在柳州支教教折纸，未来如果有东南亚文化交流机会，折纸教学是非常好的"软实力"载体</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 哲学家金句 -->
+<div class="quote-section">
+  <blockquote>"人生的本质不在于我们遭遇了什么，而在于我们如何回应遭遇。"</blockquote>
+  <div class="author">—— 爱比克泰德（Epictetus），斯多葛哲学家</div>
+  <br>
+  <blockquote>"黑暗最怕的不是口号，是微光。"</blockquote>
+  <div class="author">—— 清风</div>
+</div>
+
+<div class="footer">
+  资讯由小风风自动生成 | viva la vida 人生万岁 ✨
+</div>
+
+</body>
+</html>
