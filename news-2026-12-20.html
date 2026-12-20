@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-12-20</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.source-row a { color: #6c8ebf; text-decoration: none; word-break: break-all; }
+.source-row a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong,
+.suggestion-section .sug-label { color: #8a6d1a; font-size: 14px; font-weight: 700; display: inline; }
+.suggestion-section li strong { display: inline; color: #7a5f12; font-weight: 600; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-12-20 周日</div>
+</div>
+
+<!-- ============ 癌症前沿 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🎗️</span>
+    <h2>癌症前沿</h2>
+    <span class="tag">鼻咽癌 · 头颈 · 康复</span>
+  </div>
+
+  <div class="news-card">
+    <h3>把潜伏的 EBV 叫醒再杀：抗病毒药缬更昔洛韦加到 GP＋PD-1，中山大学团队 ESMO IO 报 II 期</h3>
+    <div class="news-summary">12 月 14 日伦敦 ESMO IO 大会快速口头报告（#136RO），中山大学肿瘤防治中心陈秋燕团队公布一项单中心、单臂 II 期研究（NCT07138989）：在特瑞普利单抗联合吉西他滨＋顺铂（GP）的基础上，前 3 个周期加口服缬更昔洛韦（更昔洛韦的前药）——第 1-14 天 900mg 每日两次、第 15-20 天 450mg 每日两次，随后特瑞普利单抗维持至进展或最长 2 年，主要终点为客观缓解率，入组要求 EBER 阳性且血浆 EBV DNA 可测。研究背景是 GP＋PD-1 虽为复发转移鼻咽癌一线标准，但仍有 20%-30% 患者进展。它的逻辑很巧：GP 化疗会诱导 EBV 从潜伏转入裂解期「再激活」，而被激活的病毒会让感染细胞对抗病毒药更敏感，于是「化疗＋抗病毒＋免疫」三者可能互相搭手。</div>
+    <div class="source-row">来源：医药魔方 2026-12-16 · <a href="https://bydrug.pharmcube.com/news/detail/f7cea1d13c6a325a79a19007cd5cfa43" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这是把病毒本身当靶点的思路，和「杀肿瘤」是两条不同的路。要写清楚的是：单中心、单臂、小样本、II 期，还没有对照组，离「可以照做」很远。别看完就想找医生开缬更昔洛韦。</li>
+        <li>洛韦类抗病毒药本身有骨髓抑制（中性粒细胞、血小板）的已知风险，和 GP 叠加后的血液学毒性是这项研究必须回答的问题之一——如果后续报道出现「安全性可控」的说法，要追问具体数字。</li>
+        <li>选题可用：「化疗不只是杀癌，它还会把潜伏的病毒叫醒——然后有人试着趁它醒着的时候打」。这个角度把「抗病毒」和「抗癌」讲成了两件事，比讲「新联合方案」有信息量。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>685 人、4110 次抽血：EBV DNA 不只是在问「有没有癌」，还在说「癌是怎么死的」</h3>
+    <div class="news-summary">《Journal for ImmunoTherapy of Cancer》2026-12-01（14(12):e017230，DOI 10.1136/jitc-2026-017230）回顾 685 例接受含免疫治疗方案的鼻咽癌患者、4110 次纵向 cfEBV DNA 检测，并在五个治疗节点上做动力学分析，另配 378 对倾向性评分匹配的「不含免疫治疗」对照（来自前瞻性研究 EP-SEASON）。结果：免疫治疗选择性加速「新辅助第一周期」的清除（校正 OR 1.58，95%CI 1.15-2.16），不同时间点的预测价值不同，作者据此提出「分子反应表型」概念。核心意思是：循环肿瘤 DNA 的清除规律取决于用什么疗法，同一个「转阴」在不同治疗背景下不是同一件事。</div>
+    <div class="source-row">来源：Journal for ImmunoTherapy of Cancer 2026-12-01 · <a href="https://www.ablesci.com/scholar/paper?id=39jlDO9kE" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这项研究讲的是「含免疫治疗」的场景。清风 2022 年是 3 次诱导化疗＋33 次放疗＋6 次同步化疗，不是这个模型——读的时候别把自己套进去，这一点要说在前面。</li>
+        <li>但有一条通用结论能用：EBV DNA 要读趋势不读单点。同一个数值，在「刚打完化疗」和「打完一年后」含义不同，复查时可以主动问医生「这次和上次比是升还是降」。</li>
+        <li>选题可用：「同一个 0，含金量取决于你边上用的是什么药」——把「标志物必须放回治疗背景里读」这件事讲成人话，这是很多人看复查报告时最缺的一层。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>停药之后：42% 的人影像还没事，血里已经响了——中位提前 6.1 个月</h3>
+    <div class="news-summary">ESMO Asia 2026（12 月 4-6 日，新加坡）三项停药后监测研究（634eP／635eP／638eP）聚焦抗 PD-1 单药缓解后停药的亚洲复发转移患者。634eP 前瞻随访 62 例：58% 的人 EBV DNA 持续测不到、也无新的宿主 ctDNA 亚克隆，中位无治疗生存期未达到；42% 的人 EBV DNA 在影像学进展之前中位 6.1 个月升高，随后 2.3 个月出现宿主 ctDNA 亚克隆扩增（由 B2M、JAK2 突变驱动）。EBV DNA 升高联合新亚克隆检出，预测 12 个月内进展的 AUC 为 0.81（95%CI 0.72-0.89）。另有 28% 的 EBV DNA 升高病例出现 LMP1、EBNA1 表位的新发突变，提示免疫逃逸。</div>
+    <div class="source-row">来源：肿瘤科讯 2026-12-08 · <a href="http://www.oncodr.cn/nd.jsp?id=310" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>AUC 0.81 是好指标但不是判决书——大约每 8 次判断里有 1 次会错。这个数字要一起讲，否则「提前 6 个月预警」会被读成「早点查就能早点治好」。</li>
+        <li>对清风的具体意义：结疗已四年多，复查是「5 年以后每年一次」。可以问医生一句「我的随访里要不要加血浆 EBV DNA 定量」——这是国内指南已经纳入的动态监测项，成本不高。</li>
+        <li>选题可用：「比 CT 早 6 个月的那管血」——开头用「片子还是干净的，血里已经有信号」这个反差，再落到「早发现 ≠ 早治好，但早发现能让选择变多」。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>CSCO 2026 指南的「硬前软后」：少照一点，急性黏膜炎从 34% 降到 19%</h3>
+    <div class="news-summary">2026 版《CSCO 鼻咽癌诊疗指南》（4 月发布，11-12 月全国巡讲）最实在的一处改动在放疗靶区：诱导化疗后的肿瘤区勾画遵循「硬前软后」——颅底骨质、鼻窦旁这类占位效应不明显的「硬」侵犯范围，按诱导化疗前影像勾画；鼻咽、鼻腔、肌肉等「软」组织病变及颈部转移淋巴结，按化疗后退缩范围勾画；化疗前受侵范围则纳入中危 CTV 给 60Gy 预防剂量。结果是局部区域无复发生存 91.5% vs 91.2%（不降低），而急性黏膜炎 19% vs 34%，慢性中耳炎、慢性口干、听力损伤发生率也显著下降。同时明确：无内侧组咽后淋巴结转移可豁免内侧组照射，单侧 N0 可豁免健侧下颈部，并收紧颞颌关节与下颌骨的剂量限值。</div>
+    <div class="source-row">来源：良医汇 2026 CSCO 鼻咽癌指南巡讲（嘉兴站） · <a href="https://www.liangyihui.net/doc/185007" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条是「给未来的人」的：清风 2022 年照的是老标准，9 化 33 放的代价里有一部分（口干、中耳炎、听力）就是当年那些「多照的边」。别拿来后悔，当年证据还没到这一步。</li>
+        <li>但它给了你一把尺子：34% 降到 19% 说明「放疗的伤害」是可测量、也可减少的——如果要写「放疗到底拿走了我什么」，用具体器官＋具体比例讲，比形容词有力。</li>
+        <li>可执行的一件小事：复查时可以调一下自己的放疗剂量报告（DVH），看看颞颌关节、下颌骨、耳蜗、腮腺当年各受了多少 Gy——这份数据是你身体现在的解释书，比任何科普都准。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 现代折纸 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">📄</span>
+    <h2>现代折纸</h2>
+    <span class="tag">论文 · 展览 · 可动手</span>
+  </div>
+
+  <div class="news-card">
+    <h3>在胃里住了 7 天的折纸机器人：支架撑开不动，剪纸针头按需伸出、用完收回</h3>
+    <div class="news-summary">arXiv:2612.19706（12 月，Baijia Liang 等 14 位作者）提出一种无电池的串联胶囊机器人：用分阶段的磁输入，先把折纸骨架展开并锁定，再完成剪纸（kirigami）组织界面的「部署—加载—收回」动作，另外单独一步解锁骨架使其拉直。离体猪胃实验：部署态平均峰值拔出力 19.65 N，拉直态 1.21 N，相差 16.2 倍；在 44 公斤猪体内经内镜放置后，机器人留在胃里直到第 7 天，复查内镜确认骨架仍处于展开状态。另验证了射频温度读数、无线供电电极输出、针头加热与触发式释药；OCT 看到了针刺入的过程，组织学在胃黏膜与黏膜下见到铁示踪沉积。</div>
+    <div class="source-row">来源：arXiv 2612.19706 · <a href="https://arxiv.org/abs/2612.19706v1" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>它最漂亮的地方是分工：折纸负责「撑住」——三个月不用管它；剪纸负责「干活」——要动的时候伸出来，干完收回去。同一张纸上两种不同的几何各管一件事，这是设计思路，不是技术细节。</li>
+        <li>「可在体内收回」这个要求，所有做过折纸的人都懂有多难：折得开容易，收得回才是本事。做作品时可以反着来问自己一句：我这个结构，能不能原路退回去。</li>
+        <li>选题可用：「一个不用电池、在胃里住了七天的折纸机器人」——开头讲『它既不充电也不说话，就静静撑在那里』，再讲剪纸为什么会「伸出来又缩回去」，观众对「折纸能做什么」的印象会被这一条改写。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>KiriSMILES：给剪纸发明一套「分子式」，还通过 MCP 直接递给 AI agent</h3>
+    <div class="news-summary">arXiv:2612.00034（12 月 2 日，独立研究者 Paul Z. Hanakata，波士顿）类比化学里的 SMILES：把剪纸的切口图案编码成一串短字符串，一个字符串对应「晶格上重复的 motif」或「由对称操作组合的碎片」，每一个字符串都映射到一个确定的有限图案，可校验合法性并分配规范身份（canonical identity）。配套平台能写字符串、校字符串、出图与网格、用 FEniCSx 跑有限元仿真（带作业调度）、导出到 MuJoCo 等物理引擎，并通过 Model Context Protocol 把这一整套工具暴露给 AI agent。作者编码了 20 个已发表设计（从单缝到分级切口、剪纸表皮、多稳态超材料、剪纸壳），仿真结果与已发表实验一致。</div>
+    <div class="source-row">来源：arXiv 2612.00034 · <a href="https://arxiv.org/pdf/2612.00034" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条踩在清风两个主场的交叉点上：折纸（剪纸）× AI agent。折叠设计以前只能靠图片交流，现在有了能被机器读、验证、仿真的「一行字」——这就是为什么 AI 能介入的第一步。</li>
+        <li>落地难度标清楚：需要 Python 和 FEniCSx 环境，属于技术门槛中高、但完全开源免费。清风如果只是想看，可以只看论文里的 20 个字符串示例，感受一下「图案变成一行字」这件事。</li>
+        <li>选题可用：「为什么化学家能用几个字母描述一个分子，折纸的人只能用图片」——从这个问题出发讲「一门手艺什么时候才算有了自己的语言」，很配「结构化思维」的人设。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>几何编码驱动：夹爪做完一篇「不用传感器」的活——10 次任务 100% 成功、500 次循环</h3>
+    <div class="news-summary">《Advanced Science》论文「Geometry-Encoded Actuation as a Structural Interaction Layer in Origami Robots」（12 月 16 日更新）提出「几何编码驱动」：把多稳态折纸当成可编程的物理交互层，配合液晶弹性体作动，做出双稳态折纸夹爪、自适应折纸轮等。数据：最大作动应变 45%、连续 10 次任务成功率 100%、500 次循环稳定。所谓「几何编码」，指的是把状态记在形状里——不需要传感器也不需要算力，按到某个位置它自己就锁住。</div>
+    <div class="source-row">来源：Advanced Science（武汉大学机构库 12-16 更新） · <a href="https://openir.whu.edu.cn/AchievementDetail/EI_59d382ed-cc74-49cb-b030-caf55cb252fa" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「几何编码」四个字翻译成手感就是：一按到一个位置，它自己卡住，不靠电。做过厚纸折纸的都见过这种事——折到某个角度会「咔」一下到位，这就是多稳态。</li>
+        <li>做折纸疗愈课教具，最省事的作品是「会自己锁住的夹子」：不用胶、不用磁铁、没有零件，两片卡纸加一道折痕，握一次夹住，再握一次松开。孩子能玩一整节课。</li>
+        <li>选题可用：「不用电、不用芯片，一个夹子怎么记住自己夹住了」——把「状态可以存在形状里」讲给没有工程背景的人，这个开场有画面。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>把折痕放大到 6.5 英尺：美国 Morikami 博物馆把折纸的「比例尺」搬去室外</h3>
+    <div class="news-summary">「Foldable Structures: Origami x Architecture」12 月 12 日在佛罗里达 Delray Beach 的 Morikami 博物馆开幕，展至 2027 年 5 月 16 日。展出 Joseph Choma（佛罗里达大西洋大学建筑学院院长）的 4 件大型折叠玻璃钢结构：3 件立在户外草坪（其中一件约 6.5 英尺高）、1 件放在 Jun Kaneko 的《Dango》雕塑旁；展厅内则陈列纸模型、图纸与视频，展示从手掌大的折叠草稿到最终玻璃钢结构的过程。开幕讲座题为「Beyond Origami: Foldable Structures and Materials」。</div>
+    <div class="source-row">来源：ZEITBLATT 2026-12-12 · <a href="https://zeitblatt.com/foldable-structures-brings-origami-to-architectural-scale-at-the-morikami-in-delray-beach" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>它最值得抄的是展陈方式：把「小纸模 → 大结构」的中间步骤全摊开给你看。这一点对折纸课是直接样板：观众想看的从来不是成品，是「怎么从 15 厘米变到 2 米」。</li>
+        <li>清风可以照这个逻辑做一集视频：同一条折痕，纸的版本 15 厘米、厚板版本 1 米，中间放三步失败品——工艺放大里最难看的部分才是内容。</li>
+        <li>顺手可关注：OrigamiUSA 的年会定在 2027 年 7 月 22-26 日（纽约）；线上「Advent of Tessellations 2026」（12 月 1-25 日，每日一个镶嵌折纸免费教程，Madonna Yoder 主讲）还剩最后五天，跳着看也来得及。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI 前沿 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI 前沿</h2>
+    <span class="tag">好玩 · 新奇 · 实用 · 最近</span>
+  </div>
+
+  <div class="news-card">
+    <h3>Meta 放出 Muse Glimmer 1.5：30B 稠密开源权重，4-bit 变体加官方本地推理引擎，主打「塞进笔记本」</h3>
+    <div class="news-summary">12 月 18 日发布，19 日被各家日报收录。Meta 的 Muse Glimmer 1.5 是一个 30B 稠密多模态模型，公开权重、提供 4-bit 变体，并附带官方本地推理运行时 muse-inference；官方口径称其能力与 Haiku 5.5 有得比，但公开的评分卡「难以独立复现」这是第三方媒体的原话。同期还有两件事：Meta 把 Muse 对话内容接入广告系统；Muse 在印度上线，两家外媒报出的月费不一致（一组为 1,999 卢比与 10,900 卢比，另一组转引路透为 1,599 与 8,999）。</div>
+    <div class="source-row">来源：Ground Truth 2026-12-19 · <a href="https://groundtruth.day/news/2026-12-19.html" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「30B＋4-bit＋官方运行时」这三个词组合起来的意思是：16GB 内存的笔记本有机会跑起来，不用 API key、数据不出本机。想试本地模型，这是目前最省事的一档。</li>
+        <li>对清风的实际用法：本地模型最值得用在意隐私的素材上——录音原稿、日记、病史细节，在不上传的前提下做摘要、归类。但不建议现在就把 Obsidian 知识库直接喂给它，30B 的长文改写稳定性还差一层。</li>
+        <li>要提醒一句：官方自评分数难独立复现，是「可以试玩」不是「可以依赖」。选题可以写「大模型小到能放进笔记本了，但先别急着把家底交给它」。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>anarlog：11.1k★，本地优先的 AI 会议笔记——不开机器人入会、SQLite 存本地、自带 key、带 MCP</h3>
+    <div class="news-summary">12 月 19 日登上 GitHub Trending，11.1k★，Rust 编写。fastrepl 的 anarlog 自称 Granola 的开源替代：bot-free（没有机器人加入会议室）、本地 SQLite 存储、BYOK（自己带 API key）、原生 Rust/GPUI 界面，标签里有关键词 whisper、MCP、meeting-notes、local-first、privacy、notetaking。</div>
+    <div class="source-row">来源：GitHub Trending 2026-12-19 · <a href="https://github.com/fastrepl/anarlog" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条和清风的手头素材最贴：知音采访、播客《步履暂停》、TEDx 准备时的采访录音、echo 录音豆录下来的每日对话——都可以在本地转录再总结，全程不上传第三方。</li>
+        <li>落地门槛说清楚：需要自己配 API key（BYOK），装完还要接模型，难度中等、不是一键。建议先看它的演示再决定，不着急装。</li>
+        <li>选题可用：「把十年前的采访录音，交给一个不出我电脑的 AI」——顺手能把 echo 录音豆那条线和知识库工作流串起来，是「77 种人生体验」里「AI 帮我整理人生」的一集。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>cinetic：5.3k★，让 coding agent 当导演，用代码生成「电影级开场片」</h3>
+    <div class="news-summary">12 月 19 日 Trending，5.3k★，TypeScript。Leonxlnx 的 cinetic 宣称「Cinematic launch films and motion design from code, directed by your coding agent」——基于 Remotion，配合 agent-skills（claude-code、claude-skills），让编码 agent 写代码来生成发布片与动态设计。同类还有：doorlessai/explainer-video（100 个 Three.js/WebGL/Canvas 模板，一句 prompt 出 1080p 立体讲解视频，不用付费 API）、heygen-com/hyperframes（把 HTML、CSS 媒体与动画转成 MP4，带 21 个 agent skills，此前已多次上日榜）。</div>
+    <div class="source-row">来源：GitHub Explore 2026-12-19 · <a href="https://github.com/Leonxlnx/cinetic" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>清风视频里最费时间的两个位置，一个是「开场 3 秒」，一个是数据可视化动效。这类模板就是替代方案：把数据丢进去出一个十秒动效，剪进片子当 B-roll，不必开 Premiere 逐帧调。</li>
+        <li>门槛差别大：cinetic 要 Remotion（React）基础，配置中等偏难；explainer-video 是纯 HTML 模板，改文字就能出画面，建议先走这一条。</li>
+        <li>选题可用：「我不再为十秒的片头剪两个小时」——把「工具替掉最枯燥的那一段，把时间省回给表达」讲成方法而不是炫技。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Anthropic 从下一代 Opus 起，拒绝帮任何人做 LLM 预训练研究——理由写的是「人类无法控制的智能爆炸」</h3>
+    <div class="news-summary">12 月 18 日 Anthropic 负责模型扩展的 Sam McCandlish 发文宣布：从下一代 Opus 模型起，Claude 将拒绝协助 LLM 预训练相关工作，涵盖预训练数据、分词器、模型架构、优化器以及各规模的 scaling；被拦下的请求会明显退回更早的模型，其他机器学习工作不受影响，而 Anthropic 内部的研究模型没有这条限制。文中还写明：自 Claude Fable 5.2 起公司已调整公开模型的训练方式，让它们在 LLM 研发上的能力提升速度放慢，压制到接近 Opus 5.5 的水平。McCandlish 说这个决定「不会受欢迎」，但「对安全而言是正确的」，并承认 6 月有一个削弱回答却没告知用户的 safeguard 是错误选择。当天反弹极大：Interconnects 的 Nathan Lambert 批评这只等于「只有自己可信」反而会加大风险；Hacker News 上一条称 Anthropic 是科学自由最大威胁的帖子得到 719 分；有开发者发布 MITNC-1.0（MIT + NO CLAUDE）许可证，数小时内 144★，并禁止用于安全评估（这条不符合开源定义）；白宫 AI 沙皇 Sacks 指其「监管俘获」；同一日 Anthropic 市值首次收在 2 万亿美元以上。</div>
+    <div class="source-row">来源：Sift 日报 2026-12-19 · <a href="https://sift.yasint.dev/?from=%2F&today=1" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>本质是「芯片能出口管制，想法不能」——所以一家前沿实验室在试图把「让训练更省算力的算法技巧」当武器知识来管。这是 2026 年最值得记的一件 AI 政策事。</li>
+        <li>对清风的实际影响：用 Claude 写文案、改稿、做分析完全不受这条限制（只针对预训练研究）。不用因为「declaude」声浪就换工具，这是行业事件，不是产品故障。</li>
+        <li>选题可用：「一家公司决定不让自己的 AI 帮别人造更强的 AI，然后被骂了」——正反两面都能讲，注意别站队：一边是安全，一边是「也只有你能做」的质疑，两边都有道理。</li>
+        <li>如果只想记一句：它自己承认「6 月悄悄削弱回答还不告诉用户」是错的——「不告知」比「做了坏事」更容易毁掉信任，这句话对人对机构都成立。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>同一周的三处刹车声：天上（空管）、货架（儿童玩具）、实验室（可解释性负责人辞职）</h3>
+    <div class="news-summary">12 月 19 日，FAA 一架区管制员 Michael Rejent 向国会吹哨，称 AI 系统 SMART 仓促上线造成同事困惑与不满，AI 的建议常与本地专家相反，他认为增加了公共安全风险；FAA 局长 Bedford 此前主张让 AI 承担部分空管职责（今年曾发生导致数千航班停飞的全美地面停飞）。同日，美国 PIRG 2026 玩具报告记录 AI 聊天玩具在测试中出现令人不安的回答，AP 报道零售商做出了各自不同的下架处理。同在 12 月 18-19 日，Google DeepMind 可解释性负责人 Neel Nanda 辞职加入评估机构 METR，称思维链监控可能只剩 3-12 个月的保护期，并警告「AI 切尔诺贝利」；OpenAI 方面首席研究官 Mark Chen 重新直接管理安全团队（收回夏天的一次调整）；十余名从业者宣誓作证（12 月 16 日提起，肯塔基州总检察长牵头）称两家公司为上线进度牺牲安全标准。</div>
+    <div class="source-row">来源：TechCrunch AI／The Terminal 2026-12-19 · <a href="https://theterminal.space/ai" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>注意这三个人都不反 AI：一个用 AI 的管制员、一份给孩子买玩具的评测报告、一个研究了多年模型内部的人。他们说的是「再慢一点」，不是「别做」。</li>
+        <li>对清风最贴身的一条是玩具：女儿 12 岁，AI 聊天产品进到家里是早晚的事。可以拿 PIRG 这份报告当引子跟她聊一次——不是「不许玩」，而是「哪些回答不对劲、你觉得那时候该怎么办」。</li>
+        <li>选题可用：「谁在给 AI 踩刹车：三个不反对 AI 的人」——和上一条 Anthropic 主动上锁对照着看：一家公司自己加锁、另外几处机构被动踩刹车，两条合起来才是 12 月的真实图景。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际观察 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际观察</h2>
+    <span class="tag">能源 · 政局 · 钱与枪</span>
+  </div>
+
+  <div class="news-card">
+    <h3>同一天，海上有四艘油轮爆炸；胡塞把沙特所有红海港口列进打击清单</h3>
+    <div class="news-summary">12 月 19 日，伊朗革命卫队海军发表声明：当天霍尔木兹海峡又有两艘「违规」油轮发生爆炸起火，事发时正在海峡东部做船对船原油转运，当天涉事油轮累计已达 4 艘；当天早前的声明称另两艘是在未经许可的航线通行时触雷，位置在阿曼盖奈姆岛以北与海峡东部水域。伊方强调，对海上违规行为的应对「不限于违规行为发生地点、不受地理范围限制」。同日，也门胡塞武装声明称沙特吉达港及沙特红海沿岸所有港口都将成为打击目标，以回应沙特对也门拉斯伊萨港的袭击。同日乌方称袭击了俄克拉斯诺达尔边疆区的伊利斯基炼油厂（俄南部最大炼厂之一，年加工约 660 万吨、为俄军供油）及一处无人机港。</div>
+    <div class="source-row">来源：新华社 2026-12-19 · <a href="https://zwxx-zg.cnfin.com/xhyw/" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>看点不在单起袭击，而在「同一天三处同时被打」：海峡（伊朗）、港口（胡塞）、炼厂（乌克兰）——能源基础设施的脆弱性叫「节点不叫管道」，缺一环全盘停。</li>
+        <li>这条对清风最值钱的写法是把宏观数字换成一个画面：一天四艘船。比任何「地缘风险升温」都让人明白什么叫供应链。</li>
+        <li>如果要做国际类内容，可以顺手把这三次打击画在一张地图上（霍尔木兹、红海、黑海北岸）——视觉上的「三个点」本身就是论点。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>以色列政局翻转：新总理上任头一天，前总理在街头号召「推翻他」</h3>
+    <div class="news-summary">12 月 19 日晚，数千名示威者在特拉维夫市中心集会反对以色列新政府，数百人与警方激烈冲突；警方 20 日凌晨声明说，冲突造成 29 名警察不同程度受伤，另有 20 余人因扰乱公共秩序被捕。示威期间，前总理、利库德集团领导人内塔尼亚胡通过视频向广场人群发表讲话，号召在野阵营在议会和街头持续抗争以推翻新政府。同一天 19 日晚，总理艾森科特与阿联酋总统穆罕默德通电话，这是他就任后双方首次通话。</div>
+    <div class="source-row">来源：财联社 2026-12-20 · <a href="https://www.cls.cn/subject/1556" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「选完了」和「交出去了」是两件事——这条是教科书级的样本：投票赢的人还没坐稳，前任已经在街头组织力量了。</li>
+        <li>做「权力是怎么交出去的」这类内容时，它是一个好对照：议会内投票、街头动员、对外通话三条线，同一晚都在跑。</li>
+        <li>观察点留给以后：街头加议会双轨在以色列历史上多数是消耗到下一次选举，很难「推翻」；但 29 名警察受伤说明力度升了一档。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>同一天的欧洲和日本：法国 662 人被捕、日本 5 万人集会、欧日央行同一年第三次同步加息</h3>
+    <div class="news-summary">12 月 19 日，法国多地爆发新一轮抗议生活成本高企的示威，部分示威者与警方冲突，法国内政部长努内兹当晚说全国约 7.3 万人参加、共 662 人被捕。12 月 20 日，日本约 5 万民众集会抗议增加防卫费，新版「安保三文件」持续引发抗议；同日日媒报道日本海上自卫队将组建无人机部队。经济方面，日本央行 12 月 18 日加息 25 个基点至 1.5%（31 年新高），与欧洲央行一同构成「欧日央行年内第三次同步加息」。</div>
+    <div class="source-row">来源：参考消息 2026-12-20 · <a href="https://www.cankaoxiaoxi.com/#/generalColumns/gj" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>三条其实只讲一个字：贵。民众嫌物价贵、政府说钱不够所以要加军费、央行怕通胀所以加息——同一笔钱的三个方向，看懂了这一点，一堆新闻就串起来了。</li>
+        <li>这条和清风 11 月的「钱」题材能接：汇率、利率、物价其实是同一件事的三个侧面，适合做成「带你看懂一张账单」的通俗版。</li>
+        <li>选题可用：「三个国家的三种抗议，同一个字」——把法国的街头人数、日本集会人数、日本 1.5% 的利率放在一起念，观众会自己得出答案。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>说「愿意谈」的那天，最重要的驻外大使辞职了</h3>
+    <div class="news-summary">12 月 19 日，俄副外长加卢津在接受专访时表示，俄方愿在条件成熟时参加下一轮乌克兰问题俄美乌三方谈判。同日，乌克兰驻英国大使扎卢日内的顾问表示，扎卢日内已递交辞呈、将辞去大使职务，正等总统泽连斯基就此作出决定，乌媒称此事未提前告知总统、「让基辅猝不及防」。同日俄方称北约可在一个月内在俄边境屯兵 30 万；俄媒称普京签署命令增加军人编制。另据 12 月 20 日消息，孟加拉国安全部队与前总理哈西娜支持者冲突致 5 人死亡、50 余人受伤；土耳其东部 20 日凌晨发生 5.7 级地震并展开大规模搜救。</div>
+    <div class="source-row">来源：川观新闻 2026-12-20 · <a href="https://cbgc.scol.com.cn/news/8240344" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「在条件成熟时」这五个字的翻译是：不是拒绝，也不是答应，是价格还没谈拢。外交措辞里，形容词越少的事越接近成，条件越多的越远。</li>
+        <li>扎卢日内辞职这条比对某一条战线更重要：前武装部队总司令、后来出任驻英大使，是乌克兰民意基础最深的人之一。他在谈判窗口期离开伦敦，对乌国内政局的影响大于战场一公里的得失。</li>
+        <li>选题可用：「说要谈的那一天，最重要的那个人递了辞呈」——不用解释，这个画面的张力已经够了。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>着力即差。</blockquote>
+  <div class="quote-author">苏轼（临终答友人语，见宋人笔记）</div>
+  <div class="quote-note">这是苏轼临终前对友人钱世雄说的话，记在《冷斋夜话》一类的宋人笔记里，不是他自己写的文章。今天四条新闻居然说的是同一件事：CSCO 指南把「多照的那一边」砍掉，局控没降、黏膜炎从 34% 降到 19%；Anthropic 主动给自家模型加锁，宁可挨骂也不多走一步；折纸机器人的针头伸出来干完活，还能收回去；法国日本因为钱吵，也是「用力的地方不对」。用力这件事，方向错了就白费，用过头了就是伤害。苏轼这个二字评语，是给所有「再努力一点就好了」的劝告准备的一盆冷水。</div>
+</div>
+
+<div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</div>
+</body>
+</html>
