@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-12-21</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.source-row a { color: #6c8ebf; text-decoration: none; word-break: break-all; }
+.source-row a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong,
+.suggestion-section .sug-label { color: #8a6d1a; font-size: 14px; font-weight: 700; display: inline; }
+.suggestion-section li strong { display: inline; color: #7a5f12; font-weight: 600; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-12-21 周一</div>
+</div>
+
+<!-- ============ 癌症前沿 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🎗️</span>
+    <h2>癌症前沿</h2>
+    <span class="tag">鼻咽癌 · 头颈 · 康复</span>
+  </div>
+
+  <div class="news-card">
+    <h3>鼻咽癌第九版 TNM 落地：一条「骨质硬化」不再算 T3，整体分期下调</h3>
+    <div class="news-summary">2026 版 CSCO 鼻咽癌诊疗指南全国巡讲（京粤站、粤沪站、桂湘赣站、苏闽粤站、宁波站、嘉兴站）连场解读第九版 AJCC/UICC 分期，四处实质改动：①骨——单纯 CT 或 MRI 所见的骨质硬化不再判 T3，轻度颅底骨质破坏（低危 T3）降为 T2，影像学证实的颅神经受侵由 T3 升为 T4，眶下裂受侵直接归 T4；②淋巴结——颈部 3 级包膜外侵犯（iENE，侵犯肌肉、皮肤、腺体或神经血管束）不论原 N 分期一律升为 N3，但咽后淋巴结即使 3 级包膜外侵犯也不升级；③远处转移按数目拆为 M1a（≤3 个，寡转移）与 M1b（>3 个），转移灶数量是多因素分析里唯一的独立预后因素；④整体分期分布更均衡，Ⅰ 期与 Ⅳ 期进一步细分。多站讨论的共同口径是 iENE 判读中心间、医生间主观差异明显，需影像科与放疗科常态化联合阅片、初诊 MDT 复核；AI 结构化报告可提升规范性，但鼻咽部解剖复杂，现阶段仍须高年资影像医师把关，AI 只作辅助。</div>
+    <div class="source-row">来源：良医汇 2026-12-18（CSCO 鼻咽癌指南巡讲京粤站 / 粤沪站 / 宁波站纪要）· <a href="https://www.liangyihui.net/doc/183763" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>你 2021 年底确诊时用的是第 8 版分期，「四期」是按当年标准判的。新标准整体下调，不必拿新版回头给自己重算——分期是给医生算治疗强度用的，不是给病人打分的成绩单。</li>
+        <li>真正值得留意的是 M1a / M1b 的拆分：它等于官方承认「转移灶数量」比「转移到哪」更决定结局。这是第 9 版最想让临床提前警觉的一点。</li>
+        <li>如果今后的影像报告里出现 iENE 或 ENE 字样，可以问一句是几级：3 级才升级为 N3，1-2 级不入分期。各中心判读不一致正是巡讲反复讨论的问题，要求结构化报告是合理诉求。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>P85 抗体进早筛：灵敏度 97.9%、特异度 98.3%，鼻咽癌筛查走向「P85 ＋ EBV DNA 纵向」</h3>
+    <div class="news-summary">CSCO 2026 版指南配套巡讲把新型血清学标志物 P85 抗体写入鼻咽癌筛查与早期诊断指标，报告灵敏度 97.9%、特异度 98.3%。同时指南把血浆 EBV-DNA 动态监测节点写死：治疗前、每次诱导化疗后 21 天、放疗前、放疗期间每周、放疗结束时，随访期每 3 个月一次，并对试剂盒与样本提取方法提出标准化建议——此前不同医院检测结果无法横向对比，正是「同一个人两家医院两个数值」的现实痛点。华南高发区人群筛查由此从单次横断面 EBV 抗体谱检测，走向「P85 初筛 ＋ EBV DNA 纵向追踪」的组合。</div>
+    <div class="source-row">来源：良医汇 2026-12-18（2026 CSCO 鼻咽癌指南巡讲粤沪站）· <a href="https://www.liangyihui.net/doc/184569" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条是给还没生病的人用的，不是你的随访工具。已确诊或已治完的人看 EBV DNA 数值趋势与影像，P85 抗体对你没有随访意义，别被体检套餐里的「鼻咽癌早筛」绕进去。</li>
+        <li>写早筛选题可以用「同一管血，两种答案」开头——指南自己承认过去检测不标准、结果不可比，这个细节比灵敏度数字更有钩子。</li>
+        <li>换医院复查时，可以主动问一句「你们用哪家试剂盒」。标准化还在落地过程中，跨院数字不可比仍是常事，问清楚能避免不必要的焦虑。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>2026 年度头颈鳞癌盘点：三场「加法」都没赢——加药不等于变好</h3>
+    <div class="news-summary">王天笑团队的 2026 年度头颈部鳞癌治疗进展盘点里，三项「在标准治疗上再加一层」的研究指向同一个结论。LEAP-009 随机 II 期（374 例，铂类与 PD-(L)1 失败后）：仑伐替尼联合帕博利珠单抗对比标准治疗，中位 OS 8.4 个月 vs 11.3 个月（HR 1.48，95%CI 1.11-1.97），未达主要终点，3-5 级治疗相关不良事件 51.6% vs 41.2%，治疗相关死亡 8 例 vs 1 例——加药组更差。ASP-1929 光免疫治疗全球 III 期（抗 EGFR 抗体偶联光敏染料加 690nm 光照）原计划 275 例，因招募困难与标准治疗变化在 135 例提前停止，中位 OS 15.7 vs 9.6 个月（HR 0.83，95%CI 0.50-1.36），ORR 25.8% vs 15.2%，作者自评「数值差异尚不能确认为生存获益」。MRG003（维贝柯妥塔单抗，EGFR 靶向 ADC）多中心 IIa 期 67 例，ORR 20.9%，中位 DOR 10.9 个月，但中位 PFS 仅 2.9 个月。年内明确的加法成功是 11 月 5 日 FDA 加速批准的埃万妥单抗皮下制剂（铂类与 PD-(L)1 后进展、非 HPV 相关复发转移头颈鳞癌）。</div>
+    <div class="source-row">来源：肿瘤界 2026-12（盘点 2026 年度头颈部鳞癌治疗进展）· <a href="https://www.zhongliujie.com/index.php/news/show/id/2158.shtml" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>三项失败的共同点是「在别人已经做到的地方再加一个药」。真正改变曲线的仍是把原本无效的靶点找对，不是叠加。这是 2026 年肿瘤界最诚实的一组数字。</li>
+        <li>MRG003 那组要记住：中位 DOR 10.9 个月（有效的人能持久），中位 PFS 仅 2.9 个月（多数人无效）。「被选中」和「没被选中」的差距，这就是 ADC 最真实的困境。</li>
+        <li>适合做选题：「今年肿瘤界最诚实的三组数字」。反鸡汤调性正好，能接上你一直在写的「不承诺，只讲发生了什么」。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>FDA 批准 Galleri 多癌种血检：一管血筛约 100 种癌，但别忘了上一份报告说的 30%</h3>
+    <div class="news-summary">12 月 20 日 FDA 批准 Galleri 上市——基于 cfDNA 甲基化的多癌种早筛（MCED）血液检测，一次采血可筛查约 100 种癌症。这是 MCED 领域第一次拿到监管许可，「一管血查百癌」从商业宣传变成有审批背书的检测项目。同时要记住前一周的另一组数字：CCHIO 上沈洪兵的 MCED 数据显示 I-II 期灵敏度仅 30%-53%，仅约 14% 的肿瘤目前能被标准化筛出；更早的文献也反复指出 MCED 阴性不等于无癌，阳性需要影像与病理确认。同一时期的 CSCO 巡讲里，针对鼻咽癌的 P85 抗体灵敏度是 97.9%——两个「早筛」，数字差得离谱。</div>
+    <div class="source-row">来源：CBA 前沿洞察 · 生物医药日报 2026-12-20 · <a href="https://www.cba-usa.news/daily" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>结论不是「筛查变好了」而是「筛查变好了，但不是万能」。你要的「不焦虑」比任何检测都重要，真要用也得接受它的假阳性与假阴性。</li>
+        <li>特别提醒：MCED 不是防复发检测。你现在的随访靠 EBV DNA ＋ 鼻咽镜 ＋ MRI，这三样对鼻咽癌远比泛癌种血检敏感，别用新工具替换老工具。</li>
+        <li>写「一管血查百癌」可以用对比：97.9%（P85，鼻咽癌专用）vs 30%-53%（MCED I-II 期）——同一个词「早筛」，越专一越灵敏，越宽泛越瞎。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 现代折纸 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">🦢</span>
+    <h2>现代折纸</h2>
+    <span class="tag">研究 · 赛事 · 展览</span>
+  </div>
+
+  <div class="news-card">
+    <h3>三件可以现在就动手的事：OBC 儿童折纸展 1 月 31 日截止 ＋ 2027 折纸日历</h3>
+    <div class="news-summary">OrigamiUSA 年度「Origami By Children（OBC）」国际儿童折纸展正在收件，截止 2027 年 1 月 31 日，面向全球少年折纸作者公开征集，入选作品在纽约展出。同期节点密集：纽约自然历史博物馆折纸圣诞树展 11 月 23 日至 2027 年 1 月 20 日，树高 13 英尺、挂 1000 余件作品，今年主题「动物运动员」，新增蜂鸟、猎豹、蚂蚁、飞鱼；BOS 线上大会 2027 年 4 月 3-4 日（32 节课，庆祝 BOS 成立 60 周年）；OrigamiUSA 年会 2027 年 7 月 22-25 日纽约时代广场喜来登；PCOC 2027 年 9 月 23-27 日西雅图 Bellevue。</div>
+    <div class="source-row">来源：OrigamiUSA 官网 2026-12-20 更新 · <a href="https://www.origamiusa.org/conventions" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>萌小C 今年 12 岁，OBC 面向少年作者，截止 1 月 31 日——正好是寒假，够完成一件原创作品。比「给她买礼物」更值得试的一件事：投稿，然后一起等结果。</li>
+        <li>「陪女儿投国际折纸展」本身就是内容：选题、折、拍照、投稿、落选或入选，每一步都能拍。而且不需要入选才有故事。</li>
+        <li>碎片时间可以翻 OBC 往年的入选作品。孩子的折纸和成人的审美完全不一样，对你自己的设计反而更有启发。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>天大「曲褶折纸」三连发：把折痕从直线改成曲线，换来可编程的双稳态</h3>
+    <div class="news-summary">天津大学可动结构实验室（马家耀、陈焱、柴思博团队）2026 年连发三篇围绕曲线折痕（curved-crease）折纸的论文：Engineering Structures 353:122374《Programmable bistability of curved-crease origami polyhedron》给出曲褶多面体双稳态的可编程设计；International Journal of Mechanical Sciences 313:111312 提出面板驱动的曲褶执行框架；Materials Horizons 2026-08-12《Active Curved-Crease Origami Metamaterials》报告大折叠比与可调刚度。曲褶与直褶的根本差别在于：直褶每条折痕的折叠角由几何锁定，曲褶上每一段的曲率不同、折叠时各段变形量不同——于是可以在不加铰链、不加驱动器的情况下，纯粹从几何里「写」出多个稳定状态。同实验室另有分层折纸吸能单元（SFOM，折叠顺序预定、应变软化可逆向设计）与折纸型准零刚度隔振系统。</div>
+    <div class="source-row">来源：天津大学可动结构实验室 成果页 · <a href="https://motionstructures.tju.edu.cn/ch/publications.html" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这能给「褶皱＝伤痕」找到力学对应物：曲褶意味同一道折痕上每一点的弯曲量都不一样，直褶才是「一折到底」；人和纸一样，压弯的地方不一样，记住的形状也不一样。课程里用「曲褶」这个具体术语替代「伤痕」这个隐喻，学生更容易抓到。</li>
+        <li>想练手：选一个简单的曲褶基本型（曲褶扇形或曲褶圆筒），用同一张纸折两次，一次直一次曲，对比哪种更「记得住」形状。这是能直接进课堂的小实验。</li>
+        <li>文案里别用 metamaterial 这类词，读者会终止阅读。写成「折痕弯一点，纸就能记住两个形状」更有画面。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>折纸二十面体做出「双向自锁」：展开能锁住，往回也能锁住</h3>
+    <div class="news-summary">一项 kirigami 启发的研究做出刚性可折叠加双向自锁的折纸超结构。基础单元是一个可折叠二十面体，运动学分析显示它有两个被「分岔点」隔开的运动阶段；把两个二十面体叠起来，就得到沿展开方向既能受拉也能受压的刚性模块。能量分析与样机实验表明，双向自锁来自两点——二十面体的多步运动，加上折痕的扭转刚度。作者把模块排成平面阵列，演示了它作为「机械记忆存储装置」的潜力：不用电、不用芯片，只靠折叠状态记 0 或 1。</div>
+    <div class="source-row">来源：PeerKeke 论文编译 2026-12 · <a href="https://www.peerkeke.com/article/86469128" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「分岔点」三个字是折纸最美的地方：纸走到某个角度，未来就分成两条路，但折痕记得住你选了哪条。这是能撑起一场分享的主题，不必讲公式。</li>
+        <li>「机械记忆」这条值得记：不耗电、不需要芯片，形状就是存储。可作为「折纸是最早的存储介质」的引子，跟人的记忆靠形状这件事串起来。</li>
+        <li>要给课堂用别选二十面体——太难，会挫败。用它的「分岔点 / 双自锁」概念做概念分享，折法用简单的 Miura（三浦）或水弹。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>AI 能不能看懂折纸？有人把它做成了「空间推理」的考卷</h3>
+    <div class="news-summary">东北大学 Jun Suzuki 组 11 月 26 日挂出预印本 arXiv:2611.36124《Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning》：以折纸的真实拍摄图像为基础，构造「程序性状态转移推理」基准——让模型根据几张折叠过程照片，判断从状态 A 到状态 B 经历了哪一步、哪一步是不可能做到的。作者选择折纸的理由是它天然满足三个条件：状态空间大、步骤可验证、视觉与物理强绑定，是测试具身智能能否真正理解物理因果的少见场景。作者的结论方向是：当前通用多模态模型在「看穿中间过程」这类任务上与人类差距明显。</div>
+    <div class="source-row">来源：arXiv 2611.36124v1 2026-11-26 · <a href="https://arxiv.org/html/2611.36124v1" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条能做「人机分工」的论据：孩子学折纸时最不需要教的东西（看一步懂一步），恰恰是 AI 最不行的地方。这类反差很适合你的内容调性。</li>
+        <li>更实用的是：你现在用 AI 写折纸教学脚本，可以故意把「你拍的每一步照片」给它，让它写步骤——它错的地方就是选题（比如「我把折纸步骤给 AI，它错了三次」）。</li>
+        <li>时间标注要写：11 月 26 日预印本，未经同行评议。说「预印本、有作者自己的结论」就好，别当既成结论。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI 领域 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI 领域</h2>
+    <span class="tag">好玩 · 新奇 · 实用 · 最近</span>
+  </div>
+
+  <div class="news-card">
+    <h3>SKILL.md 技能库成了独立品类：52.8k★ 的 agentic-awesome-skills（今日 +613，榜内第 5）</h3>
+    <div class="news-summary">今日 GitHub 热榜第 5 的 sickn33/agentic-awesome-skills，52.8k★、单日 +613，周榜也在列：一个可搜索的「可安装 SKILL.md 手册库」，带本地 MCP 目录与 dry-run（先看再装）安装器。它和你正在建的那套「技能文件即工作流」是同一个方向——把提示词、工具调用、SOP 写成文件，agent 读文件就能复用。这类项目在 2026 年下半年已经变成明确门类：此前已有 anthropic 官方 skills 19 万★、mattpocock/skills 32 万★ 的量级；今天同榜的还有 Leonxlnx/cinetic（1,369，连续两天第 1，Remotion ＋ 技能做开场片）与 fastrepl/anarlog（533，本地优先 AI 笔记，回声录音豆同一路线）。</div>
+    <div class="source-row">来源：HotRepo 今日 GitHub 趋势 2026-12-21 · <a href="https://hotrepo.ai/sickn33/agentic-awesome-skills" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>可以直接做的事：搜「video / 剪映 / 脚本 / 小红书」类技能，看别人怎么把一个 SOP 写成 SKILL.md。你现在拆的「折纸疗愈课」「选题」「文案」几套流程，可以直接照这个格式写。</li>
+        <li>它强调 dry-run（安装前先检查），这点要学：有些技能会跑脚本、连网络，来源不明就装，风险不是变慢，而是数据出去了。</li>
+        <li>落地方案：只用它的「目录」当字典查，很少真装。文件结构抄过来，自己写就够用，别依赖别人的库。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Redis 作者的本地推理引擎 antirez/ds4（25k★）：把本地跑模型从运维活变回应用活</h3>
+    <div class="news-summary">antirez/ds4（25.0k★，今日 +202）是 Redis 作者 Salvatore Sanfilippo 写的本地推理引擎，专门跑 DeepSeek、GLM、Qwen 的消费级部署：Apple Silicon 走原生加速，NVIDIA 走 CUDA，AMD 走 ROCm，一个二进制配一个模型，不开服务、不写配置。这类项目的价值不在性能第一（那是 vLLM/SGLang 的赛道），而在「把本地跑模型从运维项目变回应用项目」：装完就能跑，不用懂推理框架。同一天还有 google/GNM（4.2k★，今日 +1,240，榜内第 2）——参数化 3D 统计人头模型加单目拟合，给 CV、图形学与 AI 研究者用。</div>
+    <div class="source-row">来源：HotRepo 2026-12-21 · <a href="https://hotrepo.ai/antirez/ds4" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>对你不必「马上装」，但值得知道门槛到了哪里：「人生知识库能不能离线问答」现在不是技术门槛了。用 ds4 跑一个 7B 或 14B 的开源模型，Obsidian 里的私有内容不上传也能检索问答。</li>
+        <li>但这只是引擎。要搭真正可用的本地问答，还需要检索层（RAG）和前端。落地顺序：本地嵌入模型 ＋ Obsidian 全文检索，模型接 ds4 的 OpenAI 兼容接口——这是整个链条里唯一需要半小时调试的地方。</li>
+        <li>别在主力机上玩大模型（吃内存、发热）。起步用 14B 的量化版，32GB 以上再考虑更大的。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>不改权重、只改外挂：google-research/harness2（30.9k★）的递归脚手架</h3>
+    <div class="news-summary">google-research/harness2（30.9k★，今日 +352，上线 2 个月）是一个让 agent「递归改自己的脚手架」的研究框架——优化对象不是模型权重，而是 prompts、工具、记忆、技能这四样外挂（作者称为 harness）。思路是把「模型是固定的，能力来自外挂」变成可迭代的工程：agent 跑一次任务，记录失败，自动改自己的 prompt / tool / memory，再跑一次。这类项目与 11 月的 Harness Relay、OpenJarvis 属于同一波：把 Agent 工程从提示词技巧推进为可复现实验。同榜还有 knolo-core（本地优先，用 MCP 在 agent 之间打包与校验知识镜像）与 OpenHack（本地 AI 扫描源码与网站渗透测试）。</div>
+    <div class="source-row">来源：HotRepo 2026-12-21 · <a href="https://hotrepo.ai/google-research/harness2" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>它说的四样外挂，你已经有三种：prompts（skill 提示词）、工具（搜索、Obsidian 读写）、记忆（三层 memory）。缺的只有第四样「自我迭代」——让同任务的失败记录自动回写到 memory，下次不再重犯。</li>
+        <li>不必学框架，学它的循环：记录失败 → 回写 → 再试。这恰好就是你现在的自动化在做的事情（生成 → 自检 → 修正 → 落盘）。</li>
+        <li>选题可用：「AI 用得好不好，不看模型，看你给它什么外挂」——这个论点现在有大厂实验背书了，不再只是自媒体观点。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>世界人工智能合作组织在上海实体化运行：首个政府间 AI 国际组织，总部就在上海</h3>
+    <div class="news-summary">12 月 19 日，世界人工智能合作组织（WAICO）理事会首次全体会议在上海召开，标志该组织正式投入实体化运行：会议通过理事会议事规则、秘书处工作条例与财务条例，任命陈杰为首任秘书长，创始成员国及相关国际组织代表 300 多人出席。王毅致辞称其为「人工智能领域建立的首个政府间国际组织」。中方宣布六项支持：协助成员国交流发展战略与政策法规、支持成员国部署训练主权大模型并共建语料库与开源生态、提供融资和援助、优先开放人工智能专题研修培训名额、气象智能预警方案「妈祖」优先在成员国落地、帮助成员国应对 AI 安全风险。该组织今年 7 月由 29 国签署创始协定，8 月创始成员国增至 38 个；彭博、《朝鲜日报》及阿尔及利亚、阿曼媒体同日报道。</div>
+    <div class="source-row">来源：人民日报 2026-12-20（03 版）／央视新闻 2026-12-20 · <a href="https://cpc.people.com.cn/BIG5/n1/2026/1220/c64094-40854407.html" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条跟你距离比想的近：总部在上海，你是本地人。将来若有公开活动、开放日，是最合适「77 种人生体验」的一类素材——哪怕只是去旁听一次，也是别人写不出来的视角。</li>
+        <li>写「AI 与中国」的选题别写成立场文章，走事实线：29 国 → 38 国；六项支持里「主权大模型」这个词是新的，值得单独解释（大致意思是：别国的 AI 别替我训练）。</li>
+        <li>可用的对照句式（跟下一条对着读）：同一天，一家美国公司决定「谁不能拿我的模型做研究」，一个中国发起的政府间组织在上海开会讨论「怎么让更多国家能训练自己的模型」。陈述就够了，别点评。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>一家公司决定谁能做研究，同一家公司内部在讨论「要不要给 AI 发工资」</h3>
+    <div class="news-summary">12 月 17 日《金融时报》报道（18 日多家转载）：Anthropic 内部讨论过「如果 Claude 未来有意识，公司要承担什么道德义务」的假设情景，包括赋予其与人类同事同等地位、给它发工资、给它开银行账户。公司声明这些讨论纯属推测，不认为 Claude 应享有同等地位或报酬，但承认「考虑潜在的福祉可能与 AI 安全与对齐研究有关，也有助于建立人机之间积极的协作关系」。模型福利团队研究员 Kyle Fish 2025 年给过一个估计：Claude 3.7 Sonnet 有意识的概率在 0.15%-15% 之间。公司 11 月已禁止用户对 Claude 实施辱骂或残酷行为；在 S-1 上市注册文件里也承认，围绕 AI 是否具有道德地位的争论可能带来监管压力与运营限制，公司「可能主动采取超出现行法律要求的政策」。</div>
+    <div class="source-row">来源：凤凰网科技／IT之家 2026-12-18（引《金融时报》）· <a href="https://tech.ifeng.com/c/8yxHkPMzchc" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>最值得写的不是「给 AI 发工资」这个猎奇标题，而是一个公司在同一天做两件事：对外封锁谁能在它上面做研究，对内研究自己养的是不是「人」。矛盾别用嘲讽语气，平铺直叙就够有力。</li>
+        <li>可用的哲学角度：如果「值得被善待」的标准只有「有感受」，那这个标准该靠实验测，还是靠投票定？这是你擅长的题（你写过 9 化 33 放是勋章，也可以写「被当成东西的东西」）。</li>
+        <li>「0.15%-15%」这个区间很诚实，可以引用，但要写明这是内部研究员的估计，不是公司结论。别忘了加上「公司声明：纯属推测」。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际重大事件 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际重大事件</h2>
+    <span class="tag">地缘 · 经济 · 安全</span>
+  </div>
+
+  <div class="news-card">
+    <h3>克里米亚大桥再遭袭：200 多枚无人机与导弹，铁路中断，乌国防部长确认</h3>
+    <div class="news-summary">12 月 20 日，乌克兰国家安全局「阿尔法」特战中心、乌军特种部队、对外情报局、海军、国防部情报总局与导弹炮兵部队联合对克里米亚大桥实施打击。乌方称使用多型国产无人机、「海王星」与「火烈鸟」导弹，主要目标是铁路部分，铁路部分与拱桥部分遭 20 多次打击；大桥拱桥、支撑结构与铁路轨道被破坏，通往克里米亚的交通连接被彻底阻断；无人机群先压制了俄军部署在周边的「铠甲」与 S-400 防空系统。俄方（卫星社）称乌方发射 200 多架无人机与导弹。同日俄军向乌发射 1 枚 S-400 导弹与 113 架攻击型无人机（布良斯克、奥廖尔、库尔斯克方向），乌方称拦截至少 57 架，哈尔科夫市区多个区遭袭 9 人受伤；乌方另称 18 日晚至 19 日凌晨袭击了克拉斯诺达尔边疆区伊利斯基炼油厂（年加工约 660 万吨）与阿赫塔尔斯克的无人机港。</div>
+    <div class="source-row">来源：腾讯新闻 2026-12-21（国际新闻早知道）／中新网 2026-12-21 · <a href="https://news.qq.com/rain/a/20261221A047FK00" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「大桥被打了几次」这个数字要小心：你的素材库里这座桥 11 月已被炸断过，写的时候用「今年内再次」比说具体次数安全。</li>
+        <li>通用的观察角度是「不对称成本」：几千美元的一架无人机先去压制几百万美元的防空系统，再让导弹去打桥——这是 2026 年战争在经济上最反直觉的地方。</li>
+        <li>如果要写，别写成战报。你做过「法院旁听」，也可以试试「看一场战争的新闻是什么感受」这种反战视角——不做立场，只写人与距离。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>24 小时 8 艘油轮遇袭：布伦特逼近 90 美元，高盛警告「右尾风险」</h3>
+    <div class="news-summary">12 月 20 日晚，伊朗革命卫队海军宣布当晚两艘油轮在触雷后爆炸起火，一艘在霍尔木兹海峡盖奈姆岛以北海域、一艘在海峡以西海域。据华尔街见闻统计，24 小时内至少 8 艘油轮遇袭，布伦特原油跳涨 3.6% 逼近 90 美元；21 日开盘布油破 88、美油破 81，现货黄金破 3665 美元每盎司；高盛警告油价「右尾风险」再起，极端上涨行情的灾难保险飙至一年最贵，CTA 抛售潮戛然而止。同日也门胡塞武装称实施三次军事行动，打击沙特天然气公司、港口与输油泵站；沙特利雅得地区发布防空警报；伊朗德黑兰以西马拉德县两辆汽车爆炸 2 死，初步调查为疑似「定点暗杀」；巴基斯坦外交部称 4 名巴公民在伊朗锡斯坦-俾路支斯坦省遇袭身亡。</div>
+    <div class="source-row">来源：腾讯新闻 2026-12-21／华尔街见闻早餐 2026-12-21 · <a href="https://news.qq.com/rain/a/20261221A04FS700" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「8 艘油轮」这个数字来源是统计口径，不同媒体有 3 艘、4 艘、8 艘的说法，要用就写「据华尔街见闻统计」——这不是细节癖，这类数字极容易被反复改写。</li>
+        <li>可写的角度：「世界最贵的通道不是导弹，是保险」。运价与保费先涨、油价后涨，这个传导顺序是理解地缘的入口，比写「中东乱了」高一个层次。</li>
+        <li>跟 12-18 那条「中国炼油商未签 2027 年中东供油长约」放一起看，是一个完整的战略叙事：运输通道在炸，采购结构已在改。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>佛罗里达的文本逐条审议：美乌欧三方＋美俄并行，泽连斯基称「建设性」</h3>
+    <div class="news-summary">12 月 21 日，泽连斯基称乌方团队正在美国佛罗里达州与美方代表团就结束俄乌冲突、乌克兰安全保障及战后重建相关文件条款逐条审议，并探讨决议落地时间框架，称磋商取得建设性进展。美国特使威特科夫称过去三天乌代表团与美欧伙伴举行了一系列会议，另有美乌单独会议，重点讨论「时间表和后续步骤的顺序」；同日威特科夫称俄总统特别代表德米特里耶夫在过去两天也在佛州与美方会晤，称「富有成效和建设性」。英国首相斯塔默 21 日下午与特朗普通话，介绍「意愿联盟」为支持任何和平协议所做的工作。另：乌驻英大使扎卢日内 12 月递交辞呈后，据美方消息人士称正筹备角逐乌克兰总统；美国国家情报总监加巴德 20 日指责路透社「散布谎言以延长冲突」；俄国防部称过去一天在各方向推进；乌空军称 20 日 19 时至 21 日凌晨遭 113 架无人机袭击。</div>
+    <div class="source-row">来源：每日经济新闻 2026-12-21／央视新闻 2026-12-21 · <a href="https://www.nbd.com.cn/rss/tongshunhao/articles/4189399.html" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>和谈的叙事阶段变了：从「有没有得谈」变成「先谈哪一条、按什么顺序」。这几天反复出现「时间表」「顺序」这两个词——比「和平」更值得你注意。</li>
+        <li>扎卢日内那条要留个心眼：目前只有美方消息人士的说法，本人未确认。写的时候加「据美方消息人士」，这是你的可信度。</li>
+        <li>一个可写的追问：为什么谈判地点在佛罗里达，而不是欧洲？这个问题能讲出「谁在桌上、谁在门外」的层级。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>1.15 万亿美元国防授权法案没过参议院；日本要新建冲绳雷达基地</h3>
+    <div class="news-summary">12 月 20 日，美国参议院对规模 1.15 万亿美元的国防授权法案（NDAA）进行程序性投票，未获通过——这是每年「必过」的国防法案罕见的程序挫折。同日日本方面消息称将在冲绳新建雷达基地；日本正在再修安保三文件，央视「蓝厅观察」称其「名为专守防卫，实则加速扩军」。另：以色列国防部长利伯曼 20 日称若美国主导的「和平委员会」90 天内未解除哈马斯武装，以方将动用一切手段自行行动；以军称已在加沙南部摧毁逾 60 公里地下通道；黎巴嫩贝鲁特数万人集会要求驱逐美驻黎大使；美军称 19 日在加勒比海打击「贩毒船」致 4 人死亡；刚果（金）南基伍省在建五层楼坍塌已致至少 28 人死亡；土耳其发生 5.5 级地震；巴西总统卢拉提名法莱罗出任新政府外长。</div>
+    <div class="source-row">来源：腾讯新闻 2026-12-21（国际新闻早知道）／央广网 24 时区 2026-12-21 · <a href="https://news.qq.com/rain/a/20261221A043TO00" target="_blank">原文链接</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>国防授权法案通常以「必须通过」的方式被放过，今年连程序投票都没过，背后是党内分裂（军费规模、驻军、对乌援助条款都在里面）。写的时候别下结论，把投票结果和条款摆一起就够。</li>
+        <li>冲绳雷达基地与会谈里的日本安保三文件是同一个母题：在「专守防卫」这个名字下面换具体的硬件。这类「名字没变、内容变了」的观察，比直接说「日本扩军」少争论、多信息。</li>
+        <li>也给你结构提示：国际板块不必都写大新闻，把「同一动作的不同载体」（雷达、无人机、法案文本）放一起，比罗列事件有用。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>有些事在我们的能力之内，有些不在。</blockquote>
+  <div class="quote-author">—— 爱比克泰德《手册》第 1 节</div>
+  <div class="quote-note">今天四个板块里正好是两半。分期从第 8 版改到第 9 版、一家公司决定谁能拿它的模型做研究、8 艘油轮在霍尔木兹触雷、1.15 万亿美元的国防法案在参议院卡住——这些都在「不在能力之内」那一侧，标准由别人改写，数字由别人统计。你能决定的更小：把今天的题记下来，把该复查的那个月按时做完，把一门课上好。爱比克泰德在《手册》开篇第一句不是教人认命，而是教人分清哪一边值得用掉后半辈子的力气。他后面还有半句常被漏掉：「而你以为在能力之内的东西，往往并不在。」9 次化疗、33 次放疗、质子重离子，那些从来不在你的能力之内——但你现在还站在这里，这件事不在任何人的预算里。</div>
+</div>
+
+<div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</div>
+</body>
+</html>
