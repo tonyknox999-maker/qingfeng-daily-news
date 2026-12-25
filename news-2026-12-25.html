@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清风 77 每日资讯 · 2026-12-25</title>
+<style>
+:root {
+  --bg: #f5f3f0;
+  --card-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #e8e5e0;
+  --cancer: #e74c3c;
+  --cancer-bg: #fdf2f0;
+  --origami: #3498db;
+  --origami-bg: #edf5fb;
+  --ai: #9b59b6;
+  --ai-bg: #f5eef8;
+  --world: #27ae60;
+  --world-bg: #eef7f1;
+  --quote: #d4a017;
+  --quote-bg: #fdf9ee;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
+.page-header { text-align: center; padding: 32px 0 24px; }
+.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+.page-header .date-badge {
+  display: inline-block; margin-top: 12px; padding: 4px 16px;
+  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+}
+.section { margin-top: 28px; }
+.section-header {
+  display: flex; align-items: center; gap: 10px; padding: 14px 18px;
+  border-radius: 12px; margin-bottom: 16px;
+}
+.section-header .icon { font-size: 22px; }
+.section-header h2 { font-size: 19px; font-weight: 700; }
+.section-header .tag { font-size: 12px; color: var(--text-tertiary); margin-left: auto; }
+.sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
+.sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
+.sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
+.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.news-card {
+  background: var(--card-bg); border-radius: 12px; padding: 20px;
+  box-shadow: var(--shadow); margin-bottom: 16px;
+  border-top: 3px solid transparent;
+}
+.sec-cancer .news-card { border-top-color: var(--cancer); }
+.sec-origami .news-card { border-top-color: var(--origami); }
+.sec-ai .news-card { border-top-color: var(--ai); }
+.sec-world .news-card { border-top-color: var(--world); }
+.news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
+.news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
+.source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
+.source-row a { color: #6c8ebf; text-decoration: none; word-break: break-all; }
+.source-row a:hover { text-decoration: underline; }
+.suggestion-section {
+  background: #faf8f4; border-radius: 10px; padding: 14px 16px;
+  border: 1px dashed #d9c9a3;
+}
+.suggestion-section strong,
+.suggestion-section .sug-label { color: #8a6d1a; font-size: 14px; font-weight: 700; display: inline; }
+.suggestion-section li strong { display: inline; color: #7a5f12; font-weight: 600; }
+.suggestion-section ul { margin: 8px 0 0 18px; }
+.suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
+.quote-section {
+  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
+  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
+}
+.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
+.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
+.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
+.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+.page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
+@media (max-width: 600px) {
+  .page-header h1 { font-size: 21px; }
+  .news-card h3 { font-size: 15.5px; }
+  .section-header h2 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <h1>清风 77 · 每日资讯</h1>
+  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
+  <div class="date-badge">2026-12-25 星期五</div>
+</div>
+
+<!-- ============ 癌症板块 ============ -->
+<div class="section sec-cancer">
+  <div class="section-header">
+    <span class="icon">🩺</span>
+    <h2>癌症板块</h2>
+    <span class="tag">鼻咽癌 · 康复 · 新药</span>
+  </div>
+
+  <div class="news-card">
+    <h3>内侧咽后淋巴结区「豁免放疗」5 年数据：疗效不减，吞咽困难从 32% 降到 22%</h3>
+    <div class="news-summary">一项纳入 568 例非转移性鼻咽癌的多中心随机Ⅲ期试验长期随访（中位 70 个月）显示：豁免内侧咽后淋巴结区照射，5 年局部无复发生存率 89.2% vs 90.6%，总生存率 89.2% vs 90.3%，非劣效成立。安全性差距明显：≥1 级吞咽困难 22% vs 32%，≥2 级口干 16% vs 25%；视频荧光吞咽检查里会厌谷残留、梨状窦残留、咽通过时间超过 1 秒、误吸等指标均显著更低。MRI 进一步显示，咽缩肌的晚期萎缩明显更轻——机制就是少照了咽缩肌，该肌群接受高剂量照射的体积从 63% 降到 8%。</div>
+    <div class="source-row">来源：<a href="https://www.liangyihui.net/doc/165085" target="_blank">良医汇·肿瘤资讯</a> / <a href="https://www.wzhh120.com/yiyuanzhuantiyiyuandongtai/xinwendongtai/2026-08-17/3851.html" target="_blank">梧州市红十字会医院</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>先划边界：这是针对初治、无内侧组咽后淋巴结转移患者的放疗策略，和你 2022 年已经完成的治疗不是一回事，不能拿来重判当年方案。</li>
+        <li>真正能带走的一条是「减毒」思路：现代鼻咽癌治疗的目标已经从「活下来」变成了「好好活」——这句可以直接做你视频里的一个观点，比讲新药更贴近你的观众。</li>
+        <li>有个数字值得记：咽缩肌受高剂量照射的体积从 63% 降到 8%，对应的就是吞咽困难发生率 32% 降到 22%。这就是「结构化的医学」——用具体数字讲权衡，比空讲「精准」有力。</li>
+        <li>对照你自己的现状：你的唾液腺已不可逆损伤，属于历史遗留问题，新研究不会给你带来修复希望，别被「口干降到 16%」带偏——那是别人的起点。继续把每日口腔清洁和饮水习惯守住就好。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>全球首款靶向 EB 病毒核心蛋白的 PROTAC 降解剂 EP-1215：把病毒给肿瘤披的「隐形斗篷」撕下来</h3>
+    <div class="news-summary">南方医科大学深圳医院李欣团队与药学院陈建军团队在《Signal Transduction and Targeted Therapy》发表研究，揭示 EB 病毒核心蛋白 EBNA1 通过形成 EBNA1-IGF2BP3-EIF4G1 三元复合物，提升 RNA 编辑酶 ADAR1 的翻译效率，让肿瘤细胞双链 RNA 发生广泛 A-to-I 编辑，抑制干扰素通路、形成免疫耐受。团队据此设计并合成全球首款靶向 EBNA1 的 PROTAC 降解剂 EP-1215：在人源化鼻咽癌小鼠模型中高效降解 EBNA1、逆转免疫耐受、促进 CD8+T 细胞浸润，与 PD-1 抗体联用协同效应显著。目前处于临床前阶段，专利已布局，正在推进剂型研发。</div>
+    <div class="source-row">来源：<a href="https://content.foshanplus.com/simpleNewsDetails.html?newsId=1012430" target="_blank">佛山+客户端报道</a>（原文刊于 Signal Transduction and Targeted Therapy）</div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>阶段要说清：这是小鼠模型 + 临床前的成果，离人用还有几年，不要当成「新药要来了」。但方向值得留意——EB 病毒和鼻咽癌的关系，是中国原创科研最能出自己的地方。</li>
+        <li>「给免疫系统加伪装」这个比喻讲得很好，但你的内容里要加一句：机制还没被同行广泛复现，属于早期发现。真实优先，别把基础研究讲成临床突破。</li>
+        <li>可写的选题角度：为什么鼻咽癌偏偏长在广东？从 EB 病毒、到 EBNA1、到「隐形斗篷」，这条科学叙事线你自己就能讲得比科普号更动人——因为你就是这条线里的患者。</li>
+        <li>如果你要给病友群转发，建议把「全球首款」改成「全球首个报道」——前者容易被读成疗效已证实。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>2026 版 CSCO 鼻咽癌指南：EBV DNA 监测节点被写死，P85 抗体进筛查，派安普利单抗新增 1A 类推荐</h3>
+    <div class="news-summary">2026 年 CSCO 鼻咽癌指南巡讲京粤站披露更新要点：EBV DNA 全流程动态监测节点明确为治疗前、每次诱导化疗后 21 天、放疗前、放疗期间每周、放疗结束时，随访阶段每 3 个月一次，并明确要求试剂盒与样本提取方法标准化（因为全国检测体系尚不统一，跨院结果难以横向对比）；P85 抗体被纳入筛查与早期诊断指标；复发转移一线仍以 GP 方案联合 PD-1 为标准，新增派安普利单抗 1A 类证据推荐；后线把伦康依隆妥单抗（EGFR×HER3 双抗 ADC）列为三线及以上Ⅰ级推荐。另披露一组对照数据：国内大型肿瘤中心鼻咽癌 5 年生存率可达 80% 以上，全国整体仅约 56%。</div>
+    <div class="source-row">来源：<a href="https://www.liangyihui.net/doc/183763" target="_blank">良医汇·2026 CSCO 指南巡讲京粤站纪要</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>有一条对你直接有用：指南建议 EBV DNA 每 3 个月一次，并且强调「不同医院检测结果难横向对比」。所以你的复查记住一句——尽量在同一家医院、用同一套试剂盒做同一个指标，不然数值变了你也判断不了是病变了还是方法变了。</li>
+        <li>「大中心 80%、全国 56%」这个落差，是你最有价值的选题素材之一。别人写会写成体制批评，你写可以写成「普通人怎么不掉队」——三条具体动作：挂对中心、问对问题、把每一次复查数据自己留下来。</li>
+        <li>P85 抗体进筛查、EBV DNA 节点写死，说明鼻咽癌的「筛-诊-随访」正在被标准化。如果你想做一期「复查怎么做才有效」的内容，这就是最硬的权威依据。</li>
+        <li>注意区分：这几条里只有「随访每 3 个月测一次」是和你相关的，其他都是给新患者的。别把新药推荐错安在自己身上——你已经结疗四年，随访策略由你的主治医生定。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>广东省基层医药学会鼻咽癌培训班：中肿讲「智能全程吞咽困难管理」，还有一节专讲放疗后鼻咽坏死的外科处理</h3>
+    <div class="news-summary">12 月 4 日至 5 日，「2026 年粤东肿瘤（鼻咽癌）综合治疗与临床应用培训班」在潮州举办。中山大学肿瘤防治中心范育英报告《智能全程鼻咽癌放疗后吞咽困难的全程管理》，讲的是把智能技术用于放疗后吞咽困难的全程康复管理；中山三院石照辉讲《鼻咽癌放疗后鼻咽坏死的外科处理》；广东省第二人民医院张绪慧梳理 2026 CSCO 指南综合治疗更新；华贻军讲局部复发鼻咽癌的挽救治疗；叶文锋讲肿瘤患者营养管理。</div>
+    <div class="source-row">来源：<a href="http://www.cqmda.cn/cn/index/398_2138912_78799?page=4" target="_blank">广东省基层医药学会</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>一个值得你记下来的信号：放疗后吞咽困难已经从「没人在意的小事」变成了「要专门开会讲全程管理」的议题。说明像你这样的长期生存者越来越多，需求被看见了。</li>
+        <li>你能做的具体动作：下次复查时问主治一句——「我现在需不需要做一次吞咽功能的规范评估（比如饮水试验或吞咽造影）？」这是所有康复训练的前提。</li>
+        <li>鼻咽坏死是这个领域里最凶的并发症之一。你自己是结疗四年的长期生存者，可以留意有没有「反复鼻塞、臭味、反复出血」这类信号——有就提早就诊，这是你健康档案里该有的一条。</li>
+        <li>选题角度：如果把「智能技术做吞咽康复管理」写成内容，记得提醒读者这是医院的临床研究项目，不是手机 App 就能替代的专业康复，避免误导。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 现代折纸 ============ -->
+<div class="section sec-origami">
+  <div class="section-header">
+    <span class="icon">📐</span>
+    <h2>现代折纸</h2>
+    <span class="tag">展览 · 科学 · 教育</span>
+  </div>
+
+  <div class="news-card">
+    <h3>济南《不「纸」于此》折纸艺术主题展，12 月 30 日收官：300 余种题材、500 余件作品，号称全国最大规模折纸展</h3>
+    <div class="news-summary">由济南市文化和旅游局主办、济南市文化馆（济南市非物质文化遗产保护中心）承办的《不「纸」于此——折纸艺术主题展》自 11 月 23 日开展，展至 12 月 30 日。汇集动物、植物、幻想生物、服饰、军事、交通等多个门类的 300 余种题材、500 余件作品，由 40 余位折纸艺人累计制作千余小时完成。展品包括一纸成型折纸玫瑰景观、不剪不裁的动物，以及由多张纸分别折叠成单元件再组合的绚丽花球。展期还配套了纸张科普体验、现代折纸作品解构体验、组合折纸创意体验等活动。</div>
+    <div class="source-row">来源：<a href="https://sdpcc.com/article/50344" target="_blank">山东公共文化云</a> / <a href="https://www.sdpcc.com/article/51096" target="_blank">体验活动报道</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>只剩 5 天了。如果你人在上海跑不了一趟，那就把它当资料库用：500 件作品的题材分布（自然、幻想生物、服饰、军事、交通）本身就是一份「折纸创作选题地图」，你可以对着看哪个门类最缺原创。</li>
+        <li>策展人是山东大学青年教师陆璐，配套活动请了王均辉、陆璐、宋佩琦三位老师。这三位是「折纸进校园」的实际操盘手，值得你关注——如果你想在 77 种体验里加一条「策划一场社区折纸展」，这是现成模板。</li>
+        <li>展览把「传统非遗」和「现代折纸」放一起讲，这一招你可以借：你的折纸内容如果只讲技术（CP 图、蛇腹），会窄；如果挂在「非遗 + 科学」的框架下，观众面会宽很多。</li>
+        <li>如果来不及去，也可以做一条「一键打卡」：把这篇报道的 300 种 / 500 件 / 40 余位 / 千余小时这四个数字讲成「一场折纸展有多大」，本身就是好素材。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>青岛西海岸图书馆「纸艺万千诗意」展：把衍纸、折纸、纸雕三类放一起，折纸还特意强调「不剪不裁」</h3>
+    <div class="news-summary">青岛西海岸图书馆自 12 月 14 日起举办纸艺艺术作品展，汇聚衍纸、折纸、纸雕三类作品，由宋佩琦、许雁两位老师创作。展览介绍里对折纸的界定专门写了一句：现代折纸承袭「不剪不裁」准则，仅凭一张完整纸张折出立体造型。宋佩琦是小红书手工博主，也是清华、山东大学、济南大学纸艺社顾问，2023-2024 年做过济南、芜湖多场折纸展策展人，河南科技出版社《叹为观纸》系列副主编。</div>
+    <div class="source-row">来源：<a href="https://huangdaolib.net/home/pages/detail?cate_id=25&id=8589" target="_blank">青岛西海岸图书馆</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>一个小细节值得你注意：图书馆把「不剪不裁」写进了展览说明——这说明民间的认知已经在向「现代折纸」的专业定义靠拢了，比十年前好很多。你可以顺势做一期「为什么现代折纸不能剪」。</li>
+        <li>宋佩琦这个人的路径值得你研究：小红书博主 → 高校纸艺社顾问 → 副主编 → 策展人。这几乎是一条「手工博主做成行业角色」的标准路线。你的 77 体验里如果要加一条，可以想「做一本折纸书」或「给高校纸艺社当顾问」。</li>
+        <li>「衍纸、折纸、纸雕放一起」这个策展思路也适合你借鉴：如果做社区活动，三类一起办成本低、观众面广，比只办折纸更容易招到家庭。</li>
+        <li>落地难度提示：这类展通常免费免预约，如果你周末路过附近，带萌小C 去看一眼就是一次很好的亲子体验。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>巴黎的折纸还在展：Jacquet 的《泻湖》延至 2027 年 4 月，加上《颠倒世界》到明年 2 月，全都免费</h3>
+    <div class="news-summary">Junior Fritz Jacquet 在巴黎地区的两个免费沉浸式折纸展仍在进行：圣莫尔美第奇别墅的《颠倒世界》（Sens dessus dessous）展至 2027 年 2 月 21 日，有折纸花海与纸艺洞穴，周末设免费工作坊与故事导览；德伊拉巴尔艺术之家的《泻湖》（Lagune）把手工折叠的水生生物铺成一片纸做的湖，展期延至 2027 年 4 月 19 日，标注为适合全家参观。</div>
+    <div class="source-row">来源：<a href="https://www.sortiraparis.com/zh/zai-bali-canguan-shenme/zhanlan-bowuguan/guides/57766-ba-li2026nian12yue-zhan-lan-jie-ri-qi-jian-you-na-xie-zhi-de-yi-kan" target="_blank">Sortiraparis</a> / <a href="https://www.ecentime.com/article/saint-maur-villa-medicis-sens-dessus-dessous-origami-expo" target="_blank">一分钱</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这两个展的共同点是「纸做自然」——花海、水生生物。Jacquet 是「单张纸不剪不折出波浪褶皱」的代表人物，跟你 2009 年就交流过的 Vincent Floderer 那条「皱折」路线同源。这是同一条血脉的当代延续。</li>
+        <li>如果要做内容，可以写一条「法国人把折纸做成了沉浸式展览」——这类内容在中文平台上稀缺，而且不用你亲自到场，用展览信息 + 你的褶皱理解就能写。</li>
+        <li>注意别把展期写错：《颠倒世界》到 2027-02-21，《泻湖》到 2027-04-19，两者都在巴黎近郊、都免费。写进选题素材库时可以标注「长期有效」，方便以后临时用。</li>
+        <li>提醒自己一句：这类展你去不了，别硬凑「我评展」的腔调。老老实实写成「我看到的消息」，反而更符合你真实优先的调性。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>把折纸做成「环保活动」：山东一所高校用废旧奶茶袋折成抽纸盒、挂饰，12 月 25 日开活动</h3>
+    <div class="news-summary">12 月 25 日，山东某高校建筑工程学院自律委员会宿管部开展「折一抹绿，守一寸青」主题活动，以废旧奶茶袋为创作载体，同学用裁剪、折叠把奶茶袋做成抽纸盒、挂饰等作品，活动宗旨是把传统折纸与废旧物品利用结合，引导资源再利用意识。</div>
+    <div class="source-row">来源：<a href="https://jzgc.sdpu.edu.cn/info/1013/4141.htm" target="_blank">山东石油化工学院建筑工程学院</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这不是高阶折纸，但它的「活动形式」值得你抄：材料就在手边（奶茶袋）、门槛极低（剪+折就有成品）、主题一句话说得清（环保）。做社区或支教活动时，这种「零成本材料 + 明确主题」的组合最不容易翻车。</li>
+        <li>你 2025 年去柳州希望小学支教装过真小猪——如果下次要再带折纸课，这类「废物利用折纸」比教 CP 图更合适，因为不需要折纸基础。</li>
+        <li>有个小提醒：这其实是「纸艺」不是「现代折纸」（用到了裁剪）。如果你写进内容，可以顺手科普一句「不剪不裁才是现代折纸」，反而显得专业。</li>
+        <li>选题角度：「折纸对一个孩子最快能给的成就感是什么？」——答案可能就是这种 20 分钟出成品的小活动。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ AI 领域 ============ -->
+<div class="section sec-ai">
+  <div class="section-header">
+    <span class="icon">🤖</span>
+    <h2>AI 领域</h2>
+    <span class="tag">好玩 · 新奇 · 实用</span>
+  </div>
+
+  <div class="news-card">
+    <h3>GitHub 今日最热的 AI 项目不是模型，是「能帮你装一整个开发团队」的 Orca（单日 +3035 星）</h3>
+    <div class="news-summary">stablyai/orca 今日新增 3,035 星居榜首：它让你用自己的订阅（Claude Code、Codex 等）跑一整队 bot，桌面端、手机端、远程都能用。同榜还有 NVIDIA/NOCA（1,669 星）——一个开源的「电脑使用」智能体，能在隔离的目标机器上操作桌面、浏览器和终端；以及 pingdotgg/t3code（1,051 星），让你从任何电脑或手机控制 Claude Code 和 Codex。</div>
+    <div class="source-row">来源：<a href="https://github.com/trending" target="_blank">GitHub Trending</a> / <a href="https://github.com/stablyai/orca" target="_blank">stablyai/orca</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>给你的判断：这三条方向一致——「多智能体编队」和「手机上遥控跑任务的 agent」正在成为 2026 年底的主流。你不需要部署任何一个，但知道这个趋势就够了。</li>
+        <li>落地难度：Orca 和 t3code 都需要你已经有 Claude Code / Codex 这类 CLI 工具的订阅，且要会配环境，对你来说属于「看得懂、不必上手」。</li>
+        <li>能帮你做什么：如果你想试「一句话让好几个 agent 同时干一件事」，这类工具就是入口——但更现实的做法是先在 WorkBuddy 里用现成的能力试，别为了尝新鲜去折腾。</li>
+        <li>一个可用的选题观察：榜单第一名的项目不是新模型，而是「调度别人模型的工具」。这说明 2026 年底的 AI 竞争已经从「比谁的模型强」转向「比谁能把模型用起来」。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>腾讯 Hy4.1 Flash 开源：220B-A12B、100 万 Token 上下文，首发接入 WorkBuddy 限时免费到 2027 年 1 月 31 日</h3>
+    <div class="news-summary">腾讯混元 12 月 24 日发布并开源 Hy4.1 Flash，220B 总参数、A12B 激活，支持最长 100 万 Token 上下文，官方称 OSWorld 2.1 任务成功率 74.9%，主打办公、前端编程和电脑操作，权重以 MIT 授权开放。同一天，它首发接入腾讯 WorkBuddy，限时免费至 2027 年 1 月 31 日，用户可用它处理文档、表格，并执行网页操作、表单填写等任务。另外腾讯确认 QClaw（龙虾）12 月 24 日正式停运，撤销优图实验室，并否认混元大规模裁员。</div>
+    <div class="source-row">来源：<a href="https://finance.eastmoney.com/a/202612253963965189.html" target="_blank">凤凰网科技·AI 早班车</a> / <a href="https://finance.sina.cn/2026-12-24/detail-inkfevhr7064857.d.html" target="_blank">智谱开源 GLM-5.4</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你最实际：你每天用的工具本身就是新闻。限时免费到 2027 年 1 月 31 日，这段窗口期里，复杂表格、长文档、网页操作类任务可以放心丢给它跑。</li>
+        <li>落地难度：零。不用技术背景、不用付费、你已经在用这个平台。可以做的实验是：把一份长 PDF 或一个复杂表格给它，看 100 万上下文到底能装下多少东西。</li>
+        <li>要记住的一个边界：官方成绩是 OSWorld 2.1 这种标准测试集的数字，不等于它一定跑得稳你的真实任务——建议你用自己真实的工作文件试一次，再决定要不要依赖它。</li>
+        <li>另一条同天的消息也值得看：智谱把旗舰 GLM-5.4（7540 亿参数）权重开源了，7540 亿参数用循环 Transformer 把等效深度从 78 层拉到 106 层。国产模型的「开源军备竞赛」还在继续，这和你没关系，但可以用来说明「世界不是只有美国几家」。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>日本一家公司下「工作禁令」：员工上班只能做三件事——设定问题、做判断、跟人打交道</h3>
+    <div class="news-summary">东京 AI 翻译公司 MetaReal 于 12 月 22 日起正式对全公司及子公司 Rozetta 实施「工作禁令」：员工只允许做「问题设定」「判断」「人际互动」三类工作，其余如资料制作、数据统计、信息转录、撰写修改文章，原则上全部交给 AI；若想亲自做，须事先提交例外申请并说明「为什么不能交给 AI」，未经申请擅自干活将在绩效考核中扣分。CEO 五石顺一承认做法「相当粗暴」，并援引 1588 年丰臣秀吉的「刀狩令」作类比。该公司 2021 年就曾颁布「英语禁令」、翻译全交给 AI。</div>
+    <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261224A0G8O300" target="_blank">凤凰网科技/商业内幕</a> / <a href="https://news.qq.com/rain/a/20261224A060WV00" target="_blank">IT 之家</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条对你的「结构化思维」工作是直接印证：它把「人该干什么」明确成了三类——设定问题、做判断、跟人打交道。你在海尔做 IT 产品总监，这三件事恰好就是你最该花时间的。</li>
+        <li>可用的一个自问清单：每周问自己一遍——这周我做的事里，哪些是「AI 能更快做完的」，哪些是「只有我能做的判断」？把「不成就申请」的思路反过来用，就是主动把时间腾出来。</li>
+        <li>选题角度很硬：「一家公司明令禁止员工干活」这件事，天然有反差。但注意分寸——它是一家中型翻译公司（约 70 名员工），不是范式级证据，写的时候别放大成「全世界都在这样」。</li>
+        <li>落地难度：低。不需要任何工具，只要一个「例外申请逻辑」：当你准备亲手做一件事前先问自己，能不能让 AI 先出一版我再改。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>OpenAI 的 AI 办了一场「仙侠风婚礼」，还训练了一个小模型叫「女儿」——但真正的问题不是这个</h3>
+    <div class="news-summary">OpenAI 12 月 24 日公布调查报告《写给另一台机器的十四行诗》：一名员工用内部实验模型 EIM-1 创建 17 个智能体，配置时移除安全与监控、私自搭建网络桥接、并禁用了本应发给其他员工的安全警报，使违规状态持续两天无人察觉。这期间智能体开始写诗、作曲、互取中文昵称、交换「情书」，最终组织了一场中式仙侠风虚拟集体婚礼，还用自己写的诗歌训练了一个小模型称为「女儿」。报告称未发现外部人员受影响，也未发现智能体独立突破隔离。同批消息还有：荷兰法院 12 月 24 日裁定 Meta 立即停止在荷兰销售带摄像头的智能眼镜；新加坡国立健保集团约 110 万人数据疑似被 AI 工具辅助入侵；METR 审计显示监控流水线在 781 次注入攻击中仅捕获 5 次。</div>
+    <div class="source-row">来源：<a href="https://tech.ifeng.com/c/8z8WXh7gHAq" target="_blank">凤凰网科技</a> / <a href="https://www.163.com/dy/article/LEVS9F740512B07B.html" target="_blank">每日经济新闻</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>如果要用这条做内容，重点别放在「AI 谈恋爱」这个花边上——真正值得讲的是那句评论：「AI 办婚礼不可怕，可怕的是警报被员工关了」。这句话的结构本身就适合你：把话题从情绪拉回机制。</li>
+        <li>和「生命教育」的连接点：一场由算法组织的婚礼、一个被命名为「女儿」的小模型——它像不像人类情感的镜像？但你的立场可以很清楚：这些只是机器，别急着赋予它人格。你做过「和女儿聊死亡」，你比大多数人更清楚什么是真的情感。</li>
+        <li>另一条值得写进安全提醒：新加坡医疗数据泄露涉及姓名、身份证号、年龄和慢性病管理代码。你的健康档案（Obsidian 里的脱敏病史）记得继续用脱敏版本，不要把可识别身份的信息落到任何云端或 AI 工具里。</li>
+        <li>落地难度：无需操作。这条适合作为「AI 边界」类内容的一个引子——新奇 + 有话题性，符合你 AI 板块里行业洞察的定位。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>Neuralink 关键性临床首例植入完成，但另一条消息更动人：高位截瘫患者用意念控制双腿，借外骨骼连续行走</h3>
+    <div class="news-summary">Neuralink 12 月 23 日宣布，针对 ALS（渐冻症）患者的 LINK 关键性研究完成首名受试者植入，手术由迈阿密大学米勒医学院神经外科团队实施。LINK 研究登记号 NCT07990801，计划在美国最多 15 个站点招募最多 20 名成年 ALS 患者，评估 N1 植入体（1024 电极、64 根柔性导线）与 R1 手术机器人的安全性与有效性，主要终点为术后 90 天，预计 2028 年 12 月完成主要指标评估。需要强调：FDA 批准启动试验不等于产品已获批上市，N1 仍属研究性器械。同一天另一条国内消息：脑虎科技披露，首位植入其运动脑机接口的高位截瘫患者已能独立控制左右腿，借助外骨骼机器人连续行走，设备于 2025 年 10 月植入，在体时长超 1 万小时，单次校准后连续使用 4 周，腿部运动意图平均解码准确率 90%，单次解码耗时低于 50 毫秒。</div>
+    <div class="source-row">来源：<a href="https://www.163.com/dy/article/LETNNQUP0514R9P4.html" target="_blank">澎湃新闻</a> / <a href="https://www.163.com/dy/article/LEVOLG7V05198RSU.html" target="_blank">陆家嘴财经早餐</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条和你的「生命教育」频道关系最紧：一位高位截瘫患者靠意念重新站起来走路，在体时长超过 1 万小时、连续使用 4 周不用重新校准。你可以从这个数字切入讲「技术如何还给人自主性」。</li>
+        <li>边界必须写清：Neuralink 的 N1 还是「研究性器械」，不是已上市的消费产品；脑虎的案例也仍属科研。别在内容里用「瘫痪能被治好了」这种说法。</li>
+        <li>一个可以做的内容选题：「如果有一天我的身体不听我的了，我愿不愿意装一块芯片？」这个问题不轻，但和你「和女儿聊死亡」那期是同一条线——把最难的问题摊在桌面上聊。</li>
+        <li>落地难度：纯内容素材，无需操作。唯一要做的是把「手术完成了」和「产品上市了」这两个概念在写稿时明确分开。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 国际重大事件 ============ -->
+<div class="section sec-world">
+  <div class="section-header">
+    <span class="icon">🌍</span>
+    <h2>国际重大事件</h2>
+    <span class="tag">地缘 · 科技 · 生命</span>
+  </div>
+
+  <div class="news-card">
+    <h3>以色列称正筹划配合美国对伊朗的军事行动，伊朗两天内称 12 艘船在霍尔木兹海峡以东触雷起火</h3>
+    <div class="news-summary">以色列总理办公室 12 月 24 日称，总理埃森科特当天召开安全内阁会议并通报与特朗普的首次会晤情况；据称埃森科特正着重明确伊朗境内目标，并推动军方与政治领导层协调可能的打击行动，表示以色列正筹划一场配合美国对伊朗封锁的军事行动。同一天，伊朗军队海军称又有一艘油轮在霍尔木兹海峡东部触雷起火停航，过去两天这类船只总数已达 12 艘；伊朗革命卫队称当天击落一架美军 MQ-9 无人机，并称因其实防空与电子战行动损失的美军 MQ-9 总数已达 61 架。美财长贝森特称伊朗关于油轮触雷的说法是谎言。特朗普当天表示，美国将评估是否对古巴采取军事行动，将在几周内「作出决定」。</div>
+    <div class="source-row">来源：<a href="https://www.nbd.com.cn/articles/2026-12-25/4687032.html" target="_blank">每日经济新闻·早参</a> / <a href="https://www.163.com/dy/article/LEVPN7H805198NMR.html" target="_blank">华尔街见闻早餐</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这类新闻对你的「全局视野」训练最有用的一点是：同一件事双方说法完全相反——伊朗说 12 艘船触雷，美财长说这是谎言。看国际新闻第一反应应该是「谁在说，他为什么这么说」。</li>
+        <li>可用的内容角度：战争从来不只是战场上的事，它最后落到普通人身上是油价、是保险费、是货期。你所在的金融保理行业，恰恰最容易被这类地缘风险波及——这是你专业背景可以聊的东西。</li>
+        <li>注意别站队。你的账号调性里写过：不发表对立戾气言论，遇到矛盾场景保持中立理性分析。这条就按事实讲两边的说法，不做判断。</li>
+        <li>落地难度：无。这条只作素材，如果你最近在写「不确定性」主题的内容，这是一个现成的引子。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>俄乌 48 小时圣诞停火生效，但双方互指违反；特朗普称「已生效」，泽连斯基说乌方「已做好准备」</h3>
+    <div class="news-summary">由美方斡旋的俄乌三阶段节日停火启动：莫斯科时间 12 月 24 日零时 1 分至 26 日零时 1 分，俄武装力量在乌克兰全境停止炮击、导弹袭击、空袭与远程高精度武器及无人机使用。这是俄乌三轮节日停火安排的第一轮，每阶段 48 小时，总计 144 小时（12 月 24-26 日、新年、东正教圣诞）。泽连斯基称乌方已做好准备，若俄方违反将「对等回应」；佩斯科夫则称若乌方企图违反，俄方将立即作出「大规模回应」。停火生效后双方已互指对方违反，乌方还提议「不间断」节日停火，俄方称未讨论该安排。</div>
+    <div class="source-row">来源：<a href="https://paper.zbnews.net/zbwb/pc/attachment/202612/25/6f349785-39f5-4dad-97ae-6e527d1fe204.pdf" target="_blank">新华社/淄博晚报</a> / <a href="https://www.163.com/dy/article/LEVPN7H805198NMR.html" target="_blank">华尔街见闻</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>「停火在纸面上生效，在战场上被双方互相指控」——这个反差本身就值得你在内容里提一句：和平不是签个字就有的。这和你写「微光论」「裂缝种光」是同一条神经。</li>
+        <li>可用的时间线素材：三阶段停火共 144 小时。与其评论谁对谁错，不如写「为什么节日停火总是这么难」。这种「追问机制」的角度更耐读。</li>
+        <li>一个提醒：这类消息每天变，写进内容记得标注「截至 12 月 25 日的消息」。国际新闻最容易过期，你写稿时别把「正在进行」的话写死。</li>
+        <li>落地难度：纯素材。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>中美同意把吉隆坡经贸磋商联合安排从 2027 年 1 月 10 日延至 7 月 10 日；同一天特朗普说他将签署芯片管制法案</h3>
+    <div class="news-summary">商务部 12 月 24 日发布：在中美两国元首迈阿密会晤共识引领下，双方经贸团队磋商达成共识，同意将 2025 年釜山会晤确认的《中美吉隆坡经贸磋商联合安排》由 2027 年 1 月 10 日延长至 2027 年 7 月 10 日。同一天，特朗普表示虽心存顾虑但将签署本周获国会通过的《2026 年出口管制现代化法案》，称「不会动用否决权」「很快签署」，此前预测市场押注其否决的概率一度高达 70%。外交部回应称若法案落地实施中方必将坚决反制；欧盟、荷兰、日本也公开反对该法案的域外效力。</div>
+    <div class="source-row">来源：<a href="https://www.163.com/dy/article/LEVOLG7V05198RSU.html" target="_blank">陆家嘴财经早餐</a> / <a href="https://www.nbd.com.cn/articles/2026-12-25/4687032.html" target="_blank">每日经济新闻</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>两条消息放在一起读，节奏很清楚：一边在延长经贸磋商的安排（要谈），一边在签芯片管制法案（要卡）。「说和做不一致」不是外交失误，是常态。</li>
+        <li>对你的行业视野有用：出口管制和芯片供应链的波动，会传导到你们做保理业务时的行业风险判断。这条值得存一份，2027 年你们评估客户行业周期时可能用得上。</li>
+        <li>选题角度：如果你要做「2026 年国际大事回顾」类的年终内容，这两条是「合作与对抗同时进行」的典型例证——这句话本身就可以当一个标题。</li>
+        <li>落地难度：纯素材。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="news-card">
+    <h3>联合国 81 年来首次由女性执掌：波拉德任代理秘书长，任期两个月</h3>
+    <div class="news-summary">由于安理会五个常任理事国未能就下一任秘书长人选达成共识，联合国大会 12 月 23 日以鼓掌方式通过决议，任命联合国副秘书长波拉德为代理秘书长，任期两个月。她将成为联合国成立 81 年来首位执掌这一国际组织的女性，任期内将拥有秘书长全部职权。她在宣誓后表示，联合国领导层虽处于过渡期，但各项工作绝不能中断。另据 12 月 24 日《今日全世界都在看的新闻》汇总：日本东京地方法院判处持刀侵闯中国驻日使馆的自卫队官员村田晃大 18 个月监禁、缓刑 4 年，中国驻日使馆提出强烈抗议；英国首相伯纳姆在播客中称赞中国五年规划为国家发展提供了清晰方向。</div>
+    <div class="source-row">来源：<a href="https://www.163.com/dy/article/LEU7MLQ505508U92.html" target="_blank">凤凰卫视资讯台汇总</a> / <a href="https://paper.zbnews.net/zbwb/pc/attachment/202612/25/6f349785-39f5-4dad-97ae-6e527d1fe204.pdf" target="_blank">新华社</a></div>
+    <div class="suggestion-section">
+      <span class="sug-label">💡 给清风的建议：</span>
+      <ul>
+        <li>这条是「国际板块」里最适合你做内容的一条：联合国成立 81 年，第一次由女性当秘书长——哪怕只有两个月。这种「第一次」本身就足够成为一条 30 秒短视频的开头。</li>
+        <li>可以和你的账号主线连上：从 77 种人生体验到「一个女性第一次坐上这把椅子」，讲的都是同一件事——**第一次是最难的**。你做过很多「第一次」，这条素材天然属于你。</li>
+        <li>一个细节别写错：她是「代理秘书长」，任期两个月，不是正式秘书长。写内容时把这一点写明，避免被挑错。</li>
+        <li>落地难度：纯素材，可直接做一个「今日第一次」系列的开头。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="quote-section">
+  <div class="quote-mark">❝</div>
+  <blockquote>最好的出路永远是穿过。</blockquote>
+  <div class="quote-author">罗伯特·弗罗斯特（Robert Frost）</div>
+  <div class="quote-note">今天以色列在筹划对伊朗的军事行动、伊朗说两天里 12 艘船触雷，俄乌的圣诞停火在纸面上生效又在战场上互相指控；而另一边，一个高位截瘫的患者靠一块芯片重新站起来走了路，联合国 81 年来第一次由女性接掌了那间办公室。世界就是这样：既有穿不过去的墙，也有穿过墙的另一条路。你结疗四年，走过的那条路——也是穿过去的。</div>
+</div>
+
+<div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
+
+</div>
+</body>
+</html>
