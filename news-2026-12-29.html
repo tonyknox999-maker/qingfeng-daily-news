@@ -18,10 +18,9 @@
   --origami-bg: #edf5fb;
   --ai: #9b59b6;
   --ai-bg: #f5eef8;
-  --world: #27ae60;
-  --world-bg: #eef7f1;
+  --weibo: #f0932b;
+  --weibo-bg: #fef4e8;
   --quote: #d4a017;
-  --quote-bg: #fdf9ee;
   --shadow: 0 2px 12px rgba(0,0,0,0.06);
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -31,15 +30,65 @@ body {
   color: var(--text-primary);
   line-height: 1.7;
 }
-.container { max-width: 800px; margin: 0 auto; padding: 20px 16px 40px; }
-.page-header { text-align: center; padding: 32px 0 24px; }
-.page-header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
-.page-header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
-.page-header .date-badge {
-  display: inline-block; margin-top: 12px; padding: 4px 16px;
-  background: var(--text-primary); color: #fff; border-radius: 20px; font-size: 13px;
+
+/* ---------- 金句 Hero（首屏第一权重） ---------- */
+.hero-quote {
+  position: relative;
+  background: linear-gradient(135deg, #1c1b22 0%, #2a2436 55%, #3a2c1f 100%);
+  color: #f4efe4;
+  padding: 46px 24px 40px;
+  overflow: hidden;
 }
-.section { margin-top: 28px; }
+.hero-quote::before {
+  content: "";
+  position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, #d4a017, #f0c95a, #d4a017);
+}
+.hero-quote::after {
+  content: "❝";
+  position: absolute; right: 24px; top: 14px;
+  font-size: 120px; line-height: 1; color: rgba(212,160,23,0.16);
+  pointer-events: none;
+}
+.hero-inner { max-width: 800px; margin: 0 auto; position: relative; z-index: 1; }
+.hero-kicker {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12px; letter-spacing: 2px; font-weight: 600;
+  color: #f0c95a; text-transform: uppercase; margin-bottom: 14px;
+}
+.hero-kicker i { display: inline-block; width: 18px; height: 1px; background: #f0c95a; }
+.hero-quote-text {
+  font-size: clamp(22px, 3.1vw, 29px); font-weight: 700;
+  line-height: 1.5; letter-spacing: 0.5px; color: #fff;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+.hero-quote-author {
+  margin-top: 14px; font-size: 14px; color: #f0c95a; font-weight: 600;
+  letter-spacing: 1px;
+}
+.hero-quote-note {
+  margin-top: 16px; padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.14);
+  font-size: 13.5px; line-height: 1.85; color: #cfc8ba;
+  text-align: justify;
+}
+
+/* ---------- 容器 / 页头 ---------- */
+.container { max-width: 800px; margin: 0 auto; padding: 0 16px 40px; }
+.page-sub {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 18px 0 4px;
+}
+.page-sub .date-badge {
+  display: inline-block; padding: 4px 14px;
+  background: var(--text-primary); color: #fff; border-radius: 20px;
+  font-size: 12.5px; font-weight: 600; letter-spacing: 0.5px;
+}
+.page-sub .subtitle { color: var(--text-secondary); font-size: 13.5px; }
+.page-sub .brand { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--text-tertiary); letter-spacing: 1px; }
+
+/* ---------- 板块 ---------- */
+.section { margin-top: 26px; }
 .section-header {
   display: flex; align-items: center; gap: 10px; padding: 14px 18px;
   border-radius: 12px; margin-bottom: 16px;
@@ -50,7 +99,9 @@ body {
 .sec-cancer .section-header { background: var(--cancer-bg); border-left: 4px solid var(--cancer); }
 .sec-origami .section-header { background: var(--origami-bg); border-left: 4px solid var(--origami); }
 .sec-ai .section-header { background: var(--ai-bg); border-left: 4px solid var(--ai); }
-.sec-world .section-header { background: var(--world-bg); border-left: 4px solid var(--world); }
+.sec-weibo .section-header { background: var(--weibo-bg); border-left: 4px solid var(--weibo); }
+
+/* ---------- 新闻卡片 ---------- */
 .news-card {
   background: var(--card-bg); border-radius: 12px; padding: 20px;
   box-shadow: var(--shadow); margin-bottom: 16px;
@@ -59,7 +110,22 @@ body {
 .sec-cancer .news-card { border-top-color: var(--cancer); }
 .sec-origami .news-card { border-top-color: var(--origami); }
 .sec-ai .news-card { border-top-color: var(--ai); }
-.sec-world .news-card { border-top-color: var(--world); }
+.sec-weibo .news-card { border-top-color: var(--weibo); }
+.news-card.has-media {
+  display: flex; gap: 18px; align-items: flex-start;
+}
+.card-media {
+  flex: 0 0 232px; width: 232px; margin: 0;
+  border-radius: 10px; overflow: hidden; background: #f0eeea;
+}
+.card-media img {
+  display: block; width: 100%; height: 168px; object-fit: cover;
+}
+.card-media figcaption {
+  font-size: 11.5px; color: var(--text-tertiary); padding: 6px 8px;
+  line-height: 1.5; background: #faf8f4; border-top: 1px solid #eee9e1;
+}
+.card-body { flex: 1 1 auto; min-width: 0; }
 .news-card h3 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
 .news-summary { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 12px; }
 .source-row { font-size: 12.5px; color: var(--text-tertiary); margin-bottom: 12px; }
@@ -74,29 +140,43 @@ body {
 .suggestion-section li strong { display: inline; color: #7a5f12; font-weight: 600; }
 .suggestion-section ul { margin: 8px 0 0 18px; }
 .suggestion-section li { font-size: 13.5px; color: #5a4d33; margin-bottom: 6px; text-align: justify; }
-.quote-section {
-  background: var(--quote-bg); border-radius: 12px; padding: 28px 24px;
-  margin-top: 32px; text-align: center; border: 1px solid #eee3c0;
-}
-.quote-section .quote-mark { font-size: 36px; color: var(--quote); line-height: 1; }
-.quote-section blockquote { font-size: 17px; font-weight: 600; margin: 10px 0; color: #6b5313; }
-.quote-section .quote-author { font-size: 13px; color: var(--text-tertiary); margin-top: 6px; }
-.quote-section .quote-note { font-size: 13.5px; color: var(--text-secondary); margin-top: 14px; text-align: justify; }
+
 .page-footer { text-align: center; padding: 28px 0 10px; color: var(--text-tertiary); font-size: 12.5px; }
-@media (max-width: 600px) {
-  .page-header h1 { font-size: 21px; }
-  .news-card h3 { font-size: 15.5px; }
+
+@media (max-width: 700px) {
+  .hero-quote { padding: 34px 18px 30px; }
+  .news-card.has-media { flex-direction: column; gap: 14px; }
+  .card-media { flex: none; width: 100%; }
+  .card-media img { height: 190px; }
+  .section-header .tag { display: none; }
   .section-header h2 { font-size: 17px; }
+  .news-card h3 { font-size: 15.5px; }
+  .page-sub .brand { display: none; }
+}
+@media (max-width: 420px) {
+  .news-card { padding: 16px; }
+  .news-card h3 { font-size: 15px; }
 }
 </style>
 </head>
 <body>
+
+<!-- ============ 每日金句 · 首屏第一权重 ============ -->
+<section class="hero-quote">
+  <div class="hero-inner">
+    <div class="hero-kicker"><i></i>每日金句 · DAILY QUOTE</div>
+    <div class="hero-quote-text">世界是无意义的，但它值得被经历。</div>
+    <div class="hero-quote-author">— 加缪</div>
+    <div class="hero-quote-note">今天三条线（山姆断货的消费降级、多地发钱催婚、丹凤中学的边界失守）说的是同一件事：时代的方向盘不太会因为我们的期待变轻。但加缪这句话的后半句才是重点——「值得被经历」。清风昨天在讲「活着就是来体验」，今天这四块信息里，有两条耳朵的、两条折纸的、一条大脑的、一条关于习惯的——都是「经历」的具体素材。</div>
+  </div>
+</section>
+
 <div class="container">
 
-<div class="page-header">
-  <h1>清风 77 · 每日资讯</h1>
-  <div class="subtitle">癌症 · 折纸 · AI · 国际 | 为你定制的信息早餐</div>
-  <div class="date-badge">2026-12-29 星期二</div>
+<div class="page-sub">
+  <span class="date-badge">2026-12-29 星期二</span>
+  <span class="subtitle">癌症 · 折纸 · AI · 微博热点 | 为你定制的信息早餐</span>
+  <span class="brand">清风 77 · 每日资讯</span>
 </div>
 
 <!-- ============ 癌症板块 ============ -->
@@ -108,58 +188,67 @@ body {
   </div>
 
   <div class="news-card">
-    <h3>鼻咽癌放疗后重度耳聋能否做人工耳蜗？浙大一院 5 例：不是禁忌</h3>
-    <div class="news-summary">《中国听力语言康复科学杂志》2026 年第 24 卷第 6 期（12 月 15 日出版）发表浙大一院耳鼻咽喉科胡迪菲、张志利等团队的回顾性研究：对 5 例鼻咽癌放疗后重度至极重度感音神经性聋患者行人工耳蜗植入。术前先排除肿瘤复发，结合听力检查、薄层颞骨 CT 与内听道 MRI 评估解剖与神经状态；术中见圆窗龛被肉芽包裹闭锁，2 例鼓阶深部有肉芽机化阻塞，经有限磨除 1—2 mm 清除病变后筋膜严密填塞封闭，5 例均实现全电极植入。术后言语识别率提升到 35%—75%，无迷路炎及严重并发症。结论是鼻咽癌放疗后重度聋并非人工耳蜗禁忌。</div>
-    <div class="source-row">来源：<a href="https://med.wanfangdata.com.cn/Paper/Detail/PeriodicalPaper_zgtlyykfkxzz202606005" target="_blank">万方医学网</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>清风放疗后做过咽鼓管置管，这条和你直接相关：放疗导致的听力下降和咽鼓管问题是两件事，前者是内耳感音神经性的，后者是中耳引流不畅。如果哪天听力明显掉下来，别默认就是咽鼓管的问题，也别默认「放疗过的耳朵做不了手术」——这篇 5 例就是反例。</li>
-        <li>可以具体做两件事：①把「纯音测听 + 声导抗」列入年度复查（各医院耳鼻喉科都能做，几十块钱）；②如果日常已经出现电视声音越开越大、听不清人说话，就去挂一次耳鼻喉，让医生看 CT/MRI 判断是传导性还是感音神经性。5 例样本很小，但这只是「有路可走」的证据，不是「必须做」的建议。</li>
-        <li>写内容的角度：这是一条「放疗后遗症不等于无解」的好素材，但不建议写成科普论据——样本量 5 例太薄，不适合当结论推。可以作为一个「我在复查清单里加了听力测听」的小行动点，更真实。</li>
-      </ul>
+    <div class="card-body">
+      <h3>鼻咽癌放疗后重度耳聋能否做人工耳蜗？浙大一院 5 例：不是禁忌</h3>
+      <div class="news-summary">《中国听力语言康复科学杂志》2026 年第 24 卷第 6 期（12 月 15 日出版）发表浙大一院耳鼻咽喉科胡迪菲、张志利等团队的回顾性研究：对 5 例鼻咽癌放疗后重度至极重度感音神经性聋患者行人工耳蜗植入。术前先排除肿瘤复发，结合听力检查、薄层颞骨 CT 与内听道 MRI 评估解剖与神经状态；术中见圆窗龛被肉芽包裹闭锁，2 例鼓阶深部有肉芽机化阻塞，经有限磨除 1—2 mm 清除病变后筋膜严密填塞封闭，5 例均实现全电极植入。术后言语识别率提升到 35%—75%，无迷路炎及严重并发症。结论是鼻咽癌放疗后重度聋并非人工耳蜗禁忌。</div>
+      <div class="source-row">来源：<a href="https://med.wanfangdata.com.cn/Paper/Detail/PeriodicalPaper_zgtlyykfkxzz202606005" target="_blank">万方医学网</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>清风放疗后做过咽鼓管置管，这条和你直接相关：放疗导致的听力下降和咽鼓管问题是两件事，前者是内耳感音神经性的，后者是中耳引流不畅。如果哪天听力明显掉下来，别默认就是咽鼓管的问题，也别默认「放疗过的耳朵做不了手术」——这篇 5 例就是反例。</li>
+          <li>可以具体做两件事：①把「纯音测听 + 声导抗」列入年度复查（各医院耳鼻喉科都能做，几十块钱）；②如果日常已经出现电视声音越开越大、听不清人说话，就去挂一次耳鼻喉，让医生看 CT/MRI 判断是传导性还是感音神经性。5 例样本很小，但这只是「有路可走」的证据，不是「必须做」的建议。</li>
+          <li>写内容的角度：这是一条「放疗后遗症不等于无解」的好素材，但不建议写成科普论据——样本量 5 例太薄，不适合当结论推。可以作为一个「我在复查清单里加了听力测听」的小行动点，更真实。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>头颈放疗后唾液腺「抢救」有新证据：刺激 + 保存联合，避开腺体是硬指标</h3>
-    <div class="news-summary">鼻咽癌放疗把唾液腺当剂量约束、而不是「顺带损伤」，正在从可选项变成硬指标。2026 年发表的多项研究（含 2025 年 6 月 SHEF-SAVE-SG 研究 3 年随访、疼痛与唾液功能联合评估）给出方向：放疗前口腔准备、放疗中尽量避免腮腺与颌下腺高剂量区、放疗后对残留腺体做机械和药理刺激，机械去神经化导致的晚期唾液功能下降是唯一可能改善的部分；而放疗中追加口腔冷疗、蜂蜜涂抹、谷氨酰胺局部含漱等辅助措施，仅在特定情形有意义。</div>
-    <div class="source-row">来源：<a href="https://med.wanfangdata.com.cn/Paper/Detail/PeriodicalPaper_zgtlyykfkxzz202606005" target="_blank">万方医学网 · 头颈肿瘤放疗患者放疗前牙科检查 黏膜反应与功能</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>清风的三大唾液腺已经不可逆损伤，这条说的方向和你当年的处境相反——你是「剂量约束没做足」的那一侧。所以不用去对号入座懊恼，这更像是在看「同行们在做什么」：把唾液腺当剂量约束这件事，近两年才成为共识。</li>
-        <li>唯一能落到你身上的动作还是那几个已经在小红书提过的：随时带水、无糖口香糖或木糖醇含片刺激残存腺体、张口训练别停。研究说的是「残留腺体总比没有强」，所以哪怕只剩一点，刺激也还有意义。</li>
-        <li>这条别写成「早该这么做」的检讨，那对读者没有帮助。有意思的写法是：如果 2021 年我确诊时看到一个研究说「唾液腺是可以被保护的」，我会怎样？——把「当时不知道」写成一个真实状态，比站在今天的时间线上去教育别人更打动人。</li>
-      </ul>
+    <div class="card-body">
+      <h3>头颈放疗后唾液腺「抢救」有新证据：刺激 + 保存联合，避开腺体是硬指标</h3>
+      <div class="news-summary">鼻咽癌放疗把唾液腺当剂量约束、而不是「顺带损伤」，正在从可选项变成硬指标。2026 年发表的多项研究（含 2025 年 6 月 SHEF-SAVE-SG 研究 3 年随访、疼痛与唾液功能联合评估）给出方向：放疗前口腔准备、放疗中尽量避免腮腺与颌下腺高剂量区、放疗后对残留腺体做机械和药理刺激，机械去神经化导致的晚期唾液功能下降是唯一可能改善的部分；而放疗中追加口腔冷疗、蜂蜜涂抹、谷氨酰胺局部含漱等辅助措施，仅在特定情形有意义。</div>
+      <div class="source-row">来源：<a href="https://med.wanfangdata.com.cn/Paper/Detail/PeriodicalPaper_zgtlyykfkxzz202606005" target="_blank">万方医学网 · 头颈肿瘤放疗患者放疗前牙科检查 黏膜反应与功能</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>清风的三大唾液腺已经不可逆损伤，这条说的方向和你当年的处境相反——你是「剂量约束没做足」的那一侧。所以不用去对号入座懊恼，这更像是在看「同行们在做什么」：把唾液腺当剂量约束这件事，近两年才成为共识。</li>
+          <li>唯一能落到你身上的动作还是那几个已经在小红书提过的：随时带水、无糖口香糖或木糖醇含片刺激残存腺体、张口训练别停。研究说的是「残留腺体总比没有强」，所以哪怕只剩一点，刺激也还有意义。</li>
+          <li>这条别写成「早该这么做」的检讨，那对读者没有帮助。有意思的写法是：如果 2021 年我确诊时看到一个研究说「唾液腺是可以被保护的」，我会怎样？——把「当时不知道」写成一个真实状态，比站在今天的时间线上去教育别人更打动人。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="news-card has-media">
+    <figure class="card-media"><img src="https://img.medxy.ai/activity/rules/2026/11/10/98a21aafecc5_1794266987422_6cd17389-d4a0-4d75-a916-ab546edb146d_w1200.webp" alt="颅底骨放射性坏死：手术组的颈动脉爆裂率 20% 对保守 72.2%，ORN 不是只能「忍」" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+    <div class="card-body">
+      <h3>颅底骨放射性坏死：手术组的颈动脉爆裂率 20% 对保守 72.2%，ORN 不是只能「忍」</h3>
+      <div class="news-summary">《Laryngoscope》2026 年在线发表（n=28，随访中位 23 年）回顾性研究：鼻咽癌放疗后颅底骨放射性坏死（ORN）多在放疗后中位 14 年（6—23 年）才出现，主要表现是反复出血（85.7%）和慢性疼痛。18 例保守治疗、10 例内镜清创加带血管蒂皮瓣重建。颈动脉爆裂发生率：手术组 20.0% 对保守组 72.2%（P=0.008）；ORN 确诊后中位总生存 29.0 年对 21.5 年（P<0.001），症状控制也更好。结论是：对筛选后的合适患者，应尽早识别并积极手术干预。</div>
+      <div class="source-row">来源：<a href="https://medxy.ai/news/zh/nasopharyngeal-cancer-reconstruction" target="_blank">medxy.ai 临床摘要（PMID: 42988578）</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>ORN 的潜伏期中位 14 年，清风 2022 年结疗，现在是第 4 年。这条的意义不是「现在要担心」，而是把「放疗后要盯什么」的清单再补一条：如果将来出现不明原因的单侧鼻血、反复涕血、晨起回吸性血涕，要主动告诉医生你做过鼻咽癌放疗。</li>
+          <li>28 例的回顾性研究，样本小、有选择偏倚，不能当成铁证。读这类文章的口诀还是那两个数：事件数和随访时长。事件数 28、随访 23 年，说明它是在回答一个很长期的问题，方向可信，但个体决策必须交给医生。</li>
+          <li>内容素材角度：「放疗后第 14 年」这个时间点很震撼，但它可能会吓到别人。如果要用，建议只保留行动层：反复鼻血别当小毛病、告诉医生你的放疗史。把恐吓换成行动，才是你一直说的「不卖惨、给方法」。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>颅底骨放射性坏死：手术组的颈动脉爆裂率 20% 对保守 72.2%，ORN 不是只能「忍」</h3>
-    <div class="news-summary">《Laryngoscope》2026 年在线发表（n=28，随访中位 23 年）回顾性研究：鼻咽癌放疗后颅底骨放射性坏死（ORN）多在放疗后中位 14 年（6—23 年）才出现，主要表现是反复出血（85.7%）和慢性疼痛。18 例保守治疗、10 例内镜清创加带血管蒂皮瓣重建。颈动脉爆裂发生率：手术组 20.0% 对保守组 72.2%（P=0.008）；ORN 确诊后中位总生存 29.0 年对 21.5 年（P<0.001），症状控制也更好。结论是：对筛选后的合适患者，应尽早识别并积极手术干预。</div>
-    <div class="source-row">来源：<a href="https://medxy.ai/news/zh/nasopharyngeal-cancer-reconstruction" target="_blank">medxy.ai 临床摘要（PMID: 42988578）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>ORN 的潜伏期中位 14 年，清风 2022 年结疗，现在是第 4 年。这条的意义不是「现在要担心」，而是把「放疗后要盯什么」的清单再补一条：如果将来出现不明原因的单侧鼻血、反复涕血、晨起回吸性血涕，要主动告诉医生你做过鼻咽癌放疗。</li>
-        <li>28 例的回顾性研究，样本小、有选择偏倚，不能当成铁证。读这类文章的口诀还是那两个数：事件数和随访时长。事件数 28、随访 23 年，说明它是在回答一个很长期的问题，方向可信，但个体决策必须交给医生。</li>
-        <li>内容素材角度：「放疗后第 14 年」这个时间点很震撼，但它可能会吓到别人。如果要用，建议只保留行动层：反复鼻血别当小毛病、告诉医生你的放疗史。把恐吓换成行动，才是你一直说的「不卖惨、给方法」。</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="news-card">
-    <h3>浙大二院「张口康复助手」正在做多中心：把张口训练做成有提醒的小程序</h3>
-    <div class="news-summary">复旦大学附属眼耳鼻喉科医院护理部课题「基于 ICF 框架的鼻咽癌患者放疗后张口困难护理方案」已立项（ChiCTR2600137907，2026-08 起入组、2028-08 终止），同期分组对照，对照组与干预组各 50 例，在放疗前、放疗结束、放疗后 3 个月、6 个月四个时点评价。核心动作是做「张口康复助手」微信小程序：康复提醒、最大张口度自测并上传、智能随访与异常预警。</div>
-    <div class="source-row">来源：<a href="https://www.pharnexcloud.com/data/lcsy_cf3b0df606cacf21314cc29b39c2515f.html" target="_blank">摩熵医药 · 临床试验登记</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>「最大张口度自测上传」这个设计可以直接搬进你的知识与康复体系——不需要等小程序，自己用手机相册拍一张咬住手指或直尺的照片，每季度对比一次，就是最简单的纵向数据。清风每 3 月涂氟，正好可以顺带拍一张，成本几乎为零。</li>
-        <li>这条也说明一个趋势：康复管理正在从「医院门诊」搬到「居家+提醒」。你的 77 种人生体验里，有没有可能加一件「去医院做一天患者体验官」？观察一下这类小程序的实际操作流程，是很好的一手素材。</li>
-        <li>如果哪天你愿意，可以把这几年自己做的张口训练、冲牙、涂氟节奏整理成一份「放疗后日常 SOP」。这类内容对病友的价值，比任何疗效综述都高——因为它是活人做出来的，不是论文。</li>
-      </ul>
+    <div class="card-body">
+      <h3>浙大二院「张口康复助手」正在做多中心：把张口训练做成有提醒的小程序</h3>
+      <div class="news-summary">复旦大学附属眼耳鼻喉科医院护理部课题「基于 ICF 框架的鼻咽癌患者放疗后张口困难护理方案」已立项（ChiCTR2600137907，2026-08 起入组、2028-08 终止），同期分组对照，对照组与干预组各 50 例，在放疗前、放疗结束、放疗后 3 个月、6 个月四个时点评价。核心动作是做「张口康复助手」微信小程序：康复提醒、最大张口度自测并上传、智能随访与异常预警。</div>
+      <div class="source-row">来源：<a href="https://www.pharnexcloud.com/data/lcsy_cf3b0df606cacf21314cc29b39c2515f.html" target="_blank">摩熵医药 · 临床试验登记</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>「最大张口度自测上传」这个设计可以直接搬进你的知识与康复体系——不需要等小程序，自己用手机相册拍一张咬住手指或直尺的照片，每季度对比一次，就是最简单的纵向数据。清风每 3 月涂氟，正好可以顺带拍一张，成本几乎为零。</li>
+          <li>这条也说明一个趋势：康复管理正在从「医院门诊」搬到「居家+提醒」。你的 77 种人生体验里，有没有可能加一件「去医院做一天患者体验官」？观察一下这类小程序的实际操作流程，是很好的一手素材。</li>
+          <li>如果哪天你愿意，可以把这几年自己做的张口训练、冲牙、涂氟节奏整理成一份「放疗后日常 SOP」。这类内容对病友的价值，比任何疗效综述都高——因为它是活人做出来的，不是论文。</li>
+        </ul>
+      </div>
     </div>
   </div>
 </div>
@@ -172,59 +261,69 @@ body {
     <span class="tag">展览 · 赛事 · 结构研究</span>
   </div>
 
-  <div class="news-card">
-    <h3>济南「不纸于此」折纸艺术主题展 12 月 30 日收官，明天是最后一天</h3>
-    <div class="news-summary">济南市文化馆（济南市非遗保护中心）主办的「不纸于此——折纸艺术主题展」持续到 12 月 30 日。12 月 7 日办过一场「纸张科普与体验活动」，30 余名青少年和山东大学、济南大学纸艺社团成员参加：主策展人、山东大学青年教师陆璐带看展，折纸老师王均辉、陆璐、宋佩琦现场讲解示范，带大家摸各种纸感受特性，还手把手教大家做复合纸折纸。展品里有大熊猫、狮子等题材。</div>
-    <div class="source-row">来源：<a href="https://www.sdpcc.com/article/51096" target="_blank">山东公共文化云</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>如果你这两天正好想去（或有人问起），折扣信息是先确认再出发——展期只到 12 月 30 日，12 月 29 日上午打电话到济南市文化馆问一下 30 日是否照常开放，避免白跑。</li>
-        <li>「复合纸」这个讲法值得记一笔。国内折纸展的公开教学里开始讲「纸的特性与区别」，说明折纸教育正在从「教模型」往「教纸性」走。你自己教折纸时可以加一个开场：先让大家摸五种不同的纸，再折同一个模型——差异感立刻就出来了，比你讲半小时折痕图都有效。</li>
-        <li>如果你做内容，这条可以当一个「巡礼」：把今年国内的折纸展串起来（济南、青岛、北京 798、杭州），做一张时间线。这种「信息整合」类内容不依赖爆款，但攒下的信任是长期的。</li>
-      </ul>
+  <div class="news-card has-media">
+    <figure class="card-media"><img src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/y7Ke7RXOBtBqlr91Qo45PGiam5Z4wCIxPPKgHicvIe1p824zRo0G1zsL8eTLSicGxqAxKRdee4wSPcBKjibEWIfaXQ/640?wx_fmt=jpeg&amp;from=appmsg" alt="济南「不纸于此」折纸艺术主题展 12 月 30 日收官，明天是最后一天" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+    <div class="card-body">
+      <h3>济南「不纸于此」折纸艺术主题展 12 月 30 日收官，明天是最后一天</h3>
+      <div class="news-summary">济南市文化馆（济南市非遗保护中心）主办的「不纸于此——折纸艺术主题展」持续到 12 月 30 日。12 月 7 日办过一场「纸张科普与体验活动」，30 余名青少年和山东大学、济南大学纸艺社团成员参加：主策展人、山东大学青年教师陆璐带看展，折纸老师王均辉、陆璐、宋佩琦现场讲解示范，带大家摸各种纸感受特性，还手把手教大家做复合纸折纸。展品里有大熊猫、狮子等题材。</div>
+      <div class="source-row">来源：<a href="https://www.sdpcc.com/article/51096" target="_blank">山东公共文化云</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>如果你这两天正好想去（或有人问起），折扣信息是先确认再出发——展期只到 12 月 30 日，12 月 29 日上午打电话到济南市文化馆问一下 30 日是否照常开放，避免白跑。</li>
+          <li>「复合纸」这个讲法值得记一笔。国内折纸展的公开教学里开始讲「纸的特性与区别」，说明折纸教育正在从「教模型」往「教纸性」走。你自己教折纸时可以加一个开场：先让大家摸五种不同的纸，再折同一个模型——差异感立刻就出来了，比你讲半小时折痕图都有效。</li>
+          <li>如果你做内容，这条可以当一个「巡礼」：把今年国内的折纸展串起来（济南、青岛、北京 798、杭州），做一张时间线。这种「信息整合」类内容不依赖爆款，但攒下的信任是长期的。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>北海道三浦信子「折纸画·折纸作品」展闭幕，折纸画这个门类值得看看</h3>
-    <div class="news-summary">日本北海道北广岛市政府 5 楼市民画廊，12 月 21—25 日举办三浦信子的「折纸画·折纸作品」展，作品以圣诞、新年等冬季风物和辉夜姬等故事为题材。折纸画是日本折纸里一个相对小众的门类：把折出来的形体拼贴、组合成一幅画，介于纯折纸和拼贴画之间。</div>
-    <div class="source-row">来源：<a href="https://valuevillage.jp/events/hokkaido-kitahiroshima-origami-2026" target="_blank">ValueVillage 活动信息</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>展已闭幕，但门类可以留下来。折纸画的门槛比「一张纸折出立体造型」低很多——不需要复杂折痕图，靠构图和配色就能出效果，很适合做亲子活动。萌小C 这个年纪，与其教她折很复杂的模型，不如让她把简单折纸拼成一幅画。</li>
-        <li>这条可以变成一个「亲子 15 分钟」的选题：一张方纸折五六个小东西，拼成一张贺卡。不追求难度，追求「两个人一起完成一件事」。这种内容在 parenting 赛道里比「教大家折千纸鹤」更有记忆点。</li>
-        <li>如果你自己动手试，可以对比一下「折纸画」和「一张纸折一个完整模型」在体验上的差别——前者是加法（自由组合），后者是精确（跟图走）。这个疲劳感/挫败感的差异，其实是很好的教学洞察。</li>
-      </ul>
+    <div class="card-body">
+      <h3>北海道三浦信子「折纸画·折纸作品」展闭幕，折纸画这个门类值得看看</h3>
+      <div class="news-summary">日本北海道北广岛市政府 5 楼市民画廊，12 月 21—25 日举办三浦信子的「折纸画·折纸作品」展，作品以圣诞、新年等冬季风物和辉夜姬等故事为题材。折纸画是日本折纸里一个相对小众的门类：把折出来的形体拼贴、组合成一幅画，介于纯折纸和拼贴画之间。</div>
+      <div class="source-row">来源：<a href="https://valuevillage.jp/events/hokkaido-kitahiroshima-origami-2026" target="_blank">ValueVillage 活动信息</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>展已闭幕，但门类可以留下来。折纸画的门槛比「一张纸折出立体造型」低很多——不需要复杂折痕图，靠构图和配色就能出效果，很适合做亲子活动。萌小C 这个年纪，与其教她折很复杂的模型，不如让她把简单折纸拼成一幅画。</li>
+          <li>这条可以变成一个「亲子 15 分钟」的选题：一张方纸折五六个小东西，拼成一张贺卡。不追求难度，追求「两个人一起完成一件事」。这种内容在 parenting 赛道里比「教大家折千纸鹤」更有记忆点。</li>
+          <li>如果你自己动手试，可以对比一下「折纸画」和「一张纸折一个完整模型」在体验上的差别——前者是加法（自由组合），后者是精确（跟图走）。这个疲劳感/挫败感的差异，其实是很好的教学洞察。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>MIT 第 14 届学生折纸比赛收稿，OrigaMIT 走的是「学生作品」路线</h3>
-    <div class="news-summary">MIT 的 OrigaMIT 官网显示，第 14 届年度学生折纸比赛（14th Annual Student OrigaMIT Competition）在 12 月 1 日已收到参赛作品投稿并致谢。OrigaMIT 是 MIT 常年运行的折纸社团，比赛面向在校学生，作品不公开排名、不追求商业赛事规格，更像一次校内的年度晒作品。</div>
-    <div class="source-row">来源：<a href="https://web.mit.edu/origamit/www/" target="_blank">OrigaMIT 官网</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>清风的 77 种人生体验里，「世界折纸比赛第 14 名」是很硬的一条。这条新闻的价值是提醒你：折纸比赛不只有「奥林匹克」那一档，还有很多「校内、社区、亲子」级别的小场子——这些反而适合你去做老师、做评委、做组织者，而不是选手。</li>
-        <li>一个可落地的点子：你的 77 体验已经做过「折纸老师」「沉浸式戏剧演员」——能不能加一个「社区折纸比赛组织者」？哪怕是在自己小区搞一场十人小赛，也是新的身份体验，而且素材极好。</li>
-        <li>如果你在准备教学材料，可以借 OrigaMIT 的思路：比赛不排名、只晒作品。你的折纸课也可以不评分，只把大家做完的东西摊在桌上一起看——去评价化本身，就是「三分钟热度合法」的一种实践。</li>
-      </ul>
+    <div class="card-body">
+      <h3>MIT 第 14 届学生折纸比赛收稿，OrigaMIT 走的是「学生作品」路线</h3>
+      <div class="news-summary">MIT 的 OrigaMIT 官网显示，第 14 届年度学生折纸比赛（14th Annual Student OrigaMIT Competition）在 12 月 1 日已收到参赛作品投稿并致谢。OrigaMIT 是 MIT 常年运行的折纸社团，比赛面向在校学生，作品不公开排名、不追求商业赛事规格，更像一次校内的年度晒作品。</div>
+      <div class="source-row">来源：<a href="https://web.mit.edu/origamit/www/" target="_blank">OrigaMIT 官网</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>清风的 77 种人生体验里，「世界折纸比赛第 14 名」是很硬的一条。这条新闻的价值是提醒你：折纸比赛不只有「奥林匹克」那一档，还有很多「校内、社区、亲子」级别的小场子——这些反而适合你去做老师、做评委、做组织者，而不是选手。</li>
+          <li>一个可落地的点子：你的 77 体验已经做过「折纸老师」「沉浸式戏剧演员」——能不能加一个「社区折纸比赛组织者」？哪怕是在自己小区搞一场十人小赛，也是新的身份体验，而且素材极好。</li>
+          <li>如果你在准备教学材料，可以借 OrigaMIT 的思路：比赛不排名、只晒作品。你的折纸课也可以不评分，只把大家做完的东西摊在桌上一起看——去评价化本身，就是「三分钟热度合法」的一种实践。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
-  <div class="news-card">
-    <h3>武汉大学双稳态折纸机器人：撤掉磁场还能「自锁」抓住蚕蛹</h3>
-    <div class="news-summary">武汉大学集成电路学院、工业科学研究院李洋团队在《自然·通讯》发表论文《Bistable origami robot for adaptive multimodal motion actuated by nonuniform magnetic fields》（第一作者博士生黄冲）。用非均匀磁场驱动一个双稳态折纸机器人，实现爬行、转向、翻滚、跳跃和抓取；受小扰动在当前形态灵活变形，大脉冲磁场则切换到另一个稳定形态。最有意思的是「自锁」：闭合后即使撤去磁场也能保持抓取状态，不耗能。实验中成功抓取了活体蚕蛹、球体、方块、四面体，跌落冲击仍能夹住目标。</div>
-    <div class="source-row">来源：<a href="https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202611/t20261117_2880772.html" target="_blank">武汉市科技局</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>清风做过折纸公益讲师，也接触过结构折纸。这条的核心词是「双稳态」——不是靠折痕精度，而是靠结构自身有两个稳定态。这个概念其实很适合做中学折纸课的开场：让同学折一个能「啪」一下翻过去的简单结构，先有体感，再讲「为什么能停住」。</li>
-        <li>「自锁」这个词可以单独记下来。它讲的是：不需要持续输入能量，也能保持状态。这个比喻放到人生里几乎是免费的——你不需要一直用力，才能待在你想待的状态。写内容时可以借用这个物理概念，但别硬凑成鸡汤，点到为止。</li>
-        <li>如果你要引用，注意这是 2026 年 11 月的报道（《自然·通讯》），不是今天的新闻，但作为「折纸结构」板块的科普素材够新。来源里武汉科技局是官方渠道，引用的可信度比自媒体高。</li>
-      </ul>
+  <div class="news-card has-media">
+    <figure class="card-media"><img src="https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202611/W020261117335995914805.jpg" alt="武汉大学双稳态折纸机器人：撤掉磁场还能「自锁」抓住蚕蛹" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+    <div class="card-body">
+      <h3>武汉大学双稳态折纸机器人：撤掉磁场还能「自锁」抓住蚕蛹</h3>
+      <div class="news-summary">武汉大学集成电路学院、工业科学研究院李洋团队在《自然·通讯》发表论文《Bistable origami robot for adaptive multimodal motion actuated by nonuniform magnetic fields》（第一作者博士生黄冲）。用非均匀磁场驱动一个双稳态折纸机器人，实现爬行、转向、翻滚、跳跃和抓取；受小扰动在当前形态灵活变形，大脉冲磁场则切换到另一个稳定形态。最有意思的是「自锁」：闭合后即使撤去磁场也能保持抓取状态，不耗能。实验中成功抓取了活体蚕蛹、球体、方块、四面体，跌落冲击仍能夹住目标。</div>
+      <div class="source-row">来源：<a href="https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202611/t20261117_2880772.html" target="_blank">武汉市科技局</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>清风做过折纸公益讲师，也接触过结构折纸。这条的核心词是「双稳态」——不是靠折痕精度，而是靠结构自身有两个稳定态。这个概念其实很适合做中学折纸课的开场：让同学折一个能「啪」一下翻过去的简单结构，先有体感，再讲「为什么能停住」。</li>
+          <li>「自锁」这个词可以单独记下来。它讲的是：不需要持续输入能量，也能保持状态。这个比喻放到人生里几乎是免费的——你不需要一直用力，才能待在你想待的状态。写内容时可以借用这个物理概念，但别硬凑成鸡汤，点到为止。</li>
+          <li>如果你要引用，注意这是 2026 年 11 月的报道（《自然·通讯》），不是今天的新闻，但作为「折纸结构」板块的科普素材够新。来源里武汉科技局是官方渠道，引用的可信度比自媒体高。</li>
+        </ul>
+      </div>
     </div>
   </div>
 </div>
@@ -238,146 +337,160 @@ body {
   </div>
 
   <div class="news-card">
-    <h3>《人工智能法》草案提请初审：6 章 81 条，分级分类 + 全生命周期风险防治</h3>
-    <div class="news-summary">12 月 28 日，我国人工智能法草案提请十四届全国人大常委会第二十六次会议初次审议。草案共 6 章 81 条，从人工智能发展、治理和国际合作三个方面作出规定，明确分级分类监管和全生命周期风险防治，同时为人工智能在各行业应用发展预留制度空间。这是中国 AI 基础性立法的关键一步。</div>
-    <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261228A0EGB100" target="_blank">AIbase AI 日报（12-28）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>这条对清风是「背景知识」而不是工具——但和你做自媒体直接相关：AI 生成内容的标注、版权、责任，未来会在这部法里落地。你做内容如果用到 AI 生成的图或文字，现在开始留意每条内容的「AI 参与程度」，将来到时候需要说明也不慌。</li>
-        <li>一个具体动作：把你发布过的、明显用过 AI 辅助的内容做个小盘点（哪怕是统计一下数量），存在你的知识库里。这既是合规准备，也是一份很真实的「个人 AI 使用史」。</li>
-        <li>「6 章 81 条」「分级分类」「全生命周期」这几个词可以留着——将来写「AI 与普通人」这类选题时，它们是具体的抓手，比空谈「AI 要规范」有信息量。</li>
-      </ul>
+    <div class="card-body">
+      <h3>《人工智能法》草案提请初审：6 章 81 条，分级分类 + 全生命周期风险防治</h3>
+      <div class="news-summary">12 月 28 日，我国人工智能法草案提请十四届全国人大常委会第二十六次会议初次审议。草案共 6 章 81 条，从人工智能发展、治理和国际合作三个方面作出规定，明确分级分类监管和全生命周期风险防治，同时为人工智能在各行业应用发展预留制度空间。这是中国 AI 基础性立法的关键一步。</div>
+      <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261228A0EGB100" target="_blank">AIbase AI 日报（12-28）</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风是「背景知识」而不是工具——但和你做自媒体直接相关：AI 生成内容的标注、版权、责任，未来会在这部法里落地。你做内容如果用到 AI 生成的图或文字，现在开始留意每条内容的「AI 参与程度」，将来到时候需要说明也不慌。</li>
+          <li>一个具体动作：把你发布过的、明显用过 AI 辅助的内容做个小盘点（哪怕是统计一下数量），存在你的知识库里。这既是合规准备，也是一份很真实的「个人 AI 使用史」。</li>
+          <li>「6 章 81 条」「分级分类」「全生命周期」这几个词可以留着——将来写「AI 与普通人」这类选题时，它们是具体的抓手，比空谈「AI 要规范」有信息量。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>GitHub 日榜第一 Thysrael/Horizon（+1579 星）：给你自己做一个 AI 新闻雷达</h3>
-    <div class="news-summary">12 月 28 日 GitHub 日榜第一是 Thysrael/Horizon（21,049 星，当日 +1,579）。它聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub 和财经新闻等来源，经 AI 评分、阈值过滤、主题去重和配额平衡，生成中英文每日 Markdown 简报，可发布到 GitHub Pages 或推送邮件、微信、Webhook，支持命令行与 MCP 调用。</div>
-    <div class="source-row">来源：<a href="https://repowatch.top/" target="_blank">repowatch.top GitHub 开源趋势（12-28）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>这条和你的每日资讯自动化几乎是同一件事的「开源版」：你现在这套流程是「WebSearch → 写 JSON → 渲染 HTML → 部署」，Horizon 是「抓 RSS → AI 评分 → 生成 Markdown → 推送」。如果你想让现在的资讯更省力，可以看它怎么处理「评分和去重」这一步。</li>
-        <li>落地难度：需要 Python 环境和一点部署能力，属于「要动手才能用」。不必立刻折腾——但你已经有 publish/ 这套管道了，真要接一个 RSS 源进去，技术上不难。可以考虑的下一步是「每天自动抓 X 或 HN 上关于鼻咽癌/折纸的讨论」，作为现有搜索的补充。</li>
-        <li>一个低成本的观察：Horizon 有 21k 星却在日榜第一，说明「信息过载」是所有人的痛点，不只是你。这个洞察本身就可以写成选题：为什么我们都在给新闻装过滤器。</li>
-      </ul>
+    <div class="card-body">
+      <h3>GitHub 日榜第一 Thysrael/Horizon（+1579 星）：给你自己做一个 AI 新闻雷达</h3>
+      <div class="news-summary">12 月 28 日 GitHub 日榜第一是 Thysrael/Horizon（21,049 星，当日 +1,579）。它聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub 和财经新闻等来源，经 AI 评分、阈值过滤、主题去重和配额平衡，生成中英文每日 Markdown 简报，可发布到 GitHub Pages 或推送邮件、微信、Webhook，支持命令行与 MCP 调用。</div>
+      <div class="source-row">来源：<a href="https://repowatch.top/" target="_blank">repowatch.top GitHub 开源趋势（12-28）</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条和你的每日资讯自动化几乎是同一件事的「开源版」：你现在这套流程是「WebSearch → 写 JSON → 渲染 HTML → 部署」，Horizon 是「抓 RSS → AI 评分 → 生成 Markdown → 推送」。如果你想让现在的资讯更省力，可以看它怎么处理「评分和去重」这一步。</li>
+          <li>落地难度：需要 Python 环境和一点部署能力，属于「要动手才能用」。不必立刻折腾——但你已经有 publish/ 这套管道了，真要接一个 RSS 源进去，技术上不难。可以考虑的下一步是「每天自动抓 X 或 HN 上关于鼻咽癌/折纸的讨论」，作为现有搜索的补充。</li>
+          <li>一个低成本的观察：Horizon 有 21k 星却在日榜第一，说明「信息过载」是所有人的痛点，不只是你。这个洞察本身就可以写成选题：为什么我们都在给新闻装过滤器。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="news-card has-media">
+    <figure class="card-media"><img src="https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1049045_240.jpg?x-bce-process=image/format,f_auto" alt="剑桥大学发现：没有触觉传感器，大脑也能「瞬间适应」外接机械拇指" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+    <div class="card-body">
+      <h3>剑桥大学发现：没有触觉传感器，大脑也能「瞬间适应」外接机械拇指</h3>
+      <div class="news-summary">剑桥大学研究发现，即使机械拇指没有触觉传感器，人脑也能利用皮肤传导的振动信号迅速识别物体的软硬与纹理；经过一周训练，大脑处理机械拇指信号的方式更接近真实手指。也就是说，人脑的适应能力比我们以为的更强——不靠「假装它是手指」，而靠「用现有的感官通路重新解码」。</div>
+      <div class="source-row">来源：<a href="https://next.ithome.com/" target="_blank">IT之家 智能时代（12-28）</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条很「新奇」，也有一条非常清风式的解释：人脑不追求完美复制，而是想办法「把它用起来」。你对「三分钟热度」的辩护，本质上也是这样——从 0 到 60 分那一下体验，人和大脑都不需要成为专家。</li>
+          <li>如果要写进内容，这个「一周训练」的时间点很值得说：不是立刻学会，是练了一周。真实的适应都有一个「笨拙的前几天」，这恰恰是你反复在讲的东西——不用等到准备好才开始。</li>
+          <li>这类脑机接口研究你已经在跟（之前写过的脑虎科技、Neuralink），可以作为「AI 与人体边界」系列的又一块拼图。建议只取这一个点（一周训练），别铺开讲技术细节，读的人会少。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>剑桥大学发现：没有触觉传感器，大脑也能「瞬间适应」外接机械拇指</h3>
-    <div class="news-summary">剑桥大学研究发现，即使机械拇指没有触觉传感器，人脑也能利用皮肤传导的振动信号迅速识别物体的软硬与纹理；经过一周训练，大脑处理机械拇指信号的方式更接近真实手指。也就是说，人脑的适应能力比我们以为的更强——不靠「假装它是手指」，而靠「用现有的感官通路重新解码」。</div>
-    <div class="source-row">来源：<a href="https://next.ithome.com/" target="_blank">IT之家 智能时代（12-28）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>这条很「新奇」，也有一条非常清风式的解释：人脑不追求完美复制，而是想办法「把它用起来」。你对「三分钟热度」的辩护，本质上也是这样——从 0 到 60 分那一下体验，人和大脑都不需要成为专家。</li>
-        <li>如果要写进内容，这个「一周训练」的时间点很值得说：不是立刻学会，是练了一周。真实的适应都有一个「笨拙的前几天」，这恰恰是你反复在讲的东西——不用等到准备好才开始。</li>
-        <li>这类脑机接口研究你已经在跟（之前写过的脑虎科技、Neuralink），可以作为「AI 与人体边界」系列的又一块拼图。建议只取这一个点（一周训练），别铺开讲技术细节，读的人会少。</li>
-      </ul>
+    <div class="card-body">
+      <h3>字节「Bloodshot」开源：用代码拍电影，一站式影视工坊（+2826 星）</h3>
+      <div class="news-summary">12 月 27 日开源的 anomalyco/bloodshot 当日涨 2,826 星。它把建模、渲染、合成、剪辑和音频混音整合进同一个代码库，每帧独立可复现，支持跨机器并行和单帧重绘，约 5MB 原生二进制交付；还内置面向 AI 智能体的调试接口（音频检测、像素拾取、API 检索、质量测量）。目前 0.1.0 早期版本，AI 日报把它称为「用代码拍电影不再拼软件」。</div>
+      <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261228A0EGB100" target="_blank">AIbase AI 日报（12-28）</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>清风最大的痛点是剪辑耗时、素材太乱。这条给的是另一个方向的答案：不是「换个更快的剪辑软件」，而是「把剪辑变成可复现的代码」。坦白说 0.1.0 还太早、要写代码，不适合现在就用，但它代表了视频制作的一种未来——先留个印象。</li>
+          <li>更现实的用法：关注它的「逐帧可复现」思路。你现在素材乱，问题往往不是工具，是「不知道哪一版是最终版」。哪怕不用 Bloodshot，也可以开始给每条视频的素材起统一命名的版本号（比如 20261229-清风-v3），成本极低。</li>
+          <li>落地难度：要编程基础，现在别碰。但如果你想动手玩一下，可以先看它的演示视频（GitHub 页面有），感受一下「代码即时间轴」是什么样子——这种感受本身就是体验。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
-  <div class="news-card">
-    <h3>字节「Bloodshot」开源：用代码拍电影，一站式影视工坊（+2826 星）</h3>
-    <div class="news-summary">12 月 27 日开源的 anomalyco/bloodshot 当日涨 2,826 星。它把建模、渲染、合成、剪辑和音频混音整合进同一个代码库，每帧独立可复现，支持跨机器并行和单帧重绘，约 5MB 原生二进制交付；还内置面向 AI 智能体的调试接口（音频检测、像素拾取、API 检索、质量测量）。目前 0.1.0 早期版本，AI 日报把它称为「用代码拍电影不再拼软件」。</div>
-    <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261228A0EGB100" target="_blank">AIbase AI 日报（12-28）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>清风最大的痛点是剪辑耗时、素材太乱。这条给的是另一个方向的答案：不是「换个更快的剪辑软件」，而是「把剪辑变成可复现的代码」。坦白说 0.1.0 还太早、要写代码，不适合现在就用，但它代表了视频制作的一种未来——先留个印象。</li>
-        <li>更现实的用法：关注它的「逐帧可复现」思路。你现在素材乱，问题往往不是工具，是「不知道哪一版是最终版」。哪怕不用 Bloodshot，也可以开始给每条视频的素材起统一命名的版本号（比如 20261229-清风-v3），成本极低。</li>
-        <li>落地难度：要编程基础，现在别碰。但如果你想动手玩一下，可以先看它的演示视频（GitHub 页面有），感受一下「代码即时间轴」是什么样子——这种感受本身就是体验。</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="news-card">
-    <h3>AI 安全反噬：全球 10 国银行连环失守，国内 50 余家支付机构被 AI 黑客入侵</h3>
-    <div class="news-summary">华尔街见闻报道，圣诞假期前后全球 10 个国家和地区的银行密集曝出网络安全事件，涉及客户信息泄露、非法转账及支付服务中断，中国内地也出现企业千万级资金损失。国内 50 余家第三方支付机构的银企直连端口遭黑客借助 AI 工具入侵，个别企业被盗划数百万元，多家银行紧急排查；东方证券判断安全正从「成本项」变成「风险价值保护项」。同时国家计算机病毒应急处理中心发现针对 Windows 平台人工智能开发环境的木马。</div>
-    <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261229A04LWB00" target="_blank">华尔街见闻早餐（12-29）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>这条对清风的现实意义是具体的：你现在整套 AI 工作流（录音、知识库、写作 Skill）里有不少账号凭据和本地权限。这几天可以做一次「口子检查」：哪些工具拿过浏览器登录态、哪些装了会被注入的插件、手机上有没有开过不明来源的「AI 助手」。</li>
-        <li>一个更实际的提醒：用 AI 工具时，不要在里面输入银行卡号、身份证号、保单号这类信息。你之前做过病史素材的脱敏整理，这个习惯现在要延伸到「金融信息」——写进你的工作流里当一条规则就好。</li>
-        <li>这条也是很好的选题：「AI 让攻击变便宜了，普通人该做什么」。不写恐慌，写三个动作：别在 AI 里输敏感信息、定期换密码、重要账号开两步验证。你的读者很吃这种「可执行的小事」。</li>
-      </ul>
+  <div class="news-card has-media">
+    <figure class="card-media"><img src="https://inews.gtimg.com/om_ls/O1CX1Nuo9rLCCghhAJVMv8JlNCxNbIUJlhZDV4NgXTy3sAA_330330/0" alt="AI 安全反噬：全球 10 国银行连环失守，国内 50 余家支付机构被 AI 黑客入侵" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+    <div class="card-body">
+      <h3>AI 安全反噬：全球 10 国银行连环失守，国内 50 余家支付机构被 AI 黑客入侵</h3>
+      <div class="news-summary">华尔街见闻报道，圣诞假期前后全球 10 个国家和地区的银行密集曝出网络安全事件，涉及客户信息泄露、非法转账及支付服务中断，中国内地也出现企业千万级资金损失。国内 50 余家第三方支付机构的银企直连端口遭黑客借助 AI 工具入侵，个别企业被盗划数百万元，多家银行紧急排查；东方证券判断安全正从「成本项」变成「风险价值保护项」。同时国家计算机病毒应急处理中心发现针对 Windows 平台人工智能开发环境的木马。</div>
+      <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261229A04LWB00" target="_blank">华尔街见闻早餐（12-29）</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条对清风的现实意义是具体的：你现在整套 AI 工作流（录音、知识库、写作 Skill）里有不少账号凭据和本地权限。这几天可以做一次「口子检查」：哪些工具拿过浏览器登录态、哪些装了会被注入的插件、手机上有没有开过不明来源的「AI 助手」。</li>
+          <li>一个更实际的提醒：用 AI 工具时，不要在里面输入银行卡号、身份证号、保单号这类信息。你之前做过病史素材的脱敏整理，这个习惯现在要延伸到「金融信息」——写进你的工作流里当一条规则就好。</li>
+          <li>这条也是很好的选题：「AI 让攻击变便宜了，普通人该做什么」。不写恐慌，写三个动作：别在 AI 里输敏感信息、定期换密码、重要账号开两步验证。你的读者很吃这种「可执行的小事」。</li>
+        </ul>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- ============ 国际重大事件 ============ -->
-<div class="section sec-world">
+<!-- ============ 微博热点新闻 ============ -->
+<div class="section sec-weibo">
   <div class="section-header">
-    <span class="icon">🌍</span>
-    <h2>国际重大事件</h2>
-    <span class="tag">地缘 · 经济 · 科技</span>
+    <span class="icon">🔥</span>
+    <h2>微博热点新闻</h2>
+    <span class="tag">热搜 · 社会 · 舆论</span>
   </div>
 
-  <div class="news-card">
-    <h3>美军对古巴发动「精确打击」，古巴宣布与美国断交，中俄要求安理会紧急开会</h3>
-    <div class="news-summary">12 月 28 日凌晨，美军对古巴发动军事打击。特朗普称这是「精确打击」，目标是摧毁古巴的进攻性无人机和导弹项目，行动「目标已达成」，并威胁古巴若报复将遭「毁灭性」打击。古巴外长罗德里格斯宣布古巴与美国断绝外交关系，称袭击靠近人口稠密社区、把约 6000 名古巴人置于危险中，并称袭击前后均未与美方谈判。中国外交部强烈谴责，称严重违反国际法；应中俄要求，联合国安理会将于当地时间 29 日上午召开紧急会议。美众议院民主党人表示将推进「战争权力决议」。</div>
-    <div class="source-row">来源：<a href="http://zwxx-zg.cnfin.com/xhyw/" target="_blank">新华要闻（12-28）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>这条是今天全球的头条，但回到你的账号：它是一个「远方的事与我何干」的典型考验。中国日报旗下报道里有一段话很好用——「远方并不遥远，它穿过战火、越过海峡，沿着供应链，走进我们的油箱、餐桌、快递盒和手机屏幕」。如果要写国际，就顺着这条线写。</li>
-        <li>不建议写立场或站队。你那套「生命教育 + 人生重启」最稳的做法是「换个视角」：这场冲突里，普通人最真实的是「被通知要撤离」那种突然中断的生活。你讲「人生随时可以重启」，正好是这种中断的反面。</li>
-        <li>一个具体素材：古巴宣布断交、美国延长空域禁令、多家航司取消航班——这些细节里的「正常人生活被打断」是真实的。如果你要写，选一个人，写他的一个下午，比讲国际法更有力量。</li>
-      </ul>
+  <div class="news-card has-media">
+    <figure class="card-media"><img src="images/2026-12-29/weibo-sams-club.jpg" alt="山姆会员店门店（资料图）" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>山姆会员店门店（资料图）</figcaption></figure>
+    <div class="card-body">
+      <h3>山姆 499 元羊毛大衣被抢断货，冲上微博热搜第一（24.7 万热度）</h3>
+      <div class="news-summary">12 月 29 日，“山姆 499 元羊毛大衣被抢断货”登上微博热搜第一，热度 24.7 万。这款短款大衣面料为 90% 绵羊毛 + 10% 山羊绒，多地门店断货已近一个月，899 元长款也尺码不全，另有 368 元羊绒针织衫售罄。网友把它叫“中产捡漏”“大牌平替”，也有人吐槽面料偏薄、版型对个子小不友好，真正性价比要看洗护成本。</div>
+      <div class="source-row">来源：<a href="https://www.thepaper.cn/newsDetail_forward_34806686" target="_blank">澎湃新闻</a> · <a href="https://topcharts.is/hot-weibo" target="_blank">微博热搜榜</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这是典型的“消费降级 + 平替”话题。清风做 77 种人生体验，可以顺手试穿一次，把这个过程写成“中产消费观”的观察笔记——不是劝退，而是记录“499 元能买到什么、买不到什么”。</li>
+          <li>对内容有启发：「性价比」和「值得」本来是两件事。一件大衣的“值”，得把洗护、耐穿、版型一起算进去。这种“算总账”的视角，比单纯喊“便宜”更能立住你的理性人设。</li>
+          <li>如果要写，建议只写自己的真实试穿感受并配上价格、成分的原图，别把“大牌平替”当结论卖，容易招杠。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>俄乌：节日停火结束后相互打击，乌首次用国产弹道导弹打俄境内</h3>
-    <div class="news-summary">首轮 48 小时节日停火于 12 月 26 日结束后，俄军立即恢复打击，称使用高精度武器和无人机攻击乌能源与军工设施；乌方称 10 个州报告设施受损。乌克兰总统泽连斯基 27 日称，乌军首次完全依靠本国导弹和弹道能力成功打击俄罗斯境内目标，目标为布良斯克州一家为「伊斯坎德尔」和「匕首」导弹生产关键部件的工厂。泽连斯基还警告新年前可能遭大规模袭击。另一条：12 月 23 日一枚俄 KH-101 巡航导弹因技术故障误入芬兰领空并被芬兰击落，普京 28 日与芬兰总统通话致歉并称将彻查。</div>
-    <div class="source-row">来源：<a href="https://www.cls.cn/subject/9067" target="_blank">财联社 · 俄乌冲突快报</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>「误入芬兰」这条比打仗那条更值得留意：一个技术故障，导弹就跨国了。它说明现代战争里「意外」的成本是极高的——而与我们生活里「一个小小的疏忽带来连锁反应」是同一个道理。要写，可以拿这个做开头。</li>
-        <li>「节日停火」连续两年都不成立，这个事实本身是个可以讲的「期待与现实」：大家都想要和平，但具体的每一步都很难让步。这种「愿望和现实的落差」，和你写的「抗癌时想着一结束就怎样、结果放疗后遗症才是长期」几乎同构。</li>
-        <li>不需要在内容里给冲突下判断。如果要写，就写「我们以为战争离生活很远，直到它波及到一个普通人的取暖和暖气」——克制、具体、不下结论。</li>
-      </ul>
+    <div class="card-body">
+      <h3>“多地宣布结婚发钱了”：2027 年元旦多地婚姻登记约满，现金红包和消费券一起上</h3>
+      <div class="news-summary">12 月 29 日，“多地宣布结婚发钱了”冲上微博热搜，同时“多地婚姻登记处元旦不打烊”也上了榜。深圳、东莞、珠海 1 月 1 日号源全时段约满，山东开放 106 个婚姻登记处加 16 个特色巡回点。奖励力度各地不一：湖北丹江口发 666 元红包 + 6 万元购房消费券、婚假可延至 30 天；福建明溪 3000 元、山西吕梁 1500 元；杭州、宁波、义乌、芜湖、如东等地发结婚消费券；珠三角多个村对初婚青年奖励几千到上万元，还有村给红娘发辛苦费。</div>
+      <div class="source-row">来源：<a href="https://www.cnwomen.com.cn/2026/12/29/991795339.html" target="_blank">中国妇女报</a> · <a href="https://news.southcn.com/node_5c67b8457c/af90fa9edc.shtml" target="_blank">南方网</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条和你的“婚姻观”素材库有关：清风 2012 年结婚，和摇摆土豆走到第 14 年。比起“发钱催婚”，你更有资格聊的是“是什么让一段婚姻能走 14 年”——这是读者真正想看的，而不是政策解读。</li>
+          <li>注意别被“发钱”带节奏。这些补贴都有门槛（本地户籍、初婚、婚检、年龄），评论区已经在讨论“几万块抵不了房价”。你自己写的时候，可以借这个热度聊“婚姻真正的成本是什么”，保持你一贯的理性口吻。</li>
+          <li>如果要蹭热点，角度建议是「政策在鼓励结婚，那结婚到底解决什么问题」——这句的反问能自然引到你对女儿的教育观，也算留了一份对萌小 C 的话。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>《自然·通讯》+ 中国团队：折纸结构上天，2030 年「绽放模式」或用于太空望远镜</h3>
-    <div class="news-summary">杨百翰大学 Larry Howell 团队与折纸数学家 Robert Lang 合作的「绽放模式」研究（《英国皇家学会学报》2025 年 8 月）在 2026 年 11 月被中文科普媒体专题介绍：结构像花朵绽放一样从平面圆盘展开成三维曲面，具备旋转对称性、可展开性和近似平面可折叠性，可一次性完整展开，鲁棒性高。应用方向包括太空望远镜抛物面反射镜、太阳能电池板、可压缩流体容器等。</div>
-    <div class="source-row">来源：<a href="https://www.c2.org.cn/h-nd-3503.html" target="_blank">CICC 科普栏目（2026-11-20）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>这是折纸板块和国际/科技板块的交叉点——如果你做折纸内容，这条是「折纸不只是手工」的最强论据之一。一个可以直接用的讲法：折纸工程师现在在研究「怎么让一张纸在太空里自己打开」，而且这个人（Robert Lang）是折纸界的传奇。</li>
-        <li>清风讲过很多次「三分钟温度」其实是有价值的：折纸从爱好变成工程学科，靠的正是一批人先把「好玩」做到极致，然后有人发现它「好用」。这个逻辑，可以作为你「体验优先」的又一个旁证。</li>
-        <li>如果要写内容，建议以一个具体画面开头：一张平得像纸一样的圆盘，在轨道上像花一样张开，变成一面望远镜。画面比概念有力，别一上来就讲「可展开结构」。</li>
-      </ul>
+    <div class="card-body">
+      <h3>“坚持一个习惯三年后变化有多大”上热搜：习惯不会替你解决人生，但会给你一个更稳的自己</h3>
+      <div class="news-summary">12 月 29 日，微博话题“坚持一个习惯三年后变化有多大”登上热搜。高赞内容说三年足够让一个动作长进身体里：最初靠意志硬撑，后来靠节奏运转，最后变成不做的别扭。网友分享的变化很少轰轰烈烈，更多是睡眠更沉、情绪更稳、遇事不慌——三年后真正拉开差距的不是那件事本身，而是“我知道我可以答应自己，并且做到”。</div>
+      <div class="source-row">来源：微博话题 <a href="https://weibo.com/1854129535/5381428581762886" target="_blank">#坚持一个习惯三年后变化有多大#</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条几乎是给你量身定做的选题。你的“三分钟热度人生哲学”恰好是它的反面——但你早就说过：“从 0 到 60 分很快，从 90 到 91 分更费劲。”可以写一篇「我坚持最久的习惯是什么」，比如折纸 2009 年起 17 年、每 3 个月涂氟、每顿饭后冲牙——这些都是真·三年以上的习惯。</li>
+          <li>“习惯不会替你解决人生，但会给你一个更稳的自己”——这句话可以直接借来做标题或结尾，和你的“重启人生”母题很贴。</li>
+          <li>可操作：翻一下你的时间线，找出“坚持超过三年”的习惯清单（折纸、冥想、冲牙涂氟、写日记），做成一张图或一个视频片段，配上这条热搜做引子，素材是现成的。</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="news-card">
-    <h3>AI 热潮的另一面：美国 11 月贸易逆差创历史新高，AI 基建进口激增 76.9%</h3>
-    <div class="news-summary">美国人口普查局初步数据显示，受 AI 投资热潮拉动，11 月国际贸易逆差环比扩大 8.7% 至 1627 亿美元，超过 2025 年 3 月创下的 1615 亿美元纪录。其中商品进口升至 3736 亿美元，AI 基建相关资本品进口同比激增 76.9%，贡献了近八成商品进口增量。净出口或连续第五个季度拖累美国经济增长，亚特兰大联储预计四季度 GDP 增速将从三季度的 4.3% 骤降至 0.8%。同日 OpenAI 被爆营收增速放缓、四季度未达内部目标。</div>
-    <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261229A04LWB00" target="_blank">华尔街见闻早餐（12-29）</a></div>
-    <div class="suggestion-section">
-      <span class="sug-label">💡 给清风的建议：</span>
-      <ul>
-        <li>「AI 狂热」正在从「技术叙事」变成「看得见的经济数据」——贸易逆差、GDP 预测、OpenAI 的营收预期，这些都是量化证据。如果你要写一期「AI 到底是不是泡沫」，这些数字比任何观点都有力。</li>
-        <li>但注意别把她写成「唱衰」——你一贯的立场是「乐观但清醒」。这条的正确用法是：承认 AI 投资是真的，也承认回报还没追上投入，然后问一句「那我们普通人该怎么用它」。</li>
-        <li>给你的工作关联：你在海尔做 IT 产品，这类宏观数据（AI 基建进口、资本开支）其实是你平时会碰到的行业背景。把它记在你的知识库里，「AI 投入—回报」的时间差这个逻辑，未来做产品决策也能用。</li>
-      </ul>
+    <div class="card-body">
+      <h3>陕西丹凤中学女教师被多名男生围堵，官方通报：涉事学生记过道歉，老师正常教学</h3>
+      <div class="news-summary">12 月 29 日，陕西丹凤县教体局通报网传“丹凤中学学生欺负教师”：12 月 25 日高一英语课上，一名学生因课堂睡觉被批评后不服，和两名同学追缠老师至讲台角落。学校对该生给予记过处分、责令赔礼道歉并作书面检查，其他涉事学生批评教育。此前网传视频里还有学生用羽毛球拍触碰老师头部，当事老师一度接受心理疏导、暂未授课。</div>
+      <div class="source-row">来源：<a href="https://www.thepaper.cn/newsDetail_forward_34808056" target="_blank">澎湃新闻</a> · <a href="https://news.ifeng.com/c/8zFMxVV4qz0" target="_blank">凤凰网</a></div>
+      <div class="suggestion-section">
+        <span class="sug-label">💡 给清风的建议：</span>
+        <ul>
+          <li>这条和你聊“边界感”和“菩萨心肠金刚手段”的时候是同一类话题：被围堵的老师需要的不是安慰，而是“有人为她撑腰”。可以借此聊聊你当年那句“你让我不爽，我凭什么要憋成结节”——尊严是要靠自己长獠牙守住的。</li>
+          <li>如果要碰教育话题，角度放在“孩子需要被教规则，而不只是被停课”；你有个 12 岁的女儿，可以自然地延伸到“怎么和孩子谈边界、谈代价”。</li>
+          <li>这类社会新闻容易招情绪对立，建议只做冷静的第一人称观察，不站队、不点名学校，保持你一贯的克制。</li>
+        </ul>
+      </div>
     </div>
   </div>
-</div>
-
-<div class="quote-section">
-  <div class="quote-mark">❝</div>
-  <blockquote>世界是无意义的，但它值得被经历。</blockquote>
-  <div class="quote-author">加缪</div>
-  <div class="quote-note">今天三条国际线（古巴断交、俄乌互击、AI 热潮下的贸易逆差）都在说同一件事：世界不太会因为我们的期待而变得更讲道理。但加缪这句话的后半句才是重点——「值得被经历」。清风昨天在讲「活着就是来体验」，今天这四块信息里，有两条耳朵的、两条折纸的、一条大脑的——都是「经历」的具体素材。</div>
 </div>
 
 <div class="page-footer">资讯由小风风自动生成 | viva la vida 人生万岁 ✨</div>
