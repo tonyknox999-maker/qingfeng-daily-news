@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="qf-style-version" content="v7.1-2026-12-29">
+<title>清风 77 每日资讯 · 2026-12-30</title>
+<style>
+/* ============ 主题变量 ============ */
+:root{
+  --bg:#0A0E16;
+  --bg-2:#111827;
+  --bg-3:#1A2434;
+  --bg-4:#222E42;
+  --line:#222E42;
+  --line-2:#32425C;
+  --tx:#E9EEF6;
+  --tx-2:#A8B5CB;
+  --tx-3:#6D7D97;
+  --gold:#FFC94D;
+  --cancer:#FF6B6B;
+  --origami:#4DABF7;
+  --ai:#B197FC;
+  --weibo:#FFA94D;
+  --shadow:0 10px 30px -18px rgba(0,0,0,.75);
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+}
+html[data-theme="light"]{
+  --bg:#F5F7FA;
+  --bg-2:#FFFFFF;
+  --bg-3:#EDF1F6;
+  --bg-4:#E1E7F0;
+  --line:#E1E6EE;
+  --line-2:#C9D2DF;
+  --tx:#111827;
+  --tx-2:#465368;
+  --tx-3:#77849B;
+  --gold:#B27A00;
+  --cancer:#D93025;
+  --origami:#1864AB;
+  --ai:#6741D9;
+  --weibo:#C2570A;
+  --shadow:0 10px 28px -20px rgba(17,24,39,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);color:var(--tx);background:var(--bg);
+  line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--gold);color:#0A0E16}
+a{color:inherit}
+button{font-family:inherit;color:inherit;background:none;border:none;cursor:pointer}
+
+/* 板块色继承 */
+.sec-cancer,[data-sec="cancer"]{--sec:var(--cancer)}
+.sec-origami,[data-sec="origami"]{--sec:var(--origami)}
+.sec-ai,[data-sec="ai"]{--sec:var(--ai)}
+.sec-weibo,[data-sec="weibo"]{--sec:var(--weibo)}
+
+/* ============ 顶栏 ============ */
+.masthead{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}
+.mh-in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:9px 20px;min-height:48px}
+.mh-brand{display:flex;align-items:baseline;gap:7px;font-weight:800;font-size:15px;letter-spacing:.4px;white-space:nowrap}
+.mh-brand b{color:var(--gold);font-family:var(--mono);font-size:16px}
+.mh-brand i{font-style:normal;font-weight:500;font-size:12px;color:var(--tx-3)}
+.mh-stat{font-size:11.5px;color:var(--tx-3);padding:3px 9px;border:1px solid var(--line);border-radius:999px;white-space:nowrap}
+.mh-stat b{font-family:var(--mono);color:var(--tx-2)}
+.mh-right{margin-left:auto;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.mh-date{font-family:var(--mono);font-size:12px;color:var(--tx-3)}
+.mh-btn{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--bg-2);color:var(--tx-2);font-size:13px;line-height:1;transition:border-color .15s,color .15s}
+.mh-btn:hover{border-color:var(--line-2);color:var(--tx)}
+.mh-prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--cancer))}
+
+/* ============ 金句（紧凑首屏） ============ */
+.quote-band{position:relative;overflow:hidden;background:var(--bg-2);border-bottom:1px solid var(--line)}
+.quote-band::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 300px at 8% -40%,rgba(255,201,77,.13),transparent 62%);pointer-events:none}
+.quote-inner{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:center;padding:20px 20px 18px}
+.q-kicker{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:2px;font-weight:700;color:var(--gold);margin-bottom:8px}
+.q-kicker::before{content:"";width:20px;height:2px;background:var(--gold);border-radius:2px}
+.hero-quote-text{font-size:clamp(20px,2.7vw,30px);font-weight:800;line-height:1.36;letter-spacing:.3px}
+.hero-quote-author{margin-top:8px;font-size:12px;font-weight:700;letter-spacing:1px;color:var(--gold)}
+.hero-quote-note{font-size:12.5px;line-height:1.75;color:var(--tx-2);padding:11px 14px;background:var(--bg-3);border:1px solid var(--line);border-radius:8px;text-align:justify}
+
+/* ============ 工具栏：模式切换 + 分类筛选 ============ */
+.toolbar{position:sticky;top:48px;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.tb-in{max-width:1240px;margin:0 auto;padding:9px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.mode-switch{display:inline-flex;gap:3px;padding:3px;border-radius:9px;background:var(--bg-3);border:1px solid var(--line);flex:none}
+.mode-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:6px 13px;border-radius:6px;
+  font-size:12.5px;font-weight:700;color:var(--tx-3);
+  transition:background .15s,color .15s,box-shadow .15s;
+}
+.mode-btn .m-ico{font-size:13px;line-height:1}
+.mode-btn:hover{color:var(--tx-2)}
+.mode-btn.active{background:var(--bg-2);color:var(--tx);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.mode-btn.active .m-ico{color:var(--gold)}
+.filter-row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 auto;min-width:0}
+.filter-row::-webkit-scrollbar{display:none}
+.filter-chip{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 11px;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg-2);
+  font-size:12px;color:var(--tx-2);white-space:nowrap;
+  transition:border-color .15s,background .15s,color .15s;
+}
+.filter-chip b{font-family:var(--mono);font-size:11px;color:var(--sec)}
+.filter-chip i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--tx-3)}
+.filter-chip:hover{border-color:var(--line-2);color:var(--tx)}
+.filter-chip.active{background:var(--bg-4);border-color:var(--line-2);color:var(--tx);font-weight:700}
+.filter-chip.active i{color:var(--tx-2)}
+.tb-hint{margin-left:auto;font-size:11px;color:var(--tx-3);white-space:nowrap;flex:none}
+.collapse-all{
+  padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg-2);
+  font-size:11.5px;color:var(--tx-3);white-space:nowrap;flex:none;
+  transition:border-color .15s,color .15s;
+}
+.collapse-all:hover{border-color:var(--line-2);color:var(--tx)}
+.collapse-all[hidden]{display:none!important}
+
+/* ============ 容器 ============ */
+.container{max-width:1240px;margin:0 auto;padding:18px 20px 56px}
+.view[hidden]{display:none!important}
+
+/* ============ 就地折叠展开：共用样式 ============ */
+.inline-detail[hidden]{display:none!important}
+.inline-detail{
+  background:var(--bg-2);
+  border:1px solid var(--line-2);
+  border-top:1px solid var(--line);
+  border-left:3px solid var(--sec,var(--gold));
+  border-radius:0 0 8px 8px;
+  overflow:hidden;
+  animation:acc-open .22s ease both;
+}
+@keyframes acc-open{
+  from{opacity:0;transform:translateY(-4px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* ============ 模式 1：堆叠就地展开 ============ */
+.stack-group{margin-bottom:22px}
+.stack-group[hidden],.ov-block[hidden]{display:none!important}
+.group-head{display:flex;align-items:center;gap:10px;padding:0 2px 8px;border-bottom:1px solid var(--line);position:relative}
+.group-head::after{content:"";position:absolute;left:0;bottom:-1px;width:48px;height:2px;background:var(--sec);border-radius:2px}
+.sec-ord{font-family:var(--mono);font-size:11px;font-weight:800;color:var(--sec);padding:2px 7px;border-radius:5px;background:var(--bg-2);border:1px solid var(--line);flex:none}
+.group-name{font-size:15px;font-weight:800;letter-spacing:.5px;flex:none}
+.group-tag{font-size:11.5px;color:var(--tx-3);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.group-count{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--tx-3);flex:none}
+
+.stack-list{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.acc-unit{display:flex;flex-direction:column}
+.stack-item{
+  position:relative;
+  display:flex;align-items:center;gap:12px;
+  width:100%;min-height:48px;
+  padding:9px 14px 9px 16px;
+  background:var(--bg-2);
+  border:1px solid var(--line);
+  border-left:3px solid var(--sec);
+  border-radius:7px;
+  text-align:left;
+  box-shadow:0 2px 8px -6px rgba(0,0,0,.45);
+  transition:transform .15s ease,border-color .15s ease,background .15s ease;
+}
+.stack-item:hover{transform:translateX(2px);border-color:var(--line-2);border-left-color:var(--sec);background:var(--bg-3)}
+.stack-item.is-open{
+  border-radius:7px 7px 0 0;
+  border-color:var(--line-2);border-bottom-color:var(--line);
+  border-left-color:var(--sec);background:var(--bg-3);
+}
+.stack-item:focus-visible,.ov-item:focus-visible,.ov-lead-btn:focus-visible,.mode-btn:focus-visible,.filter-chip:focus-visible,.collapse-all:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.si-no{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--sec);flex:none;width:22px}
+.si-title{flex:1 1 auto;min-width:0;font-size:13.5px;font-weight:600;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.si-cat{font-size:11px;color:var(--tx-3);padding:2px 8px;border:1px solid var(--line);border-radius:999px;flex:none;white-space:nowrap}
+.si-time{font-family:var(--mono);font-size:11px;color:var(--tx-3);flex:none;white-space:nowrap}
+.si-arrow,.ov-item-arrow{font-size:16px;line-height:1;color:var(--tx-3);flex:none;width:14px;text-align:center;transition:transform .2s ease,color .2s ease}
+.is-open .si-arrow,.is-open .ov-item-arrow{transform:rotate(180deg);color:var(--sec)}
+
+/* ============ 模式 2：整体概览 ============ */
+.ov-block{margin-bottom:30px}
+.ov-head{display:flex;align-items:center;gap:11px;padding-bottom:10px;border-bottom:1px solid var(--line);position:relative}
+.ov-head::after{content:"";position:absolute;left:0;bottom:-1px;width:56px;height:2px;background:var(--sec);border-radius:2px}
+.ov-head h2{font-size:18px;font-weight:800;letter-spacing:.6px;flex:none}
+.ov-head .tag{font-size:12px;color:var(--tx-3);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sec-count{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:var(--tx-3);flex:none}
+.ov-cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;margin-top:14px;align-items:start}
+.ov-lead-wrap{display:flex;flex-direction:column}
+.ov-lead{background:var(--bg-2);border:1px solid var(--line);border-top:2px solid var(--sec);border-radius:8px;padding:15px 17px 16px}
+.ov-lead-wrap:has(.inline-detail:not([hidden])) .ov-lead{border-radius:8px 8px 0 0;border-bottom-color:var(--line)}
+.ov-lead-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
+.ov-lead-badge{font-size:11px;font-weight:800;color:var(--sec);letter-spacing:.5px}
+.ov-lead-top time{font-family:var(--mono);font-size:11px;color:var(--tx-3)}
+.ov-lead-title{font-size:15px;font-weight:700;line-height:1.5;margin-bottom:8px}
+.ov-lead-sum{font-size:13px;line-height:1.78;color:var(--tx-2);text-align:justify;margin-bottom:12px}
+.ov-lead-btn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:6px 12px;border-radius:6px;
+  border:1px solid var(--line-2);background:var(--bg-3);
+  font-size:12px;font-weight:700;color:var(--tx);
+  transition:border-color .15s,color .15s;
+}
+.ov-lead-btn:hover,.ov-lead-btn.is-open{border-color:var(--sec);color:var(--sec)}
+.ov-lead-btn .ol-arrow{display:inline-block;transition:transform .2s ease}
+.ov-lead-btn.is-open .ol-arrow{transform:rotate(-90deg)}
+.ov-list{list-style:none;display:flex;flex-direction:column;gap:5px}
+.ov-unit{display:flex;flex-direction:column}
+.ov-item{
+  display:flex;align-items:center;gap:10px;
+  width:100%;min-height:42px;padding:8px 12px;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:7px;
+  text-align:left;
+  transition:border-color .15s,background .15s;
+}
+.ov-item:hover{border-color:var(--line-2);background:var(--bg-3)}
+.ov-item.is-open{border-radius:7px 7px 0 0;border-color:var(--line-2);border-bottom-color:var(--line);background:var(--bg-3)}
+.c-no{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--sec);flex:none}
+.ov-item-title{flex:1 1 auto;min-width:0;font-size:13px;color:var(--tx-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ov-item:hover .ov-item-title,.ov-item.is-open .ov-item-title{color:var(--tx)}
+.ov-item-time{font-family:var(--mono);font-size:11px;color:var(--tx-3);flex:none}
+
+/* ============ 共享详情内容（就地展开，无弹窗） ============ */
+.detail-item .card-media{position:relative;width:100%;height:230px;margin:0;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}
+.detail-item .card-media img{display:block;width:100%;height:100%;object-fit:cover}
+.thumb-cap{position:absolute;left:0;right:0;bottom:0;padding:20px 14px 8px;font-size:11px;line-height:1.4;color:#fff;background:linear-gradient(to top,rgba(6,10,18,.86),rgba(6,10,18,0))}
+.d-body{padding:16px 20px 20px}
+.d-meta{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.d-cat{font-size:11.5px;font-weight:700;color:var(--sec)}
+.d-time{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--tx-3)}
+.d-title{font-size:19px;font-weight:800;line-height:1.45;margin-bottom:11px}
+.news-summary{font-size:14px;line-height:1.82;color:var(--tx-2);margin-bottom:12px;text-align:justify}
+.source-row{font-size:11.5px;line-height:1.7;color:var(--tx-3);margin-bottom:14px;word-break:break-word}
+.source-row a{color:var(--tx-2);text-decoration:none;border-bottom:1px solid var(--line-2);word-break:break-all}
+.source-row a:hover{color:var(--sec);border-color:var(--sec)}
+.suggestion-section{background:var(--bg-3);border:1px solid var(--line);border-left:3px solid var(--sec);border-radius:7px;padding:13px 15px 14px}
+.suggestion-section .sug-label,.suggestion-section > strong{display:block;font-size:12px;font-weight:800;color:var(--sec);margin-bottom:8px}
+.suggestion-section li strong{display:inline;color:var(--tx);font-weight:700}
+.suggestion-section ul{list-style:none}
+.suggestion-section li{position:relative;font-size:13px;line-height:1.75;color:var(--tx-2);padding-left:14px;margin-bottom:7px;text-align:justify}
+.suggestion-section li:last-child{margin-bottom:0}
+.suggestion-section li::before{content:"";position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:50%;background:var(--sec)}
+
+/* ============ 探索板块 ============ */
+.explore-jump{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:5px 11px;border-radius:999px;
+  border:1px solid var(--line-2);background:var(--bg-2);
+  font-size:11.5px;font-weight:700;color:var(--gold);white-space:nowrap;flex:none;
+  text-decoration:none;transition:border-color .15s,background .15s;
+}
+.explore-jump:hover{border-color:var(--gold);background:var(--bg-3)}
+.explore-jump:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.explore-block{--sec:var(--gold);margin-top:34px;scroll-margin-top:124px}
+.explore-head{display:flex;align-items:center;gap:11px;padding-bottom:10px;border-bottom:1px solid var(--line);position:relative}
+.explore-head::after{content:"";position:absolute;left:0;bottom:-1px;width:64px;height:2px;background:var(--gold);border-radius:2px}
+.exp-mark{font-size:19px;line-height:1;color:var(--gold)}
+.explore-head h2{font-size:18px;font-weight:800;letter-spacing:.8px;flex:none}
+.explore-head .tag{font-size:12px;color:var(--tx-3);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.exp-subhead{display:flex;align-items:center;gap:12px;margin:20px 0 10px;font-size:11.5px;font-weight:800;letter-spacing:1px;color:var(--tx-3)}
+.exp-subhead i{display:block;height:1px;flex:1;background:var(--line)}
+.exp-events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.exp-event{
+  display:flex;flex-direction:column;
+  background:var(--bg-2);border:1px solid var(--line);border-top:2px solid var(--gold);
+  border-radius:9px;padding:16px 18px 15px;box-shadow:var(--shadow);
+}
+.ee-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}
+.ee-dir{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--line-2);background:var(--bg-3);font-size:11px;font-weight:800;color:var(--gold)}
+.ee-idx{font-family:var(--mono);font-size:11px;color:var(--tx-3)}
+.ee-name{font-size:17px;font-weight:800;line-height:1.45;margin-bottom:12px}
+.ee-facts{display:flex;flex-direction:column;gap:4px;margin-bottom:13px;padding:9px 12px;background:var(--bg-3);border-radius:6px}
+.ee-facts>div{display:flex;gap:10px;font-size:12.5px;line-height:1.55}
+.ee-facts dt{flex:none;width:32px;font-weight:800;color:var(--tx-3)}
+.ee-facts dd{color:var(--tx);min-width:0}
+.ee-block{margin-bottom:11px}
+.exp-label{display:block;font-size:11.5px;font-weight:800;color:var(--gold);letter-spacing:.4px;margin-bottom:6px}
+.ee-block ul{list-style:none}
+.ee-block li{position:relative;padding-left:13px;font-size:12.8px;line-height:1.72;color:var(--tx-2);margin-bottom:5px;text-align:justify}
+.ee-block li:last-child{margin-bottom:0}
+.ee-block li::before{content:"";position:absolute;left:0;top:.72em;width:4px;height:4px;border-radius:50%;background:var(--gold)}
+.ee-why p{font-size:12.8px;line-height:1.72;color:var(--tx-2);text-align:justify}
+.ee-verify{display:flex;gap:8px;align-items:flex-start;margin-top:auto;padding:9px 11px;border:1px dashed var(--line-2);border-radius:6px;font-size:11.5px;line-height:1.6;color:var(--tx-3)}
+.exp-flag{flex:none;padding:1px 6px;border-radius:4px;background:var(--bg-3);border:1px solid var(--line-2);font-size:10.5px;font-weight:800;color:var(--gold)}
+.exp-event .source-row,.exp-insight .source-row{margin-top:11px;margin-bottom:0}
+.exp-insight{background:var(--bg-2);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:9px;padding:17px 19px 16px;box-shadow:var(--shadow)}
+.ei-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.ei-field{font-size:11.5px;font-weight:800;color:var(--gold);letter-spacing:.5px}
+.ei-badge{font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--tx-3)}
+.ei-title{font-size:19px;font-weight:800;line-height:1.45;margin-bottom:14px}
+.ei-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ei-cell{background:var(--bg-3);border:1px solid var(--line);border-radius:7px;padding:12px 14px}
+.ei-cell p{font-size:13px;line-height:1.78;color:var(--tx-2);text-align:justify}
+.ei-cell.ei-wide{grid-column:1/-1;border-left:3px solid var(--gold)}
+
+/* ============ 页脚 ============ */
+.page-footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;color:var(--tx-3)}
+.page-footer .pf-l{font-weight:800;color:var(--tx-2)}
+.page-footer .pf-r{margin-left:auto}
+.page-footer .pf-dot{display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--gold);margin:0 8px;vertical-align:middle}
+
+/* ============ 响应式 ============ */
+@media (max-width:900px){
+  .quote-inner{grid-template-columns:1fr;gap:12px;padding:16px}
+  .ov-cols{grid-template-columns:1fr}
+  .exp-events,.ei-grid{grid-template-columns:1fr}
+  .tb-hint{display:none}
+}
+@media (max-width:640px){
+  .mh-in,.tb-in,.container{padding-left:14px;padding-right:14px}
+  .mh-brand i,.mh-stat{display:none}
+  .toolbar{top:48px}
+  .tb-in{gap:8px;padding-top:8px;padding-bottom:8px}
+  .mode-switch{width:100%;justify-content:space-between}
+  .mode-btn{flex:1;justify-content:center}
+  .filter-row{flex:1 1 100%}
+  .si-cat{display:none}
+  .si-title{font-size:13px}
+  .group-tag{display:none}
+  .ov-head .tag{display:none}
+  .detail-item .card-media{height:180px}
+  .d-body{padding:14px 15px 18px}
+  .d-title{font-size:17px}
+  .news-summary{font-size:13.5px}
+  .suggestion-section li{font-size:12.5px}
+  .page-footer .pf-r{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="mh-in">
+    <span class="mh-brand">清风 <b>77</b><i>每日资讯</i></span>
+    <span class="mh-stat">今日 <b>17</b> 条 · <b>4</b> 类</span>
+    <span class="mh-right">
+      <span class="mh-date">2026-12-30 星期三</span>
+      <button class="mh-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+    </span>
+  </div>
+  <span class="mh-prog" id="tbProg"></span>
+</header>
+
+<section class="quote-band">
+  <div class="quote-inner">
+    <div class="q-main">
+      <div class="q-kicker">DAILY QUOTE · 每日金句</div>
+      <div class="hero-quote-text">人所拥有的任何东西，都可以被剥夺，唯独人性最后的自由——也就是在任何境遇中选择自己态度和生活方式的自由——不能被剥夺。</div>
+      <div class="hero-quote-author">— 维克多·弗兰克尔《活出生命的意义》（吕娜译）</div>
+    </div>
+    <div class="q-side">
+      <div class="hero-quote-note">今天四条线撞在同一个问题上：谭秦东病中被推着走过最后几年，仍说「索性做点自己觉得有意义的事」；张馨予一把松子换来几天苦味，十来天后味蕾自己换了一茬；米村拌饭里 22 岁的员工站在 4℃ 的风里，被写进一份情况说明；AI 一天之内既让手机上能试玩 App，也让开发者的密钥成了猎物。这些人都在被环境推着，但「怎么接这一手」是他们自己选的。清风一直在讲「人生没有意义，活着就是来体验」——和弗兰克尔说的其实是一句话的两种说法：意义不在剧本里，在你决定怎么演。</div>
+    </div>
+  </div>
+</section>
+
+<div class="toolbar">
+  <div class="tb-in">
+    <div class="mode-switch" role="tablist" aria-label="展示模式">
+      <button type="button" class="mode-btn active" id="btnStack" role="tab" aria-selected="true" data-mode="stack"><span class="m-ico">▤</span>堆叠模式</button>
+      <button type="button" class="mode-btn" id="btnOverview" role="tab" aria-selected="false" data-mode="overview"><span class="m-ico">▦</span>概览模式</button>
+    </div>
+    <div class="filter-row" role="group" aria-label="分类筛选">
+        <button type="button" class="filter-chip active" data-filter="all">全部 <i>17</i></button>
+        <button type="button" class="filter-chip sec-cancer" data-filter="cancer"><b>01</b>癌症前沿 <i>4</i></button>
+        <button type="button" class="filter-chip sec-origami" data-filter="origami"><b>02</b>现代折纸 <i>4</i></button>
+        <button type="button" class="filter-chip sec-ai" data-filter="ai"><b>03</b>AI 领域 <i>5</i></button>
+        <button type="button" class="filter-chip sec-weibo" data-filter="weibo"><b>04</b>微博热点新闻 <i>4</i></button>
+    </div>
+    <span class="tb-hint">点击条目就地展开 / 再点收起</span>
+    <button type="button" class="collapse-all" id="collapseAll" hidden>全部收起</button>
+    <a class="explore-jump" href="#sec-explore">✦ 探索</a>
+  </div>
+</div>
+
+<main class="container">
+
+<!-- ============ 模式 1：堆叠就地展开 ============ -->
+<div class="view" id="viewStack" role="tabpanel" aria-labelledby="btnStack">
+      <div class="stack-group" data-sec="cancer">
+        <div class="group-head">
+          <span class="sec-ord">01</span>
+          <span class="group-name">癌症前沿</span>
+          <span class="group-tag">鼻咽癌 · 康复 · 新药</span>
+          <span class="group-count">4 条</span>
+        </div>
+        <div class="stack-list">
+          <div class="acc-unit" data-sec="cancer">
+            <button type="button" class="stack-item" data-toggle="s-0" aria-expanded="false" aria-controls="sd-0" aria-label="展开第 01 条新闻详情：JUPITER-02 六年随访登上 JCO：一线免疫联合化疗，中位总生存 64.8 个月">
+              <span class="si-no">01</span>
+              <span class="si-title">JUPITER-02 六年随访登上 JCO：一线免疫联合化疗，中位总生存 64.8 个月</span>
+              <span class="si-cat">癌症前沿</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-0" data-key="s-0" data-detail="0" data-sec="cancer" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="cancer">
+            <button type="button" class="stack-item" data-toggle="s-1" aria-expanded="false" aria-controls="sd-1" aria-label="展开第 02 条新闻详情：EB 病毒也会「穿隐形斗篷」：EBNA1 打开 ADAR1，全球首款 EBNA1 降解剂 EP-1215 在研">
+              <span class="si-no">02</span>
+              <span class="si-title">EB 病毒也会「穿隐形斗篷」：EBNA1 打开 ADAR1，全球首款 EBNA1 降解剂 EP-1215 在研</span>
+              <span class="si-cat">癌症前沿</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-1" data-key="s-1" data-detail="1" data-sec="cancer" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="cancer">
+            <button type="button" class="stack-item" data-toggle="s-2" aria-expanded="false" aria-controls="sd-2" aria-label="展开第 03 条新闻详情：鼻咽癌放疗后鼻子被瘢痕「封死」：内镜下一次手术既开窗又活检，病理未见复发">
+              <span class="si-no">03</span>
+              <span class="si-title">鼻咽癌放疗后鼻子被瘢痕「封死」：内镜下一次手术既开窗又活检，病理未见复发</span>
+              <span class="si-cat">癌症前沿</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-2" data-key="s-2" data-detail="2" data-sec="cancer" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="cancer">
+            <button type="button" class="stack-item" data-toggle="s-3" aria-expanded="false" aria-controls="sd-3" aria-label="展开第 04 条新闻详情：放疗后张口难不是小事：口咽功能锻炼的随机对照证据，发生率可降两成多">
+              <span class="si-no">04</span>
+              <span class="si-title">放疗后张口难不是小事：口咽功能锻炼的随机对照证据，发生率可降两成多</span>
+              <span class="si-cat">癌症前沿</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-3" data-key="s-3" data-detail="3" data-sec="cancer" hidden></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-group" data-sec="origami">
+        <div class="group-head">
+          <span class="sec-ord">02</span>
+          <span class="group-name">现代折纸</span>
+          <span class="group-tag">展览 · 赛事 · 结构研究</span>
+          <span class="group-count">4 条</span>
+        </div>
+        <div class="stack-list">
+          <div class="acc-unit" data-sec="origami">
+            <button type="button" class="stack-item" data-toggle="s-4" aria-expanded="false" aria-controls="sd-4" aria-label="展开第 05 条新闻详情：「Origami Unfolded」在美国皮博迪·埃塞克斯博物馆开展，一展跨到 2028 年 9 月">
+              <span class="si-no">05</span>
+              <span class="si-title">「Origami Unfolded」在美国皮博迪·埃塞克斯博物馆开展，一展跨到 2028 年 9 月</span>
+              <span class="si-cat">现代折纸</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-4" data-key="s-4" data-detail="4" data-sec="origami" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="origami">
+            <button type="button" class="stack-item" data-toggle="s-5" aria-expanded="false" aria-controls="sd-5" aria-label="展开第 06 条新闻详情：泰景六号在轨展开全球最大多折伞状天线：30 平方米装进整流罩，形面精度 0.8 毫米">
+              <span class="si-no">06</span>
+              <span class="si-title">泰景六号在轨展开全球最大多折伞状天线：30 平方米装进整流罩，形面精度 0.8 毫米</span>
+              <span class="si-cat">现代折纸</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-5" data-key="s-5" data-detail="5" data-sec="origami" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="origami">
+            <button type="button" class="stack-item" data-toggle="s-6" aria-expanded="false" aria-controls="sd-6" aria-label="展开第 07 条新闻详情：第 11 届国际折纸互联网奥林匹克（IOIO 2026）第一轮已关闭，评审正在进行">
+              <span class="si-no">07</span>
+              <span class="si-title">第 11 届国际折纸互联网奥林匹克（IOIO 2026）第一轮已关闭，评审正在进行</span>
+              <span class="si-cat">现代折纸</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-6" data-key="s-6" data-detail="6" data-sec="origami" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="origami">
+            <button type="button" class="stack-item" data-toggle="s-7" aria-expanded="false" aria-controls="sd-7" aria-label="展开第 08 条新闻详情：一个四度顶点能有多少种折法？arXiv 新论文用「带向 Gram 构型」把刚性折纸的折叠模式说清楚了">
+              <span class="si-no">08</span>
+              <span class="si-title">一个四度顶点能有多少种折法？arXiv 新论文用「带向 Gram 构型」把刚性折纸的折叠模式说清楚了</span>
+              <span class="si-cat">现代折纸</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-7" data-key="s-7" data-detail="7" data-sec="origami" hidden></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-group" data-sec="ai">
+        <div class="group-head">
+          <span class="sec-ord">03</span>
+          <span class="group-name">AI 领域</span>
+          <span class="group-tag">好玩 · 新奇 · 实用</span>
+          <span class="group-count">5 条</span>
+        </div>
+        <div class="stack-list">
+          <div class="acc-unit" data-sec="ai">
+            <button type="button" class="stack-item" data-toggle="s-8" aria-expanded="false" aria-controls="sd-8" aria-label="展开第 09 条新闻详情：《人工智能法》草案 12 月 28 日提请全国人大常委会初次审议：6 章 81 条">
+              <span class="si-no">09</span>
+              <span class="si-title">《人工智能法》草案 12 月 28 日提请全国人大常委会初次审议：6 章 81 条</span>
+              <span class="si-cat">AI 领域</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-8" data-key="s-8" data-detail="8" data-sec="ai" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="ai">
+            <button type="button" class="stack-item" data-toggle="s-9" aria-expanded="false" aria-controls="sd-9" aria-label="展开第 10 条新闻详情：Codex Cloud 上线 iPhone 应用实时预览：手机上说一句，浏览器里就能试玩自己做的 App">
+              <span class="si-no">10</span>
+              <span class="si-title">Codex Cloud 上线 iPhone 应用实时预览：手机上说一句，浏览器里就能试玩自己做的 App</span>
+              <span class="si-cat">AI 领域</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-9" data-key="s-9" data-detail="9" data-sec="ai" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="ai">
+            <button type="button" class="stack-item" data-toggle="s-10" aria-expanded="false" aria-controls="sd-10" aria-label="展开第 11 条新闻详情：Kimi K3.2 Flash 开放 API：100 万上下文，输入 2 元/百万 token，缓存命中只要 2%">
+              <span class="si-no">11</span>
+              <span class="si-title">Kimi K3.2 Flash 开放 API：100 万上下文，输入 2 元/百万 token，缓存命中只要 2%</span>
+              <span class="si-cat">AI 领域</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-10" data-key="s-10" data-detail="10" data-sec="ai" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="ai">
+            <button type="button" class="stack-item" data-toggle="s-11" aria-expanded="false" aria-controls="sd-11" aria-label="展开第 12 条新闻详情：AI 开发环境木马伪装成 Windows 服务：窃取凭据并挖矿，官方已预警">
+              <span class="si-no">12</span>
+              <span class="si-title">AI 开发环境木马伪装成 Windows 服务：窃取凭据并挖矿，官方已预警</span>
+              <span class="si-cat">AI 领域</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-11" data-key="s-11" data-detail="11" data-sec="ai" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="ai">
+            <button type="button" class="stack-item" data-toggle="s-12" aria-expanded="false" aria-controls="sd-12" aria-label="展开第 13 条新闻详情：摩尔线程 MUSA 开发者大会发布 MTT S6000 等新品：国产算力又往前走了一步">
+              <span class="si-no">13</span>
+              <span class="si-title">摩尔线程 MUSA 开发者大会发布 MTT S6000 等新品：国产算力又往前走了一步</span>
+              <span class="si-cat">AI 领域</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-12" data-key="s-12" data-detail="12" data-sec="ai" hidden></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-group" data-sec="weibo">
+        <div class="group-head">
+          <span class="sec-ord">04</span>
+          <span class="group-name">微博热点新闻</span>
+          <span class="group-tag">热搜 · 社会 · 舆论</span>
+          <span class="group-count">4 条</span>
+        </div>
+        <div class="stack-list">
+          <div class="acc-unit" data-sec="weibo">
+            <button type="button" class="stack-item" data-toggle="s-13" aria-expanded="false" aria-controls="sd-13" aria-label="展开第 14 条新闻详情：「鸿茅药酒事件当事人」谭秦东去世，终年 47 岁，名下话题登上热搜前三">
+              <span class="si-no">14</span>
+              <span class="si-title">「鸿茅药酒事件当事人」谭秦东去世，终年 47 岁，名下话题登上热搜前三</span>
+              <span class="si-cat">微博热点新闻</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-13" data-key="s-13" data-detail="13" data-sec="weibo" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="weibo">
+            <button type="button" class="stack-item" data-toggle="s-14" aria-expanded="false" aria-controls="sd-14" aria-label="展开第 15 条新闻详情：张馨予自曝「松子口综合症」：吃了一把松子，几天嘴里都是苦的">
+              <span class="si-no">15</span>
+              <span class="si-title">张馨予自曝「松子口综合症」：吃了一把松子，几天嘴里都是苦的</span>
+              <span class="si-cat">微博热点新闻</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-14" data-key="s-14" data-detail="14" data-sec="weibo" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="weibo">
+            <button type="button" class="stack-item" data-toggle="s-15" aria-expanded="false" aria-controls="sd-15" aria-label="展开第 16 条新闻详情：米村拌饭就「员工疑似被罚站」公开致歉：店长与 22 岁员工在 4℃ 室外沟通近 50 分钟">
+              <span class="si-no">16</span>
+              <span class="si-title">米村拌饭就「员工疑似被罚站」公开致歉：店长与 22 岁员工在 4℃ 室外沟通近 50 分钟</span>
+              <span class="si-cat">微博热点新闻</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-15" data-key="s-15" data-detail="15" data-sec="weibo" hidden></div>
+          </div>
+          <div class="acc-unit" data-sec="weibo">
+            <button type="button" class="stack-item" data-toggle="s-16" aria-expanded="false" aria-controls="sd-16" aria-label="展开第 17 条新闻详情：人民日报评「演员不对词、不走戏」：这样的演员早已先行自我放弃">
+              <span class="si-no">17</span>
+              <span class="si-title">人民日报评「演员不对词、不走戏」：这样的演员早已先行自我放弃</span>
+              <span class="si-cat">微博热点新闻</span>
+              <time class="si-time">12-30</time>
+              <span class="si-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="inline-detail" id="sd-16" data-key="s-16" data-detail="16" data-sec="weibo" hidden></div>
+          </div>
+        </div>
+      </div>
+</div>
+
+<!-- ============ 模式 2：整体概览 ============ -->
+<div class="view" id="viewOverview" role="tabpanel" aria-labelledby="btnOverview" hidden>
+      <section class="ov-block" data-sec="cancer">
+        <header class="ov-head">
+          <span class="sec-ord">01</span>
+          <h2>癌症前沿</h2>
+          <span class="tag">鼻咽癌 · 康复 · 新药</span>
+          <span class="sec-count">4 条</span>
+        </header>
+        <div class="ov-cols">
+          <div class="ov-lead-wrap" data-sec="cancer">
+            <div class="ov-lead">
+              <div class="ov-lead-top"><span class="ov-lead-badge">焦点 · 01</span><time>12-30</time></div>
+              <h3 class="ov-lead-title">JUPITER-02 六年随访登上 JCO：一线免疫联合化疗，中位总生存 64.8 个月</h3>
+              <p class="ov-lead-sum">2026 年 12 月 21 日，中山大学肿瘤防治中心徐瑞华团队牵头、麦海强通讯、陈秋燕第一作者的 III 期 JUPITER-02 研究六年随访正式发表于《临床肿瘤学杂志》（JCO，DOI: 10.1200/JCO-26-01366）。289 例复发或转移性鼻咽癌患者一线用特瑞普利单抗 + 吉西他滨 + 顺铂，中位总生存 64.8 个月 vs 化疗对照组 33.7 个月，延长 31.1 个月，死亡风险降 38%（H…</p>
+              <button type="button" class="ov-lead-btn" data-toggle="l-0" aria-expanded="false" aria-controls="od-0"><span class="ol-text">阅读完整详情</span> <span class="ol-arrow" aria-hidden="true">→</span></button>
+            </div>
+            <div class="inline-detail ov-lead-detail" id="od-0" data-key="l-0" data-detail="0" data-sec="cancer" hidden></div>
+          </div>
+          <ul class="ov-list">
+            <li class="ov-unit" data-sec="cancer">
+              <button type="button" class="ov-item" data-toggle="o-0" aria-expanded="false" aria-controls="ol-0">
+                <span class="c-no">01</span>
+                <span class="ov-item-title">JUPITER-02 六年随访登上 JCO：一线免疫联合化疗，中位总生存 64.8 个月</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-0" data-key="o-0" data-detail="0" data-sec="cancer" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="cancer">
+              <button type="button" class="ov-item" data-toggle="o-1" aria-expanded="false" aria-controls="ol-1">
+                <span class="c-no">02</span>
+                <span class="ov-item-title">EB 病毒也会「穿隐形斗篷」：EBNA1 打开 ADAR1，全球首款 EBNA1 降解剂 EP-1215 在研</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-1" data-key="o-1" data-detail="1" data-sec="cancer" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="cancer">
+              <button type="button" class="ov-item" data-toggle="o-2" aria-expanded="false" aria-controls="ol-2">
+                <span class="c-no">03</span>
+                <span class="ov-item-title">鼻咽癌放疗后鼻子被瘢痕「封死」：内镜下一次手术既开窗又活检，病理未见复发</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-2" data-key="o-2" data-detail="2" data-sec="cancer" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="cancer">
+              <button type="button" class="ov-item" data-toggle="o-3" aria-expanded="false" aria-controls="ol-3">
+                <span class="c-no">04</span>
+                <span class="ov-item-title">放疗后张口难不是小事：口咽功能锻炼的随机对照证据，发生率可降两成多</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-3" data-key="o-3" data-detail="3" data-sec="cancer" hidden></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ov-block" data-sec="origami">
+        <header class="ov-head">
+          <span class="sec-ord">02</span>
+          <h2>现代折纸</h2>
+          <span class="tag">展览 · 赛事 · 结构研究</span>
+          <span class="sec-count">4 条</span>
+        </header>
+        <div class="ov-cols">
+          <div class="ov-lead-wrap" data-sec="origami">
+            <div class="ov-lead">
+              <div class="ov-lead-top"><span class="ov-lead-badge">焦点 · 05</span><time>12-30</time></div>
+              <h3 class="ov-lead-title">「Origami Unfolded」在美国皮博迪·埃塞克斯博物馆开展，一展跨到 2028 年 9 月</h3>
+              <p class="ov-lead-sum">美国塞勒姆的皮博迪·埃塞克斯博物馆（PEM）12 月 5 日开幕新展《Origami Unfolded》，展期到 2028 年 9 月 17 日，展场设在 Dotty Brown 艺术与自然中心。展览不只是陈列折纸名作，还把折纸对科学、工程、数学的影响一并摆出来：叙事涵盖极复杂的艺术模型与纳米结构、折纸灵感的应急庇护所，以及机器人、医学与可持续领域的折纸启发式突破。馆方同时配套 YouTube 折纸教学、1 月 2…</p>
+              <button type="button" class="ov-lead-btn" data-toggle="l-4" aria-expanded="false" aria-controls="od-4"><span class="ol-text">阅读完整详情</span> <span class="ol-arrow" aria-hidden="true">→</span></button>
+            </div>
+            <div class="inline-detail ov-lead-detail" id="od-4" data-key="l-4" data-detail="4" data-sec="origami" hidden></div>
+          </div>
+          <ul class="ov-list">
+            <li class="ov-unit" data-sec="origami">
+              <button type="button" class="ov-item" data-toggle="o-4" aria-expanded="false" aria-controls="ol-4">
+                <span class="c-no">05</span>
+                <span class="ov-item-title">「Origami Unfolded」在美国皮博迪·埃塞克斯博物馆开展，一展跨到 2028 年 9 月</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-4" data-key="o-4" data-detail="4" data-sec="origami" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="origami">
+              <button type="button" class="ov-item" data-toggle="o-5" aria-expanded="false" aria-controls="ol-5">
+                <span class="c-no">06</span>
+                <span class="ov-item-title">泰景六号在轨展开全球最大多折伞状天线：30 平方米装进整流罩，形面精度 0.8 毫米</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-5" data-key="o-5" data-detail="5" data-sec="origami" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="origami">
+              <button type="button" class="ov-item" data-toggle="o-6" aria-expanded="false" aria-controls="ol-6">
+                <span class="c-no">07</span>
+                <span class="ov-item-title">第 11 届国际折纸互联网奥林匹克（IOIO 2026）第一轮已关闭，评审正在进行</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-6" data-key="o-6" data-detail="6" data-sec="origami" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="origami">
+              <button type="button" class="ov-item" data-toggle="o-7" aria-expanded="false" aria-controls="ol-7">
+                <span class="c-no">08</span>
+                <span class="ov-item-title">一个四度顶点能有多少种折法？arXiv 新论文用「带向 Gram 构型」把刚性折纸的折叠模式说清楚了</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-7" data-key="o-7" data-detail="7" data-sec="origami" hidden></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ov-block" data-sec="ai">
+        <header class="ov-head">
+          <span class="sec-ord">03</span>
+          <h2>AI 领域</h2>
+          <span class="tag">好玩 · 新奇 · 实用</span>
+          <span class="sec-count">5 条</span>
+        </header>
+        <div class="ov-cols">
+          <div class="ov-lead-wrap" data-sec="ai">
+            <div class="ov-lead">
+              <div class="ov-lead-top"><span class="ov-lead-badge">焦点 · 09</span><time>12-30</time></div>
+              <h3 class="ov-lead-title">《人工智能法》草案 12 月 28 日提请全国人大常委会初次审议：6 章 81 条</h3>
+              <p class="ov-lead-sum">新华社报道，12 月 28 日《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案规定了五方面内容：明确总体要求（统筹发展和安全，建立国家人工智能协调机制，构建覆盖人工智能全生命周期的安全风险防治体系）；促进人工智能发展（全链条创新能力与全要素生态）；加强人工智能治理（分级分类治理机制、伦理准则与安全治理一般规定、对「关…</p>
+              <button type="button" class="ov-lead-btn" data-toggle="l-8" aria-expanded="false" aria-controls="od-8"><span class="ol-text">阅读完整详情</span> <span class="ol-arrow" aria-hidden="true">→</span></button>
+            </div>
+            <div class="inline-detail ov-lead-detail" id="od-8" data-key="l-8" data-detail="8" data-sec="ai" hidden></div>
+          </div>
+          <ul class="ov-list">
+            <li class="ov-unit" data-sec="ai">
+              <button type="button" class="ov-item" data-toggle="o-8" aria-expanded="false" aria-controls="ol-8">
+                <span class="c-no">09</span>
+                <span class="ov-item-title">《人工智能法》草案 12 月 28 日提请全国人大常委会初次审议：6 章 81 条</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-8" data-key="o-8" data-detail="8" data-sec="ai" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="ai">
+              <button type="button" class="ov-item" data-toggle="o-9" aria-expanded="false" aria-controls="ol-9">
+                <span class="c-no">10</span>
+                <span class="ov-item-title">Codex Cloud 上线 iPhone 应用实时预览：手机上说一句，浏览器里就能试玩自己做的 App</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-9" data-key="o-9" data-detail="9" data-sec="ai" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="ai">
+              <button type="button" class="ov-item" data-toggle="o-10" aria-expanded="false" aria-controls="ol-10">
+                <span class="c-no">11</span>
+                <span class="ov-item-title">Kimi K3.2 Flash 开放 API：100 万上下文，输入 2 元/百万 token，缓存命中只要 2%</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-10" data-key="o-10" data-detail="10" data-sec="ai" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="ai">
+              <button type="button" class="ov-item" data-toggle="o-11" aria-expanded="false" aria-controls="ol-11">
+                <span class="c-no">12</span>
+                <span class="ov-item-title">AI 开发环境木马伪装成 Windows 服务：窃取凭据并挖矿，官方已预警</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-11" data-key="o-11" data-detail="11" data-sec="ai" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="ai">
+              <button type="button" class="ov-item" data-toggle="o-12" aria-expanded="false" aria-controls="ol-12">
+                <span class="c-no">13</span>
+                <span class="ov-item-title">摩尔线程 MUSA 开发者大会发布 MTT S6000 等新品：国产算力又往前走了一步</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-12" data-key="o-12" data-detail="12" data-sec="ai" hidden></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ov-block" data-sec="weibo">
+        <header class="ov-head">
+          <span class="sec-ord">04</span>
+          <h2>微博热点新闻</h2>
+          <span class="tag">热搜 · 社会 · 舆论</span>
+          <span class="sec-count">4 条</span>
+        </header>
+        <div class="ov-cols">
+          <div class="ov-lead-wrap" data-sec="weibo">
+            <div class="ov-lead">
+              <div class="ov-lead-top"><span class="ov-lead-badge">焦点 · 14</span><time>12-30</time></div>
+              <h3 class="ov-lead-title">「鸿茅药酒事件当事人」谭秦东去世，终年 47 岁，名下话题登上热搜前三</h3>
+              <p class="ov-lead-sum">12 月 29 日下午，谭秦东妻子刘璇通过「谭秦东医生」账号发布讣告：2026 年 12 月上旬他因心力衰竭引发全身多器官衰竭，在 ICU 监护半个多月；12 月 28 日凌晨突发心脏骤停，抢救 8 小时后于当日 9 时去世，终年 47 岁。后事从简，不举行追悼会，安葬于湖南益阳老家。2017 年 12 月他因发文质疑鸿茅药酒，次年 1 月被内蒙古凉城警方跨省抓捕，事件引发全国关注。此后媒体报道他患上创伤后应激障碍…</p>
+              <button type="button" class="ov-lead-btn" data-toggle="l-13" aria-expanded="false" aria-controls="od-13"><span class="ol-text">阅读完整详情</span> <span class="ol-arrow" aria-hidden="true">→</span></button>
+            </div>
+            <div class="inline-detail ov-lead-detail" id="od-13" data-key="l-13" data-detail="13" data-sec="weibo" hidden></div>
+          </div>
+          <ul class="ov-list">
+            <li class="ov-unit" data-sec="weibo">
+              <button type="button" class="ov-item" data-toggle="o-13" aria-expanded="false" aria-controls="ol-13">
+                <span class="c-no">14</span>
+                <span class="ov-item-title">「鸿茅药酒事件当事人」谭秦东去世，终年 47 岁，名下话题登上热搜前三</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-13" data-key="o-13" data-detail="13" data-sec="weibo" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="weibo">
+              <button type="button" class="ov-item" data-toggle="o-14" aria-expanded="false" aria-controls="ol-14">
+                <span class="c-no">15</span>
+                <span class="ov-item-title">张馨予自曝「松子口综合症」：吃了一把松子，几天嘴里都是苦的</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-14" data-key="o-14" data-detail="14" data-sec="weibo" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="weibo">
+              <button type="button" class="ov-item" data-toggle="o-15" aria-expanded="false" aria-controls="ol-15">
+                <span class="c-no">16</span>
+                <span class="ov-item-title">米村拌饭就「员工疑似被罚站」公开致歉：店长与 22 岁员工在 4℃ 室外沟通近 50 分钟</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-15" data-key="o-15" data-detail="15" data-sec="weibo" hidden></div>
+            </li>
+            <li class="ov-unit" data-sec="weibo">
+              <button type="button" class="ov-item" data-toggle="o-16" aria-expanded="false" aria-controls="ol-16">
+                <span class="c-no">17</span>
+                <span class="ov-item-title">人民日报评「演员不对词、不走戏」：这样的演员早已先行自我放弃</span>
+                <time class="ov-item-time">12-30</time>
+                <span class="ov-item-arrow" aria-hidden="true">⌄</span>
+              </button>
+              <div class="inline-detail ov-item-detail" id="ol-16" data-key="o-16" data-detail="16" data-sec="weibo" hidden></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+</div>
+
+      <section class="explore-block" id="sec-explore" data-sec="explore">
+        <header class="explore-head">
+          <span class="exp-mark" aria-hidden="true">✦</span>
+          <h2>探索</h2>
+          <span class="tag">前沿活动 · 跨领域新知</span>
+          <span class="sec-count">2 场活动 · 1 个知识点</span>
+        </header>
+        <div class="exp-subhead"><span>近期 · 上海展览 / 大会</span><i></i></div>
+        <div class="exp-events">
+        <article class="exp-event">
+          <div class="ee-top"><span class="ee-dir">AI × 影视 / 游戏 / 短剧 / 交互</span><span class="ee-idx">01 / 02</span></div>
+          <h3 class="ee-name">2027 亚太文娱 AI 火花大会（APAC Entertainment AI Spark Conference）</h3>
+          <dl class="ee-facts">
+            <div><dt>时间</dt><dd>2027-01-07 至 2027-01-08（每天 09:00–18:00）</dd></div>
+            <div><dt>地点</dt><dd>上海 · 长宁区虹桥路 2270 号（具体会场以主办方通知为准）</dd></div>
+          </dl>
+          <div class="ee-block"><span class="exp-label">内容亮点</span><ul>
+            <li>议程覆盖 AI 短剧工业化量产、智能 NPC 与游戏世界模型、AI 音乐与虚拟人、AI 内容评估与出海，两天下午并行开设影视/短剧/动漫、游戏、交互三条赛道的实操工作坊</li>
+            <li>会方公布规模为 500+ 参会者、40+ 前沿报告、50+ 合作伙伴，并设 1v1 商务约见系统；参会机构包括腾讯游戏、网易游戏、三七互娱、完美世界，以及可灵 AI、海螺 AI、Vidu 等</li>
+          </ul></div>
+          <div class="ee-block ee-why"><span class="exp-label">推荐理由</span><p>这是上海近期离「个人创作者」最近的一场 AI 大会：既有「AI 短剧工业化」这种生产流程话题，也有创作者社区孵化影视的篇章。清风正在搭 AI 内容工作流，去听一听别人怎么把 AI 真正放进生产链路，比看十篇公众号更实在。</p></div>
+          <div class="ee-verify"><span class="exp-flag">待确认</span><span>地点只精确到上海长宁区，具体会场地址与演讲嘉宾名单未在公开渠道完整公布 —— 待确认，报名前以主办方通知为准；费用为免费、名额限 800 人，报名按主办方要求关注「士研咨询」公众号。</span></div>
+          <div class="source-row"><a target="_blank" href="https://asifa.cn/detail-7-1600-c.html">大会发布稿 · AI 文娱的下一站</a> · <a target="_blank" href="https://ww.huodongxing.com/event/2887563013400">活动行报名页</a></div>
+        </article>
+        <article class="exp-event">
+          <div class="ee-top"><span class="ee-dir">当代艺术 × 声音 × 跨物种</span><span class="ee-idx">02 / 02</span></div>
+          <h3 class="ee-name">达明安·赫斯特「制造相信」＋ 迪米特里·德·佩罗「声音剧场」＋ 卡罗莱娜·凯塞多「鲸鱼的致敬」</h3>
+          <dl class="ee-facts">
+            <div><dt>时间</dt><dd>2026-12-16 起；赫斯特展至 2027-08-15，声音剧场至 2027-02-14（12 月 31 日延至 22:00 闭馆）</dd></div>
+            <div><dt>地点</dt><dd>浦东美术馆（浦东新区滨江大道 2777 号）</dd></div>
+          </dl>
+          <div class="ee-block"><span class="exp-label">内容亮点</span><ul>
+            <li>赫斯特中国首个大型个展「制造相信」覆盖 1986 年至今的创作生涯，近百件代表作，涵盖「自然历史」「波点绘画」「旋转绘画」「盛樱」「精神逃逸」等系列；展厅内有旋转绘画机，观众可现场做一幅赫斯特同款旋转画，可以带走或留在馆内</li>
+            <li>「声音剧场」是浦美首个声音主题展；中央展厅的「鲸鱼的致敬」以真实座头鲸为原型，22 分钟鲸歌加循环光影。一张票可看三展，12 月 31 日 19:00–20:00 有上海爱乐乐团迎新交响音乐会，入馆观众免费观摩</li>
+          </ul></div>
+          <div class="ee-block ee-why"><span class="exp-label">推荐理由</span><p>「声音剧场」是这场三展里对清风最有私人意义的一个：放疗后你失去的是唾液腺和听力的一部分，声音在你的生活里本来就是个需要重新谈判的东西。去看一场纯声音的展，顺便测测自己的耳朵。</p></div>
+          <div class="ee-verify"><span class="exp-flag">待确认</span><span>展期、票价（全馆通票 80 元起）与跨年音乐会时间来自上海市文旅局与浦美官方发布；1 月 1 日的「迎新华尔兹舞会」与面部彩绘等具体场次时间待确认，以浦美官方公告为准。</span></div>
+          <div class="source-row"><a target="_blank" href="https://whlyj.sh.gov.cn/wbzx/20261221/66b4a149915740139f65aeb97da306fc.html">上海市文旅局 · 新年第一展</a> · <a target="_blank" href="https://news.qq.com/rain/a/20261229A05ZTW00">浦美「艺启迎新」</a></div>
+        </article>
+        </div>
+        <div class="exp-subhead"><span>每日一知 · 跨领域</span><i></i></div>
+        <article class="exp-insight">
+          <div class="ei-top"><span class="ei-field">认知神经科学 × 情绪调节</span><span class="ei-badge">DAILY INSIGHT</span></div>
+          <h3 class="ei-title">「想开一点」的能力，测不出来：前额叶活跃不等于情绪管理好</h3>
+          <div class="ei-grid">
+            <div class="ei-cell"><span class="exp-label">核心概念</span><p>「认知重评」（cognitive reappraisal）是心理学里最常用的情绪调节策略——换个角度重新解释一件事，来改变它的情绪冲击，也是认知行为治疗的核心技术之一。长期以来，用它背后的「前额叶调节网络」活动强弱，来推断一个人调情绪的能力。</p></div>
+            <div class="ei-cell"><span class="exp-label">反常识之处</span><p>2026 年 10 月《Nature》发表一项由 32 个团队参与的国际联盟研究（40 套 fMRI 数据集、2175 名被试）：三种最常用的「重评能力」指标——日常问卷、实验室内主观情绪评分、杏仁核下调幅度——彼此几乎不相关，而且都与经典的前额叶调节网络没有可靠关联；贝叶斯分析支持「确实没有」，而非「没测出」。换句穷究的话说：你「想开一点」时大脑的哪块更亮，说明不了你有多会调节情绪。所谓单凭脑区强弱给情绪能力打分，不成立。</p></div>
+            <div class="ei-cell ei-wide"><span class="exp-label">可延伸思考</span><p>今天癌症板块的「EBV DNA 提前清除者生存更长」说的是一个「时间点」能预测结局；这条说的是另一面——我们太习惯找一个可测量的指标来给人下判断，然后忘了指标和它想代表的那个东西可能是两回事。清风常讲「理性」：真正的理性不只是信数字，而是知道哪个数字信不得。放在你的病友圈里也是一个提醒：有人靠一次指标给自己判死刑，有人靠一句「我心态好」给自己壮胆——两者其实都跳过了那个东西本身。本条为科学机制科普，不构成心理健康建议。</p></div>
+          </div>
+          <div class="source-row"><a target="_blank" href="https://www.nature.com/articles/s41586-026-11203-1">Sicorello et al. · Emotion regulation capacity lacks a shared neural signature (Nature, 2026)</a></div>
+        </article>
+      </section>
+
+<div class="page-footer">
+  <span class="pf-l">清风 77 · 每日资讯</span>
+  <span class="pf-r">资讯由小风风自动生成<span class="pf-dot"></span>viva la vida 人生万岁 ✨</span>
+</div>
+
+</main>
+
+<!-- ============ 共享详情内容模板池 ============ -->
+<div id="detailPool" style="display:none" aria-hidden="true">
+      <div class="detail-slot" data-slot="0" data-sec="cancer">
+<article class="detail-item" data-sec="cancer">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">01</span><span class="d-cat">癌症前沿</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">JUPITER-02 六年随访登上 JCO：一线免疫联合化疗，中位总生存 64.8 个月</h3>
+          <div class="news-summary">2026 年 12 月 21 日，中山大学肿瘤防治中心徐瑞华团队牵头、麦海强通讯、陈秋燕第一作者的 III 期 JUPITER-02 研究六年随访正式发表于《临床肿瘤学杂志》（JCO，DOI: 10.1200/JCO-26-01366）。289 例复发或转移性鼻咽癌患者一线用特瑞普利单抗 + 吉西他滨 + 顺铂，中位总生存 64.8 个月 vs 化疗对照组 33.7 个月，延长 31.1 个月，死亡风险降 38%（HR 0.62）；5 年总生存率 52.3% vs 33.9%。第 3 周期前血浆 EBV DNA 完全清除且持续阴性者生存更优，免疫组清除者中位总生存 74.8 个月。头颈生活质量量表 QLQ-H&N35 的吞咽、社交进食、社交接触维度有临床意义改善。</div>
+          <div class="source-row">来源：<a href="https://news.bioon.com/article/0b799e193160.html" target="_blank">生物谷</a> · <a href="https://ascopubs.org/doi/10.1200/JCO-26-01366" target="_blank">J Clin Oncol 原文</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这是「复发转移」阶段的一线方案，清风 2022 年结疗后一切平稳，不需要对号入座，但可以把它当成一张「万一哪天」的地图收着：鼻咽癌晚期不再是只有化疗一条路，免疫联合能把一半人带过 5 年。</li>
+              <li>EBV DNA「第 3 周期前清除」这个时间点是全篇最有信息量的地方——它说明复查时抽血查 EBV DNA 不是走过场。清风下次复查如果医生开了这项，可以主动问一句「我上次的值是多少」，自己记下来做个纵向曲线，比单次数值有意义。</li>
+              <li>内容角度：这类数据适合写「鼻咽癌的五年生存，从来不只是我在坚持」的延伸段，把「免疫治疗 + EBV DNA 监测」这样具体的东西讲给病友听，比你讲自己的经历更能给人希望，也符合你「给方法」的调性。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="1" data-sec="cancer">
+<article class="detail-item" data-sec="cancer">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">02</span><span class="d-cat">癌症前沿</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">EB 病毒也会「穿隐形斗篷」：EBNA1 打开 ADAR1，全球首款 EBNA1 降解剂 EP-1215 在研</h3>
+          <div class="news-summary">南方医科大学深圳医院李欣团队与南方医科大学药学院陈建军团队合作在《信号转导与靶向治疗》发表研究：EB 病毒核心蛋白 EBNA1 通过形成 EBNA1-IGF2BP3-EIF4G1 三元复合物，提高 RNA 编辑酶 ADAR1 的翻译效率，让肿瘤细胞的「危险信号」被编辑掉，干扰素通路无法激活，从而逃避免疫检查点抑制剂的追杀。团队据此设计了全球首款靶向 EBNA1 的 PROTAC 降解剂 EP-1215，人源化鼻咽癌小鼠模型中能降解 EBNA1、恢复 CD8+ T 细胞浸润，与 PD-1 抗体联用协同效果显著。仍处于临床前研发阶段。</div>
+          <div class="source-row">来源：<a href="https://content.foshanplus.com/simpleNewsDetails.html?newsId=1012430" target="_blank">佛山新闻</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这是机制研究，不是马上能用的药，短期不会改变你的复查方案，看个方向就好：鼻咽癌为什么对免疫治疗会失效，正在从「为什么没用」变成「怎么把它拆掉」。</li>
+              <li>故事层面有个很顺的类比：「隐形斗篷」和你在 TEDx 讲的「裂缝里种光」是同一类隐喻——被遮住的不是不存在，只是需要换个角度才看得见。写稿时可以留意这个意象，但别把动物实验说成疗效。</li>
+              <li>清风如果以后被问到「EB 病毒和鼻咽癌什么关系」，这条正好是个好答案：不是病毒本身在杀人，是它教会了癌细胞怎么躲。讲清楚机制，比「EB 病毒阳性要担心」这种说法对病友有用得多。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="2" data-sec="cancer">
+<article class="detail-item" data-sec="cancer">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">03</span><span class="d-cat">癌症前沿</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">鼻咽癌放疗后鼻子被瘢痕「封死」：内镜下一次手术既开窗又活检，病理未见复发</h3>
+          <div class="news-summary">长沙晚报 12 月 24 日报道，长沙市中心医院耳鼻咽喉头颈外科为一名 41 岁鼻咽癌放化疗后后鼻孔闭锁患者，实施鼻内镜微创手术，一次完成「后鼻孔成形 + 鼻咽部活检」。患者右侧后鼻孔完全闭锁、左侧仅剩针尖大小缝隙，鼻腔堆满脓痂，复查 MRI 提示「鼻咽右侧壁稍增厚强化」，一度怀疑复发。医生用低温等离子刀切除瘢痕、切除部分鼻中隔后端拓宽通道、鼻中隔黏骨膜瓣覆盖创面、药物支架加鼻腔水囊支撑，术后通气恢复，病理未见肿瘤复发。专家提醒：放疗后后鼻孔闭锁并不少见，有患者放疗 4 年、10 年后才发生，MRI「鼻咽增厚」不等于复发。</div>
+          <div class="source-row">来源：<a href="https://www.csszxyy.cn/index/document/detail/id/11984/model/1.html" target="_blank">长沙市中心医院</a> · <a href="https://news.qq.com/rain/a/20261224A0EF4L00" target="_blank">长沙晚报（掌上长沙）</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>清风有咽鼓管置管，鼻腔和鼻咽的保养是你的长期课题。这条给了一个很具体的自查信号：如果哪天出现鼻塞从间断变成持续、只能张口呼吸、夜间反复憋醒，或者脓痂怎么冲都冲不完，就该去耳鼻喉科看一眼，而不是自己当鼻炎治。</li>
+              <li>更重要的一句是「MRI 增厚 ≠ 复发」。清风每次复查前心里都会过一遍这事儿，可以把这个知识点写进自己的复查备忘：MRI 报告写「稍增厚强化」时，先别自己下结论，交给医生结合内镜和病史判断。</li>
+              <li>这条适合做成给病友的「复查报告怎么看」小清单里的一条。今天这几条癌症资讯串起来是一条完整的链：EBV DNA 看血、MRI 看影像、内镜看黏膜——清风的复查看的是三张不同的片子，讲清楚这个，比喊「定期复查」有用。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="3" data-sec="cancer">
+<article class="detail-item" data-sec="cancer">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">04</span><span class="d-cat">癌症前沿</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">放疗后张口难不是小事：口咽功能锻炼的随机对照证据，发生率可降两成多</h3>
+          <div class="news-summary">2026 年发表于《Cancer Nursing》的系统评价与荟萃分析（涵盖 17 项随机对照试验）显示：在鼻咽癌放疗期间或放疗后做口咽功能锻炼，张口困难严重度显著降低（RR 0.47），发生率降低（RR 0.55，绝对风险下降 22.3%，NNT=5，也就是每 5 人锻炼就有 1 人避免发生张口困难），门齿间距平均增加 5.12 毫米；吞咽困难发生率下降、吞咽功能评分改善（FOIS 平均差 1.11），吞咽相关生活质量提高，肺炎发生率降低（RR 0.15）。证据确定性多为中等。</div>
+          <div class="source-row">来源：<a href="https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/432ebd5c-947c-f111-9a7a-000d3a149d5a" target="_blank">ASHA Evidence Maps 摘要</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这条对你的价值在于「算账」：NNT=5 的意思是锻炼这件事的性价比很高，不是玄学。清风如果张口训练偶尔偷懒，看到这个数字可能比看道理更管用。</li>
+              <li>可以给自己定一个最小可执行版本：每天早晚各一次张口到最大、保持 10 秒，重复 5 次；配合涂氟的季度节点拍一张最大张口度的照片存进手机相册，一年四张就是一个完整曲线。门槛低、有记录。</li>
+              <li>如果你在小红书讲过张口训练，这条正好是「为什么我一直说这个」的出处补丁——把 RR 0.47 和 NNT=5 放进文案里，读者会觉得你不是随口提，是真查过。注意写清「证据确定性中等」，别把话说满。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="4" data-sec="origami">
+<article class="detail-item" data-sec="origami">
+        <figure class="card-media"><img src="images/2026-12-30/pem-origami-unfolded.jpg" alt="展览主视觉：Kevin Box 与 Michael G. LaFosse《Emerging Peace》(2017)" loading="lazy" onerror="this.closest('.card-media').style.display='none'"><span class="thumb-cap">展览主视觉：Kevin Box 与 Michael G. LaFosse《Emerging Peace》(2017)</span></figure>
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">05</span><span class="d-cat">现代折纸</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">「Origami Unfolded」在美国皮博迪·埃塞克斯博物馆开展，一展跨到 2028 年 9 月</h3>
+          <div class="news-summary">美国塞勒姆的皮博迪·埃塞克斯博物馆（PEM）12 月 5 日开幕新展《Origami Unfolded》，展期到 2028 年 9 月 17 日，展场设在 Dotty Brown 艺术与自然中心。展览不只是陈列折纸名作，还把折纸对科学、工程、数学的影响一并摆出来：叙事涵盖极复杂的艺术模型与纳米结构、折纸灵感的应急庇护所，以及机器人、医学与可持续领域的折纸启发式突破。馆方同时配套 YouTube 折纸教学、1 月 2 日的「Noguchi & Origami」现场手工活动，并推荐 Origamido Studio 与 OrigaMIT 的资源。图为主视觉：Kevin Box 与 Michael G. LaFosse《Emerging Peace》。</div>
+          <div class="source-row">来源：<a href="https://pem.org/origami/" target="_blank">Peabody Essex Museum 官网</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>PEM 上一次做折纸大展还是近二十年前的《Origami Now!》，这次是「回到原点再出发」。清风的 77 种人生体验里，博物馆策展人的工作方式是个很好的观察对象——折纸展怎么排版、怎么把「工程」讲给普通观众听，这套方法你讲折纸课时直接能借。</li>
+              <li>展览把「折纸在医学的应用」写进了宣传语。清风做过公益课讲师，也跟折纸打了十几年交道，这个角度（折纸不只是手工）和你的跨界人设很搭，可以记一条选题库。</li>
+              <li>如果哪天去美国东岸，这个展一直开到 2028 年，时间非常宽松；短期想在国内找类似内容，可以先从馆方公开的教学视频里挑一两个难度合适的，当作下次给学校或社区上折纸课的开场素材。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="5" data-sec="origami">
+<article class="detail-item" data-sec="origami">
+        <figure class="card-media"><img src="images/2026-12-30/tai-ant.jpg" alt="泰景六号多折伞状天线（微纳星空供图，新京报）" loading="lazy" onerror="this.closest('.card-media').style.display='none'"><span class="thumb-cap">泰景六号多折伞状天线（微纳星空供图，新京报）</span></figure>
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">06</span><span class="d-cat">现代折纸</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">泰景六号在轨展开全球最大多折伞状天线：30 平方米装进整流罩，形面精度 0.8 毫米</h3>
+          <div class="news-summary">12 月 16 日，北京微纳星空研制的泰景六号 SAR 遥感卫星搭乘力箭一号遥十六火箭在山东附近海域发射入轨，太阳翼与伞状天线顺利展开。这颗卫星的主载荷是一面展开面积超过 30 平方米的多折伞状天线，公司称是目前公开资料可见的全球最大多折伞状天线。总设计师常武军介绍，团队突破多级折叠与高精度展开技术，收拢高度比现有径向肋构型降低约 45%，入轨后形面精度控制在 0.8 毫米以内，天线面积比国际同类产品大 2 倍以上。这背后是一整套从收拢、发射、解锁、展开到精确保形的折纸式结构工程。</div>
+          <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261216A0A3UU00" target="_blank">新京报</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这是「折叠是为了展开」最直白的例子：30 平方米要装进火箭整流罩，唯一的办法就是折得更好。清风做折纸设计时常常纠结「折痕怎么走」，航天工程师面对的是显存级参数——收拢高度降 45%、形面精度 0.8 毫米，这种量化的目标是很好的参照。</li>
+              <li>清风在 2017 年折纸奥赛拿过世界第 14，对「多级折叠」结构应该天然敏感。可以拿这个新闻做一个讲给孩子的类比：卫星的伞天线和折纸是一只手上的两种本事，讲折纸课时说一句「你折的这个褶子，卫星上也在用」，比讲「折纸能锻炼动手能力」抓人。</li>
+              <li>如果你想把这条做成 77 种体验的素材，可以整理一个「折纸在工程里」的小系列：卫星天线、可展开太阳翼、医学支架、建筑结构。今天这条和 PEM 那条正好是一对，一个在艺术机构、一个在太空。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="6" data-sec="origami">
+<article class="detail-item" data-sec="origami">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">07</span><span class="d-cat">现代折纸</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">第 11 届国际折纸互联网奥林匹克（IOIO 2026）第一轮已关闭，评审正在进行</h3>
+          <div class="news-summary">12 月 26 日，IOIO 官方论坛公告第 11 届国际折纸互联网奥林匹亚第一轮正式关闭，全部有效作品已核验并处理完毕，次日开始由评委会评分，随后公布进入第二轮的名单。本届原定 11 月 15 日至 12 月 15 日举行，实际延至 12 月 16 日才开始第一轮。今年的评审团包括第 10 届冠军 Naoki Terao（寺尾直树）、2021 年冠军 Jesús Artigas、2017 年冠军裴浩正、2011/2015 年冠军 Dmitry Lysiuk 以及创始人 Andrey Ermakov。赛事免费参加、线上进行，约 10-12 道题，覆盖图解、CP、镶嵌与自选主题作品。</div>
+          <div class="source-row">来源：<a href="https://origami.expert/forum/members/ioio-main/xi-international-origami-internet-olympiad/1" target="_blank">IOIO 官方论坛</a> · <a href="https://origami.expert/ioio/ioio-2026" target="_blank">IOIO 2026 赛事页</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>清风 2022 年拿过国际折纸奥林匹克第 14 名，对 IOIO 这套「线上、免费、题量大」的模式很熟。这一届已在进行中，清风没有报名也不遗憾，但可以留个心：下一届报名通常在 9 月前截止，如果哪天想重新下场，把这个时间记在日历里。</li>
+              <li>评审团里有 2017 年冠军裴浩正，中国选手。清风如果关心「中国折纸选手现在什么水平」，可以去论坛看看前几轮的题目和最佳折叠奖名单，那是免费的教材。</li>
+              <li>内容角度：2022 年第 14 名的经历你以前提过，这条新闻正好是「回望」的由头——可以写一篇「四年后我为什么不再参赛了」，讲你现在更在意「折给谁看」，这跟「三分钟热度是合理的生活方式」是同一条逻辑。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="7" data-sec="origami">
+<article class="detail-item" data-sec="origami">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">08</span><span class="d-cat">现代折纸</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">一个四度顶点能有多少种折法？arXiv 新论文用「带向 Gram 构型」把刚性折纸的折叠模式说清楚了</h3>
+          <div class="news-summary">日本丰田中央研究所研究者 Hibiki Totsuka 12 月 11 日在 arXiv 提交论文《Oriented Gram configurations of degree-4 rigid-origami vertices》，用折痕向量的内积与带符号子式，为一般四度刚性折纸顶点的构型空间建立统一的「带向 Gram 表示」。该表示可以紧凑刻画折角关系、检测球面四边形自交、判别可平折与展平状态并分类折叠模式。论文还识别出「伪展平态」：当一个欧氏顶点带角缺陷 K 变成非欧时，会在局部最小化某个非平面测度处停下，且该最小值随 K 趋于零按 |K| 量级缩放。</div>
+          <div class="source-row">来源：<a href="https://arxiv.org/abs/2612.18581" target="_blank">arXiv:2612.18581</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这是很硬的结构研究，但它的出发点极其朴素：一张纸上的四条折痕交于一点，这一个「顶点」就是所有折纸的基本单元。清风做原创折纸设计时，其实一直在跟四度顶点打交道，只是凭手感。知道有这套数学语言存在，已经是种底气。</li>
+              <li>不用去读公式。可以把这条当成一个提醒：你 2009 年开始折纸，十几年积累的「手感」，在数学上是有对应描述的；写折纸课讲义时，如果能说一句「你手上这个顶点，数学家专门为它写过论文」，孩子的眼神会不一样。</li>
+              <li>如果你未来想认真做折纸设计（你提到在钻研这个方向），这类论文值得存进知识库的「折纸设计」分类里当长期参考。现在不必看懂，但「知道去哪找」这件事本身有价值。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="8" data-sec="ai">
+<article class="detail-item" data-sec="ai">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">09</span><span class="d-cat">AI 领域</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">《人工智能法》草案 12 月 28 日提请全国人大常委会初次审议：6 章 81 条</h3>
+          <div class="news-summary">新华社报道，12 月 28 日《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案规定了五方面内容：明确总体要求（统筹发展和安全，建立国家人工智能协调机制，构建覆盖人工智能全生命周期的安全风险防治体系）；促进人工智能发展（全链条创新能力与全要素生态）；加强人工智能治理（分级分类治理机制、伦理准则与安全治理一般规定、对「关键人工智能」的特别规定）；推动国际合作；明确法律责任。专家提示，这次只是「一审」，距法律最终出台还有过程。</div>
+          <div class="source-row">来源：<a href="http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html" target="_blank">中国人大网（新华社）</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这条对清风的意义不在条款细节，而在于「AI 要开始有规则了」。你做自媒体、用 AI 工具做内容生产，未来会越来越多地碰到「标注」「合规」的概念。可以先记住这个时间点，半年后回头看，可能会发现身边的产品都在加「AI 生成」标识。</li>
+              <li>你正在搭 AI 工作流（录音、知识库、Obsidian、写作 Skill），可以顺手想一件事：你的内容里有没有哪些是 AI 参与生产的？把这个问题提前想清楚，比等法规落地后再补更好。</li>
+              <li>写作角度：这条本身就值得写进「人生重启」的素材库——「法规还在一审，我已经在用 AI 剪片子了」，这个时间差是当代人的真实处境。但别去解读草案条款，你不是法律人，实事求是最稳。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="9" data-sec="ai">
+<article class="detail-item" data-sec="ai">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">10</span><span class="d-cat">AI 领域</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">Codex Cloud 上线 iPhone 应用实时预览：手机上说一句，浏览器里就能试玩自己做的 App</h3>
+          <div class="news-summary">12 月 28 日 OpenAI 宣布 Codex Cloud 支持 iPhone 和 iPad 应用的实时预览：用户用自然语言描述想做的应用，聊天窗口旁会出现可交互的预览，可以直接试玩并随时提修改要求，无需配置 Xcode。演示中让 AI 给一款单板滑雪游戏加了「后空翻」功能。目前面向有 Codex Cloud 权限的 ChatGPT Plus/Pro/Business 用户，可在手机上通过私密链接打开。限制也很明确：预览是浏览器渲染、仅支持 SwiftUI 部分功能，不能真的安装到 iPhone 上，真要构建、签名、上架仍需一台装了 Xcode 的 Mac；暂不支持 Android。</div>
+          <div class="source-row">来源：<a href="https://tech.ifeng.com/c/8zEzs77L7BX" target="_blank">凤凰网科技</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>对清风来说这是个「低成本试错」的工具：如果你想给「77 种人生体验」做一个小打卡页，手机上说清楚就有一个能点的版本，不用先学编程。落地下限低，但想真上架还是绕不开 Mac，得知道这个边界，别被宣传图骗了。</li>
+              <li>能帮你做什么：把一个想法到「能看能点」的间隔从几天缩到一小时，对做内容的人来说，验证一个选题的工作量从「要不要请人做」变成「试一下」。</li>
+              <li>和 77 体验结合：你可以先做一个「77 个盒子」的小页面，自己记录每个体验的状态和历史。不追求能上架，能点开就够，做个私人玩具。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="10" data-sec="ai">
+<article class="detail-item" data-sec="ai">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">11</span><span class="d-cat">AI 领域</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">Kimi K3.2 Flash 开放 API：100 万上下文，输入 2 元/百万 token，缓存命中只要 2%</h3>
+          <div class="news-summary">12 月 29 日月之暗面正式开放 Kimi K3.2 Flash 的 API，这是 Kimi 首个 Flash 模型，主打速度与成本。支持 100 万 token 上下文，原生支持图片和视频输入；官方定价为每百万 token 输入 2 元、输出 8 元、命中缓存输入 0.04 元（约为输入价的 2%，缓存写入 5 分钟 ¥2 / 1 小时 ¥4）。官方也坦承，在难任务上 K3.1 Pro 仍更强，与其他前沿模型相比仍有明显差距。模型已在国产芯片（如昇腾、平头哥真武）上做了适配。</div>
+          <div class="source-row">来源：<a href="https://www.kimi.com/news/kimi-k3-2-flash" target="_blank">Kimi 官方公告</a> · <a href="https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart" target="_blank">Kimi 开放平台文档</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>「100 万 token 上下文」对你的用量很关键：一整本《我的故事》加上几个月的录音转写文本，一次就能喂进去，不用切来切去。「缓存命中 2%」意味着你重复发同一份长资料做不同的润色时，钱几乎不算成本。</li>
+              <li>落地难度：需要一点点技术背景（申请 API Key、用代码调用），但如果你不用 API，Kimi 的网页版和 App 里已经能用上这个模型，零成本。想省钱又不想碰代码的，直接走 App。</li>
+              <li>结合你的 Obsidian 知识库：把「人生知识库」里某一类笔记导出来当上下文，让模型按你的口吻写一小段，是验证它能不能当「第二个你」的低成本方式。值得试一次，但不要让它替你写完整篇。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="11" data-sec="ai">
+<article class="detail-item" data-sec="ai">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">12</span><span class="d-cat">AI 领域</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">AI 开发环境木马伪装成 Windows 服务：窃取凭据并挖矿，官方已预警</h3>
+          <div class="news-summary">12 月 28 日新华社报道，国家网络安全通报中心通报，境内发现一款伪装成 Windows 服务的恶意程序，专门针对 AI 开发与使用场景：会窃取开发者机器上的凭据与 API 密钥，并向加密挖矿。国家互联网应急中心（CVERC）指出该木马会重点攻击「流行的人工智能编程助手和即时通讯软件」。同期奇安信上线「AI 攻击风险雷达」，称 12 月中旬以来公开披露的 AI 攻击事件密集增加，近两个月收到的应急请求已远超今年上半年总和，修复漏洞的时间窗口正从「周」缩到「天」。</div>
+          <div class="source-row">来源：<a href="https://news.qq.com/rain/a/20261229A05BSN00" target="_blank">腾讯新闻 · AI早报</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这条对清风有直接风险：你的电脑里存着 Ollama 本地模型、录音文件、以及各种 API Key。任何来路不明的「AI 工具包」「一键安装脚本」都不要随便装，尤其是要求关杀毒、加白名单的那种。</li>
+              <li>三个具体动作：① 定期检查 Windows「服务」里有没有你不认识的、名字不像系统的服务；② API Key 按项目分开设置、定期轮换；③ 从官网或正规应用商店下载工具，不从网盘转发链接装。</li>
+              <li>这条也适合当一条「理性人设」的素材：很多人吹 AI 工具好用，你提醒一句「装之前先看一眼是不是官方渠道」，这种带刹车的声音，比一味夸新工具更有辨识度。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="12" data-sec="ai">
+<article class="detail-item" data-sec="ai">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">13</span><span class="d-cat">AI 领域</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">摩尔线程 MUSA 开发者大会发布 MTT S6000 等新品：国产算力又往前走了一步</h3>
+          <div class="news-summary">12 月 29 日至 30 日，摩尔线程 MUSA 开发者大会在上海举行，发布旗舰 AI 芯片 MTT S6000（算力为上一代 3 倍，16 卡服务器大模型训练性能达上一代 5 倍）、推理卡 T1000（192GB 显存）、游戏显卡 S180（96GB 显存）等新品，并给出十万卡级智算集群方案。公司在 12 月 28 日晚的公告中说明，新品仍处于客户技术对接与订单沟通阶段、尚未形成销售收入；今年前三季度营收 32.89 亿元，约为去年同期的四倍。同一天，阿里云 HappyShrimp 2.0 音乐模型发布，支持 10 分钟长曲生成与 10 分钟级人声模仿。</div>
+          <div class="source-row">来源：<a href="https://www.sohu.com/a/1121580967_455313" target="_blank">腾讯研究院 · AI速递</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这条对清风是「知道就好」型的新闻，不用研究芯片参数。但它解释了一件你可能好奇的事：为什么今年国产 AI 模型便宜了这么多——因为算力在变便宜，这是底层原因。</li>
+              <li>如果你用本地跑模型（比如 Ollama），国产芯片的支持越来越全意味着未来个人设备上跑一个「懂你」的模型会更现实。可以把它当成一个「明年值得留意」的方向。</li>
+              <li>写内容时的注意：这类新闻末尾一定要带上「尚未形成销售收入」这句话，否则容易写成软文。你一贯的风格是「真实优先」，这个细节正是体现。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="13" data-sec="weibo">
+<article class="detail-item" data-sec="weibo">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">14</span><span class="d-cat">微博热点新闻</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">「鸿茅药酒事件当事人」谭秦东去世，终年 47 岁，名下话题登上热搜前三</h3>
+          <div class="news-summary">12 月 29 日下午，谭秦东妻子刘璇通过「谭秦东医生」账号发布讣告：2026 年 12 月上旬他因心力衰竭引发全身多器官衰竭，在 ICU 监护半个多月；12 月 28 日凌晨突发心脏骤停，抢救 8 小时后于当日 9 时去世，终年 47 岁。后事从简，不举行追悼会，安葬于湖南益阳老家。2017 年 12 月他因发文质疑鸿茅药酒，次年 1 月被内蒙古凉城警方跨省抓捕，事件引发全国关注。此后媒体报道他患上创伤后应激障碍，长期失眠，糖尿病、高血压、慢性肾脏病接踵而至，2023 年 11 月急性肾衰竭后进入慢性肾衰四期，最终发展为尿毒症。同日，鸿茅药酒多个线上下架商品。</div>
+          <div class="source-row">来源：<a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1238864&sid=11" target="_blank">解放日报</a> · <a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1239069&sid=11" target="_blank">解放日报（鸿茅下架）</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>清风和这条新闻有一个残酷的交集：都是重病之后被判了「倒计时」的人，谭秦东在 2024 年对媒体说过「人生已经进入倒计时，不如索性做点自己觉得有意义的事」。这句话你大概会懂。</li>
+              <li>如果要写，建议只写一件事：谭秦东那句「人生进入倒计时，索性做点有意义的事」和你「活着就是来体验」是同一个方向的两句话，但不必比较谁更豁达。你先讲自己怎么过，读者自己会连着想起他。</li>
+              <li>这条新闻不适合追。热搜下的情绪很重，写它容易被裹进去。如果想表达，可以在自己的内容里放一句安静的致敬，不要蹭热度。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="14" data-sec="weibo">
+<article class="detail-item" data-sec="weibo">
+        <figure class="card-media"><img src="images/2026-12-30/szz-pine.jpg" alt="张馨予 12 月 29 日发文（@张馨予）" loading="lazy" onerror="this.closest('.card-media').style.display='none'"><span class="thumb-cap">张馨予 12 月 29 日发文（@张馨予）</span></figure>
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">15</span><span class="d-cat">微博热点新闻</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">张馨予自曝「松子口综合症」：吃了一把松子，几天嘴里都是苦的</h3>
+          <div class="news-summary">12 月 29 日演员张馨予发文说自己得了「松子口综合症」：前几天吃了一小把松子，接连几天嘴巴发苦、吃什么都是苦的，搜了又搜才发现有这个说法。专家（航空总医院口腔医学中心副主任医师李卿）介绍：这是一种由食用松子引发的暂时性味觉障碍，表现是口腔没有溃烂、也没有中毒，但持续出现苦味或金属味。症状常在吃后数小时到 3 天才出现，持续数天到两周，平均 5 到 10 天，最终自行消失。可能与松子品种（如华山松）、松脂成分有关，有研究提示苦味受体基因 TAS2R38 的「超级尝味者」更易中招。建议多喝水、勤漱口、清淡饮食，若持续超过 2-3 周或伴其他症状应就诊。</div>
+          <div class="source-row">来源：<a href="https://www.thepaper.cn/newsDetail_forward_34811276" target="_blank">澎湃新闻</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>这条和清风的关系比表面更深：清风放疗后味觉曾变化过，虽然你说已经恢复，但「味觉」这两个字对你是敏感词。这条新闻说得清楚——是味蕾细胞更新周期的问题、十来天自己好、不用吃药，这种「有期限的麻烦」反而让人安心。</li>
+              <li>可以当成病友群里的实用小提醒：如果哪天嘴里突然有金属味又不记得吃过什么，先想想最近有没有吃过松子，别急着怀疑病情。这个提示对病友比「多喝水」具体得多。</li>
+              <li>写作角度：味觉在患者眼里是个反复出现的主题——化疗味觉改变、放疗后味觉恢复、现在的「松子口」。你如果写过这类内容，这条可以当一个轻松的插曲，说明「味觉这种事，常常是别人的热闹、患者的实感」。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="15" data-sec="weibo">
+<article class="detail-item" data-sec="weibo">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">16</span><span class="d-cat">微博热点新闻</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">米村拌饭就「员工疑似被罚站」公开致歉：店长与 22 岁员工在 4℃ 室外沟通近 50 分钟</h3>
+          <div class="news-summary">12 月 29 日，米村拌饭就网传「门店伙伴疑似被罚站」发布情况说明：一名入职 7 个月的高级岗位员工 12 月 27 日因做照烧鸡腿两次操作失误，被店长叫到店外沟通，其间店长返回店内处理事务 7 分钟，员工独自站在室外；当时湖州气温约 4℃，员工「一度眼眶含泪」。公司承认「无论何种缘由，大冷天和伙伴在店外沟通都是欠妥的」，管理层已致歉，并安排该员工带薪休息一周，不会问责任何员工。争议焦点是通报是否避重就轻、管理是否缺位。</div>
+          <div class="source-row">来源：<a href="https://finance.ce.cn/stock/gsgdbd/202612/t20261229_3346041.shtml" target="_blank">经济日报·中经</a> · <a href="https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhma5537090.shtml" target="_blank">新浪财经评论</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>清风在小红书一直讲「边界感」和「你让我不爽，我凭什么要憋成结节」。这条新闻正好是评论区里能引发共鸣的素材：一个 22 岁的员工在 4℃ 的室外被单独立着，后面还有「沟通时话重了」的细节。</li>
+              <li>写的时候可以落到「职场里的边界」而不是「餐饮业的管理」——你熟 IT 行业的执行场景，比如「如果换成我们做项目，这样的沟通会被怎么看」，比泛泛谈职场更有视角。</li>
+              <li>这条对清风个人也有一句悄悄话：你从海尔保理这段经历里学到的东西，比这家连锁店的管理水平高得多。你真想写，可以写自己带过的团队里「认真但不越界」的沟通方式。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="detail-slot" data-slot="16" data-sec="weibo">
+<article class="detail-item" data-sec="weibo">
+        <div class="d-body">
+          <div class="d-meta"><span class="c-no">17</span><span class="d-cat">微博热点新闻</span><time class="d-time">2026-12-30 星期三</time></div>
+          <h3 class="d-title">人民日报评「演员不对词、不走戏」：这样的演员早已先行自我放弃</h3>
+          <div class="news-summary">12 月 29 日，人民日报评论员文章回应演员李乃文在演讲中批评剧组现象——一些演员「不对词、不走戏，直接来」「词背得很生硬，他也不理解那个词」，甚至直言这种表演比不上 AI。评论指出，对词和走戏是影视作品开拍前的基础功课，是演员进入角色的必经之路；如果演员表演满脑子想的是「下一句台词是什么」，就谈不上与对手产生真实互动。文章认为，态度懈怠只是消耗自己的演艺生命，若行业纵容这种风气，「不用等到 AI 演员来替代，这样的演员早已先行自我放弃」。</div>
+          <div class="source-row">来源：<a href="https://www.peopleapp.com/column/30053870614-500007849477" target="_blank">人民日报客户端</a></div>
+          <div class="suggestion-section">
+            <span class="sug-label">💡 给清风的建议：</span>
+            <ul>
+              <li>「AI 替代不了认真做事的人，只能替代不认真的人」——这句话清风可以直接用在 77 种人生体验的写作里，说的不只是表演，你折纸、讲 TEDx 也是同一个道理。</li>
+              <li>清风做过沉浸式戏剧演员、上过 TEDx 舞台，对「排练」这件事有体感。可以写一小段「我那次准备 TEDx 时背了多少遍稿」，跟这条新闻搭起来，讲的是同一件事：准备不会骗人。</li>
+              <li>注意不要写成教育别人。你一贯的调子是「我是这么做的」，加上具体细节（比如上台前在哪个角落默词），比点评娱乐圈更有力量。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+</div>
+
+<script>
+(function(){
+  var KEY = 'qf-news-view';
+  var mode = 'stack', filter = 'all';
+  var openSet = {};
+
+  var viewStack = document.getElementById('viewStack');
+  var viewOverview = document.getElementById('viewOverview');
+  var modeBtns = [].slice.call(document.querySelectorAll('.mode-btn'));
+  var chips = [].slice.call(document.querySelectorAll('.filter-chip'));
+  var groups = [].slice.call(document.querySelectorAll('.stack-group, .ov-block'));
+  var toggles = [].slice.call(document.querySelectorAll('[data-toggle]'));
+  var details = [].slice.call(document.querySelectorAll('.inline-detail'));
+  var slots = [].slice.call(document.querySelectorAll('.detail-slot'));
+  var collapseAll = document.getElementById('collapseAll');
+
+  function applyMode(m, save){
+    mode = (m === 'overview') ? 'overview' : 'stack';
+    viewStack.hidden = mode !== 'stack';
+    viewOverview.hidden = mode !== 'overview';
+    modeBtns.forEach(function(b){
+      var on = b.getAttribute('data-mode') === mode;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (save) { try { localStorage.setItem(KEY + '-mode', mode); } catch(e){} }
+    applyFilter(false);
+    syncOpen();
+  }
+
+  function applyFilter(save){
+    groups.forEach(function(g){ g.hidden = filter !== 'all' && g.getAttribute('data-sec') !== filter; });
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-filter') === filter); });
+    if (save) { try { localStorage.setItem(KEY + '-filter', filter); } catch(e){} }
+  }
+
+  function syncOpen(){
+    details.forEach(function(box){
+      var key = box.getAttribute('data-key');
+      var on = !!openSet[key];
+      box.hidden = !on;
+      if (on) {
+        var src = slots[parseInt(box.getAttribute('data-detail'), 10)];
+        if (src && !box.hasChildNodes()) box.innerHTML = src.innerHTML;
+      }
+    });
+    var n = Object.keys(openSet).length;
+    toggles.forEach(function(b){
+      var key = b.getAttribute('data-toggle');
+      var on = !!openSet[key];
+      b.classList.toggle('is-open', on);
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (b.classList.contains('ov-lead-btn')) {
+        var t = b.querySelector('.ol-text');
+        if (t) t.textContent = on ? '收起完整详情' : '阅读完整详情';
+      }
+    });
+    collapseAll.hidden = (n === 0);
+    collapseAll.textContent = '全部收起 (' + n + ')';
+  }
+
+  function toggle(key){
+    key = String(key);
+    if (openSet[key]) delete openSet[key];
+    else openSet[key] = true;
+    syncOpen();
+  }
+
+  document.addEventListener('click', function(e){
+    var tg = e.target.closest('[data-toggle]');
+    if (tg) { toggle(tg.getAttribute('data-toggle')); return; }
+    var mb = e.target.closest('.mode-btn');
+    if (mb) { applyMode(mb.getAttribute('data-mode'), true); return; }
+    var fc = e.target.closest('.filter-chip');
+    if (fc) { filter = fc.getAttribute('data-filter') || 'all'; applyFilter(true); return; }
+    if (e.target.closest('#collapseAll')) { openSet = {}; syncOpen(); }
+  });
+
+  var savedMode = null, savedFilter = null;
+  try { savedMode = localStorage.getItem(KEY + '-mode'); savedFilter = localStorage.getItem(KEY + '-filter'); } catch(e){}
+  if (savedFilter && [].some.call(chips, function(c){ return c.getAttribute('data-filter') === savedFilter; })) filter = savedFilter;
+  applyMode(savedMode || 'stack', false);
+
+  // 明暗主题
+  var root = document.documentElement, tKey = 'qf-news-theme', savedTheme = null;
+  try { savedTheme = localStorage.getItem(tKey); } catch(e){}
+  if (savedTheme === 'light' || savedTheme === 'dark') root.setAttribute('data-theme', savedTheme);
+  var tBtn = document.getElementById('themeBtn');
+  if (tBtn) tBtn.addEventListener('click', function(){
+    var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem(tKey, next); } catch(e){}
+  });
+
+  // 顶部进度条
+  var bar = document.getElementById('tbProg');
+  if (bar) {
+    var onScroll = function(){
+      var doc = document.documentElement;
+      var h = doc.scrollHeight - window.innerHeight;
+      bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0).toFixed(2) + '%';
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+})();
+</script>
+</body>
+</html>
